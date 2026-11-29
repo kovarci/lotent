@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Institut d'astrophysique de Paris · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:69cefc67b30b@paris-academique
+DTSTAMP:20261129T174705Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Cosmogold IAP 2026
+DESCRIPTION:Nous organisons la conférence annuelle de l'IAP\, intitulée "
+ Cosmogold IAP 2026 : Cosmologie de précision à partir duCMB et d'autres 
+ sondes" à l'Institut d'Astrophysique de Paris (IAP)\, qui sera consacrée
+  aux problèmes ouverts en cosmologie. La cosmologie continue de prospére
+ r dans un âge d'or de découvertes\, alimentée par les progrès des tech
+ niques d'observation et de l'analyse des données. La…\nhttps://monilede
+ sciences.smartidf.services/agenda/9780/node%2F9780
+LOCATION:98 bis Bd Arago\, 75014 Paris
+URL:https://moniledesciences.smartidf.services/agenda/9780/node%2F9780
+END:VEVENT
+END:VCALENDAR

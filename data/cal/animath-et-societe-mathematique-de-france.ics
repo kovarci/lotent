@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Animath et Société Mathématique de France · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ab04247fa9a5@paris-academique
+DTSTAMP:20261129T174705Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Un texte\, une aventure mathématique – « L’art de tracer la 
+ « bonne » courbe : Grace Wahba et la révolution des splines » par Mari
+ e Doumic
+DESCRIPTION:Qu’est ce que le cycle « Un texte\, une aventure mathématiq
+ ue » ? Les conférences du cycle « Un texte\, une aventure mathématique
+  » mettent en lumière les recherches mathématiques actuelles en les rep
+ laçant dans leur contexte historique. Ces conférences sont gratuites et 
+ destinées aux classes de première et terminale ainsi qu’au grand publi
+ c. La participation des élèves se fait sur inscription…\nhttps://monil
+ edesciences.smartidf.services/agenda/9719/node%2F9719
+LOCATION:Bibliothèque Nationale de France - 5 Rue Vivienne\, Paris
+URL:https://moniledesciences.smartidf.services/agenda/9719/node%2F9719
+END:VEVENT
+BEGIN:VEVENT
+UID:d5edb3d57245@paris-academique
+DTSTAMP:20261129T174705Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Un texte\, une aventure mathématique – « L’incomplétude de G
+ ödel : les limites de la méthode axiomatique » par Sylvy Anscombes
+DESCRIPTION:Qu’est ce que le cycle « Un texte\, une aventure mathématiq
+ ue » ? Les conférences du cycle « Un texte\, une aventure mathématique
+  » mettent en lumière les recherches mathématiques actuelles en les rep
+ laçant dans leur contexte historique. Ces conférences sont gratuites et 
+ destinées aux classes de première et terminale ainsi qu’au grand publi
+ c. La participation des élèves se fait sur inscription…\nhttps://monil
+ edesciences.smartidf.services/agenda/9720/node%2F9720
+LOCATION:Bibliothèque Nationale de France - 5 Rue Vivienne\, Paris
+URL:https://moniledesciences.smartidf.services/agenda/9720/node%2F9720
+END:VEVENT
+BEGIN:VEVENT
+UID:d4fe77ca8f55@paris-academique
+DTSTAMP:20261129T174705Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Un texte\, une aventure mathématique – « Les transformations de
+  Luigi Cremona au fil d’un siècle » par Serge Cantat
+DESCRIPTION:Qu’est ce que le cycle « Un texte\, une aventure mathématiq
+ ue » ? Les conférences du cycle « Un texte\, une aventure mathématique
+  » mettent en lumière les recherches mathématiques actuelles en les rep
+ laçant dans leur contexte historique. Ces conférences sont gratuites et 
+ destinées aux classes de première et terminale ainsi qu’au grand publi
+ c. La participation des élèves se fait sur inscription…\nhttps://monil
+ edesciences.smartidf.services/agenda/9721/node%2F9721
+LOCATION:Bibliothèque Nationale de France - 5 Rue Vivienne\, Paris
+URL:https://moniledesciences.smartidf.services/agenda/9721/node%2F9721
+END:VEVENT
+BEGIN:VEVENT
+UID:7d988915b773@paris-academique
+DTSTAMP:20261129T174705Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Un texte\, une aventure mathématique – « Le problème des renco
+ ntres » par Javier Fresán
+DESCRIPTION:Qu’est ce que le cycle « Un texte\, une aventure mathématiq
+ ue » ? Les conférences du cycle « Un texte\, une aventure mathématique
+  » mettent en lumière les recherches mathématiques actuelles en les rep
+ laçant dans leur contexte historique. Ces conférences sont gratuites et 
+ destinées aux classes de première et terminale ainsi qu’au grand publi
+ c. La participation des élèves se fait sur inscription…\nhttps://monil
+ edesciences.smartidf.services/agenda/9722/node%2F9722
+LOCATION:Bibliothèque Nationale de France - 5 Rue Vivienne\, Paris
+URL:https://moniledesciences.smartidf.services/agenda/9722/node%2F9722
+END:VEVENT
+END:VCALENDAR

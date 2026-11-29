@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Animath · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:207a19b5da34@paris-academique
+DTSTAMP:20261129T174705Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Rendez-vous des Jeunes Mathématiciennes et Informaticiennes - ENS 
+ Paris
+DESCRIPTION:Le Rendez-vous des Jeunes Mathématiciennes et Informaticiennes
+  organisé à l’ ENS Paris aura lieu les 12 et 13 décembre 2026 ! Pour 
+ participer chaque élève doit remplir le formulaire d'inscription disponi
+ ble sur notre site. Pour plus d'informations sur l'événement rendez-vous
+  ICI ! Il est destiné aux jeunes filles scolarisées en classe de Premiè
+ re et Terminale motivées et intéressées par les…\nhttps://moniledesci
+ ences.smartidf.services/agenda/6559/node%2F6559
+LOCATION:45 rue d’Ulm\, Paris
+URL:https://moniledesciences.smartidf.services/agenda/6559/node%2F6559
+END:VEVENT
+BEGIN:VEVENT
+UID:258e0fbcf035@paris-academique
+DTSTAMP:20261129T174705Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Rendez-vous des Jeunes Mathématiciennes et Informaticiennes - ENST
+ A\, campus de Paris Saclay
+DESCRIPTION:Le Rendez-vous des Jeunes Mathématiciennes et Informaticiennes
+  organisé à l’ ENSTA\, campus de Paris-Saclay aura lieu les 27 et 28 f
+ évrier 2027 ! Pour participer chaque élève doit remplir le formulaire d
+ 'inscription disponible sur notre site. Les inscriptions sont déjà ouver
+ tes ! Pour plus d'informations sur l'événement rendez-vous ICI ! Il est 
+ destiné aux jeunes filles scolarisées en classe de…\nhttps://moniledes
+ ciences.smartidf.services/agenda/6896/node%2F6896
+LOCATION:828 boulevard des Maréchaux\, Palaiseau
+URL:https://moniledesciences.smartidf.services/agenda/6896/node%2F6896
+END:VEVENT
+END:VCALENDAR
