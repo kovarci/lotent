@@ -33,7 +33,9 @@ WATCH = ["EHESS", "ENS Paris", "Sciences Po", "Sorbonne Université",
          "Académie nationale de médecine", "Académie des inscriptions et belles-lettres", "Mines Paris - PSL",
          "Musée de l'Homme", "Ined",
          # Ajoutées le 29/09/2026 (Crous de Créteil / Versailles : agendas vides à l'ajout, non surveillés)
-         "Crous de Paris", "L'Étudiant"]
+         "Crous de Paris", "L'Étudiant",
+         # Ajoutée le 29/11/2026 : compte sous « via » (ses événements gardent leur organisateur)
+         "Mon Île de Sciences"]
 
 
 # Lues par maj.bat (scraper/refresh_local.py, LOCAL_INSTITUTIONS) : le robot

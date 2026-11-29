@@ -214,6 +214,9 @@ _INSTITUTION_DEFAULT = {
     "Mines Paris - PSL": "Sciences",
     "Musée de l'Homme": "Sociologie & Anthropologie",
     "Ined": "Sociologie & Anthropologie",
+    # Mon Île de Sciences (culture scientifique) et ses organisateurs
+    "Mon Île de Sciences": "Sciences", "Association française d'astronomie": "Sciences",
+    "Institut d'astrophysique de Paris": "Sciences",
     "EHESS": "Sociologie & Anthropologie",
     "Collège des Bernardins": "Philosophie",
     "Université Sorbonne Nouvelle": "Littérature",
@@ -332,6 +335,13 @@ def _kw_hit(kw, text):
     return True
 
 
+# Vie étudiante : la description d'une séance de sport (« Toutes en forme ») ou
+# d'un atelier cuisine parle de santé, de nutrition, de sommeil… et les rangeait
+# en Sciences — 53 séances du Crous, qui devenait le 2e organisateur cité par
+# d/sciences et s/gratuites. « Sciences » n'y vient plus que du titre.
+_STUDENT_LIFE = {"Crous de Paris", "Crous de Créteil", "Crous de Versailles"}
+
+
 def detect_discipline(title: str, description: str = "",
                       institution: str = "",
                       luma_categories=None) -> str:
@@ -341,6 +351,9 @@ def detect_discipline(title: str, description: str = "",
         score = sum(1 for kw in keywords if _kw_hit(kw, text))
         if score:
             scores[discipline] = score
+    if (institution in _STUDENT_LIFE and "Sciences" in scores
+            and not any(_kw_hit(kw, " " + title.lower() + " ") for kw in DISCIPLINE_KEYWORDS["Sciences"])):
+        del scores["Sciences"]
     if scores:
         return max(scores, key=scores.get)
     # Une date ancienne dans le titre (« La défaite de Kinmen (1949) »,
@@ -2864,17 +2877,27 @@ def _drop_city_duplicates(events):
     """Une conférence de Sciences Po ou de la BnF peut aussi être publiée sur
     Que faire à Paris : la source institutionnelle l'emporte. On compare le
     titre nu : la Ville écrit « Conférence « Hommage à Bernard Frank » » là où
-    la Maison de la culture du Japon écrit « Hommage à Bernard Frank »."""
+    la Maison de la culture du Japon écrit « Hommage à Bernard Frank ».
+    Même règle pour les sources qui republient (« via » Mon Île de Sciences) :
+    Paris-Saclay donnait 12:00 à « Le Labo au Lumen » et Mon Île de Sciences
+    15:00 — deux heures différentes, deux fiches, alors que c'est la même."""
+    copy = lambda e: e.get("source_type") == "ville" or e.get("via")
     key = lambda e: (core_title(e.get("title", ""))[:50], e.get("date"))
-    known = {key(e): e for e in events if e.get("source_type") != "ville"}
-    out = []
+    known = {key(e): e for e in events if not copy(e)}
+    out, n_via = [], 0
     for e in events:
-        if e.get("source_type") == "ville" and key(e) in known:
-            _absorb(known[key(e)], e)
+        if copy(e) and key(e) in known:
+            # Copie jamais publiée seule : pas d'alias (il créerait une page
+            # de redirection pour une adresse que personne n'a vue)
+            if not e.get("via") or (EVENT_PAGES_DIR / f"{e.get('id')}.html").exists():
+                _absorb(known[key(e)], e)
+            n_via += bool(e.get("via"))
         else:
             out.append(e)
-    if len(out) < len(events):
-        print(f"Que faire à Paris : {len(events) - len(out)} doublons d'autres sources écartés")
+    if len(out) < len(events) - n_via:
+        print(f"Que faire à Paris : {len(events) - len(out) - n_via} doublons d'autres sources écartés")
+    if n_via:
+        print(f"Republiés (via) : {n_via} doublons de la source directe écartés")
     return out
 
 
@@ -4175,6 +4198,114 @@ def scrape_ined():
     return evs
 
 
+# ── Mon Île de Sciences (Région Île-de-France) ─────────────────────────────────
+# Agenda régional de la culture scientifique : une application Angular, mais
+# son API publique rend tout en JSON — la liste paginée (15 par page), puis une
+# fiche par événement (organisateur, type, description, lien). L'organisateur
+# réel devient l'institution (Animath, IAP, AFA…) ; « via » garde la source pour
+# le report et la surveillance. Beaucoup d'événements de Paris-Saclay y sont
+# republiés : même organisateur, même titre, même jour → deduplicate() garde
+# la version de la source directe, lue avant (et qui a l'heure).
+_MIDS = "https://moniledesciences.smartidf.services"
+MIDS_NAME = "Mon Île de Sciences"
+_MIDS_SKIP = re.compile(r"(?i)appel à (?:projets|candidatures)|recensement|\bpodcasts?\b")
+_MIDS_ORG = {"AFA - Association d'Astronomie Française": "Association française d'astronomie",
+             "Institut d'Astrophysique de Paris": "Institut d'astrophysique de Paris"}
+# Organisateur « NON_PRECISE » : déduit du site vers lequel la fiche renvoie
+_MIDS_ORG_BY_HOST = {"afastronomie.fr": "Association française d'astronomie",
+                     "universite-paris-saclay.fr": "Université Paris-Saclay"}
+_MIDS_AT = re.compile(r"(?i)\bà(?: partir de)?\s+([01]?\d|2[0-3])\s?h\s?([0-5]\d)?\b")
+# « Ces conférences sont gratuites et destinées aux classes… » (Animath) : la
+# description parle de l'événement lui-même, pas d'une page entière
+_MIDS_FREE = re.compile(r"(?i)\b(?:(?:sont|est)\s+(?:entièrement\s+|totalement\s+)?gratuite?s?"
+                        r"|(?:entrée|accès|participation)\s+(?:libre|gratuite)|gratuite?s?\s+et\s+ouverte?s?)\b")
+
+
+def scrape_mon_ile_de_sciences():
+    from urllib.parse import urlparse
+    print(f"→ {MIDS_NAME}...")
+    api = f"{_MIDS}/cms-service/fr/api"
+    rows, page = [], 0
+    while page < 20:
+        r = requests.get(f"{api}/events?page={page}", headers=HEADERS, timeout=35)
+        r.raise_for_status()
+        data = r.json()
+        rows += data.get("rows") or []
+        if page + 1 >= int((data.get("pager") or {}).get("total_pages") or 0):
+            break
+        page += 1
+    events, seen = [], {}
+    for row in rows:
+        title = clean_text(strip_html(html_unescape(row.get("title") or "")))
+        if not title or is_junk_title(title) or _MIDS_SKIP.search(title):
+            continue
+        days = re.findall(r'datetime="(\d{4}-\d{2}-\d{2})', row.get("dates") or "")
+        if not days:
+            continue
+        start, end = date.fromisoformat(days[0]), date.fromisoformat(days[-1])
+        # Programmes de plusieurs mois (« Valorisation de la recherche » 2024-2030),
+        # expositions déjà ouvertes : pas une date d'agenda
+        if (end - start).days > 31 or not in_window(start):
+            continue
+        try:
+            d = requests.get(f"{api}/agenda-detailed-sheet/{row['id']}", headers=HEADERS, timeout=35).json()
+            d = d[0] if isinstance(d, list) and d and isinstance(d[0], dict) else {}
+        except Exception as e:
+            print(f"   [warn] fiche {row.get('id')}: {e}")
+            d = {}
+        link = d.get("urlLink") or ""
+        org = clean_text(html_unescape(d.get("organizer") or ""))
+        if not org or org == "NON_PRECISE":
+            host = urlparse(link).netloc.lower() if link else ""
+            org = next((v for k, v in _MIDS_ORG_BY_HOST.items() if host.endswith(k)), MIDS_NAME)
+        org = _MIDS_ORG.get(org, org)
+        desc = strip_html(html_unescape(d.get("description") or ""))
+        # « 8 avenue des sciences 91190 gif-sur-yvette » → « …, 91190 Gif-sur-Yvette »
+        addr = clean_text(html_unescape(d.get("address") or row.get("address") or ""))
+        city = clean_text(d.get("city") or row.get("city") or "")
+        zipc = clean_text(d.get("zipCode") or row.get("zipCode") or "")
+        if zipc and zipc in addr:
+            addr = f"{addr[:addr.index(zipc)].rstrip(' ,')}, {zipc} {city}".strip(" ,")
+        # La ville, si l'adresse n'en nomme pas déjà une (« 8 avenue des
+        # sciences Gif sur Yvette » porte la ville « Orsay » dans l'API)
+        elif city and slugify(city) not in slugify(addr) and not _IDF_RE.search(addr):
+            addr = f"{addr}, {city}" if addr else city
+        if re.fullmatch(r"(?i)en ligne", html_unescape(d.get("location") or row.get("location") or "").strip()):
+            addr = "En ligne"
+        # Pas d'heure dans l'API : celle du titre (« … 06/12/26 à 13h ») ou de
+        # la description, juste après la date du jour (« le 3 décembre de 10h30 à 12h30 »)
+        st, en = _page_time(f"{title}. {desc}", start)
+        if not st:
+            m = _MIDS_AT.search(title)
+            st = f"{int(m.group(1)):02d}:{m.group(2) or '00'}" if m else ""
+        img = row.get("imgExt") or d.get("imgExt") or row.get("img") or ""
+        if img.startswith("/"):
+            img = _MIDS + img
+        ev = new_event(org, title, start, time_str=st, end_time=en, location=addr or "Île-de-France",
+                       desc=desc[:400], url=f"{_MIDS}/agenda/{row['id']}/node%2F{row['id']}",
+                       image=img if img.startswith("http") else "")
+        if ev["discipline"] == "Autre":
+            themes = html_unescape(row.get("themes") or "").lower()
+            ev["discipline"] = "Économie" if themes.startswith("economie") else "Sciences"
+        price = _price_in_text(desc) or ("Gratuit" if _MIDS_FREE.search(desc) else "")
+        if price:
+            ev["price"] = price
+        ev["via"] = MIDS_NAME
+        # La même conférence saisie deux fois (« Science à la coque » et
+        # « SCIENCE A LA COQUE », l'une sans organisateur) : celle qui en a un
+        k = (ev["date"], core_title(title)[:45])
+        if k in seen:
+            if seen[k]["institution"] == MIDS_NAME and org != MIDS_NAME:
+                events[events.index(seen[k])] = ev
+                seen[k] = ev
+            continue
+        seen[k] = ev
+        events.append(ev)
+        time.sleep(0.2)
+    print(f"   ✓ Total {MIDS_NAME}: {len(events)} events")
+    return events
+
+
 # Noms d'institution des sources ci-dessus (carry-forward, hubs i/*.html).
 # Doit rester aligné sur MAIN_INST dans web/src/lib.js.
 NEW_INSTITUTIONS = [
@@ -4212,6 +4343,8 @@ STATIC_SOURCES = [
     scrape_lamsade, scrape_cmap, scrape_actuaires, scrape_institut_engagement, scrape_crous,
     scrape_ipgp, scrape_amerique_latine, scrape_institut_italien, scrape_mcjp,
     scrape_academie_medecine, scrape_aibl, scrape_mines, scrape_musee_homme, scrape_ined,
+    # En dernier : ses doublons de Paris-Saclay passent après la source directe
+    scrape_mon_ile_de_sciences,
 ]
 
 
@@ -4711,7 +4844,7 @@ def _merge_same_slot(events):
 
 
 # Sites qui republient les événements des autres (colloques, Ville de Paris)
-_AGGREGATORS = {"Sciencesconf.org"}
+_AGGREGATORS = {"Sciencesconf.org", "Mon Île de Sciences"}
 
 
 def _absorb(keep, lose):
@@ -5822,6 +5955,64 @@ def _speaker_links(speaker_html, slugs):
 _GC_TAG = '<script data-goatcounter="https://lotent.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
 
 
+def _redirect_page(new, src=None):
+    """Ancienne adresse d'une fiche → la fiche actuelle (GitHub Pages n'a pas de
+    301 : canonical + meta refresh, que Google traite comme une redirection)."""
+    return ('<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8">'
+            f'<title>Événement mis à jour · Lotent</title><meta name="robots" content="noindex">'
+            f'<link rel="canonical" href="{SITE_URL}/e/{new}.html">'
+            f'<meta http-equiv="refresh" content="0; url={new}.html">'
+            + (f'<meta name="lotent-src" content="{_esc_attr(src)}">' if src else '')
+            + '</head>'
+            f'<body><p>Cet événement a été mis à jour par son organisateur : '
+            f'<a href="{new}.html">voir la fiche</a>.</p></body></html>')
+
+
+def _successor_index(events):
+    """Fiches actuelles (à venir + historique) par jour, pour `_successor`."""
+    idx = {}
+    for e in events:
+        if re.fullmatch(r"[0-9a-f]{12}", e.get("id") or "") and e.get("date"):
+            idx.setdefault(e["date"], []).append(
+                (core_title(e.get("title", "")), _inst_key(e.get("institution", "")), e["id"]))
+    return idx
+
+
+def _successor(title, iso, inst, idx, self_id=""):
+    """Fiche disparue dont la source a changé le titre ET le lien (« NATURE 2026 :
+    Plénière du GDR NATURE et atelier ACV » → « Plénière du GDR NATURE et
+    atelier ACV », « Charlatans (2) : trouble… » → « Charlatans ! Trouble… ») :
+    l'événement du même jour et du même organisateur au titre voisin — s'il est
+    seul dans ce cas, ou nettement plus proche que les autres. Sinon None."""
+    import difflib
+    ct = core_title(title)
+    if len(ct) < 12:
+        return None
+    ik = _inst_key(inst)
+    found = []
+    for c, k, eid in idx.get(iso, ()):
+        if eid == self_id or (ik and k and k != ik):
+            continue
+        r = difflib.SequenceMatcher(None, ct, c).ratio()
+        if r >= 0.8 or (min(len(ct), len(c)) >= 20 and (ct in c or c in ct)):
+            found.append((r, eid))
+    found.sort(reverse=True)
+    if len(found) == 1 or (len(found) > 1 and found[0][0] >= 0.9 and found[1][0] < 0.8):
+        return found[0][1]
+    return None
+
+
+def _successor_of_page(page, idx, self_id):
+    """`_successor` d'après une page e/ déjà publiée (titre h1, date, organisateur)."""
+    t_ = re.search(r'<h1 class="display">(.*?)</h1>', page, re.S)
+    d_ = re.search(r'<meta name="lotent-date" content="([^"]*)"', page)
+    i_ = re.search(r'<meta name="lotent-inst" content="([^"]*)"', page)
+    if not (t_ and d_):
+        return None
+    title = html_unescape(re.sub(r"<[^>]+>", "", t_.group(1)))
+    return _successor(title, d_.group(1), html_unescape(i_.group(1)) if i_ else "", idx, self_id)
+
+
 def _past_stub(eid, title_html, iso, inst_html, inst_slug):
     """Fiche trop ancienne pour l'historique (365 jours) ou retirée par sa source :
     au lieu d'une 404, une page courte qui dit ce qu'il en est et mène à
@@ -6163,13 +6354,22 @@ def write_event_pages(events):
     # sources) : sa page renvoie vers la fiche gardée, archivée comprise.
     alias_of = {a: e["id"] for e in events if re.fullmatch(r"[0-9a-f]{12}", e.get("id") or "")
                 for a in (e.get("aliases") or [])}
-    removed = redirected = stubbed = 0
+    succ_idx = _successor_index(events)
+    removed = redirected = stubbed = revived = 0
     for f in EVENT_PAGES_DIR.glob("*.html"):
         if f.name in keep:
             continue
         try:
             old = f.read_text(encoding="utf-8", errors="replace")
-            if 'name="lotent-past"' in old:       # déjà une page « événement passé » : on la garde
+            if 'name="lotent-past"' in old:
+                # Page « événement passé / retiré » : si l'événement est encore
+                # là sous un autre id (titre ET lien changés à la source), elle
+                # devient une redirection vers sa fiche ; sinon on la garde.
+                # 34 fiches « retirées » annonçaient ainsi à tort une annulation.
+                new = _successor_of_page(old, succ_idx, f.stem)
+                if new:
+                    f.write_text(_redirect_page(new), encoding="utf-8")
+                    revived += 1
                 continue
             m = (re.search(r'<a class="(?:btn )?ext" href="([^"]+)"', old)
                  or re.search(r'<meta name="lotent-src" content="([^"]+)"', old))
@@ -6181,17 +6381,11 @@ def write_event_pages(events):
             prev = re.search(r'http-equiv="refresh" content="0; url=([0-9a-f]{12})\.html"', old)
             if not ids and prev and f"{prev.group(1)}.html" in keep:
                 continue
+            if not ids:                           # lien changé lui aussi : même jour, même organisateur, titre voisin
+                new = _successor_of_page(old, succ_idx, f.stem)
+                ids = [new] if new else []
             if len(ids) == 1 and f"{ids[0]}.html" != f.name:
-                new = ids[0]
-                f.write_text(
-                    '<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8">'
-                    f'<title>Événement mis à jour · Lotent</title><meta name="robots" content="noindex">'
-                    f'<link rel="canonical" href="{SITE_URL}/e/{new}.html">'
-                    f'<meta http-equiv="refresh" content="0; url={new}.html">'
-                    + (f'<meta name="lotent-src" content="{_esc_attr(html_unescape(m.group(1)))}">' if m else '')
-                    + '</head>'
-                    f'<body><p>Cet événement a été mis à jour par son organisateur : '
-                    f'<a href="{new}.html">voir la fiche</a>.</p></body></html>', encoding="utf-8")
+                f.write_text(_redirect_page(ids[0], html_unescape(m.group(1)) if m else None), encoding="utf-8")
                 redirected += 1
                 continue
             t_ = re.search(r'<h1 class="display">(.*?)</h1>', old, re.S)
@@ -6215,20 +6409,15 @@ def write_event_pages(events):
         if f.name in keep or f.exists() or f"{target}.html" not in keep:
             continue
         try:
-            f.write_text(
-                '<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8">'
-                f'<title>Événement mis à jour · Lotent</title><meta name="robots" content="noindex">'
-                f'<link rel="canonical" href="{SITE_URL}/e/{target}.html">'
-                f'<meta http-equiv="refresh" content="0; url={target}.html"></head>'
-                f'<body><p>Cet événement a été mis à jour par son organisateur : '
-                f'<a href="{target}.html">voir la fiche</a>.</p></body></html>', encoding="utf-8")
+            f.write_text(_redirect_page(target), encoding="utf-8")
             restored += 1
         except Exception:
             pass
     if restored:
         print(f"Redirections d'événements fusionnés recréées : {restored}")
     print(f"Pages événement : {len(keep)} générées · {redirected} redirigées vers leur nouvelle "
-          f"fiche · {removed} obsolètes supprimées")
+          f"fiche · {revived} pages « passé/retiré » redirigées · {stubbed} pages « passé/retiré » créées · "
+          f"{removed} obsolètes supprimées")
 
 
 OG_FILE = OUTPUT_FILE.parent.parent / "og.png"
@@ -6299,6 +6488,7 @@ _DISC_EN = {"Mathématiques": "Mathematics", "Économie": "Economics", "Histoire
 # Pages « sélection » (s/…) : liées depuis toutes les pages hub et l'accueil
 SELECTIONS = [("s/cette-semaine.html", "Cette semaine"), ("s/ce-week-end.html", "Ce week-end"),
               ("s/ce-soir.html", "Ce soir"), ("s/gratuites.html", "Conférences gratuites"),
+              ("s/conferences-sorbonne.html", "Conférences à la Sorbonne"),
               ("s/talks-in-english.html", "Conférences en anglais"),
               ("s/soutenances-de-these.html", "Soutenances de thèse"),
               ("s/carrieres.html", "Événements carrières"),
@@ -6476,7 +6666,8 @@ def _pick_featured(evts, k=3):
 def _hub_page(*, kicker, name, path, n, color, evts, target, ics=None, og_image=None,
               intro="", chips_title="", chips=(), lang="fr", title=None, desc=None,
               limit=400, show_inst=None, past=(), index=None, extra_ld=None, past_title=None,
-              count_html=None, body_html=None, show_orgs=None, hide_free=False, finder=False):
+              count_html=None, body_html=None, show_orgs=None, hide_free=False, finder=False,
+              h1=None, after_html=""):
     """Page « hub » (i/ institution, d/ discipline, s/ sélection, p/ intervenant
     et annuaire) : même charte que le site — Newsreader + Instrument Sans,
     filets, pas d'ombres — avec le programme des prochains événements groupé
@@ -6653,7 +6844,7 @@ def _hub_page(*, kicker, name, path, n, color, evts, target, ics=None, og_image=
 <nav class="crumb" aria-label="{T['crumb']}"><a href="/">{T['home']}</a> › {_esc_attr(name)}</nav>
 <section class="hero">
 <p class="kind"><span class="dot"></span>{_esc_attr(kicker)}</p>
-<h1 class="display">{_esc_attr(name)}</h1>
+<h1 class="display">{_esc_attr(h1 or name)}</h1>
 {f'<p class="lede">{_esc_attr(intro)}</p>' if intro else ''}
 <p class="count">{count_line}</p>
 <div class="actions">{"".join(actions)}</div>
@@ -6664,6 +6855,7 @@ def _hub_page(*, kicker, name, path, n, color, evts, target, ics=None, og_image=
 {programme}
 {past_html}
 {orgs_html}
+{after_html}
 {chips_html}
 </main>
 {_site_footer(lang)}
@@ -6680,12 +6872,16 @@ def _inst_desc(inst, n, evts, discs):
     if not n:
         return (f"{inst} : l'agenda des conférences, cours et séminaires à Paris. Aucune date annoncée "
                 f"pour le moment : abonnez-vous au calendrier gratuit, mis à jour chaque jour.")
-    s = (f"{inst} : l'agenda des conférences à Paris. {n} conférence{'s' if n > 1 else ''}, "
-         f"cours et séminaires à venir")
+    # « inalco agenda » : 318 impressions, 2 clics avec l'ancienne description,
+    # qui répétait le titre puis annonçait… une soutenance de thèse. On dit ce
+    # que la page apporte de plus que l'agenda officiel : tout, jour par jour.
+    s = (f"Agenda {inst} : {_fmt_n(n)} conférence{'s' if n > 1 else ''}, séminaires et colloques "
+         f"à venir, jour par jour")
     if discs:
         s += f" ({', '.join(d.lower() for d in discs[:3])})"
     s += "."
-    nxt = evts[0] if evts else None
+    main = [e for e in evts if not e.get("kind")]
+    nxt = (main or evts or [None])[0]
     if nxt and nxt.get("title"):
         t = nxt["title"].strip()
         t = t if len(t) <= 70 else t[:69].rsplit(" ", 1)[0] + "…"
@@ -6694,7 +6890,16 @@ def _inst_desc(inst, n, evts, discs):
             s += f" Prochaine : « {t} », le {_jour_fr(d.day)} {_MONTHS_FR[d.month - 1]}."
         except Exception:
             pass
-    return s + " Calendrier gratuit, mis à jour chaque jour."
+    if main and sum(1 for e in main if _is_free(e)) >= 0.6 * len(main):
+        s += " Entrée libre pour la plupart."
+    return s + " Calendrier à importer, mis à jour chaque jour."
+
+
+def _inst_title(inst):
+    """<title> d'un hub institution : les recherches sont « inalco agenda »,
+    « agenda college de france »… — le mot « agenda » collé au nom."""
+    tail = "toutes les conférences à venir" if len(inst) <= 24 else "conférences à venir"
+    return f"Agenda {inst} : {tail} · Lotent"
 
 
 def _hub_speakers(evts, exclude=""):
@@ -6705,6 +6910,7 @@ def _hub_speakers(evts, exclude=""):
         # Le nom seul (« Isabelle Chave, sous-directrice des monuments… » :
         # la fonction coupée à 60 caractères donnait « …de l'art moder »)
         sp = re.split(r",|\s[–—-]\s", (ev.get("speaker") or ""))[0].strip()
+        sp = re.sub(r"\(\s+", "(", re.sub(r"\s+\)", ")", sp))     # « ( CNRS & CREST) »
         if len(sp) > 60:
             sp = sp[:59].rsplit(" ", 1)[0] + "…"
         key = sp.lower()
@@ -6758,11 +6964,21 @@ def write_discipline_pages(events):
         # Hubs voisins : les institutions phares de la discipline, puis les autres disciplines
         chips = [(i, f"{SITE_URL}/i/{slugify(i)}.html") for i, _ in top if slugify(i) in hubs]
         chips += [(d, f"{SITE_URL}/d/{_disc_slug(d)}.html") for d in discs if d != disc]
+        # Titre de page = la recherche (« conférence économie paris ») ; le h1
+        # n'était que « Économie », la description une liste de chiffres
+        of = _DISC_OF.get(disc, "de " + disc.lower())
+        names = [i for i, _ in top[:3] if i not in _STUDENT_LIFE]
+        free = sum(1 for e in evts if _is_free(e))
+        desc = (f"{_fmt_n(len(evts))} conférences {of} à venir à Paris"
+                + (f" : {', '.join(names)}…" if names else ".")
+                + (f" Avec notamment {', '.join(speakers[:2])}." if speakers else "")
+                + (" Entrée libre pour la plupart." if evts and free >= 0.6 * len(evts) else "")
+                + " Agenda mis à jour chaque jour.")
         page = _hub_page(kicker="Discipline", name=disc, path=f"d/{slug}.html", n=len(evts),
                          color=DISC_COLORS[disc], evts=evts, target=f"/?discipline={quote(disc)}",
                          ics=f"{SITE_URL}/data/cal/d-{slug}.ics", intro=intro.strip(),
-                         chips_title="Voir aussi", chips=chips,
-                         title=f"Conférences {_DISC_OF.get(disc, 'de ' + disc.lower())} à Paris : l'agenda · Lotent")
+                         chips_title="Voir aussi", chips=chips, h1=f"Conférences {of} à Paris", desc=desc,
+                         title=f"Conférences {of} à Paris : l'agenda · Lotent")
         (DISC_PAGES_DIR / f"{slug}.html").write_text(page, encoding="utf-8")
         written.add(f"{slug}.html")
     for f in DISC_PAGES_DIR.glob("*.html"):
@@ -6926,10 +7142,56 @@ def _is_english(ev):
             or (et >= 3 and et > 2 * ft))
 
 
+_SORBONNE_INST = {"Université Paris 1 Panthéon-Sorbonne", "Sorbonne Université", "Université Sorbonne Nouvelle"}
+
+
+def _plus_de(n):
+    """1 772 → « plus de 1 700 » : un ordre de grandeur pour un <title>, qui ne
+    change pas tous les jours avec le compte exact."""
+    step = 100 if n >= 1000 else 10 if n >= 100 else 1
+    r = n // step * step
+    return f"plus de {_fmt_n(r)}" if r < n else _fmt_n(n)
+
+
+def _free_faq(free, up):
+    """Encadré « Bon à savoir » de s/gratuites (la page la plus cliquée du
+    site, en position ~9) : un vrai texte, des liens vers les organisateurs
+    et les thèmes — pas seulement une liste de dates."""
+    if not free:
+        return ""
+    link = lambda label, href: f'<a href="{href}">{_esc_attr(label)}</a>'
+    orgs = []
+    for inst in _top_orgs(free, 6):
+        slug = slugify(inst)
+        orgs.append(link(inst, f"/i/{slug}.html") if (INST_PAGES_DIR / f"{slug}.html").exists() else _esc_attr(inst))
+    dc = collections.Counter(e.get("discipline") for e in free if e.get("discipline") in _DISC_OF)
+    themes = [f'{link(d, f"/d/{_disc_slug(d)}.html")} ({_fmt_n(c)})' for d, c in dc.most_common()]
+    n_inst = len({e.get("institution") for e in up if (e.get("source_type") or "institution") == "institution"})
+    return (
+        '<section class="faq" aria-labelledby="faq-t"><h2 class="sec" id="faq-t">Bon à savoir</h2>'
+        '<h3>Ces conférences sont-elles vraiment gratuites ?</h3>'
+        f'<p>Oui : les {_fmt_n(len(free))} événements de cette page sont en entrée libre ou gratuits. '
+        "Beaucoup demandent une inscription, car les places sont limitées : chaque fiche renvoie "
+        "vers la page officielle de l’organisateur, où l’on s’inscrit.</p>"
+        "<h3>Qui les organise ?</h3>"
+        f"<p>Surtout {', '.join(orgs)}. Voir aussi les "
+        f'{link("conférences gratuites à la Sorbonne", "/s/conferences-sorbonne.html")}, '
+        f'{link("ce soir", "/s/ce-soir.html")} et {link("cette semaine", "/s/cette-semaine.html")}.</p>'
+        + ("<h3>Par thème</h3><p>" + ", ".join(themes) + ".</p>" if themes else "")
+        + "<h3>Comment l’agenda est-il tenu à jour ?</h3>"
+        f"<p>Chaque matin, Lotent relit les agendas de {_fmt_n(n_inst)} établissements — universités, "
+        "instituts de recherche, musées, bibliothèques. Les nouvelles dates apparaissent, les "
+        "conférences annulées disparaissent.</p></section>")
+
+
 def _top_orgs(evts, k=4):
+    """Organisateurs cités dans le texte d'une sélection : pas la vie étudiante
+    (Crous, séances de sport), qui n'a rien à faire dans « Principaux
+    organisateurs : Collège de France, Crous de Paris… » de s/gratuites."""
     c = {}
     for e in evts:
-        c[e.get("institution", "")] = c.get(e.get("institution", ""), 0) + 1
+        if e.get("institution") not in _STUDENT_LIFE:
+            c[e.get("institution", "")] = c.get(e.get("institution", ""), 0) + 1
     return [i for i, _ in sorted(c.items(), key=lambda x: -x[1])[:k] if i]
 
 
@@ -6967,6 +7229,13 @@ def write_selection_pages(events):
     we_label = (f"{_jour_fr(d1.day)} et {_jour_fr(d2.day)} {_MONTHS_FR[d2.month - 1]}" if d1.month == d2.month
                 else f"{fr_day(d1)} et {fr_day(d2)}")
     free = [e for e in up if _is_free(e)]
+    # « conférences gratuites sorbonne » : ~100 impressions par trimestre en
+    # position 11, sans page dédiée. Les trois universités « Sorbonne » de
+    # Paris + ce qui a lieu en Sorbonne (pas Sorbonne Paris Nord, à Villetaneuse).
+    sorbonne = [e for e in free if e.get("institution") in _SORBONNE_INST
+                or (re.search(r"\bSorbonne\b", e.get("location") or "")
+                    and not re.search(r"Paris[ -]Nord|Villetaneuse|Bobigny",
+                                      f"{e.get('location') or ''} {e.get('institution') or ''}"))]
     english = [e for e in up if _is_english(e)]
     week = [e for e in up if e["date"] <= week_end]
     wkend = [e for e in up if e["date"] in we]
@@ -6989,10 +7258,16 @@ def write_selection_pages(events):
          f"Mis à jour chaque matin.",
          f"Le {fr_day(today)}, à partir de 17 h 30." , "fr"),
         ("gratuites", "Conférences gratuites à Paris", free, "/?prix=gratuit",
-         "Conférences gratuites à Paris : l'agenda · Lotent",
-         f"{len(free)} conférences gratuites ou en entrée libre à Paris : {orgs(free)}… "
-         f"Agenda mis à jour chaque jour.",
+         f"Conférences gratuites à Paris : {_plus_de(len(free))} à venir · Lotent",
+         f"{_fmt_n(len(free))} conférences gratuites ou en entrée libre à Paris : {orgs(free)}… "
+         f"Agenda mis à jour chaque matin.",
          f"Entrée libre ou gratuite, souvent sur inscription. Principaux organisateurs : {orgs(free)}.", "fr"),
+        ("conferences-sorbonne", "Conférences gratuites à la Sorbonne", sorbonne, "/?q=Sorbonne",
+         "Conférences gratuites à la Sorbonne : l'agenda · Lotent",
+         f"{_fmt_n(len(sorbonne))} conférences, colloques et séminaires gratuits à venir à la Sorbonne — "
+         f"Paris 1 Panthéon-Sorbonne, Sorbonne Université, Sorbonne Nouvelle. Agenda mis à jour chaque matin.",
+         "Entrée libre, souvent sur inscription : Paris 1 Panthéon-Sorbonne, Sorbonne Université, "
+         "Sorbonne Nouvelle et tout ce qui se tient en Sorbonne.", "fr"),
         ("talks-in-english", "Talks in English in Paris", english, "/?langue=en",
          "Talks in English in Paris — lectures & seminars · Lotent",
          f"{len(english)} upcoming talks, lectures and seminars in English in Paris: {orgs(english)}… "
@@ -7025,7 +7300,8 @@ def write_selection_pages(events):
                          n=len(evts), color="#6366F1", evts=evts, target=target, intro=intro,
                          chips_title="Voir aussi" if lang == "fr" else "See also", chips=chips,
                          lang=lang, title=title, desc=desc, limit=400, show_inst=True,
-                         hide_free=(slug == "gratuites"))
+                         hide_free=(slug in ("gratuites", "conferences-sorbonne")),
+                         after_html=_free_faq(free, up) if slug == "gratuites" else "")
         (SEL_PAGES_DIR / f"{slug}.html").write_text(page, encoding="utf-8")
         written.add(f"{slug}.html")
     for f in SEL_PAGES_DIR.glob("*.html"):
@@ -7204,7 +7480,7 @@ h1 {{ font-family:Newsreader,serif; font-size:60px; font-weight:500; line-height
                              color=DISC_COLORS.get(discs[0] if discs else "Autre", "#71717A"), evts=evts,
                              target=f"/?institution={quote(inst)}", ics=f"{SITE_URL}/data/cal/{slug}.ics",
                              og_image=f"{SITE_URL}/data/og/{slug}.png", intro=intro,
-                             desc=_inst_desc(inst, n, evts, discs),
+                             desc=_inst_desc(inst, n, evts, discs), title=_inst_title(inst),
                              chips_title="Disciplines", chips=[(d, f"{SITE_URL}/d/{_disc_slug(d)}.html") for d in discs[:6]])
             (INST_PAGES_DIR / f"{slug}.html").write_text(page, encoding="utf-8")
             written_pages.add(f"{slug}.html")
@@ -7665,6 +7941,9 @@ def finalize_events(events):
             inst = (e.get("institution") or "").lower()
             if _HAS_STREET.search(head) and inst and tail.lower().startswith(inst[:15]):
                 e["location"] = head.strip()
+        # Événements déjà enregistrés avec l'ancienne règle (cf. _STUDENT_LIFE)
+        if e.get("institution") in _STUDENT_LIFE and e.get("discipline") == "Sciences":
+            e["discipline"] = detect_discipline(e.get("title", ""), e.get("description") or "", e["institution"])
         reclassify(e)
         fix_stale_discipline(e)
         if _SOUTENANCE.search(e.get("title", "")):
@@ -7751,14 +8030,24 @@ def carry_forward(fresh, prev, keep):
     (« Tim Kretz, TBA » le 26/09 à côté du vrai séminaire du 26/11). On le
     reconnaît à son lien : une page propre à l'événement — un seul événement
     frais la porte, et au plus trois la portaient déjà (une page d'agenda
-    commune à toute une source n'est jamais concernée)."""
+    commune à toute une source n'est jamais concernée).
+
+    L'événement renommé reprend l'id de son ancienne version (`adopt`) : son
+    adresse e/<id>.html, ses favoris et l'UID de son calendrier ne changent
+    plus. Avant, chaque renommage publiait une fiche neuve qui repartait de
+    zéro dans Google (« NATURE 2026 : Plénière du GDR NATURE », 2e fiche la
+    plus cliquée du site, est devenue « Plénière du GDR NATURE » sous un autre
+    id et l'ancienne page a fini en « Événement retiré »)."""
     today_iso = TODAY.isoformat()
     ids = {e.get("id") for e in fresh}
+    prev_ids = {e.get("id") for e in prev}
     fam = lambda e: (e.get("source_type") or "institution", e.get("url"))
-    n_fresh, n_prev = {}, {}
+    n_fresh, n_prev, by_fam, by_id = {}, {}, {}, {}
     for e in fresh:
+        by_id.setdefault(e.get("id"), []).append(e)
         if e.get("url"):
             n_fresh[fam(e)] = n_fresh.get(fam(e), 0) + 1
+            by_fam[fam(e)] = e
     for e in prev:
         if e.get("url"):
             n_prev[fam(e)] = n_prev.get(fam(e), 0) + 1
@@ -7769,9 +8058,24 @@ def carry_forward(fresh, prev, keep):
     slot, slot_sp = {}, {}
     for f in fresh:
         k = (f.get("institution"), f.get("date"), f.get("time") or "")
-        slot.setdefault(k, []).append(core_title(f.get("title", "")))
+        slot.setdefault(k, []).append((core_title(f.get("title", "")), f))
         if f.get("time") and len(slugify(f.get("speaker") or "")) >= 6:
-            slot_sp.setdefault(k, set()).add(slugify(f["speaker"]))
+            slot_sp.setdefault(k, {}).setdefault(slugify(f["speaker"]), f)
+    adopted = set()
+
+    def adopt(new, old):
+        """`new` (toutes ses copies) prend l'id de `old`, s'il est vraiment neuf
+        (absent du passage précédent) et n'a pas déjà repris un autre id."""
+        nid, oid = (new or {}).get("id"), old.get("id")
+        if (not nid or nid in prev_ids or nid in adopted
+                or not re.fullmatch(r"[0-9a-f]{12}", oid or "")):
+            return
+        for f in by_id.get(nid, []):
+            f["id"] = oid
+        adopted.add(nid)
+        ids.discard(nid)
+        ids.add(oid)
+
     out, renamed = [], 0
     # Les plus récemment ajoutés d'abord : entre deux versions reportées d'un
     # même événement Luma, deduplicate() garde ainsi la dernière.
@@ -7780,23 +8084,29 @@ def carry_forward(fresh, prev, keep):
             continue
         if e.get("url") and n_fresh.get(fam(e)) == 1 and n_prev.get(fam(e), 0) <= 3:
             renamed += 1
+            if n_prev.get(fam(e)) == 1:              # une seule ancienne version : sans ambiguïté
+                adopt(by_fam.get(fam(e)), e)
             continue
         ct = core_title(e.get("title", ""))
         k = (e.get("institution"), e.get("date"), e.get("time") or "")
-        if len(ct) >= 12 and any(_similar(ct, x) for x in slot.get(k, ())):
+        twin = next((f for x, f in slot.get(k, ()) if _similar(ct, x)), None) if len(ct) >= 12 else None
+        if twin is not None:
             renamed += 1
+            adopt(twin, e)
             continue
         # Ou même intervenant au même créneau : HEC publie d'abord « Séminaire
         # de recherche HEC : Paul Fonantier (LBS) » (lien …/tbc), puis le titre
         # de l'exposé (« Exchange Rate Stabilization… ») sous un autre lien —
         # les deux titres n'ont rien en commun et la fiche d'attente restait.
-        if e.get("time") and slugify(e.get("speaker") or "") in slot_sp.get(k, ()):
+        if e.get("time") and slugify(e.get("speaker") or "") in slot_sp.get(k, {}):
             renamed += 1
+            adopt(slot_sp[k][slugify(e.get("speaker") or "")], e)
             continue
         out.append(e)
         ids.add(e.get("id"))
     if renamed:
-        print(f"Anciennes versions d'événements renommés ou déplacés écartées : {renamed}")
+        print(f"Anciennes versions d'événements renommés ou déplacés écartées : {renamed}"
+              f" (dont {len(adopted)} qui gardent leur ancienne adresse)")
     return out
 
 
@@ -8119,7 +8429,9 @@ def main():
     # déclencher la moindre alerte. check_health.py lit ces compteurs.
     fresh_counts = {}
     for e in all_events:
-        k = e.get("institution") or "?"
+        # Une source qui republie d'autres organisateurs (Mon Île de Sciences)
+        # compte sous son nom : c'est elle que check_health surveille
+        k = e.get("via") or e.get("institution") or "?"
         fresh_counts[k] = fresh_counts.get(k, 0) + 1
     update_meta("fresh_counts", fresh_counts)
 
@@ -8135,7 +8447,7 @@ def main():
         "Université Paris Dauphine", *NEW_INSTITUTIONS,
     }
     carried = carry_forward(all_events, prev_events, lambda e: (
-        e.get("institution") in KNOWN_SOURCES
+        e.get("institution") in KNOWN_SOURCES or e.get("via")
         or e.get("source_type") in ("luma", "association", "ville", "entreprise")))
     all_events.extend(carried)
     if carried:

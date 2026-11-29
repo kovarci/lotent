@@ -75,6 +75,56 @@ def test_removed_event_becomes_past_page_not_404(tmp_path, monkeypatch):
     assert 'name="lotent-past"' in (tmp_path / "aaaaaaaaaaaa.html").read_text(encoding="utf-8")
 
 
+def test_renamed_event_with_new_link_redirects_instead_of_retired(tmp_path, monkeypatch):
+    """Sciencesconf : « NATURE 2026 : Plénière du GDR NATURE… » → « Plénière du GDR
+    NATURE… » sous un autre lien. Avant : page « Événement retiré » (annulé ?) en noindex."""
+    monkeypatch.setattr(scrape, "EVENT_PAGES_DIR", tmp_path)
+    scrape.write_event_pages([ev(id="aaaaaaaaaaaa", title="NATURE 2026 : Plénière du GDR NATURE et atelier ACV",
+                                 institution="Sciencesconf.org", url="https://nature.sciencesconf.org/?lang=fr")])
+    new = ev(id="bbbbbbbbbbbb", title="Plénière du GDR NATURE et atelier ACV", institution="Sciencesconf.org",
+             url="https://nature.sciencesconf.org")
+    scrape.write_event_pages([new])
+    page = (tmp_path / "aaaaaaaaaaaa.html").read_text(encoding="utf-8")
+    assert 'http-equiv="refresh" content="0; url=bbbbbbbbbbbb.html"' in page and "lotent-past" not in page
+
+
+def test_retired_stub_revived_when_event_reappears(tmp_path, monkeypatch):
+    monkeypatch.setattr(scrape, "EVENT_PAGES_DIR", tmp_path)
+    scrape.write_event_pages([ev(id="aaaaaaaaaaaa", title="Charlatans (2) : trouble dans l’autorité (10)")])
+    scrape.write_event_pages([ev(id="cccccccccccc", url="https://example.org/autre", title="Autre séminaire")])
+    assert "Événement retiré" in (tmp_path / "aaaaaaaaaaaa.html").read_text(encoding="utf-8")
+    # le lendemain, la séance réapparaît sous son nouveau titre et un nouveau lien
+    scrape.write_event_pages([ev(id="dddddddddddd", url="https://example.org/charlatans-10",
+                                 title="Charlatans ! Trouble dans l’autorité (10)")])
+    page = (tmp_path / "aaaaaaaaaaaa.html").read_text(encoding="utf-8")
+    assert 'url=dddddddddddd.html' in page
+
+
+def test_successor_needs_same_day_and_organizer():
+    idx = scrape._successor_index([ev(id="dddddddddddd", title="Charlatans ! Trouble dans l’autorité (10)")])
+    day = ev()["date"]
+    assert scrape._successor("Charlatans (2) : trouble dans l’autorité (10)", day, "Collège de France", idx) == "dddddddddddd"
+    assert scrape._successor("Charlatans (2) : trouble dans l’autorité (10)", day, "Sciences Po", idx) is None
+    assert scrape._successor("Charlatans (2) : trouble dans l’autorité (10)", "2020-01-01", "Collège de France", idx) is None
+    assert scrape._successor("Séminaire de topologie algébrique", day, "Collège de France", idx) is None
+
+
+def test_carry_forward_keeps_old_id_of_renamed_event():
+    old = ev(id="aaaaaaaaaaaa", title="Séminaire : TBA", url="https://example.org/s1", added_at="2026-01-01")
+    new = ev(id="bbbbbbbbbbbb", title="Séminaire : la conjecture de Poincaré", url="https://example.org/s1")
+    carried = scrape.carry_forward([new], [old], lambda e: True)
+    assert carried == [] and new["id"] == "aaaaaaaaaaaa"
+    # titre ET lien changés, même créneau, titre voisin
+    old2 = ev(id="cccccccccccc", title="Journée d'études agroécologique", url="https://example.org/a")
+    new2 = ev(id="dddddddddddd", title="Journée d'études agro-écologique", url="https://example.org/b")
+    assert scrape.carry_forward([new2], [old2], lambda e: True) == [] and new2["id"] == "cccccccccccc"
+    # un événement frais déjà connu garde son id
+    known = ev(id="eeeeeeeeeeee", title="Séminaire : la conjecture de Poincaré", url="https://example.org/s9")
+    stale = ev(id="ffffffffffff", title="Séminaire : TBA", url="https://example.org/s9")
+    scrape.carry_forward([known], [stale, dict(known)], lambda e: True)
+    assert known["id"] == "eeeeeeeeeeee"
+
+
 def test_past_stub_says_event_is_over():
     html = scrape._past_stub("aaaaaaaaaaaa", "Cours d&#x27;histoire", "2020-01-02", "Collège de France", "college-de-france")
     assert "Événement passé" in html and "a eu lieu le 2 janvier 2020" in html and "/?q=" in html
