@@ -883,7 +883,10 @@
   2.293605
  ],
  "les salons hoche, 9 av. hoche, 75008 paris, france": null,
- "la nouvelle seine, port de montebello, 75005 paris, france": null,
+ "la nouvelle seine, port de montebello, 75005 paris, france": [
+  48.851774,
+  2.350079
+ ],
  "sequoia rooftop bar, 27-29 bd des capucines, 75002 paris, france": null,
  "82 rue beaubourg, 75003 paris, france": [
   48.864436,
@@ -6331,5 +6334,41 @@
   2.169679
  ],
  "drakkar ludik’ – 20 place charles steber, longjumeau": [],
- "paris centre panthéon salle des conseils 12 place du panthéon 75005 paris dakar centre de formation judiciaire boulevard dial diop dakar, sé": []
+ "paris centre panthéon salle des conseils 12 place du panthéon 75005 paris dakar centre de formation judiciaire boulevard dial diop dakar, sé": [],
+ "bar le vanart, 11 rue des tournelles, 75004 paris, france": [
+  48.854236,
+  2.367214
+ ],
+ "la fontaine gaillon, 1 rue de la michodière, 75002 paris, france": [
+  48.869108,
+  2.334428
+ ],
+ "laïzé, 62 rue du temple, 75003 paris, france": [
+  48.860829,
+  2.355644
+ ],
+ "centre de la sourdière, 23 rue de la sourdière, 75001 paris, france": [
+  48.866456,
+  2.332512
+ ],
+ "44 rue des petits carreaux, 75002 paris, france": [
+  48.868329,
+  2.347704
+ ],
+ "swanbase, 127 rue d'aboukir, 75002 paris, france": [
+  48.868912,
+  2.350696
+ ],
+ "124 av. paul doumer, 92500 rueil-malmaison, france": [
+  48.881086,
+  2.18356
+ ],
+ "17 bd poissonnière, 75002 paris, france": [
+  48.871017,
+  2.344935
+ ],
+ "pathé palace, 2 bd des capucines, 75009 paris, france": [
+  48.870451,
+  2.331055
+ ]
 }
