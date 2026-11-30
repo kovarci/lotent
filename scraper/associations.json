@@ -319,44 +319,41 @@
       "canaux": [
         "https://www.animafac.net/"
       ]
+    },
+    {
+      "nom": "A2S (Master Droit et stratégies de la sécurité)",
+      "ecole": "Université Paris-Panthéon-Assas",
+      "domaine": "Sécurité, défense",
+      "canaux": [
+        "https://www.assas-universite.fr/fr/evenements"
+      ]
     }
   ],
   "evenements": [
     {
-      "association": "Institut Open Diplomacy",
-      "titre": "Combattre la polycrise — grand colloque de l'Institut Open Diplomacy",
-      "type": "Colloque",
-      "date": "2026-10-09",
-      "lieu": "Maison de l'Europe de Paris, 35-37 rue des Francs-Bourgeois, Paris 4e",
-      "url": "https://www.open-diplomacy.fr/colloque-polycrise",
-      "description": "Colloque sur la polycrise (crises géopolitique, écologique, économique et politique), organisé par le think tank de jeunes Open Diplomacy.",
-      "verifie_le": "2026-09-24"
+      "association": "Diversidays",
+      "titre": "IA, emploi, talents : lancement de Propuls'IA et de l'Annuaire des talents 2026-2027",
+      "type": "Conférence",
+      "date": "2026-12-07",
+      "heure": "18:30",
+      "lieu": "Ministère de l'Économie et des Finances, 139 rue de Bercy, Paris 12e",
+      "url": "https://diversidays.com/2026/11/19/ia-emploi-talents-diversidays-vous-donne-rendez-vous-le-7-decembre-a-bercy/",
+      "intervenants": "Anne Le Hénanff (ministre déléguée à l'IA et au numérique, présence annoncée)",
+      "description": "Soirée de lancement du programme Propuls'IA et de l'Annuaire des talents 2026-2027. Gratuit, places limitées, inscription obligatoire, pièce d'identité exigée.",
+      "verifie_le": "2026-11-30"
     },
     {
-      "association": "Elles Bougent",
-      "titre": "Elles bougent au Mondial de l'Auto 2026",
-      "type": "Atelier",
-      "date": "2026-10-15",
-      "heure": "09:30",
-      "fin": "17:00",
-      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
-      "url": "https://www.ellesbougent.com/actions/calendrier/elles-bougent-au-mondial-de-auto-2026-8187/",
-      "description": "Journée immersive au Mondial de l'Auto : rencontres avec des marraines ingénieures, puis échanges avec recruteurs et RH pour les étudiantes. Sur inscription auprès d'Elles bougent (complet).",
+      "association": "A2S (Master Droit et stratégies de la sécurité)",
+      "titre": "Les enjeux de communication au sein des forces de sécurité intérieure",
+      "type": "Conférence",
+      "date": "2026-12-08",
+      "heure": "19:00",
+      "lieu": "Salle 214, centre Assas, 92 rue d'Assas, Paris 6e",
+      "url": "https://www.assas-universite.fr/fr/evenements/enjeux-communication-au-sein-forces-securite-interieure",
+      "intervenants": "Agathe Foucault (commissaire, Police nationale), Erwan Coiffard (lieutenant-colonel, Gendarmerie nationale)",
+      "description": "Conférence sur la communication dans la police et la gendarmerie. Inscription obligatoire, réservée aux étudiants de l'université Panthéon-Assas.",
       "membres": true,
-      "verifie_le": "2026-09-28"
-    },
-    {
-      "association": "Jeunes d'Avenirs",
-      "titre": "Salon Jeunes d'Avenirs x WorldSkills France — Île-de-France",
-      "type": "Salon",
-      "categorie": "salon",
-      "date": "2026-10-15",
-      "heure": "09:00",
-      "fin": "18:00",
-      "lieu": "Paris Montreuil Expo, 128 rue de Paris, Montreuil",
-      "url": "http://jeunesdavenirs.fr/salon-jeunes-davenirs-ile-de-france/",
-      "description": "Salon de l'emploi, de l'alternance et de la formation pour les 16-30 ans, avec les métiers de WorldSkills France.",
-      "verifie_le": "2026-09-29"
+      "verifie_le": "2026-11-30"
     },
     {
       "association": "Longdom",
