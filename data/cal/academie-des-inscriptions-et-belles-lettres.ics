@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a77bece53bd6@paris-academique
-DTSTAMP:20261129T174705Z
+DTSTAMP:20261130T152915Z
 DTSTART;TZID=Europe/Paris:20261204T153000
 DTEND;TZID=Europe/Paris:20261204T173000
 SUMMARY:Aristote\, Aristotélisme et médecine ancienne
@@ -37,7 +37,7 @@ URL:https://aibl.fr/seances/vendredi-4-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:9419b260c204@paris-academique
-DTSTAMP:20261129T174705Z
+DTSTAMP:20261130T152915Z
 DTSTART;TZID=Europe/Paris:20261204T153000
 DTEND;TZID=Europe/Paris:20261204T173000
 SUMMARY:Le corbeau\, le faucon et la taupe : une joute de fables animalièr
@@ -51,7 +51,7 @@ URL:https://aibl.fr/seances/vendredi-4-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:b808dca58cf6@paris-academique
-DTSTAMP:20261129T174705Z
+DTSTAMP:20261130T152915Z
 DTSTART;TZID=Europe/Paris:20261211T153000
 DTEND;TZID=Europe/Paris:20261211T173000
 SUMMARY:À propos du catalogue illustré des livres rares chinois du fonds 
@@ -65,7 +65,7 @@ URL:https://aibl.fr/seances/vendredi-11-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:93e731f17b0a@paris-academique
-DTSTAMP:20261129T174705Z
+DTSTAMP:20261130T152915Z
 DTSTART;TZID=Europe/Paris:20261211T153000
 DTEND;TZID=Europe/Paris:20261211T173000
 SUMMARY:Un demi-siècle de recherche et de coopération en Libye : la Missi
@@ -80,7 +80,7 @@ URL:https://aibl.fr/seances/vendredi-11-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:47e2a1561c0a@paris-academique
-DTSTAMP:20261129T174705Z
+DTSTAMP:20261130T152915Z
 DTSTART;TZID=Europe/Paris:20261218T153000
 DTEND;TZID=Europe/Paris:20261218T173000
 SUMMARY:Inscriptions byzantines de Carie : documents inédits appartenant a
@@ -94,7 +94,7 @@ URL:https://aibl.fr/seances/vendredi-18-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:ab81b06b8674@paris-academique
-DTSTAMP:20261129T174705Z
+DTSTAMP:20261130T152915Z
 DTSTART;TZID=Europe/Paris:20261218T153000
 DTEND;TZID=Europe/Paris:20261218T173000
 SUMMARY:Retour sur le lieu de la mort d’Alcibiade et le pèlerinage de l
