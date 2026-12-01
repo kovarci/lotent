@@ -24,72 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9b1ef82467ba@paris-academique
-DTSTAMP:20261130T175318Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:L'ESS fait son cinéma - Agissez comme si vous ne pouviez pas écho
- uer !
-DESCRIPTION:Organisé par Cress Ile-de-France — Agissez comme si vous ne 
- pouviez pas échouer ! - Une projection organisée par la Cress Île-de-Fr
- ance avec France Active Île-de-France\nhttps://chiche.makesense.org/event
- s/e/less-fait-son-cinema-agissez-comme-si-vous-ne-pouviez-pas-echouer-6aff
- 1ddbe693b300078a27d7
-LOCATION:2 Rue de la Clôture\, 75019 Paris\, France
-URL:https://chiche.makesense.org/events/e/less-fait-son-cinema-agissez-comm
- e-si-vous-ne-pouviez-pas-echouer-6aff1ddbe693b300078a27d7
-END:VEVENT
-BEGIN:VEVENT
-UID:707143b834e2@paris-academique
-DTSTAMP:20261130T175318Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:L'eau sous pression : ciné-débat autour du documentaire « Au fil
-  de l'eau » Film de Georges Tillard
-DESCRIPTION:Organisé par Lydie DUBERNAIS — L'eau sous pression : ciné-d
- ébat autour du documentaire « Au fil de l'eau »Sécheresses\, inondatio
- ns\, conflits d'usage… L'eau est au cœur de nombreux défisenvironnemen
- taux et sociétaux. Mais comment en sommes-nous arrivés là ? Et\nhttps:/
- /chiche.makesense.org/events/e/leau-sous-pression-cine-debat-autour-du-doc
- umentaire-au-fil-de-leau-film-de-georges-tillard-6ae49dbac579900008c3439f
-LOCATION:11 Rue Biscornet\, 75012 Paris\, France
-URL:https://chiche.makesense.org/events/e/leau-sous-pression-cine-debat-aut
- our-du-documentaire-au-fil-de-leau-film-de-georges-tillard-6ae49dbac579900
- 008c3439f
-END:VEVENT
-BEGIN:VEVENT
-UID:aaead57dba18@paris-academique
-DTSTAMP:20261130T175318Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:MasterClasse Signaux faibles / fiables Lab#48 & #49
-DESCRIPTION:Organisé par Epop& — Venez assister à la MasterClasse Signa
- ux faibles / fiables !À chaque Lab Session\, la formation phare de l'Inst
- itut des Futurs souhaitables\, les voyageur·euse·s de Lab présentent le
- urs signaux faibles/fiables au titre de l'é\nhttps://chiche.makesense.org
- /events/e/masterclasse-signaux-faibles-fiables-lab48-and-49-6ad77f05825b0a
- 0008e88be9
-LOCATION:Paris\, France
-URL:https://chiche.makesense.org/events/e/masterclasse-signaux-faibles-fiab
- les-lab48-and-49-6ad77f05825b0a0008e88be9
-END:VEVENT
-BEGIN:VEVENT
-UID:b1d2ba8e5793@paris-academique
-DTSTAMP:20261130T175318Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Réfléchir au métier qui me correspond 📍Paris 13e
-DESCRIPTION:Organisé par Raphaëlle Afota — L’Activ’Pro\, c'est l’
- atelier pour réfléchir ensemble au métier qui te correspond !2h45 d’a
- telier collectif pour : &\nhttps://chiche.makesense.org/events/e/reflechir
- -au-metier-qui-me-correspond-paris-13e-6aaaa927ca9188000759c6ec
-LOCATION:13 Rue Annie Girardot\, 75013 Paris\, France
-URL:https://chiche.makesense.org/events/e/reflechir-au-metier-qui-me-corres
- pond-paris-13e-6aaaa927ca9188000759c6ec
-END:VEVENT
-BEGIN:VEVENT
 UID:2c30472c3ef3@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Au secours c'est bientôt Noël : soirée mode d’emploi pour arri
@@ -107,8 +43,38 @@ URL:https://chiche.makesense.org/events/e/au-secours-cest-bientot-noel-soir
  07bc1dc8
 END:VEVENT
 BEGIN:VEVENT
+UID:aaead57dba18@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:MasterClasse Signaux faibles / fiables Lab#48 & #49
+DESCRIPTION:Organisé par Epop& — Venez assister à la MasterClasse Signa
+ ux faibles / fiables !À chaque Lab Session\, la formation phare de l'Inst
+ itut des Futurs souhaitables\, les voyageur·euse·s de Lab présentent le
+ urs signaux faibles/fiables au titre de l'é\nhttps://chiche.makesense.org
+ /events/e/masterclasse-signaux-faibles-fiables-lab48-and-49-6ad77f05825b0a
+ 0008e88be9
+LOCATION:Paris\, France
+URL:https://chiche.makesense.org/events/e/masterclasse-signaux-faibles-fiab
+ les-lab48-and-49-6ad77f05825b0a0008e88be9
+END:VEVENT
+BEGIN:VEVENT
+UID:b1d2ba8e5793@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Réfléchir au métier qui me correspond 📍Paris 13e
+DESCRIPTION:Organisé par Raphaëlle Afota — L’Activ’Pro\, c'est l’
+ atelier pour réfléchir ensemble au métier qui te correspond !2h45 d’a
+ telier collectif pour : &\nhttps://chiche.makesense.org/events/e/reflechir
+ -au-metier-qui-me-correspond-paris-13e-6aaaa927ca9188000759c6ec
+LOCATION:13 Rue Annie Girardot\, 75013 Paris\, France
+URL:https://chiche.makesense.org/events/e/reflechir-au-metier-qui-me-corres
+ pond-paris-13e-6aaaa927ca9188000759c6ec
+END:VEVENT
+BEGIN:VEVENT
 UID:6c62fb10a572@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261201T135000
 DTEND;TZID=Europe/Paris:20261201T155000
 SUMMARY:Atelier - Fixer son prix
@@ -123,7 +89,7 @@ URL:https://chiche.makesense.org/events/e/atelier-fixer-son-prix-6af2ffd2c2
 END:VEVENT
 BEGIN:VEVENT
 UID:92e8d308558e@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261201T190000
 DTEND;TZID=Europe/Paris:20261201T210000
 SUMMARY:M-Otion
@@ -135,7 +101,7 @@ URL:https://chiche.makesense.org/events/e/m-otion-6adf92c49652f6000789b02a
 END:VEVENT
 BEGIN:VEVENT
 UID:2c06915cc6fe@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:J’apprends les bases de la réparation (niveau 1)
@@ -151,7 +117,7 @@ URL:https://chiche.makesense.org/events/e/japprends-les-bases-de-la-reparat
 END:VEVENT
 BEGIN:VEVENT
 UID:47dc25b23222@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Peut-on encore tenir debout dans un monde qui vacille ?
@@ -165,7 +131,7 @@ URL:https://chiche.makesense.org/events/e/peut-on-encore-tenir-debout-dans-
 END:VEVENT
 BEGIN:VEVENT
 UID:825efd4aa593@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261203T095000
 DTEND;TZID=Europe/Paris:20261203T115000
 SUMMARY:Atelier - Réussir l'art de la délégation
@@ -180,7 +146,7 @@ URL:https://chiche.makesense.org/events/e/atelier-reussir-lart-de-la-delega
 END:VEVENT
 BEGIN:VEVENT
 UID:0311e8dbb2fd@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261203T190000
 DTEND;TZID=Europe/Paris:20261203T210000
 SUMMARY:Façon de voir : Résilience ou robustesse\, faut-il un plan quand 
@@ -197,7 +163,7 @@ URL:https://chiche.makesense.org/events/e/facon-de-voir-resilience-ou-robus
 END:VEVENT
 BEGIN:VEVENT
 UID:406613093176@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Afterwork tricrochet
@@ -212,7 +178,7 @@ URL:https://chiche.makesense.org/events/e/afterwork-tricrochet-6b05b9afa756
 END:VEVENT
 BEGIN:VEVENT
 UID:0e7c62c1509e@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Êtes-vous heureux.se ? Récits-témoignages de Stefania Rousselle
@@ -228,7 +194,7 @@ URL:https://chiche.makesense.org/events/e/etes-vous-heureuxse-recits-temoig
 END:VEVENT
 BEGIN:VEVENT
 UID:c330738276b4@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261205T100000
 DTEND;TZID=Europe/Paris:20261205T120000
 SUMMARY:Marché de Noël solidaire et zéro déchet
@@ -243,7 +209,7 @@ URL:https://chiche.makesense.org/events/e/marche-de-noel-solidaire-et-zero-
 END:VEVENT
 BEGIN:VEVENT
 UID:44bba0d33daa@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Devenir bénévole à la Maison du Zéro Déchet
@@ -254,5 +220,49 @@ DESCRIPTION:Organisé par Jeanne Chaplain — Une centaine de bénévoles p
 LOCATION:1 Pass. Jaqueline Giraud\, 75012 Paris\, France
 URL:https://chiche.makesense.org/events/e/devenir-benevole-a-la-maison-du-z
  ero-dechet-6aca33f71e36ae00080500b7
+END:VEVENT
+BEGIN:VEVENT
+UID:26b70ed28f45@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Construire la trame de mon CV📍Paris 13
+DESCRIPTION:Organisé par Raphaëlle Afota — L’Activ’CV\, c'est l’a
+ telier pour construire ensemble la trame de ton CV !2h45 d’atelier colle
+ ctif pour :\nhttps://chiche.makesense.org/events/e/construire-la-trame-de-
+ mon-cvparis-13-6aaaa965ca9188000759ca4f
+LOCATION:13 Rue Annie Girardot\, 75013 Paris\, France
+URL:https://chiche.makesense.org/events/e/construire-la-trame-de-mon-cvpari
+ s-13-6aaaa965ca9188000759ca4f
+END:VEVENT
+BEGIN:VEVENT
+UID:46e8ad000a37@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261208T110000
+DTEND;TZID=Europe/Paris:20261208T130000
+SUMMARY:Se repérer dans les procédures collectives - tout ce que vous vou
+ lez savoir et ce qu'on ne vous a jamais dit
+DESCRIPTION:Organisé par Paloma Baumgartner — Renaud a fermé le Social 
+ Bar en octobre\, après dix ans. Il vient raconter comment il a vu les sig
+ naux venir\, ce qu'il a décidé\, et comment il a organisé la sortie san
+ s brûler ce qu'il avait construit. Paco\, avocat\, met les mots du droit 
+ sur tout ç\nhttps://chiche.makesense.org/events
+LOCATION:11 Rue Biscornet\, 75012 Paris\, France
+URL:https://chiche.makesense.org/events
+END:VEVENT
+BEGIN:VEVENT
+UID:4b8dd67a201e@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261208T110000
+DTEND;TZID=Europe/Paris:20261208T130000
+SUMMARY:Activ'Go - Réfléchir à la mise en œuvre de son projet entrepren
+ eurial 📍 Paris 19
+DESCRIPTION:Organisé par Raphaëlle Afota — L’Activ’Go\, c’est l
+ ’atelier du parcours Activ’Entrepreneurs pour définir les besoins de 
+ son projet et trouver des opportunités pour passer de l’idée à l’ac
+ tion\nhttps://chiche.makesense.org/events
+LOCATION:Cité des Sciences et de l'Industrie\, 30 Av. Corentin Cariou\, 75
+ 019 Paris\, France
+URL:https://chiche.makesense.org/events
 END:VEVENT
 END:VCALENDAR

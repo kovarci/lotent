@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3fcb26f34d77@paris-academique
-DTSTAMP:20261130T175318Z
-DTSTART;TZID=Europe/Paris:20261130T173000
-DTEND;TZID=Europe/Paris:20261130T200000
-SUMMARY:Politique étrangère fête ses 90 ans !
-DESCRIPTION:Conférence\nhttps://www.ifri.org/fr/politique-etrangere-fete-s
- es-90-ans
-LOCATION:Ifri\, 27 rue de la Procession\, Paris 15e
-URL:https://www.ifri.org/fr/politique-etrangere-fete-ses-90-ans
-END:VEVENT
-BEGIN:VEVENT
-UID:a6b62394cb5f@paris-academique
-DTSTAMP:20261130T175318Z
-DTSTART;TZID=Europe/Paris:20261130T183000
-DTEND;TZID=Europe/Paris:20261130T203000
-SUMMARY:L’histoire du service militaire obligatoire en République fédé
- rale d'Allemagne
-DESCRIPTION:Conférence\nhttps://www.ifri.org/fr/lhistoire-du-service-milit
- aire-obligatoire-en-republique-federale-dallemagne
-LOCATION:Ifri\, 27 rue de la Procession\, Paris 15e
-URL:https://www.ifri.org/fr/lhistoire-du-service-militaire-obligatoire-en-r
- epublique-federale-dallemagne
-END:VEVENT
-BEGIN:VEVENT
 UID:24751857749a@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261210T123000
 DTEND;TZID=Europe/Paris:20261210T140000
 SUMMARY:Le virage militaire de la tech : quelle autonomie stratégique pour
@@ -63,7 +39,7 @@ URL:https://www.ifri.org/fr/le-virage-militaire-de-la-tech-quelle-autonomie
 END:VEVENT
 BEGIN:VEVENT
 UID:ab4596835334@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261214T090000
 DTEND;TZID=Europe/Paris:20261214T103000
 SUMMARY:Perspectives des petits réacteurs modulaires et derniers développ
@@ -77,7 +53,7 @@ URL:https://www.ifri.org/fr/perspectives-des-petits-reacteurs-modulaires-et
 END:VEVENT
 BEGIN:VEVENT
 UID:250f1250b260@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270208T143000
 DTEND;TZID=Europe/Paris:20270208T163000
 SUMMARY:Conférence navale de Paris 2027 | Systèmes habités et dronisés 

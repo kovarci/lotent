@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:29c8d6224077@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261204T190000
 DTEND;TZID=Europe/Paris:20261204T210000
 SUMMARY:Table ronde géopolitique | Chine-Russie : le « grand rapprochemen
@@ -38,7 +38,7 @@ URL:https://institutdelors.eu/evenements/table-ronde-geopolitique-chine-rus
 END:VEVENT
 BEGIN:VEVENT
 UID:39da0bbbb3e2@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261207T140000
 DTEND;TZID=Europe/Paris:20261207T183000
 SUMMARY:30 ans de l’Institut Jacques Delors : Conférence annuelle 2026 |
@@ -51,7 +51,7 @@ URL:https://institutdelors.eu/evenements/conference-annuelle-30-ans-de-lins
 END:VEVENT
 BEGIN:VEVENT
 UID:790bb7493bd5@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261208T163000
 DTEND;TZID=Europe/Paris:20261208T200000
 SUMMARY:Perspectives sur la compétitivité roumaine : Enseignements pour r
@@ -64,5 +64,45 @@ LOCATION:Paris — lieu précisé sur la page de l'événement
 URL:https://institutdelors.eu/evenements/perspectives-sur-la-competitivite-
  roumaine-enseignements-pour-renforcer-la-competitivite-europeenne-de-la-ro
  umanie-et-leurope-de-lest/
+END:VEVENT
+BEGIN:VEVENT
+UID:84c84b66b333@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261208T183000
+DTEND;TZID=Europe/Paris:20261208T200000
+SUMMARY:Conférence Crédit Agricole x Institut Jacques Delors | Mettre l
+ ’épargne européenne au service de la croissance
+DESCRIPTION:En présentiel\nhttps://institutdelors.eu/evenements/mettre-lep
+ argne-europeenne-au-service-de-la-croissance/
+LOCATION:Paris — lieu précisé sur la page de l'événement
+URL:https://institutdelors.eu/evenements/mettre-lepargne-europeenne-au-serv
+ ice-de-la-croissance/
+END:VEVENT
+BEGIN:VEVENT
+UID:729b404c6007@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261209T183000
+DTEND;TZID=Europe/Paris:20261209T200000
+SUMMARY:DG ENEST x CGE x ECFR | Élargissement de l’UE : entre idées re
+ çues et enjeux réels
+DESCRIPTION:En présentiel\nhttps://institutdelors.eu/evenements/dg-enest-x
+ -cge-x-ecfr-elargissement-de-lue-entre-idees-recues-et-enjeux-reels/
+LOCATION:Paris — lieu précisé sur la page de l'événement
+URL:https://institutdelors.eu/evenements/dg-enest-x-cge-x-ecfr-elargissemen
+ t-de-lue-entre-idees-recues-et-enjeux-reels/
+END:VEVENT
+BEGIN:VEVENT
+UID:8c9124703b21@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261215T123000
+DTEND;TZID=Europe/Paris:20261215T133000
+SUMMARY:Midis Europa Experience #8 – Justice internationale et droits fon
+ damentaux : quels engagements européens ?
+DESCRIPTION:En présentiel\nhttps://institutdelors.eu/evenements/midis-euro
+ pa-experience-8-justice-internationale-et-droits-fondamentaux-quels-engage
+ ments-europeens/
+LOCATION:Paris — lieu précisé sur la page de l'événement
+URL:https://institutdelors.eu/evenements/midis-europa-experience-8-justice-
+ internationale-et-droits-fondamentaux-quels-engagements-europeens/
 END:VEVENT
 END:VCALENDAR

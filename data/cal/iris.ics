@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:62827f04f41b@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261201T180000
 DTEND;TZID=Europe/Paris:20261201T183000
 SUMMARY:Guerre au Yémen : l’Arabie saoudite contrainte de négocier ?
@@ -36,8 +36,20 @@ URL:https://www.iris-france.org/event/guerre-au-yemen-larabie-saoudite-cont
  rainte-de-negocier/
 END:VEVENT
 BEGIN:VEVENT
+UID:027e1933ad17@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261216T090000
+DTEND;TZID=Europe/Paris:20261216T103000
+SUMMARY:Ireland’s Presidency of the Council of the European Union
+DESCRIPTION:https://www.iris-france.org/event/irelands-presidency-of-the-co
+ uncil-of-the-european-union/
+LOCATION:IRIS\, 2 bis rue Mercœur\, Paris 11e
+URL:https://www.iris-france.org/event/irelands-presidency-of-the-council-of
+ -the-european-union/
+END:VEVENT
+BEGIN:VEVENT
 UID:ba1d4ce9da5c@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261217T180000
 DTEND;TZID=Europe/Paris:20261217T183000
 SUMMARY:La gestion d’un réseau électrique en temps de guerre : le cas u
@@ -50,7 +62,7 @@ URL:https://www.iris-france.org/event/la-gestion-dun-reseau-electrique-en-t
 END:VEVENT
 BEGIN:VEVENT
 UID:a994a9974b6d@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270119T180000
 DTEND;TZID=Europe/Paris:20270119T183000
 SUMMARY:L’importance des systèmes de paiements sur la question de la sou
@@ -60,5 +72,16 @@ DESCRIPTION:https://www.iris-france.org/event/limportance-des-systemes-de-p
 LOCATION:IRIS\, 2 bis rue Mercœur\, Paris 11e
 URL:https://www.iris-france.org/event/limportance-des-systemes-de-paiements
  -sur-la-question-de-la-souverainete-le-cas-europeen/
+END:VEVENT
+BEGIN:VEVENT
+UID:c80c4b032a2c@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20270218T180000
+DTEND;TZID=Europe/Paris:20270218T200000
+SUMMARY:Agriculture : l’archipel européen
+DESCRIPTION:https://www.iris-france.org/event/agriculture-larchipel-europee
+ n/
+LOCATION:IRIS\, 2 bis rue Mercœur\, Paris 11e
+URL:https://www.iris-france.org/event/agriculture-larchipel-europeen/
 END:VEVENT
 END:VCALENDAR

@@ -24,8 +24,43 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:cd0caca7e701@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261201T142100
+DTEND;TZID=Europe/Paris:20261201T162100
+SUMMARY:Appel à projets FACCTS : développer les collaborations scientifiq
+ ues entre la France et Chicago
+DESCRIPTION:https://www.psl.eu/article/appel-a-projets-faccts-developper-le
+ s-collaborations-scientifiques-entre-la-france-et-chicago/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/article/appel-a-projets-faccts-developper-les-collab
+ orations-scientifiques-entre-la-france-et-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:3bc8f21201ec@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261201T190000
+DTEND;TZID=Europe/Paris:20261201T210000
+SUMMARY:Atelier photo 📷
+DESCRIPTION:5A rue André Mazet\nhttps://www.psl.eu/agenda-psl/atelier-phot
+ o-%f0%9f%93%b7/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/agenda-psl/atelier-photo-%f0%9f%93%b7/
+END:VEVENT
+BEGIN:VEVENT
+UID:ec7fe038069a@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261203T100000
+DTEND;TZID=Europe/Paris:20261203T120000
+SUMMARY:Groupe de parole pour les doctorants 🗣️
+DESCRIPTION:5A rue André Mazet\nhttps://www.psl.eu/agenda-psl/groupe-de-pa
+ role-pour-les-doctorants-2/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/agenda-psl/groupe-de-parole-pour-les-doctorants-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:d2575be09968@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261204T100000
 DTEND;TZID=Europe/Paris:20261204T120000
 SUMMARY:Atelier d’Art-Thérapie
@@ -34,8 +69,19 @@ LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
 URL:https://psl.eu/agenda/atelier-dart-therapie-0
 END:VEVENT
 BEGIN:VEVENT
+UID:e25263a70d99@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261204T110000
+DTEND;TZID=Europe/Paris:20261204T130000
+SUMMARY:Ateliers d’Art-Thérapie
+DESCRIPTION:5A rue André Mazet\nhttps://www.psl.eu/agenda-psl/ateliers-dar
+ t-therapie-2/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/agenda-psl/ateliers-dart-therapie-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:f3d9d0787c67@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261208T200000
 DTEND;TZID=Europe/Paris:20261208T223000
 SUMMARY:Un concert solidaire au profit des étudiants
@@ -45,18 +91,65 @@ LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
 URL:https://psl.eu/agenda/un-concert-solidaire-au-profit-des-etudiants
 END:VEVENT
 BEGIN:VEVENT
-UID:1f5f426cf691@paris-academique
-DTSTAMP:20261130T175318Z
-DTSTART;TZID=Europe/Paris:20261211T173000
-DTEND;TZID=Europe/Paris:20261211T230000
-SUMMARY:Game Night 🎲
-DESCRIPTION:https://psl.eu/agenda/game-night-16
+UID:d81055d124e5@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261208T210000
+DTEND;TZID=Europe/Paris:20261208T230000
+SUMMARY:Atelier photo 📷
+DESCRIPTION:5A rue André Mazet\nhttps://www.psl.eu/agenda-psl/atelier-phot
+ o-%f0%9f%93%b7/
 LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
-URL:https://psl.eu/agenda/game-night-16
+URL:https://www.psl.eu/agenda-psl/atelier-photo-%f0%9f%93%b7/
+END:VEVENT
+BEGIN:VEVENT
+UID:1619361beaa1@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261209T131500
+DTEND;TZID=Europe/Paris:20261209T151500
+SUMMARY:GPR TERRAE Faire de la recherche-action pour les transitions
+DESCRIPTION:60 rue Mazarine\nhttps://www.psl.eu/agenda-psl/gpr-terrae-faire
+ -de-la-recherche-action-pour-les-transitions/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/agenda-psl/gpr-terrae-faire-de-la-recherche-action-p
+ our-les-transitions/
+END:VEVENT
+BEGIN:VEVENT
+UID:254cd8a24fbc@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261210T130000
+DTEND;TZID=Europe/Paris:20261210T150000
+SUMMARY:PSL Tech Access – Plateforme Paris Flow Tech
+DESCRIPTION:https://www.psl.eu/agenda-psl/psl-tech-access-plateforme-paris-
+ flow-tech/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/agenda-psl/psl-tech-access-plateforme-paris-flow-tec
+ h/
+END:VEVENT
+BEGIN:VEVENT
+UID:1f5f426cf691@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261211T183000
+DTEND;TZID=Europe/Paris:20261211T203000
+SUMMARY:Game Night 🎲
+DESCRIPTION:5A rue André Mazet\nhttps://www.psl.eu/agenda-psl/game-night-%
+ f0%9f%8e%b2/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/agenda-psl/game-night-%f0%9f%8e%b2/
+END:VEVENT
+BEGIN:VEVENT
+UID:d4956807da2a@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Game Night 🎲
+DESCRIPTION:5A rue André Mazet\nhttps://www.psl.eu/agenda-psl/game-night-%
+ f0%9f%8e%b2/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/agenda-psl/game-night-%f0%9f%8e%b2/
 END:VEVENT
 BEGIN:VEVENT
 UID:14c397af55c5@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261214T163000
 DTEND;TZID=Europe/Paris:20261214T200000
 SUMMARY:Rencontres de la Chaire Ville Métabolimse de l'Université PSL
@@ -67,8 +160,32 @@ URL:https://psl.eu/agenda/rencontres-de-la-chaire-ville-metabolimse-de-luni
  versite-psl
 END:VEVENT
 BEGIN:VEVENT
+UID:60c227168ba7@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261214T173000
+DTEND;TZID=Europe/Paris:20261214T193000
+SUMMARY:Rencontres de la Chaire Ville Métabolisme de l’Université PSL
+DESCRIPTION:45 rue d'Ulm\nhttps://www.psl.eu/agenda-psl/rencontres-de-la-ch
+ aire-ville-metabolisme-de-luniversite-psl/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/agenda-psl/rencontres-de-la-chaire-ville-metabolisme
+ -de-luniversite-psl/
+END:VEVENT
+BEGIN:VEVENT
+UID:9ca9089a1367@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20261214T235900
+DTEND;TZID=Europe/Paris:20261214T235900
+SUMMARY:PSL PhD Tracks : candidatures ouvertes jusqu’au 14 décembre 2026
+DESCRIPTION:Paramètres d’accessibilité\nhttps://www.psl.eu/article/psl-
+ phd-tracks-candidatures-ouvertes-jusquau-14-decembre-2026/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/article/psl-phd-tracks-candidatures-ouvertes-jusquau
+ -14-decembre-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:ec6544853a18@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270106T183000
 DTEND;TZID=Europe/Paris:20270106T200000
 SUMMARY:Cours du soir - Les arts décoratifs au XIXe siècle
@@ -78,8 +195,20 @@ LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
 URL:https://psl.eu/agenda/cours-du-soir-les-arts-decoratifs-au-xixe-siecle
 END:VEVENT
 BEGIN:VEVENT
+UID:40923169f5c4@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20270106T193000
+DTEND;TZID=Europe/Paris:20270106T213000
+SUMMARY:Cours du soir – Les arts décoratifs au XIXe siècle
+DESCRIPTION:16 bis rue de l'Estrapade\nhttps://www.psl.eu/agenda-psl/cours-
+ du-soir-les-arts-decoratifs-au-xixe-siecle/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/agenda-psl/cours-du-soir-les-arts-decoratifs-au-xixe
+ -siecle/
+END:VEVENT
+BEGIN:VEVENT
 UID:330a72a0d462@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270115T100000
 DTEND;TZID=Europe/Paris:20270115T120000
 SUMMARY:Atelier d’Art-Thérapie
@@ -89,7 +218,7 @@ URL:https://psl.eu/agenda/atelier-dart-therapie-1
 END:VEVENT
 BEGIN:VEVENT
 UID:fd98f6c4801a@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270115T183000
 DTEND;TZID=Europe/Paris:20270115T230000
 SUMMARY:Game Night 🎲
@@ -99,7 +228,7 @@ URL:https://psl.eu/agenda/game-night-17
 END:VEVENT
 BEGIN:VEVENT
 UID:07f2901fccc8@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270119T090000
 DTEND;TZID=Europe/Paris:20270119T180000
 SUMMARY:Hackathon CyberCog
@@ -109,7 +238,7 @@ URL:https://psl.eu/agenda/hackathon-cybercog
 END:VEVENT
 BEGIN:VEVENT
 UID:2aed2c182584@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270212T183000
 DTEND;TZID=Europe/Paris:20270212T230000
 SUMMARY:Game Night 🎲
@@ -119,7 +248,7 @@ URL:https://psl.eu/agenda/game-night-18
 END:VEVENT
 BEGIN:VEVENT
 UID:b0c9aaf54d76@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270226T100000
 DTEND;TZID=Europe/Paris:20270226T120000
 SUMMARY:Atelier d’Art-Thérapie
@@ -129,7 +258,7 @@ URL:https://psl.eu/agenda/atelier-dart-therapie-2
 END:VEVENT
 BEGIN:VEVENT
 UID:05977d12e951@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270226T180000
 DTEND;TZID=Europe/Paris:20270226T200000
 SUMMARY:Mines Magic 3D : de la stéréoscopie aux images 3D numériques
@@ -141,7 +270,7 @@ URL:https://psl.eu/agenda/mines-magic-3d-de-la-stereoscopie-aux-images-3d-n
 END:VEVENT
 BEGIN:VEVENT
 UID:431ee85f64c0@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270319T100000
 DTEND;TZID=Europe/Paris:20270319T120000
 SUMMARY:Atelier d’Art-Thérapie
@@ -151,7 +280,7 @@ URL:https://psl.eu/agenda/atelier-dart-therapie-3
 END:VEVENT
 BEGIN:VEVENT
 UID:c518091487c6@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270319T173000
 DTEND;TZID=Europe/Paris:20270319T230000
 SUMMARY:Game Night 🎲
@@ -161,7 +290,7 @@ URL:https://psl.eu/agenda/game-night-20
 END:VEVENT
 BEGIN:VEVENT
 UID:2b7224e91bdf@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270423T100000
 DTEND;TZID=Europe/Paris:20270423T120000
 SUMMARY:Atelier d’Art-Thérapie
@@ -170,8 +299,20 @@ LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
 URL:https://psl.eu/agenda/atelier-dart-therapie-4
 END:VEVENT
 BEGIN:VEVENT
+UID:858f5338d311@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20270428T220000
+DTEND;TZID=Europe/Paris:20270428T230000
+SUMMARY:Cours du soir – Les arts décoratifs au XIXe siècle
+DESCRIPTION:16 bis rue de l'Estrapade\nhttps://www.psl.eu/agenda-psl/cours-
+ du-soir-les-arts-decoratifs-au-xixe-siecle/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/agenda-psl/cours-du-soir-les-arts-decoratifs-au-xixe
+ -siecle/
+END:VEVENT
+BEGIN:VEVENT
 UID:9394544eb0a3@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270430T173000
 DTEND;TZID=Europe/Paris:20270430T230000
 SUMMARY:Game Night 🎲
@@ -181,7 +322,7 @@ URL:https://psl.eu/agenda/game-night-21
 END:VEVENT
 BEGIN:VEVENT
 UID:82fbd9312f3c@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270521T100000
 DTEND;TZID=Europe/Paris:20270521T120000
 SUMMARY:Atelier d’Art-Thérapie
@@ -191,7 +332,7 @@ URL:https://psl.eu/agenda/atelier-dart-therapie-5
 END:VEVENT
 BEGIN:VEVENT
 UID:90de11188d59@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270528T173000
 DTEND;TZID=Europe/Paris:20270528T230000
 SUMMARY:Game Night 🎲
@@ -201,7 +342,7 @@ URL:https://psl.eu/agenda/game-night-22
 END:VEVENT
 BEGIN:VEVENT
 UID:bd49cec56388@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270611T100000
 DTEND;TZID=Europe/Paris:20270611T120000
 SUMMARY:Atelier d’Art-Thérapie
@@ -210,8 +351,19 @@ LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
 URL:https://psl.eu/agenda/atelier-dart-therapie-6
 END:VEVENT
 BEGIN:VEVENT
+UID:9ec4322d87b1@paris-academique
+DTSTAMP:20261201T223613Z
+DTSTART;TZID=Europe/Paris:20270611T140000
+DTEND;TZID=Europe/Paris:20270611T160000
+SUMMARY:Ateliers d’Art-Thérapie
+DESCRIPTION:5A rue André Mazet\nhttps://www.psl.eu/agenda-psl/ateliers-dar
+ t-therapie-2/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/agenda-psl/ateliers-dart-therapie-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:cbe1110fb3c7@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270618T173000
 DTEND;TZID=Europe/Paris:20270618T230000
 SUMMARY:Game Night 🎲
@@ -221,7 +373,7 @@ URL:https://psl.eu/agenda/game-night-23
 END:VEVENT
 BEGIN:VEVENT
 UID:79f3c38d19c8@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270709T173000
 DTEND;TZID=Europe/Paris:20270709T230000
 SUMMARY:Game Night 🎲

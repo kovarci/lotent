@@ -24,27 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0651395df470@paris-academique
-DTSTAMP:20261130T175318Z
-DTSTART;TZID=Europe/Paris:20261130T110000
-DTEND;TZID=Europe/Paris:20261130T120000
-SUMMARY:AI Seminar Cycle: When Generators Condition on Themselves – Expos
- ure Bias in Visual Autoregressive Models
-DESCRIPTION:Autoregressive models have emerged as a powerful alternative to
-  diffusion for image and video generation\, making them a natural fit for 
- streaming and interactive video world models. However\, because they gener
- ate content step by step and condition on their own previous outputs\, the
- y remain vulnerable to exposure bias —where early errors propagate and s
- hape the entire generation process. In this…\nhttps://hi-paris.fr/event/
- ai-seminar-cycle-when-generators-condition-on-themselves-exposure-bias-in-
- visual-autoregressive-models/
-LOCATION:Institut Polytechnique de Paris\, Palaiseau
-URL:https://hi-paris.fr/event/ai-seminar-cycle-when-generators-condition-on
- -themselves-exposure-bias-in-visual-autoregressive-models/
-END:VEVENT
-BEGIN:VEVENT
 UID:492a051ee01f@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20261203T140000
 DTEND;TZID=Europe/Paris:20261203T153000
 SUMMARY:Hi! PARIS Reading groups “Fairness in AI” – Session 2
@@ -61,7 +42,7 @@ URL:https://hi-paris.fr/event/hi-paris-reading-groups-fairness-in-ai-sessio
 END:VEVENT
 BEGIN:VEVENT
 UID:bad0a6e26f5a@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:CTRL+SOUND: AI for Sound and Creative Technologies Workshop
@@ -78,7 +59,7 @@ URL:https://hi-paris.fr/event/ctrlsound-ai-for-sound-and-creative-technolog
 END:VEVENT
 BEGIN:VEVENT
 UID:82cd8cc7c08e@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Séminaire : ELLIS UnConference 2026
@@ -95,7 +76,7 @@ URL:https://hi-paris.fr/event/ellis-unconference-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:b32301b0b466@paris-academique
-DTSTAMP:20261130T175318Z
+DTSTAMP:20261201T223613Z
 DTSTART;TZID=Europe/Paris:20270414T110000
 DTEND;TZID=Europe/Paris:20270414T120000
 SUMMARY:AI Seminar Cycle: Nuria Oliver (ELLIS Alicante)
