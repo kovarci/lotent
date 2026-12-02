@@ -1446,7 +1446,10 @@
   48.883614,
   2.238729
  ],
- "hotel eldorado paris, 18 rue des dames, 75017 paris, france": null,
+ "hotel eldorado paris, 18 rue des dames, 75017 paris, france": [
+  48.88506,
+  2.325101
+ ],
  "24 bd de bonne nouvelle, 75010 paris, france": [
   48.870417,
   2.350456
@@ -6399,5 +6402,53 @@
  "orange innovation gardens, 44 avenue de la république, châtillon (92)": [
   48.801295,
   2.294687
+ ],
+ "ofr., 20 rue dupetit-thouars, 75003 paris, france": [
+  48.865715,
+  2.361384
+ ],
+ "27 av. de l'opéra, 75001 paris, france": [
+  48.866891,
+  2.333708
+ ],
+ "riviera fuga, 10 port des invalides, 75007 paris, france": [
+  48.863183,
+  2.312032
+ ],
+ "monk la taverne de cluny, 51 rue de la harpe, 75005 paris, france": [
+  48.851573,
+  2.343895
+ ],
+ "20 rue saint-gilles, 75003 paris, france": [
+  48.85796,
+  2.366107
+ ],
+ "eugenia school, 18 rue de paradis, 75010 paris, france": [
+  48.874778,
+  2.353715
+ ],
+ "ds café enghien-les -bains, 79 rue du général de gaulle, 95880 enghien-les-bains, france": [
+  48.970417,
+  2.306735
+ ],
+ "noc 42 bess, 89 bd bessières, 75017 paris, france": [
+  48.896222,
+  2.31927
+ ],
+ "kinomichi hombu dojo - centre international noro kinomichi, 98 bd des batignolles, 75017 paris, france": [
+  48.881622,
+  2.317102
+ ],
+ "théâtre de la ville - sarah bernhardt studio — académie des sciences, 23 quai de conti, paris 6e": [
+  48.857271,
+  2.337359
+ ],
+ "11-15 rue saint-georges, 75009 paris, france": [
+  48.877521,
+  2.337308
+ ],
+ "6 rue de choiseul, 75002 paris, france": [
+  48.869346,
+  2.336037
  ]
 }

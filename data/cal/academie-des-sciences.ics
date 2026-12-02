@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:db81a53d5c2e@paris-academique
-DTSTAMP:20261201T223613Z
+DTSTAMP:20261202T182540Z
 DTSTART;TZID=Europe/Paris:20261201T140000
 DTEND;TZID=Europe/Paris:20261201T160000
 SUMMARY:Prédictabilité\, que peut-on prévoir ?
@@ -36,7 +36,7 @@ URL:https://www.academie-sciences.fr/predictabilite-que-peut-prevoir
 END:VEVENT
 BEGIN:VEVENT
 UID:b9ab83a8d296@paris-academique
-DTSTAMP:20261201T223613Z
+DTSTAMP:20261202T182540Z
 DTSTART;TZID=Europe/Paris:20261208T180000
 DTEND;TZID=Europe/Paris:20261208T200000
 SUMMARY:Rencontre avec Mickael Tanter
@@ -44,5 +44,16 @@ DESCRIPTION:Rencontres\nhttps://www.academie-sciences.fr/rencontre-avec-mic
  kael-tanter
 LOCATION:Grande salle des séances - Institut de France - 23 quai de Conti
 URL:https://www.academie-sciences.fr/rencontre-avec-mickael-tanter
+END:VEVENT
+BEGIN:VEVENT
+UID:2a8d6d857af7@paris-academique
+DTSTAMP:20261202T182540Z
+DTSTART;TZID=Europe/Paris:20261214T190000
+DTEND;TZID=Europe/Paris:20261214T210000
+SUMMARY:Nanorumeurs
+DESCRIPTION:https://www.academie-sciences.fr/nanorumeurs
+LOCATION:Théâtre de la Ville - Sarah Bernhardt Studio — Académie des s
+ ciences\, 23 quai de Conti\, Paris 6e
+URL:https://www.academie-sciences.fr/nanorumeurs
 END:VEVENT
 END:VCALENDAR
