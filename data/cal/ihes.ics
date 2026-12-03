@@ -24,105 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:687f749ff7e4@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261201T090000
-DTEND;TZID=Europe/Paris:20261201T160000
-SUMMARY:14e séminaire ITZYKSON - Dualité markovienne : méthodes algébri
- ques et applications
-DESCRIPTION:14e séminaire ITZYKSON : Dualité markovienne : méthodes alg
- ébriques et applications Le 14e séminaire Itzykson est organisé par Jea
- n-René Chazottes (CPHT)\, Guillaume Dubach (CMLS)\, Ruben Minasian (IPhT)
-  et Julio Parra-Martinez (IHES) . Depuis bientôt une quinzaine d’année
- s l’axe math-physique de la FMJH organise un séminaire Itzykson tous le
- s ans à l’IHES. Il s’agit d’une journée consacrée à un…\nhttps
- ://indico.math.cnrs.fr/event/17599/
-LOCATION:Le Bois-Marie
-URL:https://indico.math.cnrs.fr/event/17599/
-END:VEVENT
-BEGIN:VEVENT
-UID:71f9ced7ec6b@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261202T103000
-DTEND;TZID=Europe/Paris:20261202T113000
-SUMMARY:On the Yau-Tian-Donaldson Correspondence
-DESCRIPTION:Seed Seminar of Mathematics and Physics AI and the Future of Ma
- thematics and Physics Since the solution of the Calabi conjecture by Yau\,
-  the existence of canonical Kähler metrics has been a central theme in co
- mplex differential geometry. A major mile [1] stone in this development is
-  the Yau–Tian–Donaldson conjecture\, which predicts a deep corresponde
- nce between the existence of canonical Kähler…\nhttps://indico.math.cnr
- s.fr/event/17914/
-LOCATION:IHES
-URL:https://indico.math.cnrs.fr/event/17914/
-END:VEVENT
-BEGIN:VEVENT
-UID:8ac98131aabb@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261202T114500
-DTEND;TZID=Europe/Paris:20261202T124500
-SUMMARY:Toward an AI Mathematician
-DESCRIPTION:Seed Seminar of Mathematics and Physics AI and the Future of Ma
- thematics and Physics AI can now produce research mathematics\, but checki
- ng it is hard. Proof assistants like Lean verify every step automatically.
-  We show how AI agents can now formalize textbooks\, prove open problems\,
-  and find new theorems worth proving\, all checked by Lean. Because every 
- result is verifiable\, these tasks also let…\nhttps://indico.math.cnrs.f
- r/event/17915/
-LOCATION:IHES
-URL:https://indico.math.cnrs.fr/event/17915/
-END:VEVENT
-BEGIN:VEVENT
-UID:d6cc6b6478a2@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261202T140000
-DTEND;TZID=Europe/Paris:20261202T160000
-SUMMARY:Two Applications of the Arithmetic Margulis Lemma
-DESCRIPTION:This course has two parts. In the first we will define a genera
- l notion of integer point in a higher Teichmüller space and two invariant
- s thereof\, the arithmetic dimension and the arithmetic height. The aim is
-  to show finiteness\, modulo the mapping class group action\, of the numbe
- r of integer points for which both invariants are bounded. In the second p
- art we will give the main steps leading to…\nhttps://indico.math.cnrs.fr
- /event/17631/
-LOCATION:IHES
-URL:https://indico.math.cnrs.fr/event/17631/
-END:VEVENT
-BEGIN:VEVENT
-UID:0635dfe914db@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261202T144500
-DTEND;TZID=Europe/Paris:20261202T160000
-SUMMARY:Detecting Non-Linear Gravitational Wave Memory and Beyond
-DESCRIPTION:Séminaire Amplitudes et Gravitation sur l'Yvette (IHES/IPhT) G
- ravitational-wave (GW) memory is a non-oscillatory component of GW signals
-  that leaves a permanent displacement in spacetime after the wave has pass
- ed. It is a generic prediction of General Relativity\, arising at second o
- rder from the nonlinear dynamics of gravity\, yet it has not been detected
-  so far. In this talk\, I will present…\nhttps://indico.math.cnrs.fr/eve
- nt/17927/
-LOCATION:IHES
-URL:https://indico.math.cnrs.fr/event/17927/
-END:VEVENT
-BEGIN:VEVENT
-UID:f60be9e1c6eb@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261202T213000
-DTEND;TZID=Europe/Paris:20261202T223000
-SUMMARY:CayleyPy: From Rubik’s Cube to Holographic Duality in AI
-DESCRIPTION:Virtual only: Zoom link https://ksu.zoom.us/j/98768015649 Start
- ing from Rubik’s Cube and pathfinding on enormous Cayley graphs with up 
- to 10^100 vertices\, I will introduce CayleyPy\, a research project combin
- ing AI\, group theory\, and mathematical physics. Neural networks and larg
- e-scale search enable efficient discrete optimisation and the discovery of
-  new mathematical conjectures\, while…\nhttps://indico.math.cnrs.fr/even
- t/17862/
-LOCATION:IHES\, 35 route de Chartres\, Bures-sur-Yvette
-URL:https://indico.math.cnrs.fr/event/17862/
-END:VEVENT
-BEGIN:VEVENT
 UID:e1e5d72b58e2@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261204T140000
 DTEND;TZID=Europe/Paris:20261204T160000
 SUMMARY:Two Applications of the Arithmetic Margulis Lemma
@@ -138,7 +41,7 @@ URL:https://indico.math.cnrs.fr/event/17632/
 END:VEVENT
 BEGIN:VEVENT
 UID:5355402a7318@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261207T090000
 DTEND;TZID=Europe/Paris:20261207T190000
 SUMMARY:XMath Physics Day
@@ -154,7 +57,7 @@ URL:https://indico.math.cnrs.fr/event/17422/
 END:VEVENT
 BEGIN:VEVENT
 UID:970335f46717@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261208T140000
 DTEND;TZID=Europe/Paris:20261208T160000
 SUMMARY:Two Applications of the Arithmetic Margulis Lemma
@@ -170,7 +73,7 @@ URL:https://indico.math.cnrs.fr/event/17633/
 END:VEVENT
 BEGIN:VEVENT
 UID:dc79cf731312@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261209T140000
 DTEND;TZID=Europe/Paris:20261209T150000
 SUMMARY:Twisted Dynamical Zeta Functions on Locally Symmetric Spaces
@@ -186,7 +89,7 @@ URL:https://indico.math.cnrs.fr/event/17949/
 END:VEVENT
 BEGIN:VEVENT
 UID:81d34b604e72@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261210T100000
 DTEND;TZID=Europe/Paris:20261210T120000
 SUMMARY:Two Applications of the Arithmetic Margulis Lemma
@@ -202,7 +105,7 @@ URL:https://indico.math.cnrs.fr/event/17634/
 END:VEVENT
 BEGIN:VEVENT
 UID:85d96d0b4cd5@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261210T190000
 DTEND;TZID=Europe/Paris:20261210T230000
 SUMMARY:Fête de fin d'année - End-of-Year Party
@@ -218,7 +121,7 @@ URL:https://indico.math.cnrs.fr/event/17794/
 END:VEVENT
 BEGIN:VEVENT
 UID:f89e39438b36@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261214T140000
 DTEND;TZID=Europe/Paris:20261214T151500
 SUMMARY:Bowditch Representations in Hyperbolic Spaces
@@ -234,7 +137,7 @@ URL:https://indico.math.cnrs.fr/event/17919/
 END:VEVENT
 BEGIN:VEVENT
 UID:743924798449@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261214T160000
 DTEND;TZID=Europe/Paris:20261214T171500
 SUMMARY:Around a Conjecture of Michel Duflo
@@ -250,7 +153,7 @@ URL:https://indico.math.cnrs.fr/event/17920/
 END:VEVENT
 BEGIN:VEVENT
 UID:bd1701d69489@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261217T110000
 DTEND;TZID=Europe/Paris:20261217T123000
 SUMMARY:Algebraic Theory of Indefinite Theta Functions
@@ -266,7 +169,7 @@ URL:https://indico.math.cnrs.fr/event/17585/
 END:VEVENT
 BEGIN:VEVENT
 UID:cbd8d0b9edde@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20270531T093000
 DTEND;TZID=Europe/Paris:20270531T113000
 SUMMARY:French-Japanese Conference on Arithmetic Geometry in Honor of Takes
@@ -283,7 +186,7 @@ URL:https://indico.math.cnrs.fr/event/15993/
 END:VEVENT
 BEGIN:VEVENT
 UID:f84116d45349@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20270705T083000
 DTEND;TZID=Europe/Paris:20270705T103000
 SUMMARY:2027 IHES Summer School - Local Systems in Algebraic Geometry

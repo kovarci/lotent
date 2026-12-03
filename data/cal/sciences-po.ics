@@ -24,29 +24,10 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:015400ccead2@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261201T190000
-DTEND;TZID=Europe/Paris:20261201T210000
-SUMMARY:CERI-Cinéclub : Les éléphants dans la brume d'Abinash Bikram Sha
- h
-DESCRIPTION:Le CERI-Cinéclub\, organisé en collaboration avec le cinéma 
- l'Entrepôt\, veut établir un pont entre le cinéma et les sciences humai
- nes et sociales\, ouvert sur le monde entier. A travers des histoires part
- iculières et des personnages ancrés dans la vie\, le cinéma fait appel 
- naturellement à la sensibilité\, rendant ainsi plus intelligibles et acc
- essibles des réalités humaines et sociales aussi…\nhttps://www.science
- spo.fr/fr/evenements/ceri-cineclub-les-elephants-dans-la-brume-d-abinash-b
- ikram-shah/
-LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
-URL:https://www.sciencespo.fr/fr/evenements/ceri-cineclub-les-elephants-dan
- s-la-brume-d-abinash-bikram-shah/
-END:VEVENT
-BEGIN:VEVENT
 UID:4b564cbc8ce1@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261202T091500
-DTEND;TZID=Europe/Paris:20261202T183000
+DTSTAMP:20261203T035108Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 SUMMARY:Protéger les données de la recherche en SHS : un enjeu à l’èr
  e de la science ouverte et des transformations du numérique
 DESCRIPTION:Programme détaillé de la journée d'étude.\nhttps://www.scie
@@ -57,9 +38,9 @@ URL:https://www.sciencespo.fr/fr/evenements/proteger-les-données-de-la-rec
 END:VEVENT
 BEGIN:VEVENT
 UID:a66708d1690b@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261202T170000
-DTEND;TZID=Europe/Paris:20261202T190000
+DTSTAMP:20261203T035108Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 SUMMARY:Intelligence artificielle générative & pratiques professionnelles
   de la fabrique urbaine
 DESCRIPTION:https://www.sciencespo.fr/fr/evenements/intelligence-artificiel
@@ -70,9 +51,9 @@ URL:https://www.sciencespo.fr/fr/evenements/intelligence-artificielle-gener
 END:VEVENT
 BEGIN:VEVENT
 UID:7630e6d234d5@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261202T173000
-DTEND;TZID=Europe/Paris:20261202T190000
+DTSTAMP:20261203T035108Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 SUMMARY:A Global Euro: Could common debt be the missing piece?
 DESCRIPTION:Join us for a high-level event with Emmanuel Moulin\, Governor 
  of the Banque de France\, who will open the discussion with a keynote spee
@@ -84,7 +65,7 @@ URL:https://www.sciencespo.fr/fr/evenements/a-global-euro-could-common-debt
 END:VEVENT
 BEGIN:VEVENT
 UID:c41e901f4b07@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261203T170000
 DTEND;TZID=Europe/Paris:20261203T200000
 SUMMARY:Vivre avec la guerre\, un temps entre les temps.
@@ -96,8 +77,24 @@ URL:https://www.sciencespo.fr/fr/evenements/vivre-avec-la-guerre-un-temps-e
  ntre-les-temps/
 END:VEVENT
 BEGIN:VEVENT
+UID:f8bec79817b1@paris-academique
+DTSTAMP:20261203T035108Z
+DTSTART;TZID=Europe/Paris:20261203T190000
+DTEND;TZID=Europe/Paris:20261203T200000
+SUMMARY:Séminaire IA\, démocraties et milieu informationnel
+DESCRIPTION:Anastasia Colosimo nous parlera des liens entre IA et robotique
+ . Leur rapprochement ouvre des perspectives\, mais pose des enjeux complex
+ es et des risques évidents : quelle place donner aux machines\, quels pou
+ voirs leur confier\, et comment les encadrer pour préserver la démocrati
+ e\, nos libertés et notre avenir commun ?\nhttps://www.sciencespo.fr/fr/e
+ venements/s-seminaire-ia-democraties-et-milieu-informationnel/
+LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
+URL:https://www.sciencespo.fr/fr/evenements/s-seminaire-ia-democraties-et-m
+ ilieu-informationnel/
+END:VEVENT
+BEGIN:VEVENT
 UID:85aa232069cb@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261204T090000
 DTEND;TZID=Europe/Paris:20261204T170000
 SUMMARY:Que font les institutions publiques de la science ?
@@ -113,7 +110,7 @@ URL:https://www.sciencespo.fr/fr/evenements/que-font-les-institutions-publi
 END:VEVENT
 BEGIN:VEVENT
 UID:ab9bbd24ab21@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261204T093000
 DTEND;TZID=Europe/Paris:20261204T203000
 SUMMARY:The politics of counter-futures
@@ -127,7 +124,7 @@ URL:https://www.sciencespo.fr/fr/evenements/the-politics-of-counter-futures
 END:VEVENT
 BEGIN:VEVENT
 UID:344607a74ab4@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261206T153000
 DTEND;TZID=Europe/Paris:20261206T190000
 SUMMARY:Projection de La Belle Personne\, en présence de Christophe Honor
@@ -144,7 +141,7 @@ URL:https://www.sciencespo.fr/fr/evenements/projection-de-la-belle-personne
 END:VEVENT
 BEGIN:VEVENT
 UID:6981ccd2ae55@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261207T173000
 DTEND;TZID=Europe/Paris:20261207T190000
 SUMMARY:Les Grandes Conférences : Nawaf Salam\, Président du Conseil des 
@@ -159,7 +156,7 @@ URL:https://www.sciencespo.fr/fr/evenements/les-grandes-conferences-nawaf-s
 END:VEVENT
 BEGIN:VEVENT
 UID:fd689c4c87cc@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261207T191500
 DTEND;TZID=Europe/Paris:20261207T210000
 SUMMARY:Table ronde : L’Europe est-elle plus que jamais le bon échelon e
@@ -173,7 +170,7 @@ URL:https://www.sciencespo.fr/fr/evenements/table-ronde-l-europe-est-elle-p
 END:VEVENT
 BEGIN:VEVENT
 UID:41ab1cdb46c6@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261209T170000
 DTEND;TZID=Europe/Paris:20261209T190000
 SUMMARY:After Antalya: What COP31 Delivered and the Road to COP32
@@ -186,7 +183,7 @@ URL:https://www.sciencespo.fr/fr/evenements/after-antalya-what-cop-31-deliv
 END:VEVENT
 BEGIN:VEVENT
 UID:757ad73a7fda@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261210T084500
 DTEND;TZID=Europe/Paris:20261210T190000
 SUMMARY:Educating for an AI-Transformed World
@@ -199,7 +196,7 @@ URL:https://www.sciencespo.fr/fr/evenements/educating-for-an-ai-transformed
 END:VEVENT
 BEGIN:VEVENT
 UID:236fc4a9bbed@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261210T101500
 DTEND;TZID=Europe/Paris:20261210T113000
 SUMMARY:Justice algorithmique des élections : une approche interdisciplina
@@ -213,7 +210,7 @@ URL:https://www.sciencespo.fr/fr/evenements/justice-algorithmique-des-elect
 END:VEVENT
 BEGIN:VEVENT
 UID:0041d07baf91@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261210T140000
 DTEND;TZID=Europe/Paris:20261210T160000
 SUMMARY:Orthodox Christianity in Minority Contexts: Community Formation\, S
@@ -233,7 +230,7 @@ URL:https://www.sciencespo.fr/fr/evenements/orthodox-christianity-in-minori
 END:VEVENT
 BEGIN:VEVENT
 UID:f259816930f7@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261210T170000
 DTEND;TZID=Europe/Paris:20261210T183000
 SUMMARY:How to make Europe’s economy thrive
@@ -246,7 +243,7 @@ URL:https://www.sciencespo.fr/fr/evenements/how-to-make-europe-s-economy-th
 END:VEVENT
 BEGIN:VEVENT
 UID:7c3c288ac61b@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261210T170000
 DTEND;TZID=Europe/Paris:20261210T183000
 SUMMARY:La mutation climatique : perspectives multilatérales après la cop
@@ -262,7 +259,7 @@ URL:https://www.sciencespo.fr/fr/evenements/la-mutation-climatique-perspect
 END:VEVENT
 BEGIN:VEVENT
 UID:a02b52395e9b@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261211T090000
 DTEND;TZID=Europe/Paris:20261211T120000
 SUMMARY:Isolement et contention en psychiatrie : un choix de politique publ
@@ -276,7 +273,7 @@ URL:https://www.sciencespo.fr/fr/evenements/isolement-et-contention-en-psyc
 END:VEVENT
 BEGIN:VEVENT
 UID:8abf1994cde5@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261211T090000
 DTEND;TZID=Europe/Paris:20261211T123000
 SUMMARY:Caste in India today
@@ -288,7 +285,7 @@ URL:https://www.sciencespo.fr/fr/evenements/caste-in-india-today/
 END:VEVENT
 BEGIN:VEVENT
 UID:e0c82af955e5@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261211T100000
 DTEND;TZID=Europe/Paris:20261211T183000
 SUMMARY:International Conference : "ACCOUNTABILITY"
@@ -304,7 +301,7 @@ URL:https://www.sciencespo.fr/fr/evenements/international-conference-accoun
 END:VEVENT
 BEGIN:VEVENT
 UID:77314b184ad9@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261211T140000
 DTEND;TZID=Europe/Paris:20261211T153000
 SUMMARY:Long-problems? Nuclear waste and future generations
@@ -315,8 +312,41 @@ URL:https://www.sciencespo.fr/fr/evenements/long-problems-nuclear-waste-and
  -future-generations/
 END:VEVENT
 BEGIN:VEVENT
+UID:c7e931eec17b@paris-academique
+DTSTAMP:20261203T035108Z
+DTSTART;TZID=Europe/Paris:20261214T170000
+DTEND;TZID=Europe/Paris:20261214T190000
+SUMMARY:Israeli Diaspora in a Time of Change – Identity\, Mobilization an
+ d Anti-Semitism
+DESCRIPTION:This hybrid seminar presents an on-going research on the Israel
+ i diaspora in Europe\, with a particular focus on Germany and Sweden.\nhtt
+ ps://www.sciencespo.fr/fr/evenements/israeli-diaspora-in-a-time-of-change-
+ identity-mobilization-and-anti-semitism/
+LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
+URL:https://www.sciencespo.fr/fr/evenements/israeli-diaspora-in-a-time-of-c
+ hange-identity-mobilization-and-anti-semitism/
+END:VEVENT
+BEGIN:VEVENT
+UID:2a83b2e63323@paris-academique
+DTSTAMP:20261203T035108Z
+DTSTART;TZID=Europe/Paris:20261214T180000
+DTEND;TZID=Europe/Paris:20261214T200000
+SUMMARY:Régimes politiques en transition au Moyen-Orient : perspectives co
+ mparées / Comparative Perspectives on Political Transitions in the Middle
+  East
+DESCRIPTION:Journées de conférences en présentiel du programme MENA / In
+ -person conference days for the MENA programme\nhttps://www.sciencespo.fr/
+ fr/evenements/regimes-politiques-en-transition-au-moyen-orient-perspective
+ s-comparees-comparative-perspectives-on-political-transitions-in-the-middl
+ e-east/
+LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
+URL:https://www.sciencespo.fr/fr/evenements/regimes-politiques-en-transitio
+ n-au-moyen-orient-perspectives-comparees-comparative-perspectives-on-polit
+ ical-transitions-in-the-middle-east/
+END:VEVENT
+BEGIN:VEVENT
 UID:f9ed614b3633@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261215T120000
 DTEND;TZID=Europe/Paris:20261215T133000
 SUMMARY:Constructing Legitimacy from Below
@@ -328,7 +358,7 @@ URL:https://www.sciencespo.fr/fr/evenements/constructing-legitimacy-from-be
 END:VEVENT
 BEGIN:VEVENT
 UID:1ef29f6aa60e@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261217T090000
 DTEND;TZID=Europe/Paris:20261217T110000
 SUMMARY:The rule of law in South Asia
@@ -338,8 +368,20 @@ LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
 URL:https://www.sciencespo.fr/fr/evenements/the-rule-of-law-in-south-asia/
 END:VEVENT
 BEGIN:VEVENT
+UID:01c9c9c57e75@paris-academique
+DTSTAMP:20261203T035108Z
+DTSTART;TZID=Europe/Paris:20261217T094500
+DTEND;TZID=Europe/Paris:20261217T114500
+SUMMARY:[Doctoral Research Day] Connecting Citizens and Politics: Mediation
+  and Political Representation in Contemporary Democracies
+DESCRIPTION:https://www.sciencespo.fr/fr/evenements/doctoral-research-days-
+ 2026/
+LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
+URL:https://www.sciencespo.fr/fr/evenements/doctoral-research-days-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:715bc25f5dc2@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20270108T160000
 DTEND;TZID=Europe/Paris:20270108T180000
 SUMMARY:Lancement de l'axe méthodes d'évaluations d’impacts du LIEPP: e
@@ -355,7 +397,7 @@ URL:https://www.sciencespo.fr/fr/evenements/lancement-de-l-axe-methodes-d-e
 END:VEVENT
 BEGIN:VEVENT
 UID:435e50c4950f@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20270122T083000
 DTEND;TZID=Europe/Paris:20270122T183000
 SUMMARY:Hackathon Démocratie et Environnement

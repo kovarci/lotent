@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3a4ece3ffc8b@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261203T190000
 DTEND;TZID=Europe/Paris:20261203T220000
 SUMMARY:Chapitres de la chute\, Saga des Lehman Brothers — VOLET 2 (1890-
@@ -38,7 +38,7 @@ URL:https://www.citeco.fr/agenda/chapitres-de-la-chute-saga-des-lehman-brot
 END:VEVENT
 BEGIN:VEVENT
 UID:2fa99e8e1660@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261203T190000
 DTEND;TZID=Europe/Paris:20261203T200000
 SUMMARY:Parlons Actu
@@ -48,7 +48,7 @@ URL:https://www.citeco.fr/agenda/parlons-actu
 END:VEVENT
 BEGIN:VEVENT
 UID:35268876bfb2@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261205T150000
 DTEND;TZID=Europe/Paris:20261205T160000
 SUMMARY:Le Pouvoir de la destruction créatrice
@@ -59,7 +59,7 @@ URL:https://www.citeco.fr/agenda/le-pouvoir-de-la-destruction-creatrice
 END:VEVENT
 BEGIN:VEVENT
 UID:addaabaec5d5@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261205T163000
 DTEND;TZID=Europe/Paris:20261205T173000
 SUMMARY:Le débat mouvant : Parlons d’innovation !
@@ -70,7 +70,7 @@ URL:https://www.citeco.fr/agenda/le-debat-mouvant-parlons-dinnovation
 END:VEVENT
 BEGIN:VEVENT
 UID:2dc42e27c97b@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261206T150000
 DTEND;TZID=Europe/Paris:20261206T170000
 SUMMARY:Her – Spike Jonze
@@ -80,7 +80,7 @@ URL:https://www.citeco.fr/agenda/her-spike-jonze
 END:VEVENT
 BEGIN:VEVENT
 UID:4c17cd569339@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261206T163000
 DTEND;TZID=Europe/Paris:20261206T173000
 SUMMARY:Les chemins de l’innovation
@@ -90,7 +90,7 @@ URL:https://www.citeco.fr/agenda/les-chemins-de-linnovation
 END:VEVENT
 BEGIN:VEVENT
 UID:a7b195ffad2c@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261212T100000
 DTEND;TZID=Europe/Paris:20261212T190000
 SUMMARY:Noël 2026 à la Cité de l'Économie

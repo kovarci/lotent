@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cb5c48c02f8c@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261202T210000
-DTEND;TZID=Europe/Paris:20261202T230000
-SUMMARY:Cartel franco-brésilien de psychanalyse — O céu da língua ?
-DESCRIPTION:Psychanalyse\nhttps://www.mal217.org/fr/agenda/cartel-franco-br
- esilien-de-psychanalyse-copie-e2302c97
-LOCATION:Maison de l'Amérique latine\, 217 boulevard Saint-Germain\, Paris
-  7e
-URL:https://www.mal217.org/fr/agenda/cartel-franco-bresilien-de-psychanalys
- e-copie-e2302c97
-END:VEVENT
-BEGIN:VEVENT
 UID:40362388218a@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261203T190000
 DTEND;TZID=Europe/Paris:20261203T210000
 SUMMARY:Tribune de l'économie — Le nouveau partage des océans : enjeu s
@@ -51,7 +38,7 @@ URL:https://www.mal217.org/fr/agenda/tribune-de-l-economie-8856fb43
 END:VEVENT
 BEGIN:VEVENT
 UID:4fb86bc97548@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261208T190000
 DTEND;TZID=Europe/Paris:20261208T210000
 SUMMARY:Construction collaborative — au Venezuela
@@ -63,7 +50,7 @@ URL:https://www.mal217.org/fr/agenda/rehabiliter-au-venezuela
 END:VEVENT
 BEGIN:VEVENT
 UID:5310c750bd79@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261209T190000
 DTEND;TZID=Europe/Paris:20261209T210000
 SUMMARY:Amazonie : — du mythe aux enjeux de demain
@@ -75,7 +62,7 @@ URL:https://www.mal217.org/fr/agenda/amazonie-du-mythe-aux-enjeux-de-demain
 END:VEVENT
 BEGIN:VEVENT
 UID:3c5d92f16a43@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261211T190000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Glicéria Tupinambá et Benilda Vergilio : — voix autochtones con

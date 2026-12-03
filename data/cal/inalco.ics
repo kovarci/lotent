@@ -24,95 +24,10 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bf35509fedc9@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Soutenance de thèse de Miharitiana RAKOTONIRINA
-DESCRIPTION:https://www.inalco.fr/evenements/soutenance-de-these-de-miharit
- iana-rakotonirina
-LOCATION:Maison de la Recherche - 2 rue de Lille - 75007 Paris
-URL:https://www.inalco.fr/evenements/soutenance-de-these-de-miharitiana-rak
- otonirina
-END:VEVENT
-BEGIN:VEVENT
-UID:3f0ec7c481ce@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261201T090000
-DTEND;TZID=Europe/Paris:20261201T110000
-SUMMARY:Repenser le paysage dans la Chine impériale
-DESCRIPTION:https://www.inalco.fr/evenements/repenser-le-paysage-dans-la-ch
- ine-imperiale
-LOCATION:Maison de la Recherche\, 2 rue de Lille\, 75007 Paris
-URL:https://www.inalco.fr/evenements/repenser-le-paysage-dans-la-chine-impe
- riale
-END:VEVENT
-BEGIN:VEVENT
-UID:e47529e01fae@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261201T150000
-DTEND;TZID=Europe/Paris:20261201T170000
-SUMMARY:Vieillissement\, longévité et socialisme : la gérontologie en Ch
- ine maoïste
-DESCRIPTION:https://www.inalco.fr/evenements/vieillissement-longevite-et-so
- cialisme-la-gerontologie-en-chine-maoiste
-LOCATION:Maison de la Recherche\, 2 rue de Lille\, 75007 Paris
-URL:https://www.inalco.fr/evenements/vieillissement-longevite-et-socialisme
- -la-gerontologie-en-chine-maoiste
-END:VEVENT
-BEGIN:VEVENT
-UID:b14bd2866bc1@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261201T170000
-DTEND;TZID=Europe/Paris:20261201T181500
-SUMMARY:La métamorphose du bouddhisme dans la « nouvelle ère » chinoise
-DESCRIPTION:https://www.inalco.fr/evenements/la-metamorphose-du-bouddhisme-
- dans-la-nouvelle-ere-chinoise
-LOCATION:Maison de la Recherche\, 2 rue de Lille\, 75007 Paris
-URL:https://www.inalco.fr/evenements/la-metamorphose-du-bouddhisme-dans-la-
- nouvelle-ere-chinoise
-END:VEVENT
-BEGIN:VEVENT
-UID:262808c34695@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261201T180000
-DTEND;TZID=Europe/Paris:20261201T193000
-SUMMARY:Les conséquences de la guerre en Ukraine pour l’Estonie
-DESCRIPTION:https://www.inalco.fr/evenements/les-consequences-de-la-guerre-
- en-ukraine-pour-lestonie
-LOCATION:Inalco - Maison de la Recherche (2\, rue de Lille - Paris 7e)
-URL:https://www.inalco.fr/evenements/les-consequences-de-la-guerre-en-ukrai
- ne-pour-lestonie
-END:VEVENT
-BEGIN:VEVENT
-UID:7b520d847114@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261202T143000
-DTEND;TZID=Europe/Paris:20261202T163000
-SUMMARY:Soutenance de thèse de Denis LAKINE
-DESCRIPTION:https://www.inalco.fr/evenements/soutenance-de-these-de-denis-l
- akine
-LOCATION:Lieu modifié — Inalco\, 65 rue des Grands Moulins\, Paris 13e
-URL:https://www.inalco.fr/evenements/soutenance-de-these-de-denis-lakine
-END:VEVENT
-BEGIN:VEVENT
-UID:b0579f99b362@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261202T153000
-DTEND;TZID=Europe/Paris:20261202T170000
-SUMMARY:Présentation d'ouvrage - Bounded Ambition: China as a Multilateral
-  Actor in World Politics
-DESCRIPTION:https://www.inalco.fr/evenements/presentation-douvrage-bounded-
- ambition-china-multilateral-actor-world-politics
-LOCATION:Maison de la recherche de l’Inalco (2\, rue de Lille\, 75007)
-URL:https://www.inalco.fr/evenements/presentation-douvrage-bounded-ambition
- -china-multilateral-actor-world-politics
-END:VEVENT
-BEGIN:VEVENT
 UID:937598a1e043@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261202T180000
-DTEND;TZID=Europe/Paris:20261202T193000
+DTSTAMP:20261203T035108Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 SUMMARY:Surveiller et punir en Chine. Laogaï et technosurveillance\, de 19
  46 à nos jours
 DESCRIPTION:https://www.inalco.fr/evenements/surveiller-et-punir-en-chine-l
@@ -122,10 +37,23 @@ URL:https://www.inalco.fr/evenements/surveiller-et-punir-en-chine-laogai-et
  -technosurveillance-de-1946-nos-jours
 END:VEVENT
 BEGIN:VEVENT
+UID:b0579f99b362@paris-academique
+DTSTAMP:20261203T035108Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Présentation d'ouvrage - Bounded Ambition: China as a Multilateral
+  Actor in World Politics
+DESCRIPTION:https://www.inalco.fr/evenements/presentation-douvrage-bounded-
+ ambition-china-multilateral-actor-world-politics
+LOCATION:Maison de la recherche de l’Inalco (2\, rue de Lille\, 75007)
+URL:https://www.inalco.fr/evenements/presentation-douvrage-bounded-ambition
+ -china-multilateral-actor-world-politics
+END:VEVENT
+BEGIN:VEVENT
 UID:b1f5137a08ab@paris-academique
-DTSTAMP:20261202T182540Z
-DTSTART;TZID=Europe/Paris:20261202T183000
-DTEND;TZID=Europe/Paris:20261202T200000
+DTSTAMP:20261203T035108Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 SUMMARY:[reporté à une date ultérieure] L’œuvre de Charles Archaimbau
  lt (ethnologie\, philologie\, histoire). Une exploration exceptionnelle au
  x fondements de la culture lao
@@ -136,8 +64,19 @@ URL:https://www.inalco.fr/evenements/reporte-une-date-ulterieure-loeuvre-de
  -charles-archaimbault-ethnologie-philologie
 END:VEVENT
 BEGIN:VEVENT
+UID:7b520d847114@paris-academique
+DTSTAMP:20261203T035108Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Soutenance de thèse de Denis LAKINE
+DESCRIPTION:https://www.inalco.fr/evenements/soutenance-de-these-de-denis-l
+ akine
+LOCATION:Lieu modifié — Inalco\, 65 rue des Grands Moulins\, Paris 13e
+URL:https://www.inalco.fr/evenements/soutenance-de-these-de-denis-lakine
+END:VEVENT
+BEGIN:VEVENT
 UID:060f9bc92cef@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Reconfigurer les savoirs sur l’Asie centrale : Dynamiques et déf
@@ -150,7 +89,7 @@ URL:https://www.inalco.fr/evenements/reconfigurer-les-savoirs-sur-lasie-cen
 END:VEVENT
 BEGIN:VEVENT
 UID:90208b571ddb@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261203T090000
 DTEND;TZID=Europe/Paris:20261203T110000
 SUMMARY:Soutenance de thèse de Gabrielle LAUMONIER
@@ -162,7 +101,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-de-gabrielle-laumo
 END:VEVENT
 BEGIN:VEVENT
 UID:286ed2f0afc1@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261203T140000
 DTEND;TZID=Europe/Paris:20261203T160000
 SUMMARY:Langue et modernité arabe. Peut-on penser la civilisation sans la 
@@ -175,7 +114,7 @@ URL:https://www.inalco.fr/evenements/langue-et-modernite-arabe-peut-penser-
 END:VEVENT
 BEGIN:VEVENT
 UID:5723a7a25a69@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261203T140000
 DTEND;TZID=Europe/Paris:20261203T160000
 SUMMARY:Soutenance de thèse de Penina BITTON
@@ -186,7 +125,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-de-penina-bitton
 END:VEVENT
 BEGIN:VEVENT
 UID:fc7c528b0bee@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261204T083000
 DTEND;TZID=Europe/Paris:20261204T190000
 SUMMARY:Atelier doctoral des études japonaises
@@ -198,7 +137,7 @@ URL:https://www.inalco.fr/evenements/atelier-doctoral-des-etudes-japonaises
 END:VEVENT
 BEGIN:VEVENT
 UID:06353d7169a6@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261204T093000
 DTEND;TZID=Europe/Paris:20261204T170000
 SUMMARY:Méthodes\, modèles et concepts dans l’étude des religions chin
@@ -212,7 +151,7 @@ URL:https://www.inalco.fr/evenements/methodes-modeles-et-concepts-dans-letu
 END:VEVENT
 BEGIN:VEVENT
 UID:26e76ec284a2@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261207T100000
 DTEND;TZID=Europe/Paris:20261207T110000
 SUMMARY:Résilience démocratique : comment Taïwan résiste-t-elle aux pre
@@ -225,7 +164,7 @@ URL:https://www.inalco.fr/evenements/resilience-democratique-comment-taiwan
 END:VEVENT
 BEGIN:VEVENT
 UID:c9d0bb8403f0@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261207T140000
 DTEND;TZID=Europe/Paris:20261207T160000
 SUMMARY:Soutenance de thèse de Samuel CHAKMAKJIAN
@@ -237,7 +176,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-de-samuel-chakmakj
 END:VEVENT
 BEGIN:VEVENT
 UID:2daebb93f07d@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261207T160000
 DTEND;TZID=Europe/Paris:20261207T180000
 SUMMARY:Revue des Livres du Réseau thématique Connaissance de l’Europe 
@@ -249,8 +188,19 @@ URL:https://www.inalco.fr/evenements/revue-des-livres-du-reseau-thematique-
  connaissance-de-leurope-mediane-rt-cem-0
 END:VEVENT
 BEGIN:VEVENT
+UID:2d998364fb52@paris-academique
+DTSTAMP:20261203T035108Z
+DTSTART;TZID=Europe/Paris:20261208T140000
+DTEND;TZID=Europe/Paris:20261208T160000
+SUMMARY:Soutenance de thèse d'Aftou COLY
+DESCRIPTION:https://www.inalco.fr/evenements/soutenance-de-these-daftou-col
+ y
+LOCATION:Maison de la Recherche - 2 rue de Lille - 75007 Paris
+URL:https://www.inalco.fr/evenements/soutenance-de-these-daftou-coly
+END:VEVENT
+BEGIN:VEVENT
 UID:a384f3c8540d@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261208T170000
 DTEND;TZID=Europe/Paris:20261208T194000
 SUMMARY:Journée d’hommage à l’occasion du cinquantenaire de la dispar
@@ -262,8 +212,18 @@ URL:https://www.inalco.fr/evenements/journee-dhommage-loccasion-du-cinquant
  enaire-de-la-disparition-de-taos-amrouche
 END:VEVENT
 BEGIN:VEVENT
+UID:54481dfd565b@paris-academique
+DTSTAMP:20261203T035108Z
+DTSTART;TZID=Europe/Paris:20261209T140000
+DTEND;TZID=Europe/Paris:20261209T160000
+SUMMARY:Soutenance de Raphael OTHO
+DESCRIPTION:https://www.inalco.fr/evenements/soutenance-de-raphael-otho
+LOCATION:INALCO - 65\, rue des Grands Moulins - 75013 Paris
+URL:https://www.inalco.fr/evenements/soutenance-de-raphael-otho
+END:VEVENT
+BEGIN:VEVENT
 UID:3196ca3d38c6@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Langue\, norme et société : le Cercle linguistique de Prague (192
@@ -275,8 +235,21 @@ URL:https://www.inalco.fr/evenements/langue-norme-et-societe-le-cercle-ling
  uistique-de-prague-1926-2026-face-aux-enjeux
 END:VEVENT
 BEGIN:VEVENT
+UID:9f5c13069525@paris-academique
+DTSTAMP:20261203T035108Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:La littérature japonaise en migration 移動する日本文学
+DESCRIPTION:https://www.inalco.fr/evenements/la-litterature-japonaise-en-mi
+ gration-yidongsururibenwenxue
+LOCATION:Maison de la culture du Japon à Paris\, 101 bis\, quai Jacques Ch
+ irac 75015 Paris
+URL:https://www.inalco.fr/evenements/la-litterature-japonaise-en-migration-
+ yidongsururibenwenxue
+END:VEVENT
+BEGIN:VEVENT
 UID:1f338fc929f9@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261210T180000
 DTEND;TZID=Europe/Paris:20261210T200000
 SUMMARY:Raconter le refuge de montagne : La survie des Arméniens entre deu
@@ -289,7 +262,7 @@ URL:https://www.inalco.fr/evenements/raconter-le-refuge-de-montagne-la-surv
 END:VEVENT
 BEGIN:VEVENT
 UID:c5788f9446a6@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261212T140000
 DTEND;TZID=Europe/Paris:20261212T160000
 SUMMARY:Soutenance de thèse d'Olcay KARABAG
@@ -300,7 +273,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-dolcay-karabag
 END:VEVENT
 BEGIN:VEVENT
 UID:68760825f187@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261217T093000
 DTEND;TZID=Europe/Paris:20261217T170000
 SUMMARY:Politiques migratoires en Asie de l’Est : discours\, acteurs et m
@@ -313,7 +286,7 @@ URL:https://www.inalco.fr/evenements/politiques-migratoires-en-asie-de-lest
 END:VEVENT
 BEGIN:VEVENT
 UID:bb5b6562a484@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20261217T150000
 DTEND;TZID=Europe/Paris:20261217T170000
 SUMMARY:Retraités et révolutionnaires ? Usages politiques d’un nouvelle
@@ -326,7 +299,7 @@ URL:https://www.inalco.fr/evenements/retraites-et-revolutionnaires-usages-p
 END:VEVENT
 BEGIN:VEVENT
 UID:9224e8e46737@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20270130T091500
 DTEND;TZID=Europe/Paris:20270130T170000
 SUMMARY:Journée portes ouvertes 2027
@@ -337,7 +310,7 @@ URL:https://www.inalco.fr/evenements/journee-portes-ouvertes-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:9dc7d6c6b5dc@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;TZID=Europe/Paris:20270303T170000
 DTEND;TZID=Europe/Paris:20270303T190000
 SUMMARY:1968 à Tokyo
@@ -347,7 +320,7 @@ URL:https://www.inalco.fr/evenements/1968-tokyo
 END:VEVENT
 BEGIN:VEVENT
 UID:19d6c98268d7@paris-academique
-DTSTAMP:20261202T182540Z
+DTSTAMP:20261203T035108Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:En hommage à János Kornai (1928–2021)
