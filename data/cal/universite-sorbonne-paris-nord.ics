@@ -24,47 +24,10 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1f3bf8c2ae6a@paris-academique
-DTSTAMP:20261203T035108Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:[Séance en visioconférence] Cours de bien-être – atelier respi
- ration
-DESCRIPTION:Le DAPS et le service culturel proposent des séances de bien-
- être en visioconférence\, associant activités physiques et propositions
-  culturelles pour favoriser la détente\, s'accorder une pause et cultiver
-  son bien-être au quotidien. Dans le cadre de ses séances de bien-être\
- , le Département des activités physiques et sportives (DAPS) propose un 
- atelier respiration animé par Aurélien Marchesi.…\nhttps://www.univ-sp
- n.fr/events/seance-en-visioconference-cours-de-bien-etre-atelier-respirati
- on/
-LOCATION:En visioconférence (Teams)\, Université Sorbonne Paris Nord\, 99
-  avenue Jean-Baptiste Clément\, Villetaneuse
-URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
- etre-atelier-respiration/
-END:VEVENT
-BEGIN:VEVENT
-UID:10d24a47186b@paris-academique
-DTSTAMP:20261203T035108Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Fabriquer la ville avec l’art et la culture
-DESCRIPTION:Pour la sixième année consécutive\, la MSH Paris Nord et Pla
- ine Commune collaborent pour la publication d’un appel à projets de rec
- herche commun Fabriquer la ville avec l’art et la culture ? ainsi que la
-  programmation d’un séminaire annuel réunissant chercheur·es\, acteur
- ·rices pour réfléchir à la manière dont les projets culturels et les 
- projets urbains sont dorénavant étroitement liés\, ici et…\nhttps://w
- ww.univ-spn.fr/events/fabriquer-la-ville-avec-lart-et-la-culture-725/
-LOCATION:MSH Paris Nord
-URL:https://www.univ-spn.fr/events/fabriquer-la-ville-avec-lart-et-la-cultu
- re-725/
-END:VEVENT
-BEGIN:VEVENT
 UID:6f351c0307f4@paris-academique
-DTSTAMP:20261203T035108Z
-DTSTART;TZID=Europe/Paris:20261203T101500
-DTEND;TZID=Europe/Paris:20261203T121500
+DTSTAMP:20261204T051632Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
 SUMMARY:[Spectacle] Ces filles qu’on attend
 DESCRIPTION:Texte : Claudine Galea Mise en scène : Elsa Granat Le spectacl
  e sera présenté au sein de la résidence Gisèle Halimi (132 Av. Divisio
@@ -79,9 +42,9 @@ URL:https://www.univ-spn.fr/events/144655/
 END:VEVENT
 BEGIN:VEVENT
 UID:26056dd2ef74@paris-academique
-DTSTAMP:20261203T035108Z
-DTSTART;TZID=Europe/Paris:20261203T173000
-DTEND;TZID=Europe/Paris:20261203T183000
+DTSTAMP:20261204T051632Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
 SUMMARY:[Séance en visioconférence] Cours de bien-être – yoga relaxati
  on
 DESCRIPTION:Le DAPS et le service culturel proposent des séances de bien-
@@ -99,7 +62,7 @@ URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
 END:VEVENT
 BEGIN:VEVENT
 UID:4f0ddd2e1f69@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261204T180000
 DTEND;TZID=Europe/Paris:20261204T203000
 SUMMARY:Campus Louvre : les étudiants deviennent médiateurs culturels
@@ -118,7 +81,7 @@ URL:https://www.univ-spn.fr/events/campus-louvre-les-etudiants-deviennent-m
 END:VEVENT
 BEGIN:VEVENT
 UID:3bd7641a4495@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261204T190000
 DTEND;TZID=Europe/Paris:20261204T201500
 SUMMARY:[Cirque] Ten Thousand Hours

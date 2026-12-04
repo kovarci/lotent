@@ -24,25 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dfee1c1325a8@paris-academique
-DTSTAMP:20261203T035108Z
-DTSTART;TZID=Europe/Paris:20261202T130000
-DTEND;TZID=Europe/Paris:20261202T150000
-SUMMARY:Spectral lags as a new window on GeV–TeV emission and particle ac
- celeration in ultra‑relativistic jets
-DESCRIPTION:Spectral lags are time delays between emission peaks observed a
- t different photon energies in the same high‑energy transient or variabl
- e source. In simple terms\, they quantify the fact that “hard” (high
- ‑energy) and “soft” (low‑energy) photons do not always arrive at e
- xactly the same time\, and thus provide a direct handle on how emission re
- gions evolve and how particles are accelerated and cooled…\nhttps://indi
- co.in2p3.fr/event/40366/
-LOCATION:LPNHE
-URL:https://indico.in2p3.fr/event/40366/
-END:VEVENT
-BEGIN:VEVENT
 UID:04ff595c785a@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261207T110000
 DTEND;TZID=Europe/Paris:20261207T123000
 SUMMARY:Séminaires du DPhP: Latest results of the JUNO experiment
@@ -58,7 +41,7 @@ URL:https://indico.in2p3.fr/event/40824/
 END:VEVENT
 BEGIN:VEVENT
 UID:4b7a17deaa10@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261214T080000
 DTEND;TZID=Europe/Paris:20261214T100000
 SUMMARY:Cosmic Rays in the Multi-Messenger Era
@@ -74,7 +57,7 @@ URL:https://indico.in2p3.fr/event/39812/
 END:VEVENT
 BEGIN:VEVENT
 UID:617b4b1111c1@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261217T120000
 DTEND;TZID=Europe/Paris:20261217T153000
 SUMMARY:Repas de fin d'année APC
@@ -85,8 +68,18 @@ LOCATION:Frog Beer
 URL:https://indico.in2p3.fr/event/41521/
 END:VEVENT
 BEGIN:VEVENT
+UID:90f7d6a8fb4a@paris-academique
+DTSTAMP:20261204T051632Z
+DTSTART;TZID=Europe/Paris:20270104T110000
+DTEND;TZID=Europe/Paris:20270104T123000
+SUMMARY:Séminaires du DPhP: Petrole et ressources
+DESCRIPTION:TBD\nhttps://indico.in2p3.fr/event/41619/
+LOCATION:CEA Paris-Saclay
+URL:https://indico.in2p3.fr/event/41619/
+END:VEVENT
+BEGIN:VEVENT
 UID:583a87bc2d0c@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20270119T143000
 DTEND;TZID=Europe/Paris:20270119T163000
 SUMMARY:2nd DecaLog Community Workshop (DCW)
@@ -96,7 +89,7 @@ URL:https://indico.in2p3.fr/event/41481/
 END:VEVENT
 BEGIN:VEVENT
 UID:2623f35a8019@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20270121T093000
 DTEND;TZID=Europe/Paris:20270121T113000
 SUMMARY:Euclid-DESI data synergies
@@ -112,7 +105,7 @@ URL:https://indico.in2p3.fr/event/40887/
 END:VEVENT
 BEGIN:VEVENT
 UID:01ad3a0b1560@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20270125T110000
 DTEND;TZID=Europe/Paris:20270125T123000
 SUMMARY:Séminaires du DPhP: Construction of an 171Yb Optical Lattice Clock
@@ -128,8 +121,18 @@ LOCATION:CEA Paris-Saclay
 URL:https://indico.in2p3.fr/event/40825/
 END:VEVENT
 BEGIN:VEVENT
+UID:a89d9bbbd33f@paris-academique
+DTSTAMP:20261204T051632Z
+DTSTART;TZID=Europe/Paris:20270201T110000
+DTEND;TZID=Europe/Paris:20270201T123000
+SUMMARY:Séminaires du DPhP: Quasi-star
+DESCRIPTION:TBD\nhttps://indico.in2p3.fr/event/41620/
+LOCATION:CEA Paris-Saclay
+URL:https://indico.in2p3.fr/event/41620/
+END:VEVENT
+BEGIN:VEVENT
 UID:aa18d14e4ae1@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20270222T090000
 DTEND;TZID=Europe/Paris:20270222T110000
 SUMMARY:DAp SciAI Days — From Scratch to Research Tools
@@ -144,8 +147,28 @@ LOCATION:CEA Paris-Saclay\, DAp
 URL:https://indico.in2p3.fr/event/41418/
 END:VEVENT
 BEGIN:VEVENT
+UID:bc851cb665de@paris-academique
+DTSTAMP:20261204T051632Z
+DTSTART;TZID=Europe/Paris:20270222T110000
+DTEND;TZID=Europe/Paris:20270222T123000
+SUMMARY:Séminaires du DPhP: Quantum computing
+DESCRIPTION:TBD\nhttps://indico.in2p3.fr/event/41621/
+LOCATION:CEA Paris-Saclay
+URL:https://indico.in2p3.fr/event/41621/
+END:VEVENT
+BEGIN:VEVENT
+UID:7711470cd0d9@paris-academique
+DTSTAMP:20261204T051632Z
+DTSTART;TZID=Europe/Paris:20270308T110000
+DTEND;TZID=Europe/Paris:20270308T123000
+SUMMARY:Séminaires du DPhP: 70 ans du Neutrino
+DESCRIPTION:TBD\nhttps://indico.in2p3.fr/event/41622/
+LOCATION:CEA Paris-Saclay
+URL:https://indico.in2p3.fr/event/41622/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1af81b886ef@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20270316T083000
 DTEND;TZID=Europe/Paris:20270316T190000
 SUMMARY:Journée SFP 2027 : Le futur de la physique des particules
@@ -159,7 +182,7 @@ URL:https://indico.in2p3.fr/event/41140/
 END:VEVENT
 BEGIN:VEVENT
 UID:830c37f697b6@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20270621T170000
 DTEND;TZID=Europe/Paris:20270621T190000
 SUMMARY:Bootstrap 2027
@@ -175,7 +198,7 @@ URL:https://indico.in2p3.fr/event/41391/
 END:VEVENT
 BEGIN:VEVENT
 UID:1b94c526388e@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20270907T130000
 DTEND;TZID=Europe/Paris:20270907T150000
 SUMMARY:SIMDET2027
@@ -191,7 +214,7 @@ URL:https://indico.in2p3.fr/event/41568/
 END:VEVENT
 BEGIN:VEVENT
 UID:0d05527703bb@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20271019T090000
 DTEND;TZID=Europe/Paris:20271019T110000
 SUMMARY:Imaging Sensors for Precision Astronomy 2027
@@ -207,17 +230,16 @@ URL:https://indico.in2p3.fr/event/41169/
 END:VEVENT
 BEGIN:VEVENT
 UID:602523910b20@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20271115T090000
 DTEND;TZID=Europe/Paris:20271115T110000
 SUMMARY:STORI'27
-DESCRIPTION:We are pleased to welcome you to the website of the 12th Intern
- ational Conference on Nuclear Physics at Storage Rings (STORI ’27). This
-  edition of the conference will take place in Paris (France)\, from Novemb
- er 13th to 18th\, 2027 . The conference will be held at the Amphithéâtre
-  Charpak (Jussieu)\, located in the heart of Paris's historic Latin Quarte
- r (5th arrondissement). Regularly organised…\nhttps://indico.in2p3.fr/ev
- ent/41548/
+DESCRIPTION:STORI'27 – 12th International Conference on Physics of Ions i
+ n Storage Rings The STORI conference series has a long-standing tradition 
+ of bringing together the international scientific community working on phy
+ sics with stored ion beams and related fields. It began in 1991 in Lund\, 
+ Sweden\, as the Symposium on Nuclear Physics at Storage Rings\, and subseq
+ uently developed into a regular…\nhttps://indico.in2p3.fr/event/41548/
 LOCATION:Campus Pierre et Marie Curie - Sorbonne University
 URL:https://indico.in2p3.fr/event/41548/
 END:VEVENT

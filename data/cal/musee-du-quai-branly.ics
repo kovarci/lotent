@@ -24,26 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cb4886d830fd@paris-academique
-DTSTAMP:20261203T035108Z
-DTSTART;TZID=Europe/Paris:20261203T170000
-DTEND;TZID=Europe/Paris:20261203T190000
-SUMMARY:« Comment créer un environnement propice à la création artistiq
- ue pour les personnes en situation de handicap ? »
-DESCRIPTION:Conférences\nhttps://www.quaibranly.fr/fr/recherche-scientifiq
- ue/activites/colloques-et-enseignements/conferences-et-colloques/details-d
- e-levenement/e/comment-creer-un-environnement-propice-a-la-creation-artist
- ique-pour-toutes-et-tous-41215
-LOCATION:Musée du quai Branly – Jacques Chirac\, 37 quai Branly\, Paris 
- 7e
-URL:https://www.quaibranly.fr/fr/recherche-scientifique/activites/colloques
- -et-enseignements/conferences-et-colloques/details-de-levenement/e/comment
- -creer-un-environnement-propice-a-la-creation-artistique-pour-toutes-et-to
- us-41215
-END:VEVENT
-BEGIN:VEVENT
 UID:a7129bd2cf8d@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261208T170000
 DTEND;TZID=Europe/Paris:20261208T184500
 SUMMARY:Au cœur du dialogue des cultures

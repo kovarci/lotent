@@ -24,8 +24,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:0262d7d64127@paris-academique
+DTSTAMP:20261204T051632Z
+DTSTART;TZID=Europe/Paris:20261203T090000
+DTEND;TZID=Europe/Paris:20261203T110000
+SUMMARY:Elections professionnelles 2026 - Dès aujourd'hui je vote
+DESCRIPTION:Elections professionnelles 2026\nhttps://www.parisnanterre.fr/a
+ genda/elections-professionnelles-2026-des-aujourdhui-je-vote
+LOCATION:Université Paris Nanterre\, 200 avenue de la République\, Nanter
+ re
+URL:https://www.parisnanterre.fr/agenda/elections-professionnelles-2026-des
+ -aujourdhui-je-vote
+END:VEVENT
+BEGIN:VEVENT
 UID:fb40f574813f@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:MDL - Inscriptions en LANSAD 2026/2027
@@ -36,7 +49,7 @@ URL:https://www.parisnanterre.fr/agenda/inscriptions-en-lansad-lmd5
 END:VEVENT
 BEGIN:VEVENT
 UID:0e629089df13@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Le village d'hiver solidaire - édition 2026
@@ -48,7 +61,7 @@ URL:https://www.parisnanterre.fr/agenda/le-village-dhiver-edition-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:260a87edc829@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20270206T100000
 DTEND;TZID=Europe/Paris:20270206T120000
 SUMMARY:Journée Portes Ouvertes (JPO) - STAPS - Campus de Nanterre - Samed

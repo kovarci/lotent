@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f390a8fdc16d@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261208T143000
 DTEND;TZID=Europe/Paris:20261208T163000
 SUMMARY:Martina Lenzi soutient sa thèse de doctorat
@@ -37,7 +37,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/martina-lenzi-souti
 END:VEVENT
 BEGIN:VEVENT
 UID:aff8c10a9c64@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261210T093000
 DTEND;TZID=Europe/Paris:20261210T173000
 SUMMARY:Une nouvelle Curie ?
@@ -48,7 +48,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/une-nouvelle-curie
 END:VEVENT
 BEGIN:VEVENT
 UID:6f55571a99ca@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261212T140000
 DTEND;TZID=Europe/Paris:20261212T170000
 SUMMARY:Atelier de médiation culturelle au musée de Cluny
@@ -60,7 +60,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/atelier-de-mediatio
 END:VEVENT
 BEGIN:VEVENT
 UID:1924ab750391@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261217T150000
 DTEND;TZID=Europe/Paris:20261217T170000
 SUMMARY:Abel Rodrigues soutient sa thèse de doctorat
@@ -72,7 +72,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/abel-rodrigues-sout
 END:VEVENT
 BEGIN:VEVENT
 UID:846cee2062b3@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261217T180000
 DTEND;TZID=Europe/Paris:20261217T193000
 SUMMARY:Images de sciences
@@ -83,7 +83,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/images-de-sciences
 END:VEVENT
 BEGIN:VEVENT
 UID:91183505926b@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20270122T180000
 DTEND;TZID=Europe/Paris:20270122T190000
 SUMMARY:L’École participe à la 11 e édition des Nuits de la lecture su
@@ -97,7 +97,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/lecole-participe-la
 END:VEVENT
 BEGIN:VEVENT
 UID:5a9976f46e56@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Les sources du patrimoine

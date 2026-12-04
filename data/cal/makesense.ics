@@ -24,40 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:825efd4aa593@paris-academique
-DTSTAMP:20261203T035108Z
-DTSTART;TZID=Europe/Paris:20261203T095000
-DTEND;TZID=Europe/Paris:20261203T115000
-SUMMARY:Atelier - Réussir l'art de la délégation
-DESCRIPTION:Organisé par Les Canaux — Donner aux participants une métho
- de concrète pour identifier ce qui peut (et doit) être délégué.Un ate
- lier animé par Ibtissem Kerdjani de Tharwa :Ibtissem\nhttps://chiche.make
- sense.org/events/e/atelier-reussir-lart-de-la-delegation-6ae1c4f63c8bf5000
- 8fd5889
-LOCATION:6 Quai de la Seine\, 75019 Paris\, France
-URL:https://chiche.makesense.org/events/e/atelier-reussir-lart-de-la-delega
- tion-6ae1c4f63c8bf50008fd5889
-END:VEVENT
-BEGIN:VEVENT
-UID:0311e8dbb2fd@paris-academique
-DTSTAMP:20261203T035108Z
-DTSTART;TZID=Europe/Paris:20261203T190000
-DTEND;TZID=Europe/Paris:20261203T210000
-SUMMARY:Façon de voir : Résilience ou robustesse\, faut-il un plan quand 
- le monde déraille ?
-DESCRIPTION:Organisé par Maison de la Conversation — Résilience ou robu
- stesse : faut-il un plan quand le monde déraille ?Tenir le cap\, trouver 
- le cheminRésilience ou robustesse : faut-il un plan quand le monde dérai
- lle ? Quand les crises deviennent la norme\, comment pré\nhttps://chiche.
- makesense.org/events/e/facon-de-voir-resilience-ou-robustesse-faut-il-un-p
- lan-quand-le-monde-deraille-6ae8ab4617f53d0008b4abfc
-LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
-URL:https://chiche.makesense.org/events/e/facon-de-voir-resilience-ou-robus
- tesse-faut-il-un-plan-quand-le-monde-deraille-6ae8ab4617f53d0008b4abfc
-END:VEVENT
-BEGIN:VEVENT
 UID:406613093176@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Afterwork tricrochet
@@ -72,7 +40,7 @@ URL:https://chiche.makesense.org/events/e/afterwork-tricrochet-6b05b9afa756
 END:VEVENT
 BEGIN:VEVENT
 UID:0e7c62c1509e@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Êtes-vous heureux.se ? Récits-témoignages de Stefania Rousselle
@@ -88,7 +56,7 @@ URL:https://chiche.makesense.org/events/e/etes-vous-heureuxse-recits-temoig
 END:VEVENT
 BEGIN:VEVENT
 UID:c330738276b4@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261205T100000
 DTEND;TZID=Europe/Paris:20261205T120000
 SUMMARY:Marché de Noël solidaire et zéro déchet
@@ -103,7 +71,7 @@ URL:https://chiche.makesense.org/events/e/marche-de-noel-solidaire-et-zero-
 END:VEVENT
 BEGIN:VEVENT
 UID:44bba0d33daa@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Devenir bénévole à la Maison du Zéro Déchet
@@ -117,7 +85,7 @@ URL:https://chiche.makesense.org/events/e/devenir-benevole-a-la-maison-du-z
 END:VEVENT
 BEGIN:VEVENT
 UID:26b70ed28f45@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Construire la trame de mon CV📍Paris 13
@@ -131,7 +99,7 @@ URL:https://chiche.makesense.org/events/e/construire-la-trame-de-mon-cvpari
 END:VEVENT
 BEGIN:VEVENT
 UID:46e8ad000a37@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261208T110000
 DTEND;TZID=Europe/Paris:20261208T130000
 SUMMARY:Se repérer dans les procédures collectives - tout ce que vous vou
@@ -146,7 +114,7 @@ URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:4b8dd67a201e@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261208T110000
 DTEND;TZID=Europe/Paris:20261208T130000
 SUMMARY:Activ'Go - Réfléchir à la mise en œuvre de son projet entrepren
@@ -161,7 +129,7 @@ URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:af80a6a93d70@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261208T110000
 DTEND;TZID=Europe/Paris:20261208T130000
 SUMMARY:Mémoires vives : se souvenir des exclusions d’hier pour agir auj
@@ -176,7 +144,7 @@ URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:204cda8e7983@paris-academique
-DTSTAMP:20261203T035108Z
+DTSTAMP:20261204T051632Z
 DTSTART;TZID=Europe/Paris:20261208T183000
 DTEND;TZID=Europe/Paris:20261208T210000
 SUMMARY:IA en sociétés : qu'avons nous besoin d'apprendre ensemble ?
@@ -189,5 +157,20 @@ DESCRIPTION:Organisé par Maison de la Conversation — Quand l’IA appren
 LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
 URL:https://chiche.makesense.org/events/e/ia-en-societes-quavons-nous-besoi
  n-dapprendre-ensemble-6ae8b70217f53d0008b4fe90
+END:VEVENT
+BEGIN:VEVENT
+UID:8fcc17b2d17c@paris-academique
+DTSTAMP:20261204T051632Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:🏠Et toi\, tu connais notre maison ? - makesense space
+DESCRIPTION:Organisé par Laura Groen — Et toi\, tu connais notre maison 
+ ?Chaque 2nds mercredi du mois\, à 16h30\, on ouvre les portes du makesens
+ e space\, notre tiers lieu…Le makesense_spac\nhttps://chiche.makesense.o
+ rg/events/e/et-toi-tu-connais-notre-maison-makesense-space-6b05b970a756b60
+ 008e6e028
+LOCATION:11 Rue Biscornet\, 75012 Paris\, France
+URL:https://chiche.makesense.org/events/e/et-toi-tu-connais-notre-maison-ma
+ kesense-space-6b05b970a756b60008e6e028
 END:VEVENT
 END:VCALENDAR
