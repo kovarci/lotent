@@ -46,10 +46,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="app.css?v=67" />
+  <link rel="stylesheet" href="app.css?v=68" />
   <!-- En tête (defer) plutôt qu'en fin de page : le téléchargement démarre
        avant la lecture du contenu pré-rendu de l'accueil -->
-  <script src="app.js?v=67" defer></script>
+  <script src="app.js?v=68" defer></script>
   <script>
     // Agenda découpé par mois (data/m/) : on lance l'index et les mois des
     // 7 prochains jours tout de suite, en parallèle du téléchargement d'app.js,
@@ -118,8 +118,8 @@
     @keyframes sp-in { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } }
     @media (prefers-reduced-motion: reduce) { #splash { transition: none; } }
   </style>
-  <!-- Mesure d'audience GoatCounter : sans cookie ni donnée personnelle -->
-  <script data-goatcounter="https://lotent.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <!-- Mesure d'audience Umami : sans cookie ni donnée personnelle -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="af80dc23-175e-4f81-a715-2dd7260a4ee6" data-domains="lotent.fr" data-exclude-search="true"></script>
 </head>
 <body>
   <div id="splash" aria-hidden="true">

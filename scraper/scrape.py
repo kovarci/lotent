@@ -5950,9 +5950,11 @@ def _speaker_links(speaker_html, slugs):
     return out
 
 
-# Mesure d'audience GoatCounter (sans cookie, pas de bandeau de consentement) :
-# compte lotent.goatcounter.com. Pas sur les pages de redirection.
-_GC_TAG = '<script data-goatcounter="https://lotent.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+# Mesure d'audience Umami Cloud (sans cookie, pas de bandeau de consentement).
+# data-domains : rien n'est compté en local ; data-exclude-search : les filtres
+# de l'URL (?q=, ?institution=…) ne créent pas de pages vues. Pas sur les
+# pages de redirection. (Nom _GC_TAG conservé : utilisé par les gabarits.)
+_GC_TAG = '<script defer src="https://cloud.umami.is/script.js" data-website-id="af80dc23-175e-4f81-a715-2dd7260a4ee6" data-domains="lotent.fr" data-exclude-search="true"></script>'
 
 
 def _redirect_page(new, src=None):
