@@ -24,66 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6c3f078ec7ff@paris-academique
-DTSTAMP:20261204T051632Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Littérature et histoire : ce qui résiste
-DESCRIPTION:https://www.sorbonne-nouvelle.fr/litterature-et-histoire-ce-qui
- -resiste-925754.kjsp?RH=1236178100008
-LOCATION:Université Sorbonne Nouvelle\, 8 avenue de Saint-Mandé\, Paris 1
- 2e
-URL:https://www.sorbonne-nouvelle.fr/litterature-et-histoire-ce-qui-resiste
- -925754.kjsp?RH=1236178100008
-END:VEVENT
-BEGIN:VEVENT
-UID:ba2bbb14e99c@paris-academique
-DTSTAMP:20261204T051632Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Représenter le handicap dans les arts\, les lettres et les médias
-  : esthétiques\, récits et politiques du visible
-DESCRIPTION:https://www.sorbonne-nouvelle.fr/representer-le-handicap-dans-l
- es-arts-les-lettres-et-les-medias-esthetiques-recits-et-politiques-du-visi
- ble-949121.kjsp?RH=1236178100008
-LOCATION:Université Sorbonne Nouvelle\, 8 avenue de Saint-Mandé\, Paris 1
- 2e
-URL:https://www.sorbonne-nouvelle.fr/representer-le-handicap-dans-les-arts-
- les-lettres-et-les-medias-esthetiques-recits-et-politiques-du-visible-9491
- 21.kjsp?RH=1236178100008
-END:VEVENT
-BEGIN:VEVENT
-UID:fb2a43ab77e8@paris-academique
-DTSTAMP:20261204T051632Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:La bibliothèque francophone : poésie de Palestine
-DESCRIPTION:https://www.univ-paris8.fr/La-bibliotheque-francophone-poesie-d
- e-Palestine-10887
-LOCATION:Université Paris 8\, 2 rue de la Liberté\, Saint-Denis
-URL:https://www.univ-paris8.fr/La-bibliotheque-francophone-poesie-de-Palest
- ine-10887
-END:VEVENT
-BEGIN:VEVENT
-UID:6f351c0307f4@paris-academique
-DTSTAMP:20261204T051632Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[Spectacle] Ces filles qu’on attend
-DESCRIPTION:Texte : Claudine Galea Mise en scène : Elsa Granat Le spectacl
- e sera présenté au sein de la résidence Gisèle Halimi (132 Av. Divisio
- n Leclerc\, Villetaneuse\, Tram 8 Pablo Neruda)\,Réservation gratuite par
-  mail à serviceculturel@univ-paris13.fr. Quelles sont les marques laissé
- es par l’enfance ? Ces filles qu’on attend est le récit de jeunes fil
- les tout juste sorties de l’enfance.Elles n’ont pas…\nhttps://www.un
- iv-spn.fr/events/144655/
-LOCATION:Université Sorbonne Paris Nord\, 99 avenue Jean-Baptiste Clément
- \, Villetaneuse
-URL:https://www.univ-spn.fr/events/144655/
-END:VEVENT
-BEGIN:VEVENT
 UID:4fc79c96fdf0@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Ecrire la Russie… sans le russe : traduire la fiction et la non-f
@@ -99,7 +41,7 @@ URL:https://www.sorbonne-nouvelle.fr/ecrire-la-russie-sans-le-russe-traduir
 END:VEVENT
 BEGIN:VEVENT
 UID:0e7c62c1509e@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Êtes-vous heureux.se ? Récits-témoignages de Stefania Rousselle
@@ -115,7 +57,7 @@ URL:https://chiche.makesense.org/events/e/etes-vous-heureuxse-recits-temoig
 END:VEVENT
 BEGIN:VEVENT
 UID:35dd83735b61@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:"Que se passe-t-il ?" Rencontres autour des sciences sociales en bi
@@ -132,7 +74,7 @@ URL:https://www.paris.fr/evenements/que-se-passe-t-il-rencontres-autour-des
 END:VEVENT
 BEGIN:VEVENT
 UID:a04d40726ac8@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261204T190000
 DTEND;TZID=Europe/Paris:20261204T230000
 SUMMARY:La relève de la BD s’expose au SoBD !
@@ -149,7 +91,7 @@ URL:https://www.crous-paris.fr/evenement/la-releve-de-la-bd-sexpose-au-sobd
 END:VEVENT
 BEGIN:VEVENT
 UID:047ab564a80f@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261205T110000
 DTEND;TZID=Europe/Paris:20261205T123000
 SUMMARY:Café littéraire : des mots et des mets
@@ -163,7 +105,7 @@ URL:https://www.paris.fr/evenements/cafe-litteraire-la-rentree-litteraire-1
 END:VEVENT
 BEGIN:VEVENT
 UID:db63996296eb@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261205T150000
 DTEND;TZID=Europe/Paris:20261205T180000
 SUMMARY:Inauguration de l'espace Young Adult
@@ -178,7 +120,7 @@ URL:https://www.paris.fr/evenements/inauguration-de-l-espace-young-adult-12
 END:VEVENT
 BEGIN:VEVENT
 UID:319dd4ac3542@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261205T153000
 DTEND;TZID=Europe/Paris:20261205T163000
 SUMMARY:"Mystères des origines\, ou le polar au XIXe siècle"
@@ -193,7 +135,7 @@ URL:https://www.paris.fr/evenements/mysteres-des-origines-ou-le-polar-au-xi
 END:VEVENT
 BEGIN:VEVENT
 UID:3ebf5aadbbd4@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261205T153000
 DTEND;TZID=Europe/Paris:20261205T173000
 SUMMARY:Table ronde : parcours de libraires
@@ -207,7 +149,7 @@ URL:https://www.paris.fr/evenements/table-ronde-parcours-de-libraires-12398
 END:VEVENT
 BEGIN:VEVENT
 UID:2f38aecba782@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261206T140000
 DTEND;TZID=Europe/Paris:20261206T163000
 SUMMARY:Comprendre son sol pour mieux jardiner : une conférence de Gilles 
@@ -224,7 +166,7 @@ URL:https://www.paris.fr/evenements/conference-de-gilles-domenech-127013
 END:VEVENT
 BEGIN:VEVENT
 UID:def4845c275a@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261207T183000
 DTEND;TZID=Europe/Paris:20261207T200000
 SUMMARY:Rencontre avec André Markowicz et Françoise Morvan
@@ -239,7 +181,7 @@ URL:https://www.paris.fr/evenements/rencontre-avec-andre-markowicz-et-franc
 END:VEVENT
 BEGIN:VEVENT
 UID:d74f4e758969@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261208T120000
 DTEND;TZID=Europe/Paris:20261208T140000
 SUMMARY:Les récits pour interroger les savoirs : entre médiation\, transm
@@ -252,7 +194,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/les-recits-pour-inter
 END:VEVENT
 BEGIN:VEVENT
 UID:10e9256ecdb1@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261208T180000
 DTEND;TZID=Europe/Paris:20261208T210000
 SUMMARY:Léon-Paul Fargue en toutes langues
@@ -266,7 +208,7 @@ URL:https://www.paris.fr/evenements/leon-paul-fargue-en-toutes-langues-1257
 END:VEVENT
 BEGIN:VEVENT
 UID:0fdfc81c9533@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:La satire : les normes de l'excès
@@ -279,7 +221,7 @@ URL:https://www.sorbonne-nouvelle.fr/la-satire-les-normes-de-l-exces-933453
 END:VEVENT
 BEGIN:VEVENT
 UID:36a53cd69353@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Jeux de mots: mécanismes et contextes
@@ -292,7 +234,7 @@ URL:https://www.sorbonne-nouvelle.fr/jeux-de-mots-mecanismes-et-contextes-9
 END:VEVENT
 BEGIN:VEVENT
 UID:7f624f0d6ebe@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261209T183000
 DTEND;TZID=Europe/Paris:20261209T200000
 SUMMARY:Romanticism across Borders
@@ -304,7 +246,7 @@ URL:https://www.ens.psl.eu/agenda/romanticism-across-borders/2026-12-09t173
 END:VEVENT
 BEGIN:VEVENT
 UID:5310c750bd79@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261209T190000
 DTEND;TZID=Europe/Paris:20261209T210000
 SUMMARY:Amazonie : — du mythe aux enjeux de demain
@@ -316,7 +258,7 @@ URL:https://www.mal217.org/fr/agenda/amazonie-du-mythe-aux-enjeux-de-demain
 END:VEVENT
 BEGIN:VEVENT
 UID:3196ca3d38c6@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Langue\, norme et société : le Cercle linguistique de Prague (192
@@ -329,7 +271,7 @@ URL:https://www.inalco.fr/evenements/langue-norme-et-societe-le-cercle-ling
 END:VEVENT
 BEGIN:VEVENT
 UID:9f5c13069525@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:La littérature japonaise en migration 移動する日本文学
@@ -342,7 +284,7 @@ URL:https://www.inalco.fr/evenements/la-litterature-japonaise-en-migration-
 END:VEVENT
 BEGIN:VEVENT
 UID:7aae37ce3d64@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Conversing with the Dead / Converser avec les morts
@@ -355,7 +297,7 @@ URL:https://www.sorbonne-nouvelle.fr/conversing-with-the-dead-converser-ave
 END:VEVENT
 BEGIN:VEVENT
 UID:9497033e8a67@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Troisième Rencontre pluridisciplinaire des Colombianistes en Franc
@@ -370,8 +312,20 @@ URL:https://www.sorbonne-nouvelle.fr/troisieme-rencontre-pluridisciplinaire
  RH=1236178100008
 END:VEVENT
 BEGIN:VEVENT
+UID:8fb3144c9a81@paris-academique
+DTSTAMP:20261205T090809Z
+DTSTART;TZID=Europe/Paris:20261210T103000
+DTEND;TZID=Europe/Paris:20261210T180000
+SUMMARY:La bibliothèque francophone : poésie de Palestine
+DESCRIPTION:https://www.univ-paris8.fr/La-bibliotheque-francophone-poesie-d
+ e-Palestine-10887
+LOCATION:Université Paris 8\, 2 rue de la Liberté\, Saint-Denis
+URL:https://www.univ-paris8.fr/La-bibliotheque-francophone-poesie-de-Palest
+ ine-10887
+END:VEVENT
+BEGIN:VEVENT
 UID:0f45a3530357@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261210T170000
 DTEND;TZID=Europe/Paris:20261210T183000
 SUMMARY:IUF REDRAW Seminar : Book Presentation : Eastern Europe and the War
@@ -386,7 +340,7 @@ URL:https://www.sorbonne-nouvelle.fr/iuf-redraw-seminar-book-presentation-e
 END:VEVENT
 BEGIN:VEVENT
 UID:40492c5710a1@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Bourbaki et la théorie des catégories
@@ -397,7 +351,7 @@ URL:https://www.item.ens.fr/bourbaki-et-la-theorie-des-categories
 END:VEVENT
 BEGIN:VEVENT
 UID:7b76a31387b5@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261211T100000
 DTEND;TZID=Europe/Paris:20261211T120000
 SUMMARY:Émile Zola. Scènes d’une vie d’écrivain
@@ -410,7 +364,7 @@ URL:https://www.item.ens.fr/alain-pages-sorbonne-nouvelle-emile-zola-scenes
 END:VEVENT
 BEGIN:VEVENT
 UID:5255a813b6fe@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261211T103000
 DTEND;TZID=Europe/Paris:20261211T121500
 SUMMARY:Les contes littéraires du cabinet des fées\, qu’en faire ?
@@ -425,7 +379,7 @@ URL:https://www.paris.fr/evenements/les-contes-litteraires-du-cabinet-des-f
 END:VEVENT
 BEGIN:VEVENT
 UID:94bff533d668@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261211T180000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Littérature et Cinéma chinois - Regards croisés entre texte et 
@@ -438,7 +392,7 @@ URL:https://www.ens.psl.eu/agenda/litterature-et-cinema-chinois-regards-cro
 END:VEVENT
 BEGIN:VEVENT
 UID:674ab60353ef@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261211T183000
 DTEND;TZID=Europe/Paris:20261211T203000
 SUMMARY:Le Louvre\, un château en Espagne ?
@@ -452,7 +406,7 @@ URL:https://www.louvre.fr/agenda/le-louvre-un-chateau-en-espagne
 END:VEVENT
 BEGIN:VEVENT
 UID:3c5d92f16a43@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261211T190000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Glicéria Tupinambá et Benilda Vergilio : — voix autochtones con
@@ -465,7 +419,7 @@ URL:https://www.mal217.org/fr/agenda/gliceria-tupinamba-et-trudrua-dorrico
 END:VEVENT
 BEGIN:VEVENT
 UID:3a6ad231a398@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261211T190000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Liban : Partir\, rester\, revenir - Trois regards sur le Liban d'au
@@ -481,7 +435,7 @@ URL:https://www.paris.fr/evenements/liban-partir-rester-revenir-trois-regar
 END:VEVENT
 BEGIN:VEVENT
 UID:ebede140f9b8@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261211T190000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Sortie de résidence : «La Bise aux inconnu·es»
@@ -495,7 +449,7 @@ URL:https://www.paris.fr/evenements/sortie-de-residence-la-bise-aux-inconnu
 END:VEVENT
 BEGIN:VEVENT
 UID:7f5f0eab4db6@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Les racines de la danse
@@ -512,7 +466,7 @@ URL:https://www.paris.fr/evenements/les-racines-de-la-danse-128279
 END:VEVENT
 BEGIN:VEVENT
 UID:4a0fa0dfa395@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261212T150000
 DTEND;TZID=Europe/Paris:20261212T170000
 SUMMARY:André Breton et les surréalistes dans le Lot : une histoire occul
@@ -527,7 +481,7 @@ URL:https://www.paris.fr/evenements/andre-breton-et-les-surrealistes-dans-l
 END:VEVENT
 BEGIN:VEVENT
 UID:bf985629fb40@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261214T124500
 DTEND;TZID=Europe/Paris:20261214T134500
 SUMMARY:Une heure\, un livre - La Pharisienne de Mauriac
@@ -539,11 +493,11 @@ URL:https://www.collegedesbernardins.fr/agenda/une-heure-un-livre---la-phar
 END:VEVENT
 BEGIN:VEVENT
 UID:9a286c4b45f6@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261214T190000
 DTEND;TZID=Europe/Paris:20261214T210000
-SUMMARY:Acte II d'IA et Littérature — À quoi ressemble une voix humaine
-  ?
+SUMMARY:Acte II. IA et Littérature — À quoi ressemble une voix humaine 
+ ?
 DESCRIPTION:Conférence/Débat\nhttps://www.mal217.org/fr/agenda/acte-ii-d-
  ia-et-litterature
 LOCATION:Maison de l'Amérique latine\, 217 boulevard Saint-Germain\, Paris
@@ -552,7 +506,7 @@ URL:https://www.mal217.org/fr/agenda/acte-ii-d-ia-et-litterature
 END:VEVENT
 BEGIN:VEVENT
 UID:e875fa2b0ac9@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261214T190000
 DTEND;TZID=Europe/Paris:20261214T200000
 SUMMARY:Joie\, poésie et résistance
@@ -567,7 +521,7 @@ URL:https://www.paris.fr/evenements/joie-poesie-et-resistance-127820
 END:VEVENT
 BEGIN:VEVENT
 UID:20cbb1e42514@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:La linguistique fonctionnelle : bilan et perspectives
@@ -584,7 +538,7 @@ URL:https://silf2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:a9130fb1890c@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261215T183000
 DTEND;TZID=Europe/Paris:20261215T200000
 SUMMARY:La bibliothèque Sainte-Geneviève explore la célèbre corresponda
@@ -600,7 +554,7 @@ URL:https://www.paris.fr/evenements/la-bibliotheque-sainte-genevieve-explor
 END:VEVENT
 BEGIN:VEVENT
 UID:cc4a873fca3e@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261215T190000
 DTEND;TZID=Europe/Paris:20261215T203000
 SUMMARY:Le Courage de la nuance\, seul-en-scène de Jean Birnbaum
@@ -616,8 +570,22 @@ URL:https://www.paris.fr/evenements/le-courage-de-la-nuance-seul-en-scene-d
  e-jean-birnbaum-117387
 END:VEVENT
 BEGIN:VEVENT
+UID:f7c441e41838@paris-academique
+DTSTAMP:20261205T090809Z
+DTSTART;TZID=Europe/Paris:20261215T210000
+DTEND;TZID=Europe/Paris:20261215T230000
+SUMMARY:Signature du réel. Écriture. Symptôme. Patronyme — Écritures 
+ de la folie
+DESCRIPTION:Psychanalyse\nhttps://www.mal217.org/fr/agenda/signature-du-ree
+ l-ecriture-symptome-patronyme-a1f2b50e
+LOCATION:Maison de l'Amérique latine\, 217 boulevard Saint-Germain\, Paris
+  7e
+URL:https://www.mal217.org/fr/agenda/signature-du-reel-ecriture-symptome-pa
+ tronyme-a1f2b50e
+END:VEVENT
+BEGIN:VEVENT
 UID:0539019dd27f@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261216T190000
 DTEND;TZID=Europe/Paris:20261216T210000
 SUMMARY:Poetry Nights by Poésie Coffee
@@ -627,7 +595,7 @@ URL:https://lu.ma/53o5sk5o
 END:VEVENT
 BEGIN:VEVENT
 UID:304c02b699a7@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261217T180000
 DTEND;TZID=Europe/Paris:20261217T200000
 SUMMARY:La fabrique de la bande dessinée : l’histoire naturelle en bulle
@@ -641,7 +609,7 @@ URL:https://www.mnhn.fr/fr/rencontre/la-fabrique-de-la-bande-dessinee-l-his
 END:VEVENT
 BEGIN:VEVENT
 UID:06508c812e37@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261217T190000
 DTEND;TZID=Europe/Paris:20261217T210000
 SUMMARY:Immer-son. Écouter aux pages des romans (Jane Eyre et Dracula)
@@ -653,7 +621,7 @@ URL:https://www.fmsh.fr/agenda/immer-son-ecouter-aux-pages-des-romans-jane-
 END:VEVENT
 BEGIN:VEVENT
 UID:24498d07ae61@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261217T193000
 DTEND;TZID=Europe/Paris:20261217T213000
 SUMMARY:Yalda - soirée de poésie persane
@@ -666,7 +634,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/yalda-soiree-de-poesi
 END:VEVENT
 BEGIN:VEVENT
 UID:4ff1ad1153f2@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270105T170000
 DTEND;TZID=Europe/Paris:20270105T190000
 SUMMARY:Le suffisant lecteur
@@ -678,7 +646,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/trouble-dans-la-litter
 END:VEVENT
 BEGIN:VEVENT
 UID:1135965e4b18@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270105T180000
 DTEND;TZID=Europe/Paris:20270105T200000
 SUMMARY:Figurer le passé : comment j'ai écrit Le Roman de Mécène
@@ -691,7 +659,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:9d3ddb4bce9a@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270105T180000
 DTEND;TZID=Europe/Paris:20270105T200000
 SUMMARY:Littérature générale et singulière (1)
@@ -704,7 +672,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:a8f2335e5ac3@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270108T140000
 DTEND;TZID=Europe/Paris:20270108T160000
 SUMMARY:[EURIP Masterclass] Éco-traduction et santé planétaire
@@ -717,7 +685,7 @@ URL:https://u-paris.fr/events/évènement/eurip-masterclass-eco-traduction-
 END:VEVENT
 BEGIN:VEVENT
 UID:f4229447075a@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270108T183000
 DTEND;TZID=Europe/Paris:20270108T193000
 SUMMARY:Antônio Carlos Jobim
@@ -734,7 +702,7 @@ URL:https://www.paris.fr/evenements/antonio-carlos-jobim-128407
 END:VEVENT
 BEGIN:VEVENT
 UID:b6d91db82bef@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270111T124500
 DTEND;TZID=Europe/Paris:20270111T134500
 SUMMARY:Une heure\, un livre - Les Hauts de Hurlevent d’Emily Brontë
@@ -746,7 +714,7 @@ URL:https://www.collegedesbernardins.fr/agenda/une-heure-un-livre---les-hau
 END:VEVENT
 BEGIN:VEVENT
 UID:a3b78fcdb3b5@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270112T170000
 DTEND;TZID=Europe/Paris:20270112T190000
 SUMMARY:Le malaise
@@ -758,7 +726,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/trouble-dans-la-litter
 END:VEVENT
 BEGIN:VEVENT
 UID:0ba458d4fc79@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270112T180000
 DTEND;TZID=Europe/Paris:20270112T200000
 SUMMARY:Ce que je dois à Sophocle\, Jamaica Kincaid\, Marcel Proust et que
@@ -774,7 +742,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:055150c97ea3@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270112T180000
 DTEND;TZID=Europe/Paris:20270112T200000
 SUMMARY:Littérature générale et singulière (2)
@@ -787,7 +755,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:3b13de66ba99@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270115T190000
 DTEND;TZID=Europe/Paris:20270115T210000
 SUMMARY:Rencontre littéraire avec Ludivine Bantigny\, historienne
@@ -801,7 +769,7 @@ URL:https://www.paris.fr/evenements/rencontre-litteraire-avec-ludivine-bant
 END:VEVENT
 BEGIN:VEVENT
 UID:9f940e4cc0b1@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270118T200000
 DTEND;TZID=Europe/Paris:20270118T214500
 SUMMARY:Toutes ces « Façons de parler particulières »\, dans l'Ombre de
@@ -814,20 +782,8 @@ URL:https://www.paris.fr/evenements/toutes-ces-facons-de-parler-particulier
  es-dans-l-ombre-de-moliere-128580
 END:VEVENT
 BEGIN:VEVENT
-UID:7b054a057293@paris-academique
-DTSTAMP:20261204T051632Z
-DTSTART;TZID=Europe/Paris:20270119T170000
-DTEND;TZID=Europe/Paris:20270119T190000
-SUMMARY:Présentation du n°63 de Genesis : « La Vie des œuvres »
-DESCRIPTION:ITEM — Institut des textes et manuscrits modernes\nhttps://ww
- w.item.ens.fr/presentation-du-n63-de-genesis-la-vie-des-oeuvres
-LOCATION:ENS\, 45 rue d’Ulm\, 75005 Paris – Salle Dussane
-URL:https://www.item.ens.fr/presentation-du-n63-de-genesis-la-vie-des-oeuvr
- es
-END:VEVENT
-BEGIN:VEVENT
 UID:c7695ba7fdd4@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270119T170000
 DTEND;TZID=Europe/Paris:20270119T190000
 SUMMARY:L’implication
@@ -838,8 +794,20 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/trouble-dans-la-litter
  ature/implication
 END:VEVENT
 BEGIN:VEVENT
+UID:7b054a057293@paris-academique
+DTSTAMP:20261205T090809Z
+DTSTART;TZID=Europe/Paris:20270119T170000
+DTEND;TZID=Europe/Paris:20270119T190000
+SUMMARY:Présentation du n°63 de Genesis : « La Vie des œuvres »
+DESCRIPTION:ITEM — Institut des textes et manuscrits modernes\nhttps://ww
+ w.item.ens.fr/presentation-du-n63-de-genesis-la-vie-des-oeuvres
+LOCATION:ENS\, 45 rue d’Ulm\, 75005 Paris – Salle Dussane
+URL:https://www.item.ens.fr/presentation-du-n63-de-genesis-la-vie-des-oeuvr
+ es
+END:VEVENT
+BEGIN:VEVENT
 UID:c49749e09680@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270119T180000
 DTEND;TZID=Europe/Paris:20270119T200000
 SUMMARY:Littérature générale et singulière (3)
@@ -852,7 +820,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:08888a5461ad@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:ColDoc 2026
@@ -868,7 +836,7 @@ URL:https://coldoc2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:97ebba174363@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270121T180000
 DTEND;TZID=Europe/Paris:20270121T200000
 SUMMARY:Le Koto\, cithare des princes et des poètes
@@ -881,7 +849,7 @@ URL:https://www.mcjp.fr/fr/la-mcjp/actualites/le-koto-cithare-des-princes-e
 END:VEVENT
 BEGIN:VEVENT
 UID:ffdbe012b2fc@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270122T100000
 DTEND;TZID=Europe/Paris:20270122T120000
 SUMMARY:D’où viennent les stylèmes naturalistes ?
@@ -894,7 +862,7 @@ URL:https://www.item.ens.fr/dominique-legallois-sorbonne-nouvelle-dou-vienn
 END:VEVENT
 BEGIN:VEVENT
 UID:3bff337820af@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270123T150000
 DTEND;TZID=Europe/Paris:20270123T163000
 SUMMARY:Nuits de la lecture : L'enfance chahuteuse du Polar jeunesse
@@ -909,7 +877,7 @@ URL:https://www.paris.fr/evenements/nuits-de-la-lecture-l-enfance-chahuteus
 END:VEVENT
 BEGIN:VEVENT
 UID:3a7d22cc5b48@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270123T180000
 DTEND;TZID=Europe/Paris:20270123T210000
 SUMMARY:Reading party avec Jean-Baptiste Andrea
@@ -924,7 +892,7 @@ URL:https://www.paris.fr/evenements/reading-party-avec-jean-baptiste-andrea
 END:VEVENT
 BEGIN:VEVENT
 UID:e3e11c76eda5@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270123T210000
 DTEND;TZID=Europe/Paris:20270123T220000
 SUMMARY:Les Nuits de la lecture – Grandir et devenir poète au Liban d’
@@ -936,7 +904,7 @@ URL:https://www.inha.fr/agenda/les-nuits-de-la-lecture-lenfance/
 END:VEVENT
 BEGIN:VEVENT
 UID:4988ca3ddfbf@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270126T170000
 DTEND;TZID=Europe/Paris:20270126T190000
 SUMMARY:La curiosité
@@ -948,7 +916,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/trouble-dans-la-litter
 END:VEVENT
 BEGIN:VEVENT
 UID:35ec4435ad39@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270126T180000
 DTEND;TZID=Europe/Paris:20270126T200000
 SUMMARY:Le hors-champ de la lecture
@@ -961,7 +929,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:9d774ed7f38c@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270126T180000
 DTEND;TZID=Europe/Paris:20270126T200000
 SUMMARY:Littérature générale et singulière (4)
@@ -974,7 +942,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:880382be1803@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270128T140000
 DTEND;TZID=Europe/Paris:20270128T160000
 SUMMARY:Une certaine perplexité philologique à l'égard des phrases moder
@@ -992,7 +960,7 @@ URL:https://www.college-de-france.fr/fr/agenda/conferencier-invite/une-cert
 END:VEVENT
 BEGIN:VEVENT
 UID:e13578f00d6e@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270128T190000
 DTEND;TZID=Europe/Paris:20270128T210000
 SUMMARY:Pourquoi et comment les enjeux mémoriels sud-coréens nous parvien
@@ -1007,7 +975,7 @@ URL:https://www.paris.fr/evenements/pourquoi-et-comment-les-enjeux-memoriel
 END:VEVENT
 BEGIN:VEVENT
 UID:122c36c56b76@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270130T150000
 DTEND;TZID=Europe/Paris:20270130T170000
 SUMMARY:Rencontre avec Amélie Petit\, co-fondatrice de la maison d'éditio
@@ -1023,7 +991,7 @@ URL:https://www.paris.fr/evenements/rencontre-avec-amelie-petit-co-fondatri
 END:VEVENT
 BEGIN:VEVENT
 UID:6ed024dfb259@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270130T150000
 DTEND;TZID=Europe/Paris:20270130T170000
 SUMMARY:Poésie sonore\, et alors ?
@@ -1034,7 +1002,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/JxMmaZp
 END:VEVENT
 BEGIN:VEVENT
 UID:7d0f872de60a@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270130T160000
 DTEND;TZID=Europe/Paris:20270130T180000
 SUMMARY:Rencontre littéraire avec Faïza Guène\, autrice
@@ -1049,7 +1017,7 @@ URL:https://www.paris.fr/evenements/rencontre-litteraire-avec-faiza-guene-a
 END:VEVENT
 BEGIN:VEVENT
 UID:9ed15d959ea8@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270130T180000
 DTEND;TZID=Europe/Paris:20270130T210000
 SUMMARY:La Voix des Indés : Quels effets de la concentration éditoriale p
@@ -1067,7 +1035,7 @@ URL:https://www.paris.fr/evenements/la-voix-des-indes-quel-effet-de-la-conc
 END:VEVENT
 BEGIN:VEVENT
 UID:8291353488f3@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270202T170000
 DTEND;TZID=Europe/Paris:20270202T190000
 SUMMARY:L’exclusion
@@ -1079,7 +1047,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/trouble-dans-la-litter
 END:VEVENT
 BEGIN:VEVENT
 UID:4c06f9f82297@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270202T180000
 DTEND;TZID=Europe/Paris:20270202T200000
 SUMMARY:« Le soleil ne devait plus voir l’Énéide » : à l’âge de l
@@ -1095,7 +1063,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:07cad64a3f72@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270202T180000
 DTEND;TZID=Europe/Paris:20270202T200000
 SUMMARY:Littérature générale et singulière (5)
@@ -1108,7 +1076,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:7ab2ae8a835a@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270202T190000
 DTEND;TZID=Europe/Paris:20270202T210000
 SUMMARY:Rencontre littéraire avec Morgane Caussarieu
@@ -1122,7 +1090,7 @@ URL:https://www.paris.fr/evenements/rencontre-litteraire-avec-morgane-causs
 END:VEVENT
 BEGIN:VEVENT
 UID:4ee3679e40a2@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Yves Chemla et Alba Pessini : « Les manuscrits de Jean-Claude Char
@@ -1136,7 +1104,7 @@ URL:https://www.item.ens.fr/yves-chemla-et-alba-pessini-les-manuscrits-de-j
 END:VEVENT
 BEGIN:VEVENT
 UID:15acefa6796a@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:La Voix des Indés à la Médiathèque Hélène Berr 2027
@@ -1154,7 +1122,7 @@ URL:https://www.paris.fr/evenements/la-voix-des-indes-a-la-mediatheque-hele
 END:VEVENT
 BEGIN:VEVENT
 UID:0f32d1d5681e@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270204T140000
 DTEND;TZID=Europe/Paris:20270204T160000
 SUMMARY:Une certaine perplexité philologique à l'égard des phrases moder
@@ -1172,7 +1140,7 @@ URL:https://www.college-de-france.fr/fr/agenda/conferencier-invite/une-cert
 END:VEVENT
 BEGIN:VEVENT
 UID:b99d194f3da1@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270205T190000
 DTEND;TZID=Europe/Paris:20270205T203000
 SUMMARY:Rencontre avec Catherine Dufour
@@ -1185,7 +1153,7 @@ URL:https://www.paris.fr/evenements/rencontre-avec-catherine-dufour-128393
 END:VEVENT
 BEGIN:VEVENT
 UID:7848a3a7a8a8@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270209T170000
 DTEND;TZID=Europe/Paris:20270209T190000
 SUMMARY:La catharsis
@@ -1197,7 +1165,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/trouble-dans-la-litter
 END:VEVENT
 BEGIN:VEVENT
 UID:60f4c5fea1ee@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270209T180000
 DTEND;TZID=Europe/Paris:20270209T200000
 SUMMARY:Troublante Annie Ernaux. Retour sur quelques contradictions
@@ -1211,7 +1179,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:ee40b73313a1@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270209T180000
 DTEND;TZID=Europe/Paris:20270209T200000
 SUMMARY:Littérature générale et singulière (6)
@@ -1224,7 +1192,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:2d1a9e20caf9@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270213T160000
 DTEND;TZID=Europe/Paris:20270213T180000
 SUMMARY:Festival Les Mycéliades : rencontre autour de la figure du vampire
@@ -1239,7 +1207,7 @@ URL:https://www.paris.fr/evenements/festival-les-myceliades-rencontre-autou
 END:VEVENT
 BEGIN:VEVENT
 UID:2b46741764a1@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270222T124500
 DTEND;TZID=Europe/Paris:20270222T134500
 SUMMARY:Une heure\, un livre - Rhinocéros et Le Roi se meurt d’Eugène I
@@ -1252,7 +1220,7 @@ URL:https://www.collegedesbernardins.fr/agenda/une-heure-un-livre--le-rhino
 END:VEVENT
 BEGIN:VEVENT
 UID:5e27a8a58aaa@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270222T170000
 DTEND;TZID=Europe/Paris:20270222T190000
 SUMMARY:Olivier Cadiot (écrivain et traducteur) en dialogue avec Nathalie 
@@ -1266,7 +1234,7 @@ URL:https://www.item.ens.fr/olivier-cadiot-en-dialogue-avec-nathalie-koble-
 END:VEVENT
 BEGIN:VEVENT
 UID:5274dabdad93@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270223T170000
 DTEND;TZID=Europe/Paris:20270223T190000
 SUMMARY:La projection
@@ -1278,7 +1246,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/trouble-dans-la-litter
 END:VEVENT
 BEGIN:VEVENT
 UID:c223d7500c5d@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270223T180000
 DTEND;TZID=Europe/Paris:20270223T200000
 SUMMARY:Défense de la forme
@@ -1291,7 +1259,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:1f08103828c9@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270223T180000
 DTEND;TZID=Europe/Paris:20270223T200000
 SUMMARY:Littérature générale et singulière (7)
@@ -1304,7 +1272,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:a75dc18150b3@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270225T190000
 DTEND;TZID=Europe/Paris:20270225T203000
 SUMMARY:L'actu en dialogue : comment la société fabrique-t-elle la préca
@@ -1322,7 +1290,7 @@ URL:https://www.paris.fr/evenements/l-actu-en-dialogue-comment-la-societe-f
 END:VEVENT
 BEGIN:VEVENT
 UID:24a5aff458e5@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270225T190000
 DTEND;TZID=Europe/Paris:20270225T203000
 SUMMARY:Rencontre avec le lauréat du Prix SoBD Neuvième art 2026
@@ -1337,7 +1305,7 @@ URL:https://www.paris.fr/evenements/rencontre-avec-le-laureat-du-prix-sobd-
 END:VEVENT
 BEGIN:VEVENT
 UID:e0edef49a1b1@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270227T150000
 DTEND;TZID=Europe/Paris:20270227T160000
 SUMMARY:Conférence : Hervé Prudon ? "Je est un autre"
@@ -1352,7 +1320,7 @@ URL:https://www.paris.fr/evenements/conference-herve-prudon-je-est-un-autre
 END:VEVENT
 BEGIN:VEVENT
 UID:028e23015c16@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270227T153000
 DTEND;TZID=Europe/Paris:20270227T163000
 SUMMARY:Conférence musicale sur James Brown par Frédéric Adrian
@@ -1367,7 +1335,7 @@ URL:https://www.paris.fr/evenements/conference-musicale-sur-james-brown-par
 END:VEVENT
 BEGIN:VEVENT
 UID:098eae4ef8fa@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270302T170000
 DTEND;TZID=Europe/Paris:20270302T190000
 SUMMARY:L’allégorie
@@ -1379,7 +1347,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/trouble-dans-la-litter
 END:VEVENT
 BEGIN:VEVENT
 UID:cdb67ee9c868@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270302T180000
 DTEND;TZID=Europe/Paris:20270302T200000
 SUMMARY:Trouble dans la fiction. Sur quelques effets d’optique chez Borge
@@ -1395,7 +1363,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:d0bc6b7a2083@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270302T180000
 DTEND;TZID=Europe/Paris:20270302T200000
 SUMMARY:Littérature générale et singulière (8)
@@ -1408,7 +1376,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:802f96098186@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270309T170000
 DTEND;TZID=Europe/Paris:20270309T190000
 SUMMARY:Le malentendu
@@ -1420,7 +1388,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/trouble-dans-la-litter
 END:VEVENT
 BEGIN:VEVENT
 UID:82f41367d1c9@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270309T180000
 DTEND;TZID=Europe/Paris:20270309T200000
 SUMMARY:Un trouble dans le japonisme. Débats fin-de-siècle sur les origin
@@ -1436,7 +1404,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:67ef2a95c6cf@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270309T180000
 DTEND;TZID=Europe/Paris:20270309T200000
 SUMMARY:Littérature générale et singulière (9)
@@ -1449,7 +1417,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:03510ff72578@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270315T124500
 DTEND;TZID=Europe/Paris:20270315T134500
 SUMMARY:Une heure\, un livre - Mémoires d’outre-tombe de Chateaubriand
@@ -1461,7 +1429,7 @@ URL:https://www.collegedesbernardins.fr/agenda/une-heure-un-livre---memoire
 END:VEVENT
 BEGIN:VEVENT
 UID:d30e1064bd01@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270316T170000
 DTEND;TZID=Europe/Paris:20270316T190000
 SUMMARY:(sur Gustave Roud\, poète)
@@ -1472,7 +1440,7 @@ URL:https://www.item.ens.fr/sur-gustave-roud-poete
 END:VEVENT
 BEGIN:VEVENT
 UID:ea618c01a3c1@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270326T100000
 DTEND;TZID=Europe/Paris:20270326T120000
 SUMMARY:Julia Daudet : Un siècle de vie littéraire
@@ -1485,7 +1453,7 @@ URL:https://www.item.ens.fr/anne-simone-pierre-dufief-universite-dangers-et
 END:VEVENT
 BEGIN:VEVENT
 UID:921c238ed86a@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270421T160000
 DTEND;TZID=Europe/Paris:20270421T180000
 SUMMARY:Habib Tengour et Hervé Sanson : « Habib Tengour à l’œuvre » 
@@ -1497,7 +1465,7 @@ URL:https://www.item.ens.fr/habib-tengour-et-herve-sanson
 END:VEVENT
 BEGIN:VEVENT
 UID:ed7ead670914@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270423T100000
 DTEND;TZID=Europe/Paris:20270423T120000
 SUMMARY:La première version connue d’ Une vie de Maupassant. Les débuts
@@ -1510,7 +1478,7 @@ URL:https://www.item.ens.fr/antonia-fonyi-cnrs-genese-dune-vie-de-maupassan
 END:VEVENT
 BEGIN:VEVENT
 UID:60a9482eda77@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270426T124500
 DTEND;TZID=Europe/Paris:20270426T134500
 SUMMARY:Une heure\, un livre - Les Matinaux\, La Parole en archipel de Ren
@@ -1523,7 +1491,7 @@ URL:https://www.collegedesbernardins.fr/agenda/une-heure-un-livre---les-mat
 END:VEVENT
 BEGIN:VEVENT
 UID:af3ac93ede28@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270427T170000
 DTEND;TZID=Europe/Paris:20270427T190000
 SUMMARY:Belinda Cannone (romancière et essayiste)
@@ -1534,7 +1502,7 @@ URL:https://www.item.ens.fr/belinda-cannone-romanciere-et-essayiste
 END:VEVENT
 BEGIN:VEVENT
 UID:cadf7bc5cd5e@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270510T124500
 DTEND;TZID=Europe/Paris:20270510T134500
 SUMMARY:Une heure\, un livre - L’Île des esclaves et Le Jeu de l’amour
@@ -1548,7 +1516,7 @@ URL:https://www.collegedesbernardins.fr/agenda/une-heure-un-livre---l-ile-d
 END:VEVENT
 BEGIN:VEVENT
 UID:d04ab38b3a05@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270512T123000
 DTEND;TZID=Europe/Paris:20270512T143000
 SUMMARY:Le triptyque impérial Romanov de la maison Fabergé
@@ -1561,7 +1529,7 @@ URL:https://www.louvre.fr/agenda/le-triptyque-imperial-romanov-de-la-maison
 END:VEVENT
 BEGIN:VEVENT
 UID:da96b7a614d7@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270608T170000
 DTEND;TZID=Europe/Paris:20270608T190000
 SUMMARY:Présentation du n°64 de Genesis : « Jeux vidéo »
@@ -1572,7 +1540,7 @@ URL:https://www.item.ens.fr/presentation-du-n64-de-genesis-jeux-video
 END:VEVENT
 BEGIN:VEVENT
 UID:e56d70ba125e@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270614T124500
 DTEND;TZID=Europe/Paris:20270614T134500
 SUMMARY:Une heure\, un livre - Moby Dick de Melville
@@ -1584,7 +1552,7 @@ URL:https://www.collegedesbernardins.fr/agenda/une-heure-un-livre---moby-di
 END:VEVENT
 BEGIN:VEVENT
 UID:3fdaecd1590e@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20270915T150000
 DTEND;TZID=Europe/Paris:20270915T170000
 SUMMARY:Rencontre auteurs You Young-kwang × Audrey Pleynet
@@ -1601,7 +1569,7 @@ URL:https://u-paris.fr/universite-ouverte/rencontre-autrices-you-young-kwan
 END:VEVENT
 BEGIN:VEVENT
 UID:ceb3dcd01d79@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20271019T180000
 DTEND;TZID=Europe/Paris:20271019T200000
 SUMMARY:Rencontre avec Kim Jiyun sur la tendance littéraire du k-healing

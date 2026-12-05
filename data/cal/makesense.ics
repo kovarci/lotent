@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:406613093176@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Afterwork tricrochet
@@ -40,7 +40,7 @@ URL:https://chiche.makesense.org/events/e/afterwork-tricrochet-6b05b9afa756
 END:VEVENT
 BEGIN:VEVENT
 UID:0e7c62c1509e@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Êtes-vous heureux.se ? Récits-témoignages de Stefania Rousselle
@@ -56,7 +56,7 @@ URL:https://chiche.makesense.org/events/e/etes-vous-heureuxse-recits-temoig
 END:VEVENT
 BEGIN:VEVENT
 UID:c330738276b4@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261205T100000
 DTEND;TZID=Europe/Paris:20261205T120000
 SUMMARY:Marché de Noël solidaire et zéro déchet
@@ -71,7 +71,7 @@ URL:https://chiche.makesense.org/events/e/marche-de-noel-solidaire-et-zero-
 END:VEVENT
 BEGIN:VEVENT
 UID:44bba0d33daa@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Devenir bénévole à la Maison du Zéro Déchet
@@ -85,7 +85,7 @@ URL:https://chiche.makesense.org/events/e/devenir-benevole-a-la-maison-du-z
 END:VEVENT
 BEGIN:VEVENT
 UID:26b70ed28f45@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Construire la trame de mon CV📍Paris 13
@@ -99,7 +99,7 @@ URL:https://chiche.makesense.org/events/e/construire-la-trame-de-mon-cvpari
 END:VEVENT
 BEGIN:VEVENT
 UID:46e8ad000a37@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261208T110000
 DTEND;TZID=Europe/Paris:20261208T130000
 SUMMARY:Se repérer dans les procédures collectives - tout ce que vous vou
@@ -114,7 +114,7 @@ URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:4b8dd67a201e@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261208T110000
 DTEND;TZID=Europe/Paris:20261208T130000
 SUMMARY:Activ'Go - Réfléchir à la mise en œuvre de son projet entrepren
@@ -129,7 +129,7 @@ URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:af80a6a93d70@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261208T110000
 DTEND;TZID=Europe/Paris:20261208T130000
 SUMMARY:Mémoires vives : se souvenir des exclusions d’hier pour agir auj
@@ -144,7 +144,7 @@ URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:204cda8e7983@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261208T183000
 DTEND;TZID=Europe/Paris:20261208T210000
 SUMMARY:IA en sociétés : qu'avons nous besoin d'apprendre ensemble ?
@@ -160,7 +160,7 @@ URL:https://chiche.makesense.org/events/e/ia-en-societes-quavons-nous-besoi
 END:VEVENT
 BEGIN:VEVENT
 UID:8fcc17b2d17c@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🏠Et toi\, tu connais notre maison ? - makesense space

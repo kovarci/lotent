@@ -24,45 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6f351c0307f4@paris-academique
-DTSTAMP:20261204T051632Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[Spectacle] Ces filles qu’on attend
-DESCRIPTION:Texte : Claudine Galea Mise en scène : Elsa Granat Le spectacl
- e sera présenté au sein de la résidence Gisèle Halimi (132 Av. Divisio
- n Leclerc\, Villetaneuse\, Tram 8 Pablo Neruda)\,Réservation gratuite par
-  mail à serviceculturel@univ-paris13.fr. Quelles sont les marques laissé
- es par l’enfance ? Ces filles qu’on attend est le récit de jeunes fil
- les tout juste sorties de l’enfance.Elles n’ont pas…\nhttps://www.un
- iv-spn.fr/events/144655/
-LOCATION:Université Sorbonne Paris Nord\, 99 avenue Jean-Baptiste Clément
- \, Villetaneuse
-URL:https://www.univ-spn.fr/events/144655/
-END:VEVENT
-BEGIN:VEVENT
-UID:26056dd2ef74@paris-academique
-DTSTAMP:20261204T051632Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[Séance en visioconférence] Cours de bien-être – yoga relaxati
- on
-DESCRIPTION:Le DAPS et le service culturel proposent des séances de bien-
- être en visioconférence\, associant activités physiques et propositions
-  culturelles pour favoriser la détente\, s'accorder une pause et cultiver
-  son bien-être au quotidien. Dans le cadre de ses séances de bien-être\
- , le Département des activités physiques et sportives (DAPS) propose un 
- cours de yoga relaxation animé par Iman Miaci. Cette…\nhttps://www.univ
- -spn.fr/events/seance-en-visioconference-cours-de-bien-etre-yoga-relaxatio
- n/
-LOCATION:En visioconférence (Teams)\, Université Sorbonne Paris Nord\, 99
-  avenue Jean-Baptiste Clément\, Villetaneuse
-URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
- etre-yoga-relaxation/
-END:VEVENT
-BEGIN:VEVENT
 UID:4f0ddd2e1f69@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261204T180000
 DTEND;TZID=Europe/Paris:20261204T203000
 SUMMARY:Campus Louvre : les étudiants deviennent médiateurs culturels
@@ -81,7 +44,7 @@ URL:https://www.univ-spn.fr/events/campus-louvre-les-etudiants-deviennent-m
 END:VEVENT
 BEGIN:VEVENT
 UID:3bd7641a4495@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261204T190000
 DTEND;TZID=Europe/Paris:20261204T201500
 SUMMARY:[Cirque] Ten Thousand Hours

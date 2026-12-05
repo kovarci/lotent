@@ -24,18 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f4d15fef38ef@paris-academique
-DTSTAMP:20261204T051632Z
-DTSTART;TZID=Europe/Paris:20261203T093000
-DTEND;TZID=Europe/Paris:20261203T173000
-SUMMARY:C’était 1986
-DESCRIPTION:Histoire\nhttps://www.jean-jaures.org/agenda/cetait-1986/
-LOCATION:Fondation Jean-Jaurès\, 12 Cité Malesherbes\, Paris\, France
-URL:https://www.jean-jaures.org/agenda/cetait-1986/
-END:VEVENT
-BEGIN:VEVENT
 UID:c406e042b807@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261210T183000
 DTEND;TZID=Europe/Paris:20261210T203000
 SUMMARY:Élargir l’Europe ? Quelle Union européenne voulons-nous bâtir 
@@ -48,7 +38,7 @@ URL:https://www.jean-jaures.org/agenda/elargir-leurope-quelle-union-europee
 END:VEVENT
 BEGIN:VEVENT
 UID:aa57f1ee8ee9@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261211T093000
 DTEND;TZID=Europe/Paris:20261211T170000
 SUMMARY:Journée Maurice Agulhon
@@ -60,7 +50,7 @@ URL:https://www.jean-jaures.org/agenda/journee-maurice-agulhon/
 END:VEVENT
 BEGIN:VEVENT
 UID:41b6d1ae423a@paris-academique
-DTSTAMP:20261204T051632Z
+DTSTAMP:20261205T090809Z
 DTSTART;TZID=Europe/Paris:20261211T193000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Le procès de la déconnexion des élites
@@ -69,5 +59,16 @@ DESCRIPTION:Démocratie\nhttps://www.jean-jaures.org/agenda/le-proces-de-la
 LOCATION:Théâtre de la Concorde\, Avenue Gabriel\, Paris\, France
 URL:https://www.jean-jaures.org/agenda/le-proces-de-la-deconnexion-des-elit
  es/
+END:VEVENT
+BEGIN:VEVENT
+UID:24eaf4bae71a@paris-academique
+DTSTAMP:20261205T090809Z
+DTSTART;TZID=Europe/Paris:20261212T143000
+DTEND;TZID=Europe/Paris:20261212T190000
+SUMMARY:Qui raconte la France ?
+DESCRIPTION:Démocratie\nhttps://www.jean-jaures.org/agenda/qui-raconte-la-
+ france/
+LOCATION:Théâtre de la Concorde\, Avenue Gabriel\, Paris\, France
+URL:https://www.jean-jaures.org/agenda/qui-raconte-la-france/
 END:VEVENT
 END:VCALENDAR
