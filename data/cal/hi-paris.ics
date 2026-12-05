@@ -24,25 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bad0a6e26f5a@paris-academique
-DTSTAMP:20261205T090809Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:CTRL+SOUND: AI for Sound and Creative Technologies Workshop
-DESCRIPTION:CTRL+SOUND brings together students\, researchers\, industry pr
- ofessionals\, and entrepreneurs to explore recent advances in AI for sound
- . The program features hands-on workshops\, keynote talks\, and a scientif
- ic poster session covering neural audio models\, audio AI research\, and c
- reative applications. Jointly supported by Hi! PARIS and SCAI\, the event 
- aims to strengthen connections across the Île-de-\nhttps://hi-paris.fr/ev
- ent/ctrlsound-ai-for-sound-and-creative-technologies-workshop/
-LOCATION:Ircam\, 1 Place Igor Stravinsky\, 75004\, Paris
-URL:https://hi-paris.fr/event/ctrlsound-ai-for-sound-and-creative-technolog
- ies-workshop/
-END:VEVENT
-BEGIN:VEVENT
 UID:82cd8cc7c08e@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Séminaire : ELLIS UnConference 2026
@@ -59,7 +42,7 @@ URL:https://hi-paris.fr/event/ellis-unconference-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:b32301b0b466@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20270414T110000
 DTEND;TZID=Europe/Paris:20270414T120000
 SUMMARY:AI Seminar Cycle: Nuria Oliver (ELLIS Alicante)

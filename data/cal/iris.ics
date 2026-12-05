@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:027e1933ad17@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261216T090000
 DTEND;TZID=Europe/Paris:20261216T103000
 SUMMARY:Ireland’s Presidency of the Council of the European Union
@@ -37,7 +37,7 @@ URL:https://www.iris-france.org/event/irelands-presidency-of-the-council-of
 END:VEVENT
 BEGIN:VEVENT
 UID:ba1d4ce9da5c@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261217T180000
 DTEND;TZID=Europe/Paris:20261217T183000
 SUMMARY:La gestion d’un réseau électrique en temps de guerre : le cas u
@@ -50,7 +50,7 @@ URL:https://www.iris-france.org/event/la-gestion-dun-reseau-electrique-en-t
 END:VEVENT
 BEGIN:VEVENT
 UID:a994a9974b6d@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20270119T180000
 DTEND;TZID=Europe/Paris:20270119T183000
 SUMMARY:L’importance des systèmes de paiements sur la question de la sou
@@ -63,7 +63,7 @@ URL:https://www.iris-france.org/event/limportance-des-systemes-de-paiements
 END:VEVENT
 BEGIN:VEVENT
 UID:c80c4b032a2c@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20270218T180000
 DTEND;TZID=Europe/Paris:20270218T200000
 SUMMARY:Agriculture : l’archipel européen

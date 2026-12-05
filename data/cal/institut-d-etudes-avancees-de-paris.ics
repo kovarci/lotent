@@ -24,43 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0a626006cf5e@paris-academique
-DTSTAMP:20261205T090809Z
-DTSTART;TZID=Europe/Paris:20261204T133000
-DTEND;TZID=Europe/Paris:20261204T173000
-SUMMARY:La recherche-création
-DESCRIPTION:https://www.paris-iea.fr/fr/evenements/la-recherche-creation
-LOCATION:Institut d'études avancées de Paris\, 17 quai d'Anjou\, Paris 4e
-URL:https://www.paris-iea.fr/fr/evenements/la-recherche-creation
-END:VEVENT
-BEGIN:VEVENT
-UID:04626c706b7b@paris-academique
-DTSTAMP:20261205T090809Z
-DTSTART;TZID=Europe/Paris:20261204T140000
-DTEND;TZID=Europe/Paris:20261204T160000
-SUMMARY:Language as Salvation: Ludwig Zamenhof\, Esperanto\, and the Soluti
- on to the Jewish Question
-DESCRIPTION:https://www.paris-iea.fr/fr/evenements/language-as-salvation-lu
- dwig-zamenhof-esperanto-and-the-solution-to-the-jewish-question
-LOCATION:Institut d'études avancées de Paris\, 17 quai d'Anjou\, Paris 4e
-URL:https://www.paris-iea.fr/fr/evenements/language-as-salvation-ludwig-zam
- enhof-esperanto-and-the-solution-to-the-jewish-question
-END:VEVENT
-BEGIN:VEVENT
-UID:2d82bf391f8d@paris-academique
-DTSTAMP:20261205T090809Z
-DTSTART;TZID=Europe/Paris:20261204T144000
-DTEND;TZID=Europe/Paris:20261204T164000
-SUMMARY:Leveling the Field: AI and Micro-credentials in the Global South
-DESCRIPTION:https://www.paris-iea.fr/fr/evenements/leveling-the-field-ai-an
- d-micro-credentials-in-the-global-south
-LOCATION:Institut d'études avancées de Paris\, 17 quai d'Anjou\, Paris 4e
-URL:https://www.paris-iea.fr/fr/evenements/leveling-the-field-ai-and-micro-
- credentials-in-the-global-south
-END:VEVENT
-BEGIN:VEVENT
 UID:55ee1a296ea2@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261211T090000
 DTEND;TZID=Europe/Paris:20261211T180000
 SUMMARY:Négocier les mémoires et écrire l’histoire dans les arts funé
@@ -73,7 +38,7 @@ URL:https://www.paris-iea.fr/fr/evenements/negocier-les-memoires-et-ecrire-
 END:VEVENT
 BEGIN:VEVENT
 UID:1b8de2642d75@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261223T180000
 DTEND;TZID=Europe/Paris:20261223T200000
 SUMMARY:Fermeture hivernale
@@ -83,7 +48,7 @@ URL:https://www.paris-iea.fr/fr/evenements/fermeture-hivernale
 END:VEVENT
 BEGIN:VEVENT
 UID:008435d47bae@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20270108T140000
 DTEND;TZID=Europe/Paris:20270108T160000
 SUMMARY:What is Artifactual Epistemology?
@@ -94,7 +59,7 @@ URL:https://www.paris-iea.fr/fr/evenements/what-is-artifactual-epistemology
 END:VEVENT
 BEGIN:VEVENT
 UID:989eda094ecf@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20270121T090000
 DTEND;TZID=Europe/Paris:20270121T180000
 SUMMARY:Création de richesse et conscience morale. Injonctions paradoxales

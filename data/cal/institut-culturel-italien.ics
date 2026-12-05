@@ -23,4 +23,17 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:9b0ac2bf1b2b@paris-academique
+DTSTAMP:20261205T131557Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Colloque international de danse | Italie et France : une histoire p
+ artagée
+DESCRIPTION:https://iicparigi.esteri.it/fr/gli_eventi/calendario/colloque-i
+ nternational-de-danse-italie-et-france-une-histoire-partagee/
+LOCATION:Institut culturel italien\, 50 rue de Varenne\, Paris 7e
+URL:https://iicparigi.esteri.it/fr/gli_eventi/calendario/colloque-internati
+ onal-de-danse-italie-et-france-une-histoire-partagee/
+END:VEVENT
 END:VCALENDAR

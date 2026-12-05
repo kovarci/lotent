@@ -24,8 +24,31 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:84fdb383e77a@paris-academique
+DTSTAMP:20261205T131557Z
+DTSTART;TZID=Europe/Paris:20261207T120000
+DTEND;TZID=Europe/Paris:20261207T140000
+SUMMARY:Copil CJA
+DESCRIPTION:Réunion réservée aux membres du groupe\nhttps://www.institut
+ desactuaires.com/agenda/copil-cja-7941
+LOCATION:Paris — lieu précisé sur la page de l'événement
+URL:https://www.institutdesactuaires.com/agenda/copil-cja-7941
+END:VEVENT
+BEGIN:VEVENT
+UID:a29dc7bbcd2d@paris-academique
+DTSTAMP:20261205T131557Z
+DTSTART;TZID=Europe/Paris:20261207T140000
+DTEND;TZID=Europe/Paris:20261207T160000
+SUMMARY:Conférence - Vers une refonte de la politique de santé
+DESCRIPTION:https://www.institutdesactuaires.com/agenda/conference-vers-une
+ -refonte-de-la-politique-de-sante-8272
+LOCATION:Paris — lieu précisé sur la page de l'événement
+URL:https://www.institutdesactuaires.com/agenda/conference-vers-une-refonte
+ -de-la-politique-de-sante-8272
+END:VEVENT
+BEGIN:VEVENT
 UID:1cc1e06d5944@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261209T090000
 DTEND;TZID=Europe/Paris:20261209T110000
 SUMMARY:Colloque Actuariat 2026 et remise du Prix SCOR de l’actuariat

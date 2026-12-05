@@ -25,9 +25,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4f0ddd2e1f69@paris-academique
-DTSTAMP:20261205T090809Z
-DTSTART;TZID=Europe/Paris:20261204T180000
-DTEND;TZID=Europe/Paris:20261204T203000
+DTSTAMP:20261205T131557Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 SUMMARY:Campus Louvre : les étudiants deviennent médiateurs culturels
 DESCRIPTION:Le vendredi 4 décembre 2026\, les étudiants du master Métier
  s culturels du texte et de l’image de l’Université Sorbonne Paris Nor
@@ -44,9 +44,9 @@ URL:https://www.univ-spn.fr/events/campus-louvre-les-etudiants-deviennent-m
 END:VEVENT
 BEGIN:VEVENT
 UID:3bd7641a4495@paris-academique
-DTSTAMP:20261205T090809Z
-DTSTART;TZID=Europe/Paris:20261204T190000
-DTEND;TZID=Europe/Paris:20261204T201500
+DTSTAMP:20261205T131557Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 SUMMARY:[Cirque] Ten Thousand Hours
 DESCRIPTION:https://www.univ-spn.fr/events/https-www-lavillette-com-manifes
  tations-gravity-other-myths-26-27/

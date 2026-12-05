@@ -24,26 +24,10 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e1e5d72b58e2@paris-academique
-DTSTAMP:20261205T090809Z
-DTSTART;TZID=Europe/Paris:20261204T140000
-DTEND;TZID=Europe/Paris:20261204T160000
-SUMMARY:Two Applications of the Arithmetic Margulis Lemma
-DESCRIPTION:This course has two parts. In the first we will define a genera
- l notion of integer point in a higher Teichmüller space and two invariant
- s thereof\, the arithmetic dimension and the arithmetic height. The aim is
-  to show finiteness\, modulo the mapping class group action\, of the numbe
- r of integer points for which both invariants are bounded. In the second p
- art we will give the main steps leading to…\nhttps://indico.math.cnrs.fr
- /event/17632/
-LOCATION:IHES
-URL:https://indico.math.cnrs.fr/event/17632/
-END:VEVENT
-BEGIN:VEVENT
 UID:5355402a7318@paris-academique
-DTSTAMP:20261205T090809Z
-DTSTART;TZID=Europe/Paris:20261207T090000
-DTEND;TZID=Europe/Paris:20261207T190000
+DTSTAMP:20261205T131557Z
+DTSTART;TZID=Europe/Paris:20261207T094500
+DTEND;TZID=Europe/Paris:20261207T174500
 SUMMARY:XMath Physics Day
 DESCRIPTION:XMath Physics Day is a one-day workshop bringing together early
  -career and established researchers in mathematical physics for an end-of-
@@ -57,7 +41,7 @@ URL:https://indico.math.cnrs.fr/event/17422/
 END:VEVENT
 BEGIN:VEVENT
 UID:970335f46717@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261208T140000
 DTEND;TZID=Europe/Paris:20261208T160000
 SUMMARY:Two Applications of the Arithmetic Margulis Lemma
@@ -72,8 +56,25 @@ LOCATION:IHES
 URL:https://indico.math.cnrs.fr/event/17633/
 END:VEVENT
 BEGIN:VEVENT
+UID:30cd55a99b5f@paris-academique
+DTSTAMP:20261205T131557Z
+DTSTART;TZID=Europe/Paris:20261209T100000
+DTEND;TZID=Europe/Paris:20261209T120000
+SUMMARY:Regularity of Limiting Interfaces Arising from Allen Cahn Equation 
+ on Riemannian Manifolds with Boundary
+DESCRIPTION:Séminaire d'Analyse In this talk\, I will discuss the singular
+ ity structure of geodesic networks on two dimensional surfaces with bounda
+ ry and the regularity of free boundary minimal hypersurfaces arising in th
+ e min-max theory of geodesics and minimal surfaces. Our approach is based 
+ on the study of regularity estimates of interfaces of the $\\varepsilon$-p
+ hase transition Allen–Cahn equation on…\nhttps://indico.math.cnrs.fr/e
+ vent/17992/
+LOCATION:IHES
+URL:https://indico.math.cnrs.fr/event/17992/
+END:VEVENT
+BEGIN:VEVENT
 UID:dc79cf731312@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261209T140000
 DTEND;TZID=Europe/Paris:20261209T150000
 SUMMARY:Twisted Dynamical Zeta Functions on Locally Symmetric Spaces
@@ -88,8 +89,25 @@ LOCATION:IHES
 URL:https://indico.math.cnrs.fr/event/17949/
 END:VEVENT
 BEGIN:VEVENT
+UID:46650b341e82@paris-academique
+DTSTAMP:20261205T131557Z
+DTSTART;TZID=Europe/Paris:20261209T144500
+DTEND;TZID=Europe/Paris:20261209T160000
+SUMMARY:Gravitational Scattering Waveform at Fourth Order in Newton's Const
+ ant
+DESCRIPTION:Séminaire Amplitudes et Gravitation sur l'Yvette (IHES/IPhT) I
+  will present the gravitational waveform emitted in the scattering of two 
+ compact objects at fourth order in Newton's constant. The waveform is comp
+ uted in the worldline quantum field theory formalism. Its small-velocity l
+ imit is obtained as an asymptotic expansion using the method of regions. D
+ epending on the scaling of its momentum…\nhttps://indico.math.cnrs.fr/ev
+ ent/17988/
+LOCATION:IHES
+URL:https://indico.math.cnrs.fr/event/17988/
+END:VEVENT
+BEGIN:VEVENT
 UID:81d34b604e72@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261210T100000
 DTEND;TZID=Europe/Paris:20261210T120000
 SUMMARY:Two Applications of the Arithmetic Margulis Lemma
@@ -105,7 +123,7 @@ URL:https://indico.math.cnrs.fr/event/17634/
 END:VEVENT
 BEGIN:VEVENT
 UID:85d96d0b4cd5@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261210T190000
 DTEND;TZID=Europe/Paris:20261210T230000
 SUMMARY:Fête de fin d'année - End-of-Year Party
@@ -121,7 +139,7 @@ URL:https://indico.math.cnrs.fr/event/17794/
 END:VEVENT
 BEGIN:VEVENT
 UID:f89e39438b36@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261214T140000
 DTEND;TZID=Europe/Paris:20261214T151500
 SUMMARY:Bowditch Representations in Hyperbolic Spaces
@@ -137,7 +155,7 @@ URL:https://indico.math.cnrs.fr/event/17919/
 END:VEVENT
 BEGIN:VEVENT
 UID:743924798449@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261214T160000
 DTEND;TZID=Europe/Paris:20261214T171500
 SUMMARY:Around a Conjecture of Michel Duflo
@@ -153,7 +171,7 @@ URL:https://indico.math.cnrs.fr/event/17920/
 END:VEVENT
 BEGIN:VEVENT
 UID:bd1701d69489@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261217T110000
 DTEND;TZID=Europe/Paris:20261217T123000
 SUMMARY:Algebraic Theory of Indefinite Theta Functions
@@ -168,8 +186,43 @@ LOCATION:IHES
 URL:https://indico.math.cnrs.fr/event/17585/
 END:VEVENT
 BEGIN:VEVENT
+UID:d6fe09266af5@paris-academique
+DTSTAMP:20261205T131557Z
+DTSTART;TZID=Europe/Paris:20270119T111500
+DTEND;TZID=Europe/Paris:20270119T121500
+SUMMARY:Dynamiques en temps long pour l’équation de Benjamin-Ono
+DESCRIPTION:Séminaire Laurent Schwartz -- EDP et applications\nhttps://ind
+ ico.math.cnrs.fr/event/17989/
+LOCATION:IHES
+URL:https://indico.math.cnrs.fr/event/17989/
+END:VEVENT
+BEGIN:VEVENT
+UID:80927246fed2@paris-academique
+DTSTAMP:20261205T131557Z
+DTSTART;TZID=Europe/Paris:20270119T133000
+DTEND;TZID=Europe/Paris:20270119T143000
+SUMMARY:Homogenization by Collision Geometry: Boltzmann Equation and Hard S
+ phere Gas with Singular Initial Data
+DESCRIPTION:Séminaire Laurent Schwartz -- EDP et applications\nhttps://ind
+ ico.math.cnrs.fr/event/17990/
+LOCATION:IHES
+URL:https://indico.math.cnrs.fr/event/17990/
+END:VEVENT
+BEGIN:VEVENT
+UID:d30769788994@paris-academique
+DTSTAMP:20261205T131557Z
+DTSTART;TZID=Europe/Paris:20270119T150000
+DTEND;TZID=Europe/Paris:20270119T160000
+SUMMARY:Rigidity Results in Multi-Bubble Dynamics for Energy-Critical Heat 
+ Equation
+DESCRIPTION:Séminaire Laurent Schwartz -- EDP et applications\nhttps://ind
+ ico.math.cnrs.fr/event/17991/
+LOCATION:IHES
+URL:https://indico.math.cnrs.fr/event/17991/
+END:VEVENT
+BEGIN:VEVENT
 UID:cbd8d0b9edde@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20270531T093000
 DTEND;TZID=Europe/Paris:20270531T113000
 SUMMARY:French-Japanese Conference on Arithmetic Geometry in Honor of Takes
@@ -186,7 +239,7 @@ URL:https://indico.math.cnrs.fr/event/15993/
 END:VEVENT
 BEGIN:VEVENT
 UID:f84116d45349@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20270705T083000
 DTEND;TZID=Europe/Paris:20270705T103000
 SUMMARY:2027 IHES Summer School - Local Systems in Algebraic Geometry

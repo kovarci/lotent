@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9812597375e4@paris-academique
-DTSTAMP:20261205T090809Z
-DTSTART;TZID=Europe/Paris:20261204T190000
-DTEND;TZID=Europe/Paris:20261204T210000
-SUMMARY:Les mathématiques\, une aventure humaine à l’heure de l’IA
-DESCRIPTION:https://www.cite-sciences.fr/fr/au-programme/activites-spectacl
- es/conferences/octobre-2026-janvier-2027/les-mathematiques-une-aventure-hu
- maine-a-lheure-de-lia
-LOCATION:Cité des sciences et de l'industrie\, 30 avenue Corentin-Cariou\,
-  Paris 19e
-URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
- rences/octobre-2026-janvier-2027/les-mathematiques-une-aventure-humaine-a-
- lheure-de-lia
-END:VEVENT
-BEGIN:VEVENT
 UID:f6b80bb91c0b@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261205T143000
 DTEND;TZID=Europe/Paris:20261205T163000
 SUMMARY:L’humanité
@@ -54,7 +39,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/animations-spectacles/conf
 END:VEVENT
 BEGIN:VEVENT
 UID:2640b1d723cd@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261208T143000
 DTEND;TZID=Europe/Paris:20261208T163000
 SUMMARY:La biodiversité\, clé de notre santé
@@ -68,7 +53,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:18dc396f8959@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261208T190000
 DTEND;TZID=Europe/Paris:20261208T210000
 SUMMARY:Frontières : de la carte au territoire
@@ -82,7 +67,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:210330874c14@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:De la démonstration à la médiation des sciences
@@ -95,7 +80,7 @@ URL:https://www.universcience.fr/fr/professionnels/remedis/actualites/collo
 END:VEVENT
 BEGIN:VEVENT
 UID:00227a8acaa1@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261212T143000
 DTEND;TZID=Europe/Paris:20261212T163000
 SUMMARY:Les arcanes de la création
@@ -109,7 +94,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/animations-spectacles/conf
 END:VEVENT
 BEGIN:VEVENT
 UID:93ddb15311b1@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20270109T143000
 DTEND;TZID=Europe/Paris:20270109T163000
 SUMMARY:Année 2026 en sciences : la rétrospective

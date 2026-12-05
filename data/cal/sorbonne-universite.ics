@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f06a9cdef250@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20261207T183000
 DTEND;TZID=Europe/Paris:20261207T213000
 SUMMARY:Patrimoines spoliés : restituer\, réparer\, raconter
@@ -37,7 +37,7 @@ URL:https://www.sorbonne-universite.fr/evenements/patrimoines-spolies-resti
 END:VEVENT
 BEGIN:VEVENT
 UID:310ec1097a4d@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20270121T200000
 DTEND;TZID=Europe/Paris:20270121T213000
 SUMMARY:Quelle Europe face à l'essor des nationalismes ?
@@ -49,7 +49,7 @@ URL:https://www.sorbonne-universite.fr/evenements/quelle-europe-face-lessor
 END:VEVENT
 BEGIN:VEVENT
 UID:08c78c8ebaa2@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20270121T200000
 DTEND;TZID=Europe/Paris:20270121T213000
 SUMMARY:Europe et nations : fédérer ou diviser ?
@@ -61,7 +61,7 @@ URL:https://www.sorbonne-universite.fr/evenements/europe-et-nations-federer
 END:VEVENT
 BEGIN:VEVENT
 UID:528b65234098@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20270202T183000
 DTEND;TZID=Europe/Paris:20270202T213000
 SUMMARY:Faut-il chercher une nouvelle planète ou réapprendre à habiter l
@@ -74,7 +74,7 @@ URL:https://www.sorbonne-universite.fr/evenements/faut-il-chercher-une-nouv
 END:VEVENT
 BEGIN:VEVENT
 UID:be8abd913a51@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20270202T183000
 DTEND;TZID=Europe/Paris:20270202T213000
 SUMMARY:Face aux bouleversements du monde\, comment survivre\, migrer\, s
@@ -87,7 +87,7 @@ URL:https://www.sorbonne-universite.fr/evenements/face-aux-bouleversements-
 END:VEVENT
 BEGIN:VEVENT
 UID:628e5216db41@paris-academique
-DTSTAMP:20261205T090809Z
+DTSTAMP:20261205T131557Z
 DTSTART;TZID=Europe/Paris:20270225T093000
 DTEND;TZID=Europe/Paris:20270225T113000
 SUMMARY:Comment s'adapter au changement climatique ?
