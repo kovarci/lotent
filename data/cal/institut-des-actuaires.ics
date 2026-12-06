@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:84fdb383e77a@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261207T120000
 DTEND;TZID=Europe/Paris:20261207T140000
 SUMMARY:Copil CJA
@@ -36,7 +36,7 @@ URL:https://www.institutdesactuaires.com/agenda/copil-cja-7941
 END:VEVENT
 BEGIN:VEVENT
 UID:a29dc7bbcd2d@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261207T140000
 DTEND;TZID=Europe/Paris:20261207T160000
 SUMMARY:Conférence - Vers une refonte de la politique de santé
@@ -48,7 +48,7 @@ URL:https://www.institutdesactuaires.com/agenda/conference-vers-une-refonte
 END:VEVENT
 BEGIN:VEVENT
 UID:1cc1e06d5944@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261209T090000
 DTEND;TZID=Europe/Paris:20261209T110000
 SUMMARY:Colloque Actuariat 2026 et remise du Prix SCOR de l’actuariat

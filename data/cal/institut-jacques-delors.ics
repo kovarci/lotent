@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:29c8d6224077@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261204T190000
-DTEND;TZID=Europe/Paris:20261204T210000
-SUMMARY:Table ronde géopolitique | Chine-Russie : le « grand rapprochemen
- t »?
-DESCRIPTION:En présentiel\nhttps://institutdelors.eu/evenements/table-rond
- e-geopolitique-chine-russie-le-grand-rapprochement/
-LOCATION:Paris — lieu précisé sur la page de l'événement
-URL:https://institutdelors.eu/evenements/table-ronde-geopolitique-chine-rus
- sie-le-grand-rapprochement/
-END:VEVENT
-BEGIN:VEVENT
 UID:39da0bbbb3e2@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261207T140000
 DTEND;TZID=Europe/Paris:20261207T183000
 SUMMARY:30 ans de l’Institut Jacques Delors : Conférence annuelle 2026 |
@@ -51,7 +38,7 @@ URL:https://institutdelors.eu/evenements/conference-annuelle-30-ans-de-lins
 END:VEVENT
 BEGIN:VEVENT
 UID:790bb7493bd5@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261208T163000
 DTEND;TZID=Europe/Paris:20261208T200000
 SUMMARY:Perspectives sur la compétitivité roumaine : Enseignements pour r
@@ -67,7 +54,7 @@ URL:https://institutdelors.eu/evenements/perspectives-sur-la-competitivite-
 END:VEVENT
 BEGIN:VEVENT
 UID:84c84b66b333@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261208T183000
 DTEND;TZID=Europe/Paris:20261208T200000
 SUMMARY:Conférence Crédit Agricole x Institut Jacques Delors | Mettre l
@@ -80,7 +67,7 @@ URL:https://institutdelors.eu/evenements/mettre-lepargne-europeenne-au-serv
 END:VEVENT
 BEGIN:VEVENT
 UID:729b404c6007@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261209T183000
 DTEND;TZID=Europe/Paris:20261209T200000
 SUMMARY:DG ENEST x CGE x ECFR | Élargissement de l’UE : entre idées re
@@ -93,7 +80,7 @@ URL:https://institutdelors.eu/evenements/dg-enest-x-cge-x-ecfr-elargissemen
 END:VEVENT
 BEGIN:VEVENT
 UID:8c9124703b21@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261215T123000
 DTEND;TZID=Europe/Paris:20261215T133000
 SUMMARY:Midis Europa Experience #8 – Justice internationale et droits fon

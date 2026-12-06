@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:029d862fdea2@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261204T190000
-DTEND;TZID=Europe/Paris:20261204T210000
-SUMMARY:L'ennemi intérieur et la Nation : spectacle "la Marseillaise en br
- ef" d'après les travaux de Gérard Noiriel
-DESCRIPTION:Théâtre\nhttps://www.ehess.fr/jcms/321836_JEvent/fr/l-ennemi-
- interieur-et-la-nation-spectacle-la-marseillaise-en-bref-d-apres-les-trava
- ux-de-gerard-noiriel
-LOCATION:Montreuil\, EHESS
-URL:https://www.ehess.fr/jcms/321836_JEvent/fr/l-ennemi-interieur-et-la-nat
- ion-spectacle-la-marseillaise-en-bref-d-apres-les-travaux-de-gerard-noirie
- l
-END:VEVENT
-BEGIN:VEVENT
 UID:46217379d803@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Activation d’exposition : Faire éclipse !
@@ -50,214 +35,8 @@ LOCATION:Université Paris 8\, 2 rue de la Liberté\, Saint-Denis
 URL:https://www.univ-paris8.fr/Activation-d-exposition-Faire-eclipse
 END:VEVENT
 BEGIN:VEVENT
-UID:c722cea0f2ef@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T100000
-DTEND;TZID=Europe/Paris:20261205T120000
-SUMMARY:✍️ Offline Writing Party | Le Kawaa du Lucernaire | Paris 6th
-DESCRIPTION:https://lu.ma/the-7qqm
-LOCATION:Le kawaa du Lucernaire\, 53 Rue Notre Dame des Champs\, 75006 Pari
- s\, France
-URL:https://lu.ma/the-7qqm
-END:VEVENT
-BEGIN:VEVENT
-UID:5a8b8d46ab8c@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T103000
-DTEND;TZID=Europe/Paris:20261205T123000
-SUMMARY:Lecture jeunesse pour les 3 - 6 ans
-DESCRIPTION:https://lu.ma/mp8355ym
-LOCATION:Les Merveilles\, 35 Rue de Ménilmontant\, 75020 Paris\, France
-URL:https://lu.ma/mp8355ym
-END:VEVENT
-BEGIN:VEVENT
-UID:030041b39fcb@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T113000
-DTEND;TZID=Europe/Paris:20261205T133000
-SUMMARY:A Silent reading room. Secret Santa edition.
-DESCRIPTION:https://lu.ma/xer5gfoz
-LOCATION:IN THE BOX - Café de déconnexion digitale\, 25 Rue Keller\, 7501
- 1 Paris\, France
-URL:https://lu.ma/xer5gfoz
-END:VEVENT
-BEGIN:VEVENT
-UID:0ba43329a02a@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T130000
-DTEND;TZID=Europe/Paris:20261205T150000
-SUMMARY:Ciné Club - Film Surprise 🍿
-DESCRIPTION:https://lu.ma/m5c1oyvd
-LOCATION:Paris
-URL:https://lu.ma/m5c1oyvd
-END:VEVENT
-BEGIN:VEVENT
-UID:747c8476f25f@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T133000
-DTEND;TZID=Europe/Paris:20261205T173000
-SUMMARY:Master classes "Improvisation et musique de la renaissance" de Migu
- el Henry
-DESCRIPTION:Les conservatoires Erik Satie et Nadia et Lili Boulanger invite
- nt le luthiste et compositeur\, Miguel Henry pour une série de Master cla
- sses d'improvisation dans la musique ancienne.\nhttps://www.paris.fr/evene
- ments/master-classes-improvisation-et-musique-de-la-renaissance-de-miguel-
- henry-126280
-LOCATION:Conservatoire Municipal Erik Satie\, 135 Bis rue de l’Universit
- é\, 75007 Paris
-URL:https://www.paris.fr/evenements/master-classes-improvisation-et-musique
- -de-la-renaissance-de-miguel-henry-126280
-END:VEVENT
-BEGIN:VEVENT
-UID:67a32f5728f3@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T140000
-DTEND;TZID=Europe/Paris:20261205T144000
-SUMMARY:Spectacle : Trait(s)
-DESCRIPTION:Cirque\nhttps://www.ens-paris-saclay.fr/agenda/spectacle-traits
-LOCATION:ENS Paris-Saclay\, 4 avenue des Sciences\, Gif-sur-Yvette
-URL:https://www.ens-paris-saclay.fr/agenda/spectacle-traits
-END:VEVENT
-BEGIN:VEVENT
-UID:34181fd4fe1a@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T140000
-DTEND;TZID=Europe/Paris:20261205T203000
-SUMMARY:Grande Fête Touarègue
-DESCRIPTION:Grande Fête Touarègue avec nombreux événements sur la cultu
- re au Sahara : expositions d'artisanat\, bijoux\, photos\, conférence et 
- concert de musique touarègue\, accompagnés de thé touareg et d'un buffe
- t.\nhttps://www.paris.fr/evenements/grande-fete-touaregue-126278
-LOCATION:Salle Olympe de Gouges\, 15\, rue Merlin\, 75011 Paris
-URL:https://www.paris.fr/evenements/grande-fete-touaregue-126278
-END:VEVENT
-BEGIN:VEVENT
-UID:a3e1a831410e@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T140000
-DTEND;TZID=Europe/Paris:20261205T160000
-SUMMARY:Atelier : peinture - L'art de l'ornement
-DESCRIPTION:https://lu.ma/5830htzl
-LOCATION:Paris
-URL:https://lu.ma/5830htzl
-END:VEVENT
-BEGIN:VEVENT
-UID:cf86726fd611@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T140000
-DTEND;TZID=Europe/Paris:20261205T160000
-SUMMARY:Smack My Book 14h - 16h Atelier aquarelle
-DESCRIPTION:https://lu.ma/wdu5m81g
-LOCATION:62 Rue Guy Môquet\, 75017 Paris\, France
-URL:https://lu.ma/wdu5m81g
-END:VEVENT
-BEGIN:VEVENT
-UID:e6c1c6c77fc5@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T141500
-DTEND;TZID=Europe/Paris:20261205T161500
-SUMMARY:Atelier Vision Board + Tirage Flash : clôturer 2026 et créer ton 
- année 2027 🦋
-DESCRIPTION:https://lu.ma/b4gotd8p
-LOCATION:I am Flow\, 55 Rue des Petits Champs\, 75001 Paris\, France
-URL:https://lu.ma/b4gotd8p
-END:VEVENT
-BEGIN:VEVENT
-UID:080427687088@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T150000
-DTEND;TZID=Europe/Paris:20261205T180000
-SUMMARY:Ciné-Club : The Shop Around the Corner d'Ernst Lubitsch
-DESCRIPTION:cinéma\nhttps://www.collegedesbernardins.fr/agenda/cine-club-t
- he-shop-around-the-corner-d-ernst-lubitsch
-LOCATION:Collège des Bernardins\, 20 rue de Poissy\, Paris 5e
-URL:https://www.collegedesbernardins.fr/agenda/cine-club-the-shop-around-th
- e-corner-d-ernst-lubitsch
-END:VEVENT
-BEGIN:VEVENT
-UID:1ee777d795f8@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T150000
-DTEND;TZID=Europe/Paris:20261205T163000
-SUMMARY:Masterclass de Piano Jazz avec Fred Hersch
-DESCRIPTION:La première édition du Festival Piano Solo Jazz s’annonce c
- omme un événement incontournable pour tous les amateurs de jazz et de pi
- ano. Dans l’acoustique parfaite de la Salle Cortot\, ce rendez-vous met 
- à l’honneur l’art exigeant et profondément expressif du piano en sol
- o.\nhttps://www.paris.fr/evenements/masterclass-de-piano-jazz-avec-fred-he
- rsch-125999
-LOCATION:Salle Cortot\, 78 rue Cardinet\, 75017 Paris
-URL:https://www.paris.fr/evenements/masterclass-de-piano-jazz-avec-fred-her
- sch-125999
-END:VEVENT
-BEGIN:VEVENT
-UID:2a3fb6c21179@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T150000
-DTEND;TZID=Europe/Paris:20261205T170000
-SUMMARY:WORKSHOP PAMPILLE CUSTOM
-DESCRIPTION:https://lu.ma/7vsruo3y
-LOCATION:20 Rue Saint-Gilles\, 75003 Paris\, France
-URL:https://lu.ma/7vsruo3y
-END:VEVENT
-BEGIN:VEVENT
-UID:d6900b11b9f1@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T160000
-DTEND;TZID=Europe/Paris:20261205T173000
-SUMMARY:Ca'fête musicale "Elles rappent\, elles règnent"
-DESCRIPTION:Séance d'écoute musicale sur le rap au féminin dans le cadre
-  de l'édition 2026 du festival Monte le son\nhttps://www.paris.fr/eveneme
- nts/cafet-musicale-elles-rappent-elles-regnent-116724
-LOCATION:Bibliothèque François Villon\, 81\, boulevard de la Villette\, 7
- 5010 Paris
-URL:https://www.paris.fr/evenements/cafet-musicale-elles-rappent-elles-regn
- ent-116724
-END:VEVENT
-BEGIN:VEVENT
-UID:b0a15ead05a6@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T160000
-DTEND;TZID=Europe/Paris:20261205T180000
-SUMMARY:Rencontre-Dédicace
-DESCRIPTION:https://lu.ma/8ufj51zp
-LOCATION:Les Éditeurs\, 4 Carr de l'Odéon\, 75006 Paris\, France
-URL:https://lu.ma/8ufj51zp
-END:VEVENT
-BEGIN:VEVENT
-UID:4de7361a4ebf@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T173000
-DTEND;TZID=Europe/Paris:20261205T190000
-SUMMARY:Cycle Musiques et Exils | Table ronde "La musique après l'exil: co
- mment continuer ?"
-DESCRIPTION:Dans le cadre de son cycle Musiques et Exils\, la Médiathèque
-  Musicale de Paris Christiane Eda-Pierre vous propose de partir à la renc
- ontre de musicien·nes exilé·es. David Christoffel fera dialoguer leur r
- écit de vie afin de mieux nous faire comprendre la réalité vécue par d
- e nombreux·ses musicien·nes contraint·es de quitter leur pays natal. Un
-  évènement à ne pas manquer!\nhttps://www.paris.fr/evenements/atelier-d
- e-pratique-musicale-workshop-slow-seisiun-animes-par-l-association-i2sp-in
- clusive-slow-session-paris-123619
-LOCATION:Médiathèque musicale de Paris – Christiane Eda-Pierre\, 8 port
- e Saint Eustache\, 75001 Paris
-URL:https://www.paris.fr/evenements/atelier-de-pratique-musicale-workshop-s
- low-seisiun-animes-par-l-association-i2sp-inclusive-slow-session-paris-123
- 619
-END:VEVENT
-BEGIN:VEVENT
-UID:4f323e3a1044@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261205T190000
-DTEND;TZID=Europe/Paris:20261205T210000
-SUMMARY:LE DÎNER CAVIAR – champagne & leadership.
-DESCRIPTION:https://lu.ma/20fqhpu5
-LOCATION:Paris
-URL:https://lu.ma/20fqhpu5
-END:VEVENT
-BEGIN:VEVENT
 UID:37da8a0d7f86@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261206T100000
 DTEND;TZID=Europe/Paris:20261206T120000
 SUMMARY:KIN Holiday Wellbeing Day
@@ -267,7 +46,7 @@ URL:https://lu.ma/sseinj9v
 END:VEVENT
 BEGIN:VEVENT
 UID:c3203d34ae50@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261206T143000
 DTEND;TZID=Europe/Paris:20261206T163000
 SUMMARY:ZePause Lecture · Quelques pages avant Noël 📚✨
@@ -277,7 +56,7 @@ URL:https://lu.ma/7ag9rv82
 END:VEVENT
 BEGIN:VEVENT
 UID:03a647c97251@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261206T150000
 DTEND;TZID=Europe/Paris:20261206T163000
 SUMMARY:Masterclass de Piano Jazz avec Gonzalo Rubalcaba
@@ -293,7 +72,7 @@ URL:https://www.paris.fr/evenements/masterclass-de-piano-jazz-avec-gonzalo-
 END:VEVENT
 BEGIN:VEVENT
 UID:344607a74ab4@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261206T153000
 DTEND;TZID=Europe/Paris:20261206T190000
 SUMMARY:Projection de La Belle Personne\, en présence de Christophe Honor
@@ -310,7 +89,7 @@ URL:https://www.sciencespo.fr/fr/evenements/projection-de-la-belle-personne
 END:VEVENT
 BEGIN:VEVENT
 UID:997fba83fcb4@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261206T160000
 DTEND;TZID=Europe/Paris:20261206T180000
 SUMMARY:Creative exchange- First Impressions
@@ -321,7 +100,7 @@ URL:https://lu.ma/lwudx6by
 END:VEVENT
 BEGIN:VEVENT
 UID:4111945c9288@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261207T150000
 DTEND;TZID=Europe/Paris:20261207T170000
 SUMMARY:Écrire\, tourner\, monter
@@ -334,7 +113,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/sortir-de-cette-chambr
 END:VEVENT
 BEGIN:VEVENT
 UID:b5459be04079@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261207T161500
 DTEND;TZID=Europe/Paris:20261207T181500
 SUMMARY:Sortir de cette chambre à moi\, chanceler\, chavirer (6)
@@ -349,7 +128,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/sortir-de-cette-ch
 END:VEVENT
 BEGIN:VEVENT
 UID:cdcb047a2078@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261207T183000
 DTEND;TZID=Europe/Paris:20261207T203000
 SUMMARY:Le ciel au sol - Vernissage de l'exposition de Samir Ouriaghli
@@ -359,7 +138,7 @@ URL:https://lu.ma/ghudhbq5
 END:VEVENT
 BEGIN:VEVENT
 UID:4fb86bc97548@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261208T190000
 DTEND;TZID=Europe/Paris:20261208T210000
 SUMMARY:Construction collaborative — au Venezuela
@@ -371,7 +150,7 @@ URL:https://www.mal217.org/fr/agenda/rehabiliter-au-venezuela
 END:VEVENT
 BEGIN:VEVENT
 UID:a8ea7de4b30b@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261208T193000
 DTEND;TZID=Europe/Paris:20261208T213000
 SUMMARY:Paris Book Club x Katherine Pangonis | An Evening with the Author
@@ -381,7 +160,7 @@ URL:https://lu.ma/vlnaw37e
 END:VEVENT
 BEGIN:VEVENT
 UID:f3d9d0787c67@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261208T200000
 DTEND;TZID=Europe/Paris:20261208T223000
 SUMMARY:Un concert solidaire au profit des étudiants
@@ -392,7 +171,7 @@ URL:https://psl.eu/agenda/un-concert-solidaire-au-profit-des-etudiants
 END:VEVENT
 BEGIN:VEVENT
 UID:eb5b357dcdf3@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261209T100000
 DTEND;TZID=Europe/Paris:20261209T180000
 SUMMARY:La Crèche de Marcoville au Collège des Bernardins
@@ -404,7 +183,7 @@ URL:https://www.collegedesbernardins.fr/agenda/la-creche-de-marcoville-au-c
 END:VEVENT
 BEGIN:VEVENT
 UID:72c20129317a@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261209T150000
 DTEND;TZID=Europe/Paris:20261209T170000
 SUMMARY:Les grands âges : une exposition entre art et science
@@ -416,7 +195,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/les-grands-ages-une-expositio
 END:VEVENT
 BEGIN:VEVENT
 UID:9f16aa88270e@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261209T180000
 DTEND;TZID=Europe/Paris:20261209T200000
 SUMMARY:Improbable
@@ -426,7 +205,7 @@ URL:https://lu.ma/eg8i0k34
 END:VEVENT
 BEGIN:VEVENT
 UID:7e2ec1c02034@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261210T080000
 DTEND;TZID=Europe/Paris:20261210T200000
 SUMMARY:Diversités pastorales
@@ -437,7 +216,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/diversites-pastorales
 END:VEVENT
 BEGIN:VEVENT
 UID:cb8a8860849f@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261210T140000
 DTEND;TZID=Europe/Paris:20261210T163000
 SUMMARY:Hors-tout et débordements : démarches d’émancipation du medium
@@ -454,7 +233,7 @@ URL:https://www.item.ens.fr/aurele-crasson-item-ens-delphine-desveaux-colle
 END:VEVENT
 BEGIN:VEVENT
 UID:008c51cebbac@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261210T190000
 DTEND;TZID=Europe/Paris:20261210T210000
 SUMMARY:Végétal et gourmand : cuisiner autrement au quotidien
@@ -465,7 +244,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/suYr5EL
 END:VEVENT
 BEGIN:VEVENT
 UID:9c686fce3ddf@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261210T190000
 DTEND;TZID=Europe/Paris:20261210T203000
 SUMMARY:Penser le Présent avec Sophie Delpeux et Alice Maude-Roxby
@@ -477,7 +256,7 @@ URL:https://beauxartsparis.fr/fr/evenement/penser-le-present-avec-sophie-de
 END:VEVENT
 BEGIN:VEVENT
 UID:c5a92598a279@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261210T190000
 DTEND;TZID=Europe/Paris:20261210T210000
 SUMMARY:Le free jazz en France | Conférence par Vincent Cotro | Cycle Jazz
@@ -496,7 +275,7 @@ URL:https://www.paris.fr/evenements/le-free-jazz-en-france-conference-par-v
 END:VEVENT
 BEGIN:VEVENT
 UID:16cac8cc88e1@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261210T200000
 DTEND;TZID=Europe/Paris:20261210T213000
 SUMMARY:Concert de Noël avec Africa Lyric’s Opera et Les Métaboles
@@ -507,7 +286,7 @@ URL:https://www.collegedesbernardins.fr/agenda/concert-noel-les-metaboles
 END:VEVENT
 BEGIN:VEVENT
 UID:8e7c19e6b74f@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261210T200000
 DTEND;TZID=Europe/Paris:20261210T213000
 SUMMARY:Concert "Noël sous les tropiques"
@@ -519,7 +298,7 @@ URL:https://www.collegedesbernardins.fr/agenda/concert-noel-sous-les-tropiq
 END:VEVENT
 BEGIN:VEVENT
 UID:2cd08d1c041f@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261211T093000
 DTEND;TZID=Europe/Paris:20261211T113000
 SUMMARY:Digitalisation hip-hop knowledge and musical innovation: Central as
@@ -534,7 +313,7 @@ URL:https://institut-acte.pantheonsorbonne.fr/evenements/digitalisation-hip
 END:VEVENT
 BEGIN:VEVENT
 UID:f53ffc103ce5@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261211T183000
 DTEND;TZID=Europe/Paris:20261211T203000
 SUMMARY:ALICE x AI Circle | NeurIPS Paris Private Dinner & Expert Panel: Sa
@@ -545,7 +324,7 @@ URL:https://lu.ma/ai-2xao
 END:VEVENT
 BEGIN:VEVENT
 UID:7a044d95b915@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261211T190000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:« Les Loyautés » de Delphine de Vigan
@@ -556,7 +335,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/qS1TiOz
 END:VEVENT
 BEGIN:VEVENT
 UID:723e3b7b815b@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261211T190000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:SVAIFF 2026 — Paris Edition
@@ -566,7 +345,7 @@ URL:https://lu.ma/w5vvu8jj
 END:VEVENT
 BEGIN:VEVENT
 UID:c91de49068d4@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Lecture Théâtrale: Rangez-vous/Fragments D'un Discours Républica
@@ -578,7 +357,7 @@ URL:https://lu.ma/3epa9q1c
 END:VEVENT
 BEGIN:VEVENT
 UID:a5c0a2dc7896@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261212T100000
 DTEND;TZID=Europe/Paris:20261212T180000
 SUMMARY:Événement Ravel en fête\, spécial Japon au CPA Maurice Ravel
@@ -594,7 +373,7 @@ URL:https://www.paris.fr/evenements/evenement-ravel-en-fete-special-japon-a
 END:VEVENT
 BEGIN:VEVENT
 UID:83765aabd2b6@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261212T103000
 DTEND;TZID=Europe/Paris:20261212T123000
 SUMMARY:Brio x Kore Social Club Morning Coffee Rave SEOUL Style ☕🎧
@@ -604,7 +383,7 @@ URL:https://lu.ma/kore-1159
 END:VEVENT
 BEGIN:VEVENT
 UID:9e4e13c9475f@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261212T150000
 DTEND;TZID=Europe/Paris:20261212T170000
 SUMMARY:Les Maîtres d’art et leurs élèves
@@ -617,7 +396,7 @@ URL:https://www.mcjp.fr/fr/la-mcjp/actualites/les-maitres-d-art-et-leurs-el
 END:VEVENT
 BEGIN:VEVENT
 UID:9b1a3de4b4d9@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261212T150000
 DTEND;TZID=Europe/Paris:20261212T170000
 SUMMARY:📚 XL Offline Reading Party x piano live 🎹 Guillaume Musso | T
@@ -629,7 +408,7 @@ URL:https://lu.ma/4mp02mi5
 END:VEVENT
 BEGIN:VEVENT
 UID:ad2363b910bd@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261212T150000
 DTEND;TZID=Europe/Paris:20261212T170000
 SUMMARY:Las hijas de Felipe : podcast en direct
@@ -643,7 +422,7 @@ URL:https://www.louvre.fr/agenda/las-hijas-de-felipe-podcast-en-direct
 END:VEVENT
 BEGIN:VEVENT
 UID:5dbd89f658d5@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261212T153000
 DTEND;TZID=Europe/Paris:20261212T170000
 SUMMARY:Agatha Christie portée à l'écran
@@ -655,7 +434,7 @@ URL:https://www.paris.fr/evenements/agatha-christie-portee-a-l-ecran-115588
 END:VEVENT
 BEGIN:VEVENT
 UID:ab83ae331d16@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261212T160000
 DTEND;TZID=Europe/Paris:20261212T170000
 SUMMARY:Écoute musicale - Big Science\, de Laurie Anderson
@@ -671,7 +450,7 @@ URL:https://www.paris.fr/evenements/ecoute-musicale-big-science-de-laurie-a
 END:VEVENT
 BEGIN:VEVENT
 UID:51d890a9cdb8@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261212T163000
 DTEND;TZID=Europe/Paris:20261212T173000
 SUMMARY:Concert de Noël
@@ -681,7 +460,7 @@ URL:https://www.citeco.fr/agenda/concert-de-noel
 END:VEVENT
 BEGIN:VEVENT
 UID:e8ef133e37e5@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261212T183000
 DTEND;TZID=Europe/Paris:20261212T203000
 SUMMARY:Newjeans Ditto Season
@@ -691,7 +470,7 @@ URL:https://lu.ma/giykt3aa
 END:VEVENT
 BEGIN:VEVENT
 UID:6f1731ab4a52@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261213T110000
 DTEND;TZID=Europe/Paris:20261213T130000
 SUMMARY:Sunday Morning Read-in
@@ -702,7 +481,7 @@ URL:https://lu.ma/nblw9wf4
 END:VEVENT
 BEGIN:VEVENT
 UID:7b493eea3559@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261213T120000
 DTEND;TZID=Europe/Paris:20261213T140000
 SUMMARY:L'orchestre du campus d'Orsay fête ses 50ans: quand musique et sci
@@ -716,7 +495,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/lorchestre-du-campus-
 END:VEVENT
 BEGIN:VEVENT
 UID:01c67064d037@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261213T120000
 DTEND;TZID=Europe/Paris:20261213T140000
 SUMMARY:Liberation in Prose | Women Writers & Creatives Collective
@@ -726,7 +505,7 @@ URL:https://lu.ma/21rxhocw
 END:VEVENT
 BEGIN:VEVENT
 UID:ce549e919a42@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261213T210000
 DTEND;TZID=Europe/Paris:20261213T230000
 SUMMARY:FAXION NIGHT
@@ -736,7 +515,7 @@ URL:https://lu.ma/713dntta
 END:VEVENT
 BEGIN:VEVENT
 UID:ef707536e69c@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261214T133000
 DTEND;TZID=Europe/Paris:20261214T150000
 SUMMARY:DesignSHS : une plateforme dédiée aux travaux du Laboratoire grap
@@ -749,7 +528,7 @@ URL:https://www.inha.fr/agenda/designshs-design-graphique-recherche-et-patr
 END:VEVENT
 BEGIN:VEVENT
 UID:c1c6724148c6@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261214T150000
 DTEND;TZID=Europe/Paris:20261214T170000
 SUMMARY:La musique
@@ -762,7 +541,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/sortir-de-cette-chambr
 END:VEVENT
 BEGIN:VEVENT
 UID:410cd7b9c65f@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261214T190000
 DTEND;TZID=Europe/Paris:20261214T210000
 SUMMARY:La fabrique de l’Autre : sciences et arts en contexte colonial
@@ -775,7 +554,7 @@ URL:https://www.mnhn.fr/fr/rencontre/la-fabrique-de-l-autre-sciences-et-art
 END:VEVENT
 BEGIN:VEVENT
 UID:e1b4e4bf4ea1@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261215T090000
 DTEND;TZID=Europe/Paris:20261215T180000
 SUMMARY:Tout ce qui brille n’est pas d’or… Stratégies de l’éclat 
@@ -789,7 +568,7 @@ URL:https://www.inha.fr/agenda/tout-ce-qui-brille-nest-pas-dor-strategies-d
 END:VEVENT
 BEGIN:VEVENT
 UID:47ac0c5917b2@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261215T100000
 DTEND;TZID=Europe/Paris:20261215T120000
 SUMMARY:Café creativo de Navidad 🎄
@@ -799,7 +578,7 @@ URL:https://lu.ma/tkp65zsg
 END:VEVENT
 BEGIN:VEVENT
 UID:d18631f9d83b@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261215T120000
 DTEND;TZID=Europe/Paris:20261215T140000
 SUMMARY:Concert-sandwich 15/12/26
@@ -811,7 +590,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/concert-sandwich-15/1
 END:VEVENT
 BEGIN:VEVENT
 UID:4cd49f1774fd@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261215T190000
 DTEND;TZID=Europe/Paris:20261215T210000
 SUMMARY:La fabrique de la modernité
@@ -824,7 +603,7 @@ URL:https://www.paris.fr/evenements/la-fabrique-de-la-modernite-127841
 END:VEVENT
 BEGIN:VEVENT
 UID:392bc628eb76@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261215T200000
 DTEND;TZID=Europe/Paris:20261215T220000
 SUMMARY:Cinq Maîtres en Perspective: Simon Hantaï avec Pierre Wat - Galer
@@ -835,7 +614,7 @@ URL:https://lu.ma/e8vi4klp
 END:VEVENT
 BEGIN:VEVENT
 UID:ef032a508413@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261216T100000
 DTEND;TZID=Europe/Paris:20261216T120000
 SUMMARY:AGORHA : formation à la recherche et à la consultation des ressou
@@ -849,7 +628,7 @@ URL:https://www.inha.fr/agenda/formation-agorha-recherche-peinture-decembre
 END:VEVENT
 BEGIN:VEVENT
 UID:202175320d0e@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261216T100000
 DTEND;TZID=Europe/Paris:20261216T120000
 SUMMARY:Mika Ninagawa with EiM\, Alive with shadows
@@ -859,7 +638,7 @@ URL:https://lu.ma/wfpbyb9g
 END:VEVENT
 BEGIN:VEVENT
 UID:5bdd6f0768ec@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261216T123000
 DTEND;TZID=Europe/Paris:20261216T140000
 SUMMARY:L’enfance dans la photographie japonaise après 1945
@@ -872,7 +651,7 @@ URL:https://www.bnf.fr/fr/agenda/lenfance-dans-la-photographie-japonaise-ap
 END:VEVENT
 BEGIN:VEVENT
 UID:61f45a03c9b8@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261216T150000
 DTEND;TZID=Europe/Paris:20261216T163000
 SUMMARY:Anatomy of (co-)listening practices among people subscribing to a f
@@ -886,7 +665,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/anatomy-of-co-listening-pract
 END:VEVENT
 BEGIN:VEVENT
 UID:edbd15be2954@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261216T160000
 DTEND;TZID=Europe/Paris:20261216T170000
 SUMMARY:Hall en scène : «Veuillez cocher une case»
@@ -899,7 +678,7 @@ URL:https://www.paris.fr/evenements/hall-en-scene-veuillez-cocher-une-case-
 END:VEVENT
 BEGIN:VEVENT
 UID:71480faccbbb@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261216T183000
 DTEND;TZID=Europe/Paris:20261216T203000
 SUMMARY:MANIFESTO
@@ -909,7 +688,7 @@ URL:https://lu.ma/5hddjco0
 END:VEVENT
 BEGIN:VEVENT
 UID:881d48b8df6a@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261216T190000
 DTEND;TZID=Europe/Paris:20261216T210000
 SUMMARY:Un monde fini\, des ressources épuisables
@@ -920,7 +699,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/ue9MVmA
 END:VEVENT
 BEGIN:VEVENT
 UID:3700de51ff98@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261216T190000
 DTEND;TZID=Europe/Paris:20261216T220000
 SUMMARY:JAZZETTE à La Trockette 2.2
@@ -932,7 +711,7 @@ URL:https://www.paris.fr/evenements/jazzette-a-la-trockette-2-2-125707
 END:VEVENT
 BEGIN:VEVENT
 UID:29f8051e2db2@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261216T190000
 DTEND;TZID=Europe/Paris:20261216T220000
 SUMMARY:Mino Cinelu Workshop
@@ -945,7 +724,7 @@ URL:https://www.paris.fr/evenements/mino-cinelu-workshop-127067
 END:VEVENT
 BEGIN:VEVENT
 UID:fdca05d725bd@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261216T200000
 DTEND;TZID=Europe/Paris:20261216T220000
 SUMMARY:🔥 OPEN MIC SCOP 🔥
@@ -956,7 +735,7 @@ URL:https://lu.ma/r4i98ft9
 END:VEVENT
 BEGIN:VEVENT
 UID:92fd7031ba9c@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261217T100000
 DTEND;TZID=Europe/Paris:20261217T120000
 SUMMARY:Les Arts Plastiques à Paris 1
@@ -969,7 +748,7 @@ URL:https://institut-acte.pantheonsorbonne.fr/evenements/arts-plastiques-pa
 END:VEVENT
 BEGIN:VEVENT
 UID:a751fcac3d74@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261217T170000
 DTEND;TZID=Europe/Paris:20261217T190000
 SUMMARY:La BIS présente... Spéciale bicentenaire de la photographie
@@ -982,7 +761,7 @@ URL:https://www.pantheonsorbonne.fr/evenements/la-bis-presente...-speciale-
 END:VEVENT
 BEGIN:VEVENT
 UID:40e52fbd97e0@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261217T183000
 DTEND;TZID=Europe/Paris:20261217T210000
 SUMMARY:Rencontre avec Thierry Jousse : l'Odyssée de David Lynch
@@ -998,7 +777,7 @@ URL:https://www.paris.fr/evenements/rencontre-avec-thierry-jousse-l-odyssee
 END:VEVENT
 BEGIN:VEVENT
 UID:595420e1818a@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261217T190000
 DTEND;TZID=Europe/Paris:20261217T210000
 SUMMARY:Le pari de l’œuvre de Mouna Ouafik et la plateforme Shaeirat
@@ -1009,7 +788,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/MieQELT
 END:VEVENT
 BEGIN:VEVENT
 UID:332eff2bc043@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261217T190000
 DTEND;TZID=Europe/Paris:20261217T210000
 SUMMARY:Lucie Antunes
@@ -1019,23 +798,8 @@ LOCATION:Bpi\, Paris
 URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/krLSG4G
 END:VEVENT
 BEGIN:VEVENT
-UID:aa39a449896f@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261217T190000
-DTEND;TZID=Europe/Paris:20261217T210000
-SUMMARY:Conférence autour de l'exposition "Andy Warhol. La ligne et l'imag
- e" LSF/FR.
-DESCRIPTION:Présentation de l'exposition du Musée du Luxembourg "Andy War
- hol. La ligne et l'image" par Emilie Baracco\, guide conférencière du mu
- sée.\nhttps://www.paris.fr/evenements/conference-autour-de-l-exposition-l
- eonora-carrington-en-partenariat-avec-le-musee-du-luxembourg-117592
-LOCATION:Bibliothèque André Malraux\, 112 rue de Rennes\, 75006 Paris
-URL:https://www.paris.fr/evenements/conference-autour-de-l-exposition-leono
- ra-carrington-en-partenariat-avec-le-musee-du-luxembourg-117592
-END:VEVENT
-BEGIN:VEVENT
 UID:da5665837fea@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261217T190000
 DTEND;TZID=Europe/Paris:20261217T200000
 SUMMARY:La Fabrique de la musique #2 : Lucie Antunes
@@ -1052,8 +816,23 @@ URL:https://www.paris.fr/evenements/la-fabrique-de-la-musique-2-lucie-antun
  es-127828
 END:VEVENT
 BEGIN:VEVENT
+UID:aa39a449896f@paris-academique
+DTSTAMP:20261206T131300Z
+DTSTART;TZID=Europe/Paris:20261217T190000
+DTEND;TZID=Europe/Paris:20261217T210000
+SUMMARY:Conférence autour de l'exposition "Andy Warhol. La ligne et l'imag
+ e" LSF/FR.
+DESCRIPTION:Présentation de l'exposition du Musée du Luxembourg "Andy War
+ hol. La ligne et l'image" par Emilie Baracco\, guide conférencière du mu
+ sée.\nhttps://www.paris.fr/evenements/conference-autour-de-l-exposition-l
+ eonora-carrington-en-partenariat-avec-le-musee-du-luxembourg-117592
+LOCATION:Bibliothèque André Malraux\, 112 rue de Rennes\, 75006 Paris
+URL:https://www.paris.fr/evenements/conference-autour-de-l-exposition-leono
+ ra-carrington-en-partenariat-avec-le-musee-du-luxembourg-117592
+END:VEVENT
+BEGIN:VEVENT
 UID:d11db58feec6@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261217T190000
 DTEND;TZID=Europe/Paris:20261217T210000
 SUMMARY:Fruit Fly — in person meeting\, Paris
@@ -1063,7 +842,7 @@ URL:https://lu.ma/4mzmgj7q
 END:VEVENT
 BEGIN:VEVENT
 UID:8ea9685e74b0@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261217T193000
 DTEND;TZID=Europe/Paris:20261217T213000
 SUMMARY:Light The Year Ahead: A Winter Solstice & Candle-Carving Ritual
@@ -1073,7 +852,7 @@ URL:https://lu.ma/uifp9ccm
 END:VEVENT
 BEGIN:VEVENT
 UID:5c8866f743bd@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261217T200000
 DTEND;TZID=Europe/Paris:20261217T220000
 SUMMARY:ONE SHOT
@@ -1083,7 +862,7 @@ URL:https://lu.ma/a72yuxgf
 END:VEVENT
 BEGIN:VEVENT
 UID:e9baf6c85bf2@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261218T183000
 DTEND;TZID=Europe/Paris:20261218T203000
 SUMMARY:📚 Offline Reading Party | Sapiens | Paris 12e arr.
@@ -1093,7 +872,7 @@ URL:https://lu.ma/the-r0v3
 END:VEVENT
 BEGIN:VEVENT
 UID:420622e2172c@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261218T190000
 DTEND;TZID=Europe/Paris:20261218T220000
 SUMMARY:Micro Test : Concert solidaire
@@ -1105,7 +884,7 @@ URL:https://www.paris.fr/evenements/micro-test-concert-solidaire-128576
 END:VEVENT
 BEGIN:VEVENT
 UID:3e611dcda50e@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261218T193000
 DTEND;TZID=Europe/Paris:20261218T213000
 SUMMARY:🎸 Open Jam Session - Woodbrass x Avalon
@@ -1116,7 +895,7 @@ URL:https://lu.ma/gmnn4xjz
 END:VEVENT
 BEGIN:VEVENT
 UID:6b5716e48054@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261218T203000
 DTEND;TZID=Europe/Paris:20261218T204500
 SUMMARY:Jazz de Noël
@@ -1129,7 +908,7 @@ URL:https://www.paris.fr/evenements/jazz-de-noel-127896
 END:VEVENT
 BEGIN:VEVENT
 UID:5068d169c190@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261219T103000
 DTEND;TZID=Europe/Paris:20261219T113000
 SUMMARY:Trompette !
@@ -1142,7 +921,7 @@ URL:https://www.paris.fr/evenements/trompette-127901
 END:VEVENT
 BEGIN:VEVENT
 UID:e559ef2c1310@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261219T150000
 DTEND;TZID=Europe/Paris:20261219T170000
 SUMMARY:Le Cinéma de Virginia : Cinématch\, le foot au cinéma
@@ -1156,7 +935,7 @@ URL:https://www.paris.fr/evenements/le-cinema-de-virginia-cinematch-le-foot
 END:VEVENT
 BEGIN:VEVENT
 UID:557d40f353e4@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261219T150000
 DTEND;TZID=Europe/Paris:20261219T170000
 SUMMARY:Christmas Bookclub & Secret Santa
@@ -1166,7 +945,7 @@ URL:https://lu.ma/c27leet8
 END:VEVENT
 BEGIN:VEVENT
 UID:61f5b3f52539@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261223T190000
 DTEND;TZID=Europe/Paris:20261223T210000
 SUMMARY:💛 Members Only Wednesdays | #4 Special Party: Journaling & Choco
@@ -1178,7 +957,7 @@ URL:https://lu.ma/the-7x5h
 END:VEVENT
 BEGIN:VEVENT
 UID:c40b125a0a6f@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270104T150000
 DTEND;TZID=Europe/Paris:20270104T170000
 SUMMARY:Adapter un livre
@@ -1191,7 +970,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/sortir-de-cette-chambr
 END:VEVENT
 BEGIN:VEVENT
 UID:25acedb2360b@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270107T213000
 DTEND;TZID=Europe/Paris:20270107T233000
 SUMMARY:Défilé Créateurs
@@ -1201,7 +980,7 @@ URL:https://lu.ma/675w1p8t
 END:VEVENT
 BEGIN:VEVENT
 UID:5e558e15accc@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270108T123000
 DTEND;TZID=Europe/Paris:20270108T143000
 SUMMARY:L’Ivoire Barberini. Restaurer un chef-d’œuvre des collections
@@ -1214,7 +993,7 @@ URL:https://www.louvre.fr/agenda/l-ivoire-barberini-restaurer-un-chef-d-oeu
 END:VEVENT
 BEGIN:VEVENT
 UID:8104c4f833c3@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270108T200000
 DTEND;TZID=Europe/Paris:20270108T220000
 SUMMARY:Concert d'ouverture : La Sultane - André Manoukian et ses invités
@@ -1226,7 +1005,7 @@ URL:https://www.collegedesbernardins.fr/agenda/concert-d-ouverture-la-sulta
 END:VEVENT
 BEGIN:VEVENT
 UID:bf68093e15df@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270108T200000
 DTEND;TZID=Europe/Paris:20270108T220000
 SUMMARY:Dialogues musicaux par André Manoukian – Disputatios musicales d
@@ -1239,7 +1018,7 @@ URL:https://www.collegedesbernardins.fr/agenda/dialogues-musicaux-par-andre
 END:VEVENT
 BEGIN:VEVENT
 UID:fe6d506f9553@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270111T150000
 DTEND;TZID=Europe/Paris:20270111T170000
 SUMMARY:La photographie
@@ -1252,7 +1031,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/sortir-de-cette-chambr
 END:VEVENT
 BEGIN:VEVENT
 UID:7c452be96618@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270112T190000
 DTEND;TZID=Europe/Paris:20270112T203000
 SUMMARY:Arts & Sciences : Péritopie 2
@@ -1263,7 +1042,7 @@ URL:https://www.ens-paris-saclay.fr/agenda/arts-sciences-peritopie-2
 END:VEVENT
 BEGIN:VEVENT
 UID:8bd54c272a01@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270113T100000
 DTEND;TZID=Europe/Paris:20270113T120000
 SUMMARY:Numériser et manipuler les images
@@ -1276,7 +1055,7 @@ URL:https://www.inha.fr/agenda/formation-manipuler-images-recherche-janvier
 END:VEVENT
 BEGIN:VEVENT
 UID:a92a2634d13e@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270113T190000
 DTEND;TZID=Europe/Paris:20270113T210000
 SUMMARY:Formation : Promouvoir un spectacle ou un·e artiste et présenter 
@@ -1296,7 +1075,7 @@ URL:https://www.paris.fr/evenements/formation-promouvoir-un-spectacle-ou-un
 END:VEVENT
 BEGIN:VEVENT
 UID:6c3e383d9991@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270115T123000
 DTEND;TZID=Europe/Paris:20270115T143000
 SUMMARY:La frise de la chasse de la tombe de Philippe II (Grèce)
@@ -1310,7 +1089,7 @@ URL:https://www.louvre.fr/agenda/la-frise-de-la-chasse-de-la-tombe-de-phili
 END:VEVENT
 BEGIN:VEVENT
 UID:757a6c623e4a@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270115T180000
 DTEND;TZID=Europe/Paris:20270115T200000
 SUMMARY:La sculpture européenne dans la collection royale britannique
@@ -1321,8 +1100,25 @@ URL:https://www.louvre.fr/agenda/la-sculpture-europeenne-dans-la-collection
  -royale-britannique
 END:VEVENT
 BEGIN:VEVENT
+UID:43d23daa238a@paris-academique
+DTSTAMP:20261206T131300Z
+DTSTART;TZID=Europe/Paris:20270116T160000
+DTEND;TZID=Europe/Paris:20270116T173000
+SUMMARY:Master classes "Improvisation et musique de la renaissance" de Migu
+ el Henry
+DESCRIPTION:Les conservatoires Erik Satie et Nadia et Lili Boulanger invite
+ nt le luthiste et compositeur\, Miguel Henry pour une série de Master cla
+ sses d'improvisation dans la musique ancienne.\nhttps://www.paris.fr/evene
+ ments/master-classes-improvisation-et-musique-de-la-renaissance-de-miguel-
+ henry-126280
+LOCATION:Conservatoire Municipal Erik Satie\, 135 Bis rue de l’Universit
+ é\, 75007 Paris
+URL:https://www.paris.fr/evenements/master-classes-improvisation-et-musique
+ -de-la-renaissance-de-miguel-henry-126280
+END:VEVENT
+BEGIN:VEVENT
 UID:549bdd9fca7c@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270118T140000
 DTEND;TZID=Europe/Paris:20270118T200000
 SUMMARY:Zurbarán et le paradigme de l’artiste dévot
@@ -1334,7 +1130,7 @@ URL:https://www.louvre.fr/agenda/zurbaran-et-le-paradigme-de-l-artiste-devo
 END:VEVENT
 BEGIN:VEVENT
 UID:335f054997ad@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270118T180000
 DTEND;TZID=Europe/Paris:20270118T200000
 SUMMARY:P*TAIN DE COLIBRI ! - Lancement du livre d'Emilie Proyart
@@ -1345,7 +1141,7 @@ URL:https://lu.ma/3h6ny0vk
 END:VEVENT
 BEGIN:VEVENT
 UID:d701671e69f7@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270118T190000
 DTEND;TZID=Europe/Paris:20270118T210000
 SUMMARY:Sculpture et peinture dans l’Espagne du 17e siècle : concurrence
@@ -1361,7 +1157,7 @@ URL:https://www.louvre.fr/agenda/sculpture-et-peinture-dans-l-espagne-du-17
 END:VEVENT
 BEGIN:VEVENT
 UID:bf480719d384@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270121T180000
 DTEND;TZID=Europe/Paris:20270121T190000
 SUMMARY:L'Illusion
@@ -1372,7 +1168,7 @@ URL:https://institutducerveau.org/agenda/lillusion
 END:VEVENT
 BEGIN:VEVENT
 UID:2b114d275026@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270122T173000
 DTEND;TZID=Europe/Paris:20270122T203000
 SUMMARY:Une soirée avec Erik Berchot - masterclass
@@ -1392,7 +1188,7 @@ URL:https://www.paris.fr/evenements/une-soiree-avec-erik-berchot-masterclas
 END:VEVENT
 BEGIN:VEVENT
 UID:8a558727b44e@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270123T110000
 DTEND;TZID=Europe/Paris:20270123T123000
 SUMMARY:Rencontre avec Marie Docher autour de son livre "Et les familles au
@@ -1412,7 +1208,7 @@ URL:https://www.paris.fr/evenements/rencontre-avec-marie-docher-autour-de-s
 END:VEVENT
 BEGIN:VEVENT
 UID:6f8f5558b967@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270126T190000
 DTEND;TZID=Europe/Paris:20270126T210000
 SUMMARY:Rencontre avec Silvia Naef | “À la recherche d’une modernité 
@@ -1426,7 +1222,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/rencontre-avec-s
 END:VEVENT
 BEGIN:VEVENT
 UID:3ebeabb60786@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270127T093000
 DTEND;TZID=Europe/Paris:20270127T180000
 SUMMARY:Musée / Photographie
@@ -1437,7 +1233,7 @@ URL:https://www.louvre.fr/agenda/musee-photographie
 END:VEVENT
 BEGIN:VEVENT
 UID:b00628eaf868@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270127T190000
 DTEND;TZID=Europe/Paris:20270127T210000
 SUMMARY:Quel avenir pour l'éducation à l'ère de l'IA ?
@@ -1447,7 +1243,7 @@ URL:https://lu.ma/bdzv5oqf
 END:VEVENT
 BEGIN:VEVENT
 UID:e299da71c0a3@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270127T190000
 DTEND;TZID=Europe/Paris:20270127T210000
 SUMMARY:Les musées fantômes de la photographie
@@ -1459,7 +1255,7 @@ URL:https://www.louvre.fr/agenda/les-musees-fantomes-de-la-photographie
 END:VEVENT
 BEGIN:VEVENT
 UID:4b796aa64249@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270128T190000
 DTEND;TZID=Europe/Paris:20270128T210000
 SUMMARY:À la recherche de Monsieur 027\, avec Christophe Bier
@@ -1474,7 +1270,7 @@ URL:https://www.paris.fr/evenements/a-la-recherche-de-monsieur-027-128466
 END:VEVENT
 BEGIN:VEVENT
 UID:b0ba5b0dfe0a@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270128T193000
 DTEND;TZID=Europe/Paris:20270128T210000
 SUMMARY:Conférence « Disputatios musicales » #1 : Les origines orientale
@@ -1488,7 +1284,7 @@ URL:https://www.collegedesbernardins.fr/agenda/conference-disputatios-music
 END:VEVENT
 BEGIN:VEVENT
 UID:5d7988bf3e55@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270129T180000
 DTEND;TZID=Europe/Paris:20270129T200000
 SUMMARY:Collectionner au temps de l’Encyclopédie
@@ -1499,7 +1295,7 @@ URL:https://www.louvre.fr/agenda/collectionner-au-temps-de-l-encyclopedie
 END:VEVENT
 BEGIN:VEVENT
 UID:38f9e7d3b3de@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270130T110000
 DTEND;TZID=Europe/Paris:20270130T123000
 SUMMARY:ApéroDuke | "He loves them madly !" Les chanteuses du Duke par Ber
@@ -1515,7 +1311,7 @@ URL:https://www.paris.fr/evenements/aperoduke-he-loves-them-madly-les-chant
 END:VEVENT
 BEGIN:VEVENT
 UID:4d6d78673f43@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270130T143000
 DTEND;TZID=Europe/Paris:20270130T153000
 SUMMARY:L’ouverture du Centre Pompidou comme si on y était...
@@ -1526,7 +1322,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/CLzjf7u
 END:VEVENT
 BEGIN:VEVENT
 UID:2e49a989eb51@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270130T150000
 DTEND;TZID=Europe/Paris:20270130T180000
 SUMMARY:Ciné-club "Goodbye Julia" de Mohamed Kordofani
@@ -1538,7 +1334,7 @@ URL:https://www.collegedesbernardins.fr/agenda/cine-club-goodbye-julia-de-m
 END:VEVENT
 BEGIN:VEVENT
 UID:d7b2f99368b1@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270130T180000
 DTEND;TZID=Europe/Paris:20270130T190000
 SUMMARY:Masterclasse
@@ -1549,7 +1345,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/5IiHBzL
 END:VEVENT
 BEGIN:VEVENT
 UID:00891536f8db@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:10th Tutorial on Design Theory
@@ -1565,7 +1361,7 @@ URL:https://tutorialondt.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:d2a8baedf519@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270201T123000
 DTEND;TZID=Europe/Paris:20270201T143000
 SUMMARY:La "Vierge de Baroilles" et ses sœurs
@@ -1577,7 +1373,7 @@ URL:https://www.louvre.fr/agenda/la-vierge-de-baroilles-et-ses-soeurs
 END:VEVENT
 BEGIN:VEVENT
 UID:6cb3e05d23e9@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270202T190000
 DTEND;TZID=Europe/Paris:20270202T210000
 SUMMARY:Les Voix Libres - Mathilde Boulay
@@ -1588,7 +1384,7 @@ URL:https://lu.ma/evenem-9b1n
 END:VEVENT
 BEGIN:VEVENT
 UID:325728dd11ee@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270203T180000
 DTEND;TZID=Europe/Paris:20270203T200000
 SUMMARY:Rencontre avec la photographe Ishiuchi Miyako
@@ -1600,8 +1396,25 @@ URL:https://www.mcjp.fr/fr/la-mcjp/actualites/rencontre-avec-la-photographe
  -ishiuchi-miyako
 END:VEVENT
 BEGIN:VEVENT
+UID:33abd715a151@paris-academique
+DTSTAMP:20261206T131300Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:20th SIG Workshop on Design Theory
+DESCRIPTION:The general goal of the Design theory SIG is to organize\, coll
+ ect and support research work that contributes to the renewal of Design th
+ eory by benefiting from new scientific advances\, and by adapting it to hi
+ ghly innovative design situations. The Design Theory SIG evolves along two
+  main directions: the “hard program” (formal design theory) and the 
+ “open program” (design theory and design issues)\nhttps://designtheory
+ .sciencesconf.org
+LOCATION:Mines Paris - PSL\, 60 Boulevard Saint-Michel - 75006 PARIS France
+  - Paris (France)
+URL:https://designtheory.sciencesconf.org
+END:VEVENT
+BEGIN:VEVENT
 UID:26ddc40a2c39@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270204T120000
 DTEND;TZID=Europe/Paris:20270204T140000
 SUMMARY:Spectacle de Stand-Up 04/02/2027
@@ -1613,7 +1426,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/spectacle-de-stand-04
 END:VEVENT
 BEGIN:VEVENT
 UID:6b4fa270852a@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270204T190000
 DTEND;TZID=Europe/Paris:20270204T210000
 SUMMARY:Rencontre avec la saxophoniste Géraldine Laurent | Cycle Le jazz e
@@ -1632,7 +1445,7 @@ URL:https://www.paris.fr/evenements/rencontre-avec-la-saxophoniste-geraldin
 END:VEVENT
 BEGIN:VEVENT
 UID:1936335fd264@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270205T180000
 DTEND;TZID=Europe/Paris:20270205T200000
 SUMMARY:Un témoignage unique des relations artistiques franco-britanniques
@@ -1645,7 +1458,7 @@ URL:https://www.louvre.fr/agenda/un-temoignage-unique-des-relations-artisti
 END:VEVENT
 BEGIN:VEVENT
 UID:1f18be5bf829@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270205T200000
 DTEND;TZID=Europe/Paris:20270205T220000
 SUMMARY:Concert Brooklyn Suite - Zachary Wilder\, Benjamin Lazar\, Ensemble
@@ -1658,7 +1471,7 @@ URL:https://www.collegedesbernardins.fr/agenda/concert-brooklyn-suite---zac
 END:VEVENT
 BEGIN:VEVENT
 UID:4434b28245fb@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270207T150000
 DTEND;TZID=Europe/Paris:20270207T160000
 SUMMARY:Les femmes dans le cinéma d'horreur
@@ -1672,7 +1485,7 @@ URL:https://www.paris.fr/evenements/les-femmes-dans-le-cinema-d-horreur-128
 END:VEVENT
 BEGIN:VEVENT
 UID:17fedb84baaa@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270213T140000
 DTEND;TZID=Europe/Paris:20270213T160000
 SUMMARY:Toshiko Yuasa\, une scientifique francophile
@@ -1685,7 +1498,7 @@ URL:https://www.mcjp.fr/fr/la-mcjp/actualites/toshiko-yuasa-une-scientifiqu
 END:VEVENT
 BEGIN:VEVENT
 UID:629fe10a24da@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270213T150000
 DTEND;TZID=Europe/Paris:20270213T170000
 SUMMARY:Conférence - La science de Jurassic Park
@@ -1699,7 +1512,7 @@ URL:https://www.paris.fr/evenements/conference-la-science-de-jurassic-park-
 END:VEVENT
 BEGIN:VEVENT
 UID:ae61e06137de@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270220T160000
 DTEND;TZID=Europe/Paris:20270220T180000
 SUMMARY:Ca'fête Musicale : les villes
@@ -1712,7 +1525,7 @@ URL:https://www.paris.fr/evenements/ca-fete-musicale-les-villes-128398
 END:VEVENT
 BEGIN:VEVENT
 UID:e887d4e65d43@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270223T120000
 DTEND;TZID=Europe/Paris:20270223T140000
 SUMMARY:Concert-sandwich 23/02/27
@@ -1724,7 +1537,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/concert-sandwich-23/0
 END:VEVENT
 BEGIN:VEVENT
 UID:531b04865b56@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270224T160000
 DTEND;TZID=Europe/Paris:20270224T180000
 SUMMARY:La « tombe de Grenna » à Cyrène et ses sculptures
@@ -1736,7 +1549,7 @@ URL:https://www.louvre.fr/expositions-et-evenements/evenements-activites/la
 END:VEVENT
 BEGIN:VEVENT
 UID:b7dc8c8f9b2b@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270224T190000
 DTEND;TZID=Europe/Paris:20270224T203000
 SUMMARY:Photographier le théâtre : une autre histoire de la photographie 
@@ -1755,7 +1568,7 @@ URL:https://www.paris.fr/evenements/photographier-le-theatre-une-autre-hist
 END:VEVENT
 BEGIN:VEVENT
 UID:fe180f76dfe1@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270224T200000
 DTEND;TZID=Europe/Paris:20270224T220000
 SUMMARY:Concert Songs from the North Country - Rosemary Standley\, Françoi
@@ -1770,7 +1583,7 @@ URL:https://www.collegedesbernardins.fr/agenda/concert-songs-from-the-north
 END:VEVENT
 BEGIN:VEVENT
 UID:ad62849deef0@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270225T123000
 DTEND;TZID=Europe/Paris:20270225T143000
 SUMMARY:Chefs-d'œuvre en argent
@@ -1782,7 +1595,7 @@ URL:https://www.louvre.fr/agenda/chefs-d-oeuvre-en-argent
 END:VEVENT
 BEGIN:VEVENT
 UID:71b3e6b68897@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270226T100000
 DTEND;TZID=Europe/Paris:20270226T120000
 SUMMARY:Marie Duval – « Dreyfus au théâtre et au cinéma : un héros o
@@ -1795,7 +1608,7 @@ URL:https://www.item.ens.fr/marie-duval-dreyfus-au-theatre-et-au-cinema-un-
 END:VEVENT
 BEGIN:VEVENT
 UID:99e57eee444c@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270226T200000
 DTEND;TZID=Europe/Paris:20270226T220000
 SUMMARY:Concert Mayrig - Eva Zaïcik\, David Haroutunian\, Xénia Maliarevi
@@ -1808,7 +1621,7 @@ URL:https://www.collegedesbernardins.fr/agenda/concert-mayrig---eva-zaicik-
 END:VEVENT
 BEGIN:VEVENT
 UID:96042482be72@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270227T150000
 DTEND;TZID=Europe/Paris:20270227T163000
 SUMMARY:L'Intégrale #3 : Ravi Shankar & Philip Glass - Passages
@@ -1822,7 +1635,7 @@ URL:https://www.paris.fr/evenements/l-integrale-3-ravi-shankar-philip-glass
 END:VEVENT
 BEGIN:VEVENT
 UID:2b21223d26da@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270302T120000
 DTEND;TZID=Europe/Paris:20270302T140000
 SUMMARY:Concert-sandwich 02/03/27
@@ -1834,7 +1647,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/concert-sandwich-02/0
 END:VEVENT
 BEGIN:VEVENT
 UID:642f8df5b0ff@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270309T100000
 DTEND;TZID=Europe/Paris:20270309T120000
 SUMMARY:Paris Artisanal Week | Access
@@ -1845,7 +1658,7 @@ URL:https://lu.ma/kyemehkv
 END:VEVENT
 BEGIN:VEVENT
 UID:55477e8a6b85@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270309T173000
 DTEND;TZID=Europe/Paris:20270309T193000
 SUMMARY:Karma Sichoe : broken lineages and inner portraits & Tidinit - Une 
@@ -1859,7 +1672,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/karma-sichoe-broken-lineages-
 END:VEVENT
 BEGIN:VEVENT
 UID:b9a6b828bb34@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270312T190000
 DTEND;TZID=Europe/Paris:20270312T210000
 SUMMARY:Exposabilité de la photographie
@@ -1870,7 +1683,7 @@ URL:https://www.louvre.fr/agenda/exposabilite-de-la-photographie
 END:VEVENT
 BEGIN:VEVENT
 UID:4c334657eff2@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270316T120000
 DTEND;TZID=Europe/Paris:20270316T140000
 SUMMARY:Concert-sandwich 16/03/27
@@ -1882,7 +1695,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/concert-sandwich-16/0
 END:VEVENT
 BEGIN:VEVENT
 UID:5ae397b39990@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270316T123000
 DTEND;TZID=Europe/Paris:20270316T133000
 SUMMARY:Concert de midi : Inspirations saxophone
@@ -1894,7 +1707,7 @@ URL:https://www.collegedesbernardins.fr/agenda/concert-de-midi-inspirations
 END:VEVENT
 BEGIN:VEVENT
 UID:f1d14a1133d4@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270316T183000
 DTEND;TZID=Europe/Paris:20270316T200000
 SUMMARY:Chaillot Rencontre Danse et photographie
@@ -1910,7 +1723,7 @@ URL:https://www.paris.fr/evenements/chaillot-rencontre-danse-et-photographi
 END:VEVENT
 BEGIN:VEVENT
 UID:809d766e84d6@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270318T180000
 DTEND;TZID=Europe/Paris:20270318T190000
 SUMMARY:La dépression
@@ -1921,7 +1734,7 @@ URL:https://institutducerveau.org/agenda/depression
 END:VEVENT
 BEGIN:VEVENT
 UID:03033d5b78f9@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270320T150000
 DTEND;TZID=Europe/Paris:20270320T160000
 SUMMARY:Festival des Heures 2027 - Ensemble Six Voix dans la Nuit
@@ -1933,7 +1746,7 @@ URL:https://www.collegedesbernardins.fr/agenda/festival-des-heures-2027-ens
 END:VEVENT
 BEGIN:VEVENT
 UID:d908b31cfabe@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270322T200000
 DTEND;TZID=Europe/Paris:20270322T220000
 SUMMARY:Festival des Heures 2027 - Concert Printemps Sacré - Ensemble Irin
@@ -1946,7 +1759,7 @@ URL:https://www.collegedesbernardins.fr/agenda/concert-printemps-sacre---en
 END:VEVENT
 BEGIN:VEVENT
 UID:40841cb9728f@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270323T120000
 DTEND;TZID=Europe/Paris:20270323T140000
 SUMMARY:Vuillard\, Théâtres intimes
@@ -1957,7 +1770,7 @@ URL:https://lu.ma/l0q5058h
 END:VEVENT
 BEGIN:VEVENT
 UID:4ee779a05f78@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Rassemblement #5
@@ -1971,7 +1784,7 @@ URL:https://www.paris.fr/evenements/rassemblement-5-112565
 END:VEVENT
 BEGIN:VEVENT
 UID:0e5391dd328f@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Trophées danse & diversité
@@ -1985,7 +1798,7 @@ URL:https://www.paris.fr/evenements/trophees-danse-diversite-112566
 END:VEVENT
 BEGIN:VEVENT
 UID:5baf018dafda@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270325T180000
 DTEND;TZID=Europe/Paris:20270325T200000
 SUMMARY:Les routes de l’image
@@ -1997,7 +1810,7 @@ URL:https://www.college-de-france.fr/fr/agenda/lecon-inaugurale/les-routes-
 END:VEVENT
 BEGIN:VEVENT
 UID:7e3f903b530b@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270325T183000
 DTEND;TZID=Europe/Paris:20270325T193000
 SUMMARY:René Urtreger\, itinéraire d'un enfant caché devenu légende du 
@@ -2011,7 +1824,7 @@ URL:https://www.paris.fr/evenements/rene-urtreger-itineraire-d-un-enfant-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:62e3072c2739@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270326T120000
 DTEND;TZID=Europe/Paris:20270326T140000
 SUMMARY:Turboccidance
@@ -2022,7 +1835,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/turboccidance
 END:VEVENT
 BEGIN:VEVENT
 UID:8bfdfc45dc38@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270330T143000
 DTEND;TZID=Europe/Paris:20270330T163000
 SUMMARY:Une histoire spéculaire de la peinture (1)
@@ -2035,7 +1848,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/une-histoire-speculair
 END:VEVENT
 BEGIN:VEVENT
 UID:419bc0b7b203@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270331T100000
 DTEND;TZID=Europe/Paris:20270331T120000
 SUMMARY:Matérialités du reflet pictural (1)
@@ -2048,7 +1861,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/materialites-du-re
 END:VEVENT
 BEGIN:VEVENT
 UID:ddcdd7985661@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270331T123000
 DTEND;TZID=Europe/Paris:20270331T133000
 SUMMARY:Concert de midi : Komitas\, Piazzolla et Schubert avec le Quatuor A
@@ -2061,7 +1874,7 @@ URL:https://www.collegedesbernardins.fr/agenda/concert-de-midi-komitas-piaz
 END:VEVENT
 BEGIN:VEVENT
 UID:77e5a7c062f5@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270331T200000
 DTEND;TZID=Europe/Paris:20270331T220000
 SUMMARY:Concert Djiyo - Ablaye Cissoko et Cyrille Brotto
@@ -2073,7 +1886,7 @@ URL:https://www.collegedesbernardins.fr/agenda/concert-djiyo-ablaye-cissoko
 END:VEVENT
 BEGIN:VEVENT
 UID:8e91f520b527@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270407T140000
 DTEND;TZID=Europe/Paris:20270407T160000
 SUMMARY:Les collections patrimoniales de la bibliothèque
@@ -2086,7 +1899,7 @@ URL:https://www.inha.fr/agenda/formation-collections-patrimoniales-biblioth
 END:VEVENT
 BEGIN:VEVENT
 UID:37b6ae9caff9@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270418T183000
 DTEND;TZID=Europe/Paris:20270418T193000
 SUMMARY:Jazz et mélodies juives
@@ -2098,7 +1911,7 @@ URL:https://www.paris.fr/evenements/jazz-et-melodies-juives-125397
 END:VEVENT
 BEGIN:VEVENT
 UID:59a4896feffa@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270419T124500
 DTEND;TZID=Europe/Paris:20270419T134500
 SUMMARY:Redécouvrir Le Retour du fils prodigue de Rembrandt
@@ -2110,7 +1923,7 @@ URL:https://www.collegedesbernardins.fr/agenda/redecouvrir-le-retour-du-fil
 END:VEVENT
 BEGIN:VEVENT
 UID:b4e739ffc5bf@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270420T100000
 DTEND;TZID=Europe/Paris:20270420T120000
 SUMMARY:Une histoire spéculaire de la peinture (2)
@@ -2123,7 +1936,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/une-histoire-speculair
 END:VEVENT
 BEGIN:VEVENT
 UID:c0264a51cc03@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270420T120000
 DTEND;TZID=Europe/Paris:20270420T140000
 SUMMARY:Concert-sandwich 20/04/27
@@ -2135,7 +1948,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/concert-sandwich-20/0
 END:VEVENT
 BEGIN:VEVENT
 UID:13f2ad91f4dd@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270421T100000
 DTEND;TZID=Europe/Paris:20270421T120000
 SUMMARY:Matérialités du reflet pictural (2)
@@ -2148,7 +1961,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/materialites-du-re
 END:VEVENT
 BEGIN:VEVENT
 UID:d0568b5ff4a4@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270421T100000
 DTEND;TZID=Europe/Paris:20270421T120000
 SUMMARY:Fondation Vuitton Collection The Broad
@@ -2159,7 +1972,7 @@ URL:https://lu.ma/5284avf7
 END:VEVENT
 BEGIN:VEVENT
 UID:963fa14d3045@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270421T140000
 DTEND;TZID=Europe/Paris:20270421T160000
 SUMMARY:Les collections patrimoniales de la bibliothèque
@@ -2172,7 +1985,7 @@ URL:https://www.inha.fr/agenda/formation-collections-patrimoniales-biblioth
 END:VEVENT
 BEGIN:VEVENT
 UID:eb9ed1452961@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270423T200000
 DTEND;TZID=Europe/Paris:20270423T220000
 SUMMARY:Concert Le Souffle des cordes - Renaud Garcia-Fons
@@ -2184,7 +1997,7 @@ URL:https://www.collegedesbernardins.fr/agenda/concert-le-souffle-des-corde
 END:VEVENT
 BEGIN:VEVENT
 UID:f8abe335b4a7@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270427T100000
 DTEND;TZID=Europe/Paris:20270427T120000
 SUMMARY:Une histoire spéculaire de la peinture (3)
@@ -2197,7 +2010,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/une-histoire-speculair
 END:VEVENT
 BEGIN:VEVENT
 UID:d6fbd8d43c09@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270428T100000
 DTEND;TZID=Europe/Paris:20270428T120000
 SUMMARY:Matérialités du reflet pictural (3)
@@ -2210,7 +2023,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/materialites-du-re
 END:VEVENT
 BEGIN:VEVENT
 UID:6366a61b8f73@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270503T124500
 DTEND;TZID=Europe/Paris:20270503T134500
 SUMMARY:Les femmes en bleu et rose du jeune Pablo Picasso
@@ -2222,7 +2035,7 @@ URL:https://www.collegedesbernardins.fr/agenda/les-femmes-en-bleu-et-rose-d
 END:VEVENT
 BEGIN:VEVENT
 UID:cdcaada30d1b@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270504T100000
 DTEND;TZID=Europe/Paris:20270504T120000
 SUMMARY:Une histoire spéculaire de la peinture (4)
@@ -2235,7 +2048,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/une-histoire-speculair
 END:VEVENT
 BEGIN:VEVENT
 UID:07cec346c04f@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270505T100000
 DTEND;TZID=Europe/Paris:20270505T120000
 SUMMARY:Matérialités du reflet pictural (4)
@@ -2248,7 +2061,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/materialites-du-re
 END:VEVENT
 BEGIN:VEVENT
 UID:2fb7c2a20962@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270511T100000
 DTEND;TZID=Europe/Paris:20270511T120000
 SUMMARY:Une histoire spéculaire de la peinture (5)
@@ -2261,7 +2074,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/une-histoire-speculair
 END:VEVENT
 BEGIN:VEVENT
 UID:ca0ad4b16652@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Rencontres C.A.L.I.P.S.O. Chaillot × TMNlab : Art vivant et enviro
@@ -2280,7 +2093,7 @@ URL:https://www.paris.fr/evenements/rencontres-c-a-l-i-p-s-o-chaillot-x-tmn
 END:VEVENT
 BEGIN:VEVENT
 UID:a600eb7cd5d0@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270512T100000
 DTEND;TZID=Europe/Paris:20270512T120000
 SUMMARY:Matérialités du reflet pictural (5)
@@ -2293,7 +2106,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/materialites-du-re
 END:VEVENT
 BEGIN:VEVENT
 UID:7a8ca271bbd9@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270512T200000
 DTEND;TZID=Europe/Paris:20270512T220000
 SUMMARY:Concert Here and Now - Walid Ben Selim et Marie-Marguerite Cano
@@ -2305,7 +2118,7 @@ URL:https://www.collegedesbernardins.fr/agenda/concert-here-and-now---walid
 END:VEVENT
 BEGIN:VEVENT
 UID:e2a5e3c90765@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270513T193000
 DTEND;TZID=Europe/Paris:20270513T210000
 SUMMARY:RENVERSER LA TABLE avec Victoire Tuaillon – Comment « danser à 
@@ -2321,7 +2134,7 @@ URL:https://www.paris.fr/evenements/renverser-la-table-avec-victoire-tuaill
 END:VEVENT
 BEGIN:VEVENT
 UID:331ca37f0b28@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270518T100000
 DTEND;TZID=Europe/Paris:20270518T120000
 SUMMARY:Une histoire spéculaire de la peinture (6)
@@ -2334,7 +2147,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/une-histoire-speculair
 END:VEVENT
 BEGIN:VEVENT
 UID:ccf20ddbdca6@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270519T100000
 DTEND;TZID=Europe/Paris:20270519T120000
 SUMMARY:Matérialités du reflet pictural (6)
@@ -2347,7 +2160,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/materialites-du-re
 END:VEVENT
 BEGIN:VEVENT
 UID:f63e4a8ea877@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270520T180000
 DTEND;TZID=Europe/Paris:20270520T190000
 SUMMARY:La mémoire dans tous ses états
@@ -2358,7 +2171,7 @@ URL:https://institutducerveau.org/agenda/memoire-dans-tous-ses-etats
 END:VEVENT
 BEGIN:VEVENT
 UID:a58f69408494@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270526T123000
 DTEND;TZID=Europe/Paris:20270526T133000
 SUMMARY:Concert de midi : de Falla\, Fauré et Bernstein avec Alexandra Bid
@@ -2371,7 +2184,7 @@ URL:https://www.collegedesbernardins.fr/agenda/concert-de-midi-de-falla-fau
 END:VEVENT
 BEGIN:VEVENT
 UID:e7b642d8974f@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270605T170000
 DTEND;TZID=Europe/Paris:20270605T230000
 SUMMARY:Carte blanche au Fauvettes City Club
@@ -2386,7 +2199,7 @@ URL:https://www.paris.fr/evenements/carte-blanche-au-fauvettes-city-club-11
 END:VEVENT
 BEGIN:VEVENT
 UID:db9809af2538@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20270610T200000
 DTEND;TZID=Europe/Paris:20270610T220000
 SUMMARY:Concert Sarabande soufie - The Modal Experience Ensemble\, Keyvan C

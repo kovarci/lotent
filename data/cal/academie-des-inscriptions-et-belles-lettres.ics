@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a77bece53bd6@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261204T153000
-DTEND;TZID=Europe/Paris:20261204T173000
-SUMMARY:Aristote\, Aristotélisme et médecine ancienne
-DESCRIPTION:Note d’information de M. Philip van der Eijk\, correspondant 
- étranger de l’Académie : « Aristote\, Aristotélisme et médecine anc
- ienne ».\nhttps://aibl.fr/seances/vendredi-4-decembre-2026/
-LOCATION:Institut de France\, 23 quai de Conti\, Paris 6e
-URL:https://aibl.fr/seances/vendredi-4-decembre-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:9419b260c204@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261204T153000
-DTEND;TZID=Europe/Paris:20261204T173000
-SUMMARY:Le corbeau\, le faucon et la taupe : une joute de fables animalièr
- es dans la biographie géorgienne du roi ibère Vaxtang Gorgasali
-DESCRIPTION:Communication de M. Nicolas Preud’homme\, sous le patronage d
- e M. Jean-Pierre MAHÉ : « Le corbeau\, le faucon et la taupe : une joute
-  de fables animalières dans la biographie géorgienne du roi ibère Vaxta
- ng Gorgasali ».\nhttps://aibl.fr/seances/vendredi-4-decembre-2026/
-LOCATION:Institut de France\, 23 quai de Conti\, Paris 6e
-URL:https://aibl.fr/seances/vendredi-4-decembre-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:b808dca58cf6@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261211T153000
 DTEND;TZID=Europe/Paris:20261211T173000
 SUMMARY:À propos du catalogue illustré des livres rares chinois du fonds 
@@ -65,7 +39,7 @@ URL:https://aibl.fr/seances/vendredi-11-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:93e731f17b0a@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261211T153000
 DTEND;TZID=Europe/Paris:20261211T173000
 SUMMARY:Un demi-siècle de recherche et de coopération en Libye : la Missi
@@ -80,7 +54,7 @@ URL:https://aibl.fr/seances/vendredi-11-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:47e2a1561c0a@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261218T153000
 DTEND;TZID=Europe/Paris:20261218T173000
 SUMMARY:Inscriptions byzantines de Carie : documents inédits appartenant a
@@ -94,7 +68,7 @@ URL:https://aibl.fr/seances/vendredi-18-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:ab81b06b8674@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261218T153000
 DTEND;TZID=Europe/Paris:20261218T173000
 SUMMARY:Retour sur le lieu de la mort d’Alcibiade et le pèlerinage de l

@@ -23,35 +23,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:4f0ddd2e1f69@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Campus Louvre : les étudiants deviennent médiateurs culturels
-DESCRIPTION:Le vendredi 4 décembre 2026\, les étudiants du master Métier
- s culturels du texte et de l’image de l’Université Sorbonne Paris Nor
- d participeront à la nocturne Campus Louvre. À travers leur projet intit
- ulé « L’art en toutes lettres »\, ils inviteront les visiteurs à red
- écouvrir les peintures hollandaises du XVIIe siècle en explorant les mes
- sages dissimulés au cœur des œuvres. Cette immersion au…\nhttps://www
- .univ-spn.fr/events/campus-louvre-les-etudiants-deviennent-mediateurs-cult
- urels/
-LOCATION:Université Sorbonne Paris Nord\, 99 avenue Jean-Baptiste Clément
- \, Villetaneuse
-URL:https://www.univ-spn.fr/events/campus-louvre-les-etudiants-deviennent-m
- ediateurs-culturels/
-END:VEVENT
-BEGIN:VEVENT
-UID:3bd7641a4495@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:[Cirque] Ten Thousand Hours
-DESCRIPTION:https://www.univ-spn.fr/events/https-www-lavillette-com-manifes
- tations-gravity-other-myths-26-27/
-LOCATION:Grande Halle de la Villette\, Paris 19
-URL:https://www.univ-spn.fr/events/https-www-lavillette-com-manifestations-
- gravity-other-myths-26-27/
-END:VEVENT
 END:VCALENDAR

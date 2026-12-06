@@ -24,49 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dcc99e7d7cde@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261204T133000
-DTEND;TZID=Europe/Paris:20261204T153000
-SUMMARY:Karl Mannheim et la sociologie aujourd’hui
-DESCRIPTION:Journée d'études\nhttps://www.ehess.fr/jcms/319671_JEvent/fr/
- karl-mannheim-et-la-sociologie-aujourd-hui
-LOCATION:EHESS\, 54 boulevard Raspail\, Paris 6e
-URL:https://www.ehess.fr/jcms/319671_JEvent/fr/karl-mannheim-et-la-sociolog
- ie-aujourd-hui
-END:VEVENT
-BEGIN:VEVENT
-UID:63ab4d5aae92@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261204T183000
-DTEND;TZID=Europe/Paris:20261204T203000
-SUMMARY:Une histoire de Paris. Pollutions\, économie & inégalités enviro
- nnementales aux XVIIIᵉ et XIXᵉ siècles
-DESCRIPTION:Conférence · Rencontre\nhttps://www.ehess.fr/jcms/317433_JEve
- nt/fr/une-histoire-de-paris-pollutions-economie-inegalites-environnemental
- es-aux-xviii-et-xix-siecles
-LOCATION:EHESS\, 54 boulevard Raspail\, Paris 6e
-URL:https://www.ehess.fr/jcms/317433_JEvent/fr/une-histoire-de-paris-pollut
- ions-economie-inegalites-environnementales-aux-xviii-et-xix-siecles
-END:VEVENT
-BEGIN:VEVENT
-UID:029d862fdea2@paris-academique
-DTSTAMP:20261205T131557Z
-DTSTART;TZID=Europe/Paris:20261204T190000
-DTEND;TZID=Europe/Paris:20261204T210000
-SUMMARY:L'ennemi intérieur et la Nation : spectacle "la Marseillaise en br
- ef" d'après les travaux de Gérard Noiriel
-DESCRIPTION:Théâtre\nhttps://www.ehess.fr/jcms/321836_JEvent/fr/l-ennemi-
- interieur-et-la-nation-spectacle-la-marseillaise-en-bref-d-apres-les-trava
- ux-de-gerard-noiriel
-LOCATION:Montreuil\, EHESS
-URL:https://www.ehess.fr/jcms/321836_JEvent/fr/l-ennemi-interieur-et-la-nat
- ion-spectacle-la-marseillaise-en-bref-d-apres-les-travaux-de-gerard-noirie
- l
-END:VEVENT
-BEGIN:VEVENT
 UID:3afc0f008bf0@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261208T113000
 DTEND;TZID=Europe/Paris:20261208T133000
 SUMMARY:Atelier-rencontre de l'IISMM "Penser le droit et l’État en Iran"
@@ -78,7 +37,7 @@ URL:https://www.ehess.fr/jcms/323165_JEvent/fr/atelier-rencontre-de-l-iismm
 END:VEVENT
 BEGIN:VEVENT
 UID:8a1bb38da24d@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261209T120000
 DTEND;TZID=Europe/Paris:20261209T140000
 SUMMARY:Atelier-rencontre de l'IISMM "Changer d’alphabet. Turquie 1850-19
@@ -91,7 +50,7 @@ URL:https://www.ehess.fr/jcms/302060_JEvent/fr/atelier-rencontre-de-l-iismm
 END:VEVENT
 BEGIN:VEVENT
 UID:e931f209406d@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261209T173000
 DTEND;TZID=Europe/Paris:20261209T193000
 SUMMARY:Voix aux Chapitres #24 autour de l'ouvrage "Coluche"
@@ -103,7 +62,7 @@ URL:https://www.ehess.fr/jcms/296757_JEvent/fr/voix-aux-chapitres-24-autour
 END:VEVENT
 BEGIN:VEVENT
 UID:f41ef83512d7@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261209T183000
 DTEND;TZID=Europe/Paris:20261209T203000
 SUMMARY:Écologismes des guerres et des conflits au Moyen-Orient et en Méd
@@ -116,7 +75,7 @@ URL:https://www.ehess.fr/jcms/319184_JEvent/fr/ecologismes-des-guerres-et-d
 END:VEVENT
 BEGIN:VEVENT
 UID:86b1986cf948@paris-academique
-DTSTAMP:20261205T131557Z
+DTSTAMP:20261206T131300Z
 DTSTART;TZID=Europe/Paris:20261215T090000
 DTEND;TZID=Europe/Paris:20261215T110000
 SUMMARY:Les violences en milieux éducatifs : quelle histoire\, quelles act
