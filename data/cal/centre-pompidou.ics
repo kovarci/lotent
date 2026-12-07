@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:008c51cebbac@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20261210T190000
 DTEND;TZID=Europe/Paris:20261210T210000
 SUMMARY:Végétal et gourmand : cuisiner autrement au quotidien
@@ -36,7 +36,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/suYr5EL
 END:VEVENT
 BEGIN:VEVENT
 UID:7a044d95b915@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20261211T190000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:« Les Loyautés » de Delphine de Vigan
@@ -47,7 +47,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/qS1TiOz
 END:VEVENT
 BEGIN:VEVENT
 UID:cffb90eef28b@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20261214T090000
 DTEND;TZID=Europe/Paris:20261214T123000
 SUMMARY:Les entretiens du nouveau monde industriel 2026
@@ -58,7 +58,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/cauaYl3
 END:VEVENT
 BEGIN:VEVENT
 UID:881d48b8df6a@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20261216T190000
 DTEND;TZID=Europe/Paris:20261216T210000
 SUMMARY:Un monde fini\, des ressources épuisables
@@ -69,7 +69,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/ue9MVmA
 END:VEVENT
 BEGIN:VEVENT
 UID:595420e1818a@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20261217T190000
 DTEND;TZID=Europe/Paris:20261217T210000
 SUMMARY:Le pari de l’œuvre de Mouna Ouafik et la plateforme Shaeirat
@@ -80,7 +80,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/MieQELT
 END:VEVENT
 BEGIN:VEVENT
 UID:332eff2bc043@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20261217T190000
 DTEND;TZID=Europe/Paris:20261217T210000
 SUMMARY:Lucie Antunes
@@ -91,7 +91,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/krLSG4G
 END:VEVENT
 BEGIN:VEVENT
 UID:79da64812f30@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20270130T110000
 DTEND;TZID=Europe/Paris:20270130T120000
 SUMMARY:L’histoire sonore du Centre Pompidou
@@ -102,7 +102,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/Bkau90m
 END:VEVENT
 BEGIN:VEVENT
 UID:4d6d78673f43@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20270130T143000
 DTEND;TZID=Europe/Paris:20270130T153000
 SUMMARY:L’ouverture du Centre Pompidou comme si on y était...
@@ -113,7 +113,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/CLzjf7u
 END:VEVENT
 BEGIN:VEVENT
 UID:6ed024dfb259@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20270130T150000
 DTEND;TZID=Europe/Paris:20270130T170000
 SUMMARY:Poésie sonore\, et alors ?
@@ -124,7 +124,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/JxMmaZp
 END:VEVENT
 BEGIN:VEVENT
 UID:d7b2f99368b1@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20270130T180000
 DTEND;TZID=Europe/Paris:20270130T190000
 SUMMARY:Masterclasse

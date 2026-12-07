@@ -23,4 +23,83 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:58f7aaff36a9@paris-academique
+DTSTAMP:20261207T151158Z
+DTSTART;TZID=Europe/Paris:20261207T170000
+DTEND;TZID=Europe/Paris:20261207T174500
+SUMMARY:[Séance en visioconférence] Cours de bien-être – renforcement 
+ musculaire & mobilité
+DESCRIPTION:Le DAPS propose des séances de bien-être en visioconférence 
+ pour favoriser la pratique d'une activité physique régulière et entrete
+ nir une dynamique sportive au quotidien. Dans le cadre de ses séances de 
+ bien-être\, le Département des activités physiques et sportives (DAPS) 
+ propose un cours de renforcement musculaire et de mobilité animé par Chr
+ istopher Fixot. Cette séance est accessible à…\nhttps://www.univ-spn.f
+ r/events/seance-en-visioconference-cours-de-bien-etre-renforcement-muscula
+ ire-mobilite/
+LOCATION:En visioconférence (Teams)\, Université Sorbonne Paris Nord\, 99
+  avenue Jean-Baptiste Clément\, Villetaneuse
+URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
+ etre-renforcement-musculaire-mobilite/
+END:VEVENT
+BEGIN:VEVENT
+UID:f12734ac9220@paris-academique
+DTSTAMP:20261207T151158Z
+DTSTART;TZID=Europe/Paris:20261208T180000
+DTEND;TZID=Europe/Paris:20261208T200000
+SUMMARY:[Séance en visioconférence] Cours de bien-être – relaxation ex
+ press
+DESCRIPTION:Le DAPS propose des séances de bien-être en visioconférence 
+ pour favoriser la pratique d'une activité physique régulière et entrete
+ nir une dynamique sportive au quotidien. Dans le cadre de ses séances de 
+ bien-être\, le Département des activités physiques et sportives (DAPS) 
+ propose un cours de yoga relaxation animé par Iman Miaci. Cette séance e
+ st accessible à distance via Microsoft Teams. Lien…\nhttps://www.univ-s
+ pn.fr/events/seance-en-visioconference-cours-de-bien-etre-relaxation-expre
+ ss/
+LOCATION:En visioconférence (Teams)\, Université Sorbonne Paris Nord\, 99
+  avenue Jean-Baptiste Clément\, Villetaneuse
+URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
+ etre-relaxation-express/
+END:VEVENT
+BEGIN:VEVENT
+UID:d510e230022e@paris-academique
+DTSTAMP:20261207T151158Z
+DTSTART;TZID=Europe/Paris:20261209T123000
+DTEND;TZID=Europe/Paris:20261209T133000
+SUMMARY:[Séance en visioconférence] Cours de bien-être – atelier respi
+ ration
+DESCRIPTION:Le DAPS propose des séances de bien-être en visioconférence 
+ pour favoriser la pratique d'une activité physique régulière et entrete
+ nir une dynamique sportive au quotidien. Dans le cadre de ses séances de 
+ bien-être\, le Département des activités physiques et sportives (DAPS) 
+ propose un atelier respiration animé par Vincent Langard et Aurélien Mar
+ chesi. Cette séance est accessible à distance via…\nhttps://www.univ-s
+ pn.fr/events/seance-en-visioconference-cours-de-bien-etre-atelier-respirat
+ ion-2/
+LOCATION:En visioconférence (Teams)\, Université Sorbonne Paris Nord\, 99
+  avenue Jean-Baptiste Clément\, Villetaneuse
+URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
+ etre-atelier-respiration-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e321f3d92d6@paris-academique
+DTSTAMP:20261207T151158Z
+DTSTART;TZID=Europe/Paris:20261209T150000
+DTEND;TZID=Europe/Paris:20261209T160000
+SUMMARY:[Séance en visioconférence] Cours de bien-être – abdos fessier
+ s
+DESCRIPTION:Le DAPS propose des séances de bien-être en visioconférence 
+ pour favoriser la pratique d'une activité physique régulière et entrete
+ nir une dynamique sportive au quotidien. Dans le cadre de ses séances de 
+ bien-être\, le Département des activités physiques et sportives (DAPS) 
+ propose ce vendredi un cours d'abdos fessiers animé par Lobna Ben Niha. L
+ e cours est accessible à distance via Microsoft…\nhttps://www.univ-spn.
+ fr/events/seance-en-visioconference-cours-de-bien-etre-abdos-fessiers/
+LOCATION:En visioconférence (Teams)\, Université Sorbonne Paris Nord\, 99
+  avenue Jean-Baptiste Clément\, Villetaneuse
+URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
+ etre-abdos-fessiers/
+END:VEVENT
 END:VCALENDAR

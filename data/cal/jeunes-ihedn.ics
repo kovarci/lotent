@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9465ad33be04@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20261209T184500
 DTEND;TZID=Europe/Paris:20261209T204500
 SUMMARY:Table ronde sur les dépendances spatiales européennes et les levi
@@ -39,7 +39,7 @@ URL:https://www.jeunes-ihedn.org/events/table-ronde-sur-les-dependances-spa
 END:VEVENT
 BEGIN:VEVENT
 UID:c8ba821ffdb4@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20261209T193000
 DTEND;TZID=Europe/Paris:20261209T213000
 SUMMARY:Popote Générale

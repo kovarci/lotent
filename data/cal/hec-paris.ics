@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cbf1069e06ae@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20261211T111500
 DTEND;TZID=Europe/Paris:20261211T131500
 SUMMARY:What is the Value of Censored Data? An Exact Analysis for the Data-
@@ -40,7 +40,7 @@ URL:https://www.hec.edu/fr/faculte-et-recherche/evenements/what-value-censo
 END:VEVENT
 BEGIN:VEVENT
 UID:bc80c8c7829d@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20261214T140000
 DTEND;TZID=Europe/Paris:20261214T160000
 SUMMARY:Conférence Droits Humains et Entreprises 2026
@@ -56,7 +56,7 @@ URL:https://www.hec.edu/fr/center-society-organizations-so/evenements/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:90611a25e459@paris-academique
-DTSTAMP:20261207T091114Z
+DTSTAMP:20261207T151158Z
 DTSTART;TZID=Europe/Paris:20261218T111500
 DTEND;TZID=Europe/Paris:20261218T131500
 SUMMARY:Online Selection via Linear Programming
