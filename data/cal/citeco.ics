@@ -24,30 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:35268876bfb2@paris-academique
-DTSTAMP:20261206T131300Z
-DTSTART;TZID=Europe/Paris:20261205T150000
-DTEND;TZID=Europe/Paris:20261205T160000
-SUMMARY:Le Pouvoir de la destruction créatrice
-DESCRIPTION:https://www.citeco.fr/agenda/le-pouvoir-de-la-destruction-creat
- rice
-LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
-URL:https://www.citeco.fr/agenda/le-pouvoir-de-la-destruction-creatrice
-END:VEVENT
-BEGIN:VEVENT
-UID:addaabaec5d5@paris-academique
-DTSTAMP:20261206T131300Z
-DTSTART;TZID=Europe/Paris:20261205T163000
-DTEND;TZID=Europe/Paris:20261205T173000
-SUMMARY:Le débat mouvant : Parlons d’innovation !
-DESCRIPTION:https://www.citeco.fr/agenda/le-debat-mouvant-parlons-dinnovati
- on
-LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
-URL:https://www.citeco.fr/agenda/le-debat-mouvant-parlons-dinnovation
-END:VEVENT
-BEGIN:VEVENT
 UID:2dc42e27c97b@paris-academique
-DTSTAMP:20261206T131300Z
+DTSTAMP:20261207T091114Z
 DTSTART;TZID=Europe/Paris:20261206T150000
 DTEND;TZID=Europe/Paris:20261206T170000
 SUMMARY:Her – Spike Jonze
@@ -57,7 +35,7 @@ URL:https://www.citeco.fr/agenda/her-spike-jonze
 END:VEVENT
 BEGIN:VEVENT
 UID:4c17cd569339@paris-academique
-DTSTAMP:20261206T131300Z
+DTSTAMP:20261207T091114Z
 DTSTART;TZID=Europe/Paris:20261206T163000
 DTEND;TZID=Europe/Paris:20261206T173000
 SUMMARY:Les chemins de l’innovation
@@ -67,7 +45,7 @@ URL:https://www.citeco.fr/agenda/les-chemins-de-linnovation
 END:VEVENT
 BEGIN:VEVENT
 UID:a7b195ffad2c@paris-academique
-DTSTAMP:20261206T131300Z
+DTSTAMP:20261207T091114Z
 DTSTART;TZID=Europe/Paris:20261212T100000
 DTEND;TZID=Europe/Paris:20261212T190000
 SUMMARY:Noël 2026 à la Cité de l'Économie
@@ -77,7 +55,7 @@ URL:https://www.citeco.fr/agenda/noel-2026-la-cite-de-leconomie
 END:VEVENT
 BEGIN:VEVENT
 UID:51d890a9cdb8@paris-academique
-DTSTAMP:20261206T131300Z
+DTSTAMP:20261207T091114Z
 DTSTART;TZID=Europe/Paris:20261212T163000
 DTEND;TZID=Europe/Paris:20261212T173000
 SUMMARY:Concert de Noël
@@ -87,7 +65,7 @@ URL:https://www.citeco.fr/agenda/concert-de-noel
 END:VEVENT
 BEGIN:VEVENT
 UID:bdf9815edfba@paris-academique
-DTSTAMP:20261206T131300Z
+DTSTAMP:20261207T091114Z
 DTSTART;TZID=Europe/Paris:20261213T100000
 DTEND;TZID=Europe/Paris:20261213T180000
 SUMMARY:Noël 2026 à la Cité de l'Économie

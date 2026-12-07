@@ -65,7 +65,10 @@
   48.853898,
   2.329021
  ],
- "la maison de la conversation, 12 rue maurice grimaud, 75018 paris, france": null,
+ "la maison de la conversation, 12 rue maurice grimaud, 75018 paris, france": [
+  48.90034,
+  2.337249
+ ],
  "5 6, 75019 worben, france": null,
  "tours": [
   48.852242,
@@ -6524,5 +6527,33 @@
  "amphi ullmann (bâtiment monod) — institut pasteur, 25-28 rue du docteur roux, paris 15e": [
   48.840778,
   2.311264
+ ],
+ "carte blanche, 32 rue bichat, 75010 paris, france": [
+  48.871227,
+  2.368322
+ ],
+ "the heavenway, 33 av. du roule, 92200 neuilly-sur-seine, france": [
+  48.881777,
+  2.279877
+ ],
+ "216 faubourg, 216 rue du faubourg saint-honoré, 75008 paris, france": [
+  48.875621,
+  2.303964
+ ],
+ "bbp pigalle, 1 rue de bruxelles, 75009 paris, france": [
+  48.883577,
+  2.331973
+ ],
+ "tour de babel - librairie italienne, 10 rue du roi de sicile, 75004 paris, france": [
+  48.855802,
+  2.36005
+ ],
+ "agora locations de salles formations bien-etre, 65 rue desnouettes, 75015 paris, france": [
+  48.835465,
+  2.286174
+ ],
+ "lumya, 7 rue des apennins, 75017 paris, france": [
+  48.890367,
+  2.321537
  ]
 }
