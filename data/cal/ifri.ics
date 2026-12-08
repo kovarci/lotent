@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4678262cff57@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T093000
-DTEND;TZID=Europe/Paris:20261207T110000
-SUMMARY:Les États-Unis\, la Chine et le derisking dans un moment de « sta
- bilité stratégique »
-DESCRIPTION:Séminaire\nhttps://www.ifri.org/fr/les-etats-unis-la-chine-et-
- le-derisking-dans-un-moment-de-stabilite-strategique
-LOCATION:Ifri\, 27 rue de la Procession\, Paris 15e
-URL:https://www.ifri.org/fr/les-etats-unis-la-chine-et-le-derisking-dans-un
- -moment-de-stabilite-strategique
-END:VEVENT
-BEGIN:VEVENT
 UID:6aaa5c616987@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T173000
 DTEND;TZID=Europe/Paris:20261209T190000
 SUMMARY:Souveraineté et compétitivité : quel budget pour l’Europe de d
@@ -51,7 +38,7 @@ URL:https://www.ifri.org/fr/souverainete-et-competitivite-quel-budget-pour-
 END:VEVENT
 BEGIN:VEVENT
 UID:24751857749a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T123000
 DTEND;TZID=Europe/Paris:20261210T140000
 SUMMARY:Le virage militaire de la tech : quelle autonomie stratégique pour
@@ -65,7 +52,7 @@ URL:https://www.ifri.org/fr/le-virage-militaire-de-la-tech-quelle-autonomie
 END:VEVENT
 BEGIN:VEVENT
 UID:ab4596835334@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T090000
 DTEND;TZID=Europe/Paris:20261214T103000
 SUMMARY:Perspectives des petits réacteurs modulaires et derniers développ
@@ -79,7 +66,7 @@ URL:https://www.ifri.org/fr/perspectives-des-petits-reacteurs-modulaires-et
 END:VEVENT
 BEGIN:VEVENT
 UID:90075459a7b6@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270114T123000
 DTEND;TZID=Europe/Paris:20270114T140000
 SUMMARY:Télécommunications spatiales : les défis de l’autonomie strat
@@ -93,7 +80,7 @@ URL:https://www.ifri.org/fr/telecommunications-spatiales-les-defis-de-lauto
 END:VEVENT
 BEGIN:VEVENT
 UID:250f1250b260@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270208T143000
 DTEND;TZID=Europe/Paris:20270208T163000
 SUMMARY:Conférence navale de Paris 2027 | Systèmes habités et dronisés 

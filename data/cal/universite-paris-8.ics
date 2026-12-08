@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8146c8eba826@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Atelier d’expression - Trouver sa voix
-DESCRIPTION:https://www.univ-paris8.fr/Ateliers-d-expression-Trouver-sa-voi
- x
-LOCATION:Université Paris 8\, 2 rue de la Liberté\, Saint-Denis
-URL:https://www.univ-paris8.fr/Ateliers-d-expression-Trouver-sa-voix
-END:VEVENT
-BEGIN:VEVENT
-UID:63cccd7f609f@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T091500
-DTEND;TZID=Europe/Paris:20261207T174500
-SUMMARY:No end in sight ? Russia’s wartime order and its consequences for
-  Europe
-DESCRIPTION:https://www.univ-paris8.fr/No-end-in-sight-Russia-s-wartime-ord
- er-and-its-consequences-for-Europe
-LOCATION:Université Paris 8\, 2 rue de la Liberté\, Saint-Denis
-URL:https://www.univ-paris8.fr/No-end-in-sight-Russia-s-wartime-order-and-i
- ts-consequences-for-Europe
-END:VEVENT
-BEGIN:VEVENT
 UID:84a0035c37e7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Projection : Une vie manifeste
@@ -59,7 +35,7 @@ URL:https://www.univ-paris8.fr/Projection-Une-vie-manifeste
 END:VEVENT
 BEGIN:VEVENT
 UID:616cfd93963c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Ciné-club - Le jour et la nuit - Saison 2026-2027
@@ -71,7 +47,7 @@ URL:https://www.univ-paris8.fr/Cine-club-Le-jour-et-la-nuit-Saison-2026-202
 END:VEVENT
 BEGIN:VEVENT
 UID:a59bb7fca88f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:ERUA Day 2026
@@ -81,7 +57,7 @@ URL:https://www.univ-paris8.fr/ERUA-Day-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:02c2437ea717@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T180000
 DTEND;TZID=Europe/Paris:20261209T210000
 SUMMARY:Séminaire : Arts\, écologies\, décroissances
@@ -92,7 +68,7 @@ URL:https://www.univ-paris8.fr/Seminaire-Arts-ecologies-decroissances-10861
 END:VEVENT
 BEGIN:VEVENT
 UID:7a0cea55c740@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Ce que le cinéma français doit aux femmes. Dialogues entre archiv
@@ -104,7 +80,7 @@ URL:https://www.univ-paris8.fr/Ce-que-le-cinema-francais-doit-aux-femmes
 END:VEVENT
 BEGIN:VEVENT
 UID:8fb3144c9a81@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T103000
 DTEND;TZID=Europe/Paris:20261210T180000
 SUMMARY:La bibliothèque francophone : poésie de Palestine
@@ -116,7 +92,7 @@ URL:https://www.univ-paris8.fr/La-bibliotheque-francophone-poesie-de-Palest
 END:VEVENT
 BEGIN:VEVENT
 UID:4b578ace8006@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Comment décrire une société en période de globalisation ?
@@ -128,7 +104,7 @@ URL:https://www.univ-paris8.fr/Comment-decrire-une-societe-en-periode-de-gl
 END:VEVENT
 BEGIN:VEVENT
 UID:46ec23d4176c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Escrituras y Formas del Descentramiento de la Hispanofonía Global
@@ -140,7 +116,7 @@ URL:https://www.univ-paris8.fr/Seminaire-en-ligne-Escrituras-y-Formas-del-D
 END:VEVENT
 BEGIN:VEVENT
 UID:4ebeed7be5da@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Manifestation scientifique et artistique - Le Navire de Thésée ve
@@ -153,7 +129,7 @@ URL:https://www.univ-paris8.fr/Manifestation-scientifique-et-artistique-Le-
 END:VEVENT
 BEGIN:VEVENT
 UID:bc98f734bbe8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Data sur le pouce
@@ -164,7 +140,7 @@ URL:https://www.univ-paris8.fr/Les-rendez-vous-de-la-BU-Data-sur-le-pouce
 END:VEVENT
 BEGIN:VEVENT
 UID:8f7ca3591f23@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Permanences RePOD
@@ -175,7 +151,7 @@ URL:https://www.univ-paris8.fr/La-BU-vous-accueille-aux-permanences-RePOD
 END:VEVENT
 BEGIN:VEVENT
 UID:1e323efe93c9@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271009
 SUMMARY:Lancement de l’appel à projets Fonds vert 2027

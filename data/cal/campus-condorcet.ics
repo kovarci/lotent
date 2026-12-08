@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:614e6c40c7fc@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T113000
-DTEND;TZID=Europe/Paris:20261207T123000
-SUMMARY:L'open source en pratique : versionner son code avec Git\, le parta
- ger sur GitHub/GitLab et l’archiver dans Software Heritage
-DESCRIPTION:https://www.campus-condorcet.fr/fr/agenda/lopen-source-en-prati
- que-versionner-son-code-avec-git-le-partager-sur-github-gitlab-et-larchive
- r-dans-software-heritage
-LOCATION:Campus Condorcet\, 8 cours des Humanités\, Aubervilliers
-URL:https://www.campus-condorcet.fr/fr/agenda/lopen-source-en-pratique-vers
- ionner-son-code-avec-git-le-partager-sur-github-gitlab-et-larchiver-dans-s
- oftware-heritage
-END:VEVENT
-BEGIN:VEVENT
 UID:7e2ec1c02034@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T080000
 DTEND;TZID=Europe/Paris:20261210T200000
 SUMMARY:Diversités pastorales
@@ -51,7 +36,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/diversites-pastorales
 END:VEVENT
 BEGIN:VEVENT
 UID:6ec37ecdeaac@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T090000
 DTEND;TZID=Europe/Paris:20261210T163000
 SUMMARY:Colloque sur le système prostitutionnel
@@ -61,7 +46,7 @@ URL:https://www.campus-condorcet.fr
 END:VEVENT
 BEGIN:VEVENT
 UID:feb0d126cbe9@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261211T083000
 DTEND;TZID=Europe/Paris:20261211T180000
 SUMMARY:IIIe Rencontre pluridisciplinaire des colombianistes en France – 
@@ -74,7 +59,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/iiie-rencontre-pluridisciplin
 END:VEVENT
 BEGIN:VEVENT
 UID:3b80b0311a0c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261211T093000
 DTEND;TZID=Europe/Paris:20261211T194500
 SUMMARY:Extrêmes droites - numérique et informatique
@@ -86,7 +71,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/extremes-droites-numerique-et
 END:VEVENT
 BEGIN:VEVENT
 UID:fcf5cbf5b0f6@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T090000
 DTEND;TZID=Europe/Paris:20261215T170000
 SUMMARY:Jewish Figures in Transit: Liminality\, Conversion\, and Religious 
@@ -99,7 +84,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/jewish-figures-in-transit-lim
 END:VEVENT
 BEGIN:VEVENT
 UID:e3335aaea54b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T140000
 DTEND;TZID=Europe/Paris:20261215T160000
 SUMMARY:Permanence RePOD en décembre
@@ -110,7 +95,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/permanence-repod-en-decembre
 END:VEVENT
 BEGIN:VEVENT
 UID:61f45a03c9b8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261216T150000
 DTEND;TZID=Europe/Paris:20261216T163000
 SUMMARY:Anatomy of (co-)listening practices among people subscribing to a f
@@ -124,7 +109,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/anatomy-of-co-listening-pract
 END:VEVENT
 BEGIN:VEVENT
 UID:7d62fc03843d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270112T173000
 DTEND;TZID=Europe/Paris:20270112T193000
 SUMMARY:Terrain d'entente
@@ -135,7 +120,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/terrain-dentente
 END:VEVENT
 BEGIN:VEVENT
 UID:3000707220a6@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270114T130000
 DTEND;TZID=Europe/Paris:20270114T140000
 SUMMARY:Bugba du Burkina Faso : les chemins comme mémoire
@@ -147,7 +132,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/bugba-du-burkina-faso-les-che
 END:VEVENT
 BEGIN:VEVENT
 UID:341fb659f551@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270126T173000
 DTEND;TZID=Europe/Paris:20270126T193000
 SUMMARY:Guangzhou\, une nouvelle ère
@@ -158,7 +143,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/guanzhou-une-nouvelle-ere
 END:VEVENT
 BEGIN:VEVENT
 UID:eb9f457196d0@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270128T160000
 DTEND;TZID=Europe/Paris:20270128T180000
 SUMMARY:Quand les féministes recourent à la violence
@@ -170,7 +155,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/quand-les-feministes-recouren
 END:VEVENT
 BEGIN:VEVENT
 UID:72aad5cf1093@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270130T100000
 DTEND;TZID=Europe/Paris:20270130T120000
 SUMMARY:Café psychanalytique
@@ -181,7 +166,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/cafe-psychanalytique-3
 END:VEVENT
 BEGIN:VEVENT
 UID:9c47da6d68d5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270202T173000
 DTEND;TZID=Europe/Paris:20270202T193000
 SUMMARY:Seen Unseen : an anthology of (auto)censorship
@@ -193,7 +178,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/seen-unseen-an-anthology-of-a
 END:VEVENT
 BEGIN:VEVENT
 UID:6c07fceb1b6b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270225T160000
 DTEND;TZID=Europe/Paris:20270225T180000
 SUMMARY:Solidarités européennes face à la dictature dans la péninsule i
@@ -206,7 +191,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/solidarites-europeennes-face-
 END:VEVENT
 BEGIN:VEVENT
 UID:55477e8a6b85@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270309T173000
 DTEND;TZID=Europe/Paris:20270309T193000
 SUMMARY:Karma Sichoe : broken lineages and inner portraits & Tidinit - Une 
@@ -220,7 +205,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/karma-sichoe-broken-lineages-
 END:VEVENT
 BEGIN:VEVENT
 UID:711bccd61dc9@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270318T160000
 DTEND;TZID=Europe/Paris:20270318T180000
 SUMMARY:Mobilisations féministes contre les violences faites aux femmes
@@ -232,7 +217,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/mobilisations-feministes-cont
 END:VEVENT
 BEGIN:VEVENT
 UID:95c695bd9ab5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270327T100000
 DTEND;TZID=Europe/Paris:20270327T120000
 SUMMARY:Café psychanalytique
@@ -243,7 +228,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/cafe-psychanalytique-4
 END:VEVENT
 BEGIN:VEVENT
 UID:e3699fce8256@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270420T173000
 DTEND;TZID=Europe/Paris:20270420T193000
 SUMMARY:Nacemos de la tierra
@@ -254,7 +239,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/nacemos-de-la-tierra
 END:VEVENT
 BEGIN:VEVENT
 UID:4161ecab367b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270511T173000
 DTEND;TZID=Europe/Paris:20270511T193000
 SUMMARY:Entre les lignes & Madidi : vivre dans une forêt protégée
@@ -266,7 +251,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/entre-les-lignes-madidi-vivre
 END:VEVENT
 BEGIN:VEVENT
 UID:172a7078667b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270518T173000
 DTEND;TZID=Europe/Paris:20270518T193000
 SUMMARY:Le journal de Sasha
@@ -277,7 +262,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/le-journal-de-sasha
 END:VEVENT
 BEGIN:VEVENT
 UID:0822a96bbb19@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270529T100000
 DTEND;TZID=Europe/Paris:20270529T120000
 SUMMARY:Café psychanalytique
@@ -288,7 +273,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/cafe-psychanalytique-5
 END:VEVENT
 BEGIN:VEVENT
 UID:78986092d87b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270601T173000
 DTEND;TZID=Europe/Paris:20270601T193000
 SUMMARY:Halesi. Un dieu-lieu & Sansari. La déesse et le corona en Himalaya
@@ -300,7 +285,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/halesi-un-dieu-lieu-sansari-l
 END:VEVENT
 BEGIN:VEVENT
 UID:65dc8d30b30b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270608T173000
 DTEND;TZID=Europe/Paris:20270608T193000
 SUMMARY:Paroles de Travailleuses / Words of Working Women - Grande Marée
@@ -312,7 +297,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/paroles-de-travailleuses-word
 END:VEVENT
 BEGIN:VEVENT
 UID:34e4f7da7ac8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270626T100000
 DTEND;TZID=Europe/Paris:20270626T120000
 SUMMARY:Café psychanalytique

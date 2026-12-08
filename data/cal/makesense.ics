@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:44bba0d33daa@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Devenir bénévole à la Maison du Zéro Déchet
-DESCRIPTION:Organisé par Jeanne Chaplain — Une centaine de bénévoles p
- articipent à l’animation de la Maison du Zéro D\nhttps://chiche.makese
- nse.org/events/e/devenir-benevole-a-la-maison-du-zero-dechet-6aca33f71e36a
- e00080500b7
-LOCATION:1 Pass. Jaqueline Giraud\, 75012 Paris\, France
-URL:https://chiche.makesense.org/events/e/devenir-benevole-a-la-maison-du-z
- ero-dechet-6aca33f71e36ae00080500b7
-END:VEVENT
-BEGIN:VEVENT
 UID:26b70ed28f45@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Construire la trame de mon CV📍Paris 13
@@ -52,23 +38,8 @@ URL:https://chiche.makesense.org/events/e/construire-la-trame-de-mon-cvpari
  s-13-6aaaa965ca9188000759ca4f
 END:VEVENT
 BEGIN:VEVENT
-UID:46e8ad000a37@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261208T110000
-DTEND;TZID=Europe/Paris:20261208T130000
-SUMMARY:Se repérer dans les procédures collectives - tout ce que vous vou
- lez savoir et ce qu'on ne vous a jamais dit
-DESCRIPTION:Organisé par Paloma Baumgartner — Renaud a fermé le Social 
- Bar en octobre\, après dix ans. Il vient raconter comment il a vu les sig
- naux venir\, ce qu'il a décidé\, et comment il a organisé la sortie san
- s brûler ce qu'il avait construit. Paco\, avocat\, met les mots du droit 
- sur tout ç\nhttps://chiche.makesense.org/events
-LOCATION:11 Rue Biscornet\, 75012 Paris\, France
-URL:https://chiche.makesense.org/events
-END:VEVENT
-BEGIN:VEVENT
 UID:4b8dd67a201e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T110000
 DTEND;TZID=Europe/Paris:20261208T130000
 SUMMARY:Activ'Go - Réfléchir à la mise en œuvre de son projet entrepren
@@ -83,7 +54,7 @@ URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:af80a6a93d70@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T110000
 DTEND;TZID=Europe/Paris:20261208T130000
 SUMMARY:Mémoires vives : se souvenir des exclusions d’hier pour agir auj
@@ -97,8 +68,23 @@ LOCATION:3bis Rue Papin\, 75003 Paris\, France
 URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
+UID:46e8ad000a37@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20261208T110000
+DTEND;TZID=Europe/Paris:20261208T130000
+SUMMARY:Se repérer dans les procédures collectives - tout ce que vous vou
+ lez savoir et ce qu'on ne vous a jamais dit
+DESCRIPTION:Organisé par Paloma Baumgartner — Renaud a fermé le Social 
+ Bar en octobre\, après dix ans. Il vient raconter comment il a vu les sig
+ naux venir\, ce qu'il a décidé\, et comment il a organisé la sortie san
+ s brûler ce qu'il avait construit. Paco\, avocat\, met les mots du droit 
+ sur tout ç\nhttps://chiche.makesense.org/events
+LOCATION:11 Rue Biscornet\, 75012 Paris\, France
+URL:https://chiche.makesense.org/events
+END:VEVENT
+BEGIN:VEVENT
 UID:204cda8e7983@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T183000
 DTEND;TZID=Europe/Paris:20261208T210000
 SUMMARY:IA en sociétés : qu'avons nous besoin d'apprendre ensemble ?
@@ -114,7 +100,7 @@ URL:https://chiche.makesense.org/events/e/ia-en-societes-quavons-nous-besoi
 END:VEVENT
 BEGIN:VEVENT
 UID:8fcc17b2d17c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🏠Et toi\, tu connais notre maison ? - makesense space
@@ -129,7 +115,7 @@ URL:https://chiche.makesense.org/events/e/et-toi-tu-connais-notre-maison-ma
 END:VEVENT
 BEGIN:VEVENT
 UID:e9045aebdf04@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T142000
 DTEND;TZID=Europe/Paris:20261210T162000
 SUMMARY:Atelier - Concevoir son bénévolat

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2efd15332f6f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T183000
 DTEND;TZID=Europe/Paris:20261208T220000
 SUMMARY:Égalité des chances : Dauphine à l’heure des possibles
@@ -40,7 +40,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/soiree-
 END:VEVENT
 BEGIN:VEVENT
 UID:367fcb23d40b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T190000
 DTEND;TZID=Europe/Paris:20261209T203000
 SUMMARY:Fail Night 8ème édition
@@ -54,7 +54,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/default
 END:VEVENT
 BEGIN:VEVENT
 UID:db55a04083fc@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T183000
 DTEND;TZID=Europe/Paris:20261210T203000
 SUMMARY:Mensuel de l'Afrique | Le Face à Face : Dauphine & ses Dauphinoise
@@ -70,7 +70,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/mensuel
 END:VEVENT
 BEGIN:VEVENT
 UID:2dc5cb3bd409@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261211T083000
 DTEND;TZID=Europe/Paris:20261211T163000
 SUMMARY:Hydrogène décarboné : quel marché ? Quelle régulation ?
@@ -85,7 +85,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/hydroge
 END:VEVENT
 BEGIN:VEVENT
 UID:ad9556a8a658@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261211T171500
 DTEND;TZID=Europe/Paris:20261211T193000
 SUMMARY:Table ronde « La liberté de création en danger ? »
@@ -100,7 +100,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/table-r
 END:VEVENT
 BEGIN:VEVENT
 UID:87042c06dfea@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T174500
 DTEND;TZID=Europe/Paris:20261215T201500
 SUMMARY:Projection - documentaire : Éclaireurs
@@ -115,7 +115,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/project
 END:VEVENT
 BEGIN:VEVENT
 UID:8a6e5d933de8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261216T180000
 DTEND;TZID=Europe/Paris:20261216T200000
 SUMMARY:L’intelligence artificielle au travail : une transformation ingou
@@ -130,8 +130,21 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/lintell
  igence-artificielle-au-travail-une-transformation-ingouvernable
 END:VEVENT
 BEGIN:VEVENT
+UID:1c97f17d0159@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20270123T090000
+DTEND;TZID=Europe/Paris:20270123T170000
+SUMMARY:Samedi des lycéennes et lycéens
+DESCRIPTION:Assistez aux conférences de présentation des Licences\, anim
+ ées par les équipes pédagogiques.\nhttps://dauphine.psl.eu/samedi-des-l
+ yceens
+LOCATION:Université Paris Dauphine\, Place du Maréchal de Lattre de Tassi
+ gny\, Paris 16e
+URL:https://dauphine.psl.eu/samedi-des-lyceens
+END:VEVENT
+BEGIN:VEVENT
 UID:1fe8d2e157ff@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270130T160000
 DTEND;TZID=Europe/Paris:20270130T200000
 SUMMARY:Découvrez le Master 2 Ingénierie juridique et fiscale du dirigean
@@ -146,8 +159,21 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/decouvr
  ez-le-master-2-ingenierie-juridique-et-fiscale-du-dirigeant
 END:VEVENT
 BEGIN:VEVENT
+UID:c1efb09de2a4@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20270201T173000
+DTEND;TZID=Europe/Paris:20270201T193000
+SUMMARY:Les Journées des Masters
+DESCRIPTION:Découvrez l'ensemble de l'offre de Masters et posez vos questi
+ ons aux enseignants-chercheurs et étudiants.\nhttps://dauphine.psl.eu/jou
+ rnee-des-masters
+LOCATION:Université Paris Dauphine\, Place du Maréchal de Lattre de Tassi
+ gny\, Paris 16e
+URL:https://dauphine.psl.eu/journee-des-masters
+END:VEVENT
+BEGIN:VEVENT
 UID:c7640486a003@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:Appel à communications: 3e conférence "Propriété\, contrôle et

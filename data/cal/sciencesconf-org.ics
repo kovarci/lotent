@@ -24,83 +24,28 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:b9caef9b7c19@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:6ème Journée Automnale du Management International
+DESCRIPTION:Colloque\nhttps://jami2026.sciencesconf.org/
+LOCATION:Paris (France)
+URL:https://jami2026.sciencesconf.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:8adeb5ec2ab1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Complexity Days 2026
-DESCRIPTION:The aim of the Complexity Days is to gain a perspective on rese
- arch in complexity theory in France\, bring together researchers working i
- n the area(s)\, let them present their interests and results and be a foru
- m to exchange about techniques and challenges. The event is a continuation
-  of the Complexity Days held in Paris in 2023\, while strengthening its in
- ternational dimension through…\nhttps://complexitydays.sciencesconf.org
-LOCATION:Université Paris Cité\, Campus Grands Moulins\, Turing Amphithea
- ter (France)
-URL:https://complexitydays.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
-UID:f41105b77a54@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Semaine Data-SHS Paris-Saclay 2026
-DESCRIPTION:Organisée par les plateformes universitaires de données (PUD)
-  depuis 2019 et avec le réseau des correspondants Huma-Num depuis 2025\, 
- la Semaine Data-SHS est coordonnée à l'échelle nationale par les IR* Pr
- ogedo et Huma-Num\, avec l'IR RnMSH (les Maisons des Sciences sociales et 
- des Humanités et leur réseau). Cette semaine propose une série de conf
- érences\, de présentations\, d'ateliers et de…\nhttps://datashs26-pudp
- s.sciencesconf.org
-LOCATION:- ENS Paris-Saclay\, Université Évry Paris-Saclay\, UVSQ (France
- )
-URL:https://datashs26-pudps.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
-UID:24566aef3970@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:12th EFOR Meeting\, with CELPHEDIA & EMBRC-Fr
-DESCRIPTION:Day 1 (December 7): Plenary Thematic Sessions : (1) Models for 
- studying rare diseases (2) How to use AI and deep learning to improve anal
- ysis on model organisms (3) Community session: The future of research infr
- astructures dedicated to model organisms Day 2 (December 8): Parallel Work
- shops Each workshop will focus on a specific class of models: (1) Rodents 
- (2) Fish models (3) Xenopus models (4)…\nhttps://efor2026.sciencesconf.o
- rg
-LOCATION:FIAP Paris 30 Rue Cabanis 75014 Paris (France)
-URL:https://efor2026.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
-UID:3951ba6cf445@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:6e Journée Automnale du Management International
-DESCRIPTION:La Journée Automnale du Management International - JAMI Depuis
-  plusieurs années\, la JAMI propose de rassembler doctorants et jeunes do
- cteurs travaillant sur la thématique du management international (MI). Co
- mme l’an passé\, la JAMI et la Revue Management International (rang 2 F
- NEGE) s’associent pour proposer à ses participants un Paper Development
-  Workshop (PDW) dédié. Cet évènement interactif…\nhttps://jami2026.s
- ciencesconf.org
-LOCATION:IAE Paris - Sorbonne - Paris (France)
-URL:https://jami2026.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
-UID:47e4ce36a1a7@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:ChooseFIRST - Choose France International Research & Science Talent
-DESCRIPTION:Colloque\nhttps://choose1rst.sciencesconf.org/
+DESCRIPTION:Colloque\nhttps://complexitydays.sciencesconf.org/
 LOCATION:Paris (France)
-URL:https://choose1rst.sciencesconf.org/
+URL:https://complexitydays.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:867bc113fda2@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:13e journée thématique du réseau
@@ -116,7 +61,7 @@ URL:https://refrain13.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:eca3fb48199e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:REFRAIN13 : 13e journée du réseau
@@ -125,8 +70,25 @@ LOCATION:Salle Vasari\, INHA - Paris (France)
 URL:https://refrain13.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:49ec485d86cd@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Microbiomes 2026
+DESCRIPTION:Le CNRS organise le mercredi 9 décembre 2026 un colloque inter
+ disciplinaire sur le thème du Microbiome au siège du CNRS à Paris (3 ru
+ e Michel-Ange\, 75016). Porté par la Mission pour les Initiatives Transve
+ rses et Interdisciplinaires (MITI) et la Direction de Relation avec les En
+ treprises (DRE) du CNRS\, celui-ci a pour objectif de faire interagir les 
+ acteurs académiques et économiques sur le…\nhttps://microbiomes.scienc
+ esconf.org
+LOCATION:Auditorium du siège du CNRS à Paris (3 rue Michel-Ange\, 75016) 
+ (France)
+URL:https://microbiomes.sciencesconf.org
+END:VEVENT
+BEGIN:VEVENT
 UID:397db50cb4ea@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:3rd Workshop on Artificial Intelligence with and for Learning Scien
@@ -143,25 +105,24 @@ LOCATION:Sorbonne Université - Campus Pierre et Marie Curie - 4 place Juss
 URL:https://wails2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
-UID:49ec485d86cd@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Microbiomes 2026
-DESCRIPTION:Le CNRS organise le mercredi 9 décembre 2026 un colloque inter
- disciplinaire sur le thème du Microbiome au siège du CNRS à Paris (3 ru
- e Michel-Ange\, 75016). Porté par la Mission pour les Initiatives Transve
- rses et Interdisciplinaires (MITI) et la Direction de Relation avec les En
- treprises (DRE) du CNRS\, celui-ci a pour objectif de faire interagir les 
- acteurs académiques et économiques sur le…\nhttps://microbiomes.scienc
- esconf.org
-LOCATION:Auditorium du siège du CNRS à Paris (3 rue Michel-Ange\, 75016) 
- (France)
-URL:https://microbiomes.sciencesconf.org
+UID:3c8359bde8e5@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Exclamation: form(s) and function(s)
+DESCRIPTION:This conference seeks to refine our understanding of the relati
+ onship between form and meaning in exclamative structures. It aims to prov
+ ide as comprehensive an account as possible of form-meaning correspondence
+ s in exclamatives by bringing together scholarly contributions on a broad 
+ range of languages and corpora. A key challenge lies in the terminological
+  ambiguity of the term exclamation as…\nhttps://exclamatives.sciencescon
+ f.org
+LOCATION:Sorbonne Université\, Paris (France)
+URL:https://exclamatives.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:6c60d07e1611@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Colloque Mobilités actives
@@ -173,7 +134,7 @@ URL:https://mobactives.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:0dc929563ac6@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:16th Annual Conference on Immigration in OECD Countries
@@ -190,7 +151,7 @@ URL:https://immigoecd16.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:3171b6101d4e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:ChooseFIRST - Choose France International Research & Science Talent
@@ -207,51 +168,8 @@ LOCATION:Palais des Congrès (salle Passy) - 2\, Place Maillot) - 7pm-9pm -
 URL:https://choose1rst.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
-UID:a5fae12135ff@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Journée d'automne de la DCO 2026
-DESCRIPTION:Journée d'Automne 2026 de la Division de Chimie Organique de l
- a Société Chimique de France\nhttps://dco-automne2026.sciencesconf.org
-LOCATION:Université Paris Cité\, 12 rue de l'école de médecine\, 75006 
- Paris - France - Paris (France)
-URL:https://dco-automne2026.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
-UID:2ad263fbdcd3@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:International Workshop on Engineering of Quantum Emitter Properties
-  (EQEP) - 12th Edition
-DESCRIPTION:EQEP aims at gathering once per year leading experts and young 
- scientists involved in this challenging and lively field. It is the perfec
- t forum to discuss recent advances\, identify physical bottlenecks and mit
- igation strategies\, and foster new collaborations between participants.\n
- https://eqep2026.sciencesconf.org
-LOCATION:- Palaiseau (France)
-URL:https://eqep2026.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
-UID:3c8359bde8e5@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Exclamation: form(s) and function(s)
-DESCRIPTION:This conference seeks to refine our understanding of the relati
- onship between form and meaning in exclamative structures. It aims to prov
- ide as comprehensive an account as possible of form-meaning correspondence
- s in exclamatives by bringing together scholarly contributions on a broad 
- range of languages and corpora. A key challenge lies in the terminological
-  ambiguity of the term exclamation as…\nhttps://exclamatives.sciencescon
- f.org
-LOCATION:Sorbonne Université\, Paris (France)
-URL:https://exclamatives.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
 UID:7f51c7a3a5d8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:2026 - Maths-physics meeting on solitons in condensates and polarit
@@ -267,8 +185,35 @@ LOCATION:Amphi Darboux - Institut Henri Poincaré - 15 rue P et M Curie- Pa
 URL:https://soliton2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
+UID:a5fae12135ff@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Journée d'automne de la DCO 2026
+DESCRIPTION:Journée d'Automne 2026 de la Division de Chimie Organique de l
+ a Société Chimique de France\nhttps://dco-automne2026.sciencesconf.org
+LOCATION:Université Paris Cité\, 12 rue de l'école de médecine\, 75006 
+ Paris - France - Paris (France)
+URL:https://dco-automne2026.sciencesconf.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2ad263fbdcd3@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:International Workshop on Engineering of Quantum Emitter Properties
+  (EQEP) - 12th Edition
+DESCRIPTION:EQEP aims at gathering once per year leading experts and young 
+ scientists involved in this challenging and lively field. It is the perfec
+ t forum to discuss recent advances\, identify physical bottlenecks and mit
+ igation strategies\, and foster new collaborations between participants.\n
+ https://eqep2026.sciencesconf.org
+LOCATION:- Palaiseau (France)
+URL:https://eqep2026.sciencesconf.org
+END:VEVENT
+BEGIN:VEVENT
 UID:266be4f0275d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Construire les mobilités actives de demain : recherche\, société
@@ -279,7 +224,7 @@ URL:https://mobactives.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ba6ee2e826db@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Words in Space: HTR\, Computer Vision\, and the Spatial Dimensions 
@@ -295,8 +240,24 @@ LOCATION:Campus Condorcet - Centre des colloques - Aubervilliers (France)
 URL:https://mermaid2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
+UID:21018199b66e@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Sociétés en transition(s) : quels fronts de recherche ?
+DESCRIPTION:Ce colloque visera notamment à : - Ouvrir le dialogue entre le
+ s communautés académiques et les acteurs et actrices de la société\, e
+ n s’appuyant sur les travaux menés lors des ateliers précédents \; - 
+ Structurer les échanges autour des questions clés issues des séminaires
+  (ex. : temporalités des transitions\, rôle des intermédiaires entre sc
+ ience et société\,..) \; - Favoriser les discussions via des…\nhttps:/
+ /colloque-soc.sciencesconf.org
+LOCATION:Siège du CNRS\, 3 rue Michel Ange - Paris (France)
+URL:https://colloque-soc.sciencesconf.org
+END:VEVENT
+BEGIN:VEVENT
 UID:1010e3d106a8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:International Conference on Molecular Electronics (ElecMol)
@@ -312,7 +273,7 @@ URL:https://elecmol26.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:4f6b17d2999d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Conférence des 10 ans de la Ville du Quart d'Heure
@@ -324,7 +285,7 @@ URL:https://10years15mc.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:733b8d78a48b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:7th Financial Economic Meeting FEM-2026
@@ -338,24 +299,8 @@ LOCATION:Paris La Défense\, France (France)
 URL:https://fem2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
-UID:21018199b66e@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Sociétés en transition(s) : quels fronts de recherche ?
-DESCRIPTION:Ce colloque visera notamment à : - Ouvrir le dialogue entre le
- s communautés académiques et les acteurs et actrices de la société\, e
- n s’appuyant sur les travaux menés lors des ateliers précédents \; - 
- Structurer les échanges autour des questions clés issues des séminaires
-  (ex. : temporalités des transitions\, rôle des intermédiaires entre sc
- ience et société\,..) \; - Favoriser les discussions via des…\nhttps:/
- /colloque-soc.sciencesconf.org
-LOCATION:Siège du CNRS\, 3 rue Michel Ange - Paris (France)
-URL:https://colloque-soc.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
 UID:ac983897359a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Workshop on stochastic analysis
@@ -366,7 +311,7 @@ URL:https://astral.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:ef41e670b2ea@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:A Decade of Urban Proximity
@@ -376,7 +321,7 @@ URL:https://10years15mc.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:20cbb1e42514@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:La linguistique fonctionnelle : bilan et perspectives
@@ -392,8 +337,24 @@ LOCATION:Salle de thèse D306 – Salle de la Fresque 17 rue de la Sorbonne
 URL:https://silf2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
+UID:4c6eb8a6b1f0@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Action Nationale de Formation Renatis - Les @cteurs de l'IST
+DESCRIPTION:Le réseau Renatis propose différentes actions de partage ou r
+ etours d'expériences sur l'usage d'outils ou de méthodologies sur le tra
+ itement et la diffusion de la connaissance. Il est proposé de partager le
+ s résultats de l'enquête « Acteurs de l'IST » menée fin 2024 et dont 
+ les résultats sont publiés en plusieurs phases depuis 2025\, auprès de 
+ sa communauté…\nhttps://anf-acteurs-ist.sciencesconf.org
+LOCATION:Humathèque Condorcet - Campus Condorcet - Humathèque Condorcet -
+  Campus Condorcet 93322 Aubervilliers Cedex (France)
+URL:https://anf-acteurs-ist.sciencesconf.org
+END:VEVENT
+BEGIN:VEVENT
 UID:8375e9ae9508@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Observer les locations de coute durée (LCD) et leur impact sur le 
@@ -410,24 +371,8 @@ LOCATION:Salle Mondétour\, 14 rue Mondétour. - Paris\, 1er arrondissement
 URL:https://lcd-geoviz.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
-UID:4c6eb8a6b1f0@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Action Nationale de Formation Renatis - Les @cteurs de l'IST
-DESCRIPTION:Le réseau Renatis propose différentes actions de partage ou r
- etours d'expériences sur l'usage d'outils ou de méthodologies sur le tra
- itement et la diffusion de la connaissance. Il est proposé de partager le
- s résultats de l'enquête « Acteurs de l'IST » menée fin 2024 et dont 
- les résultats sont publiés en plusieurs phases depuis 2025\, auprès de 
- sa communauté…\nhttps://anf-acteurs-ist.sciencesconf.org
-LOCATION:Humathèque Condorcet - Campus Condorcet - Humathèque Condorcet -
-  Campus Condorcet 93322 Aubervilliers Cedex (France)
-URL:https://anf-acteurs-ist.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
 UID:fe7479e103ca@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:« Anthropocène ». Deuxièmes rencontres du Comité National Fran
@@ -444,7 +389,7 @@ URL:https://geoanthropocene.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:72e55cec8a74@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:RAIN: Radio Acquisition and Instrumentation to Next-generation data
@@ -459,7 +404,7 @@ URL:https://rain.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:496919dc3bef@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Rencontres LEGO 2026
@@ -470,7 +415,7 @@ URL:https://lego-fall-2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:630349aec2db@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Symposium du GDR SuNSeT 2026
@@ -485,7 +430,7 @@ URL:https://sunset-2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:695d044d6dcf@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:GT LEGO Machine Learning for genomics - 2026 Meeting
@@ -495,7 +440,7 @@ URL:https://lego-fall-2026.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:92acd8deb6f7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:bioinfomnhn2026 : Rencontres Bioinformatiques du MNHN - 18 décembr
@@ -513,7 +458,7 @@ URL:https://bioinfomnhn2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:193eaa91bd00@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:La Sécurité sociale\, 80 ans après : dimensions et horizons de l
@@ -529,7 +474,7 @@ URL:https://secu80universel.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:4d57771691bf@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Les données en sciences du patrimoine
@@ -542,7 +487,7 @@ URL:https://dopamine8.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:ebaadf9a2117@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Colloque Situation Extrême\, Crise et Résilience SECRE
@@ -559,7 +504,7 @@ URL:https://secre2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:a2b990fce1bc@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Colloque "Engagement patrimonial"
@@ -573,7 +518,7 @@ URL:https://patrimengage.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:43b1022beac1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Alphy 2027
@@ -587,7 +532,7 @@ URL:https://alphy2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:2938d489f950@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Young Statisticians and Probabilists Day
@@ -604,7 +549,7 @@ URL:https://ysp2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:e0b5a361d18f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Les forces en jeu aux différentes échelles du vivant
@@ -622,7 +567,7 @@ URL:https://forcesoflife.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:a3dfc764d85b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:International Meeting on Curation of Samples returned by Space Miss
@@ -639,7 +584,7 @@ URL:https://cres2027mnhn.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:70018d53adc2@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Journée de Statistique Mathématique 2026-2027 : Voyage vers la st
@@ -655,20 +600,8 @@ LOCATION:Amphi Herpin\, Jussieu\, Sorbonne Université - Paris (France)
 URL:https://statmath2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
-UID:7563dd791173@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:Exploring The Spleen - Paris Edition
-DESCRIPTION:Congrès international sur la rate\nhttps://ets.sciencesconf.or
- g
-LOCATION:La Fabrique République - 52 Ter Rue des Vinaigriers 75010 Paris -
-  Paris (France)
-URL:https://ets.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
 UID:8ff2b2e2ef0c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:JED 397: Les Journées de l'Ecole Doctorale 397
@@ -685,7 +618,7 @@ URL:https://jed397.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:08888a5461ad@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:ColDoc 2026
@@ -700,8 +633,20 @@ LOCATION:Université Paris Nanterre\, Bâtiment Max Weber (France)
 URL:https://coldoc2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
+UID:7563dd791173@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Exploring The Spleen - Paris Edition
+DESCRIPTION:Congrès international sur la rate\nhttps://ets.sciencesconf.or
+ g
+LOCATION:La Fabrique République - 52 Ter Rue des Vinaigriers 75010 Paris -
+  Paris (France)
+URL:https://ets.sciencesconf.org
+END:VEVENT
+BEGIN:VEVENT
 UID:a9c770c26cf0@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Journée UFR de Chimie / UFR de Physique - 4ème édition
@@ -714,7 +659,7 @@ URL:https://su-chim-phys.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:1066f1e5030b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Label de Chimie Théorique 2027\, Nord-Ile de France
@@ -731,7 +676,7 @@ URL:https://label-nordidf26.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:843aedffdb7b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Rencontres CONCERN2027 du PEPR Numérique Écoresponsable
@@ -742,7 +687,7 @@ URL:https://numeco.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:e968e80b05be@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Chimiométrie 2027
@@ -754,7 +699,7 @@ URL:https://chemom2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:bf38f4201ae3@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:4th colloquium of the GdR TeQ "Quantum Technologies"
@@ -770,7 +715,7 @@ URL:https://gdrteq2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:df25a05877ea@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Journée thématique sur les Interférences Électromagnétiques In
@@ -787,20 +732,8 @@ LOCATION:Salle 105\, LIP6\, 4 place Jussieu - Salle 105\, LIP6\, 4 place Ju
 URL:https://iemi27.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
-UID:024b57c4b8fb@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:Les personnes trans et les activités physiques\, sportives et arti
- stiques : perspectives contemporaines
-DESCRIPTION:Journée d'étude interdisciplinaire\nhttps://trans-apsa.scienc
- esconf.org
-LOCATION:UFR STAPS de l'Université Paris Cité (France)
-URL:https://trans-apsa.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
 UID:be56528c81a8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Paris Circular Operations Workshop
@@ -812,8 +745,20 @@ LOCATION:KEDGE Business School\, Paris Campus\, 40 Av. des Terroirs de Fran
 URL:https://pcircularops.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
+UID:024b57c4b8fb@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Les personnes trans et les activités physiques\, sportives et arti
+ stiques : perspectives contemporaines
+DESCRIPTION:Journée d'étude interdisciplinaire\nhttps://trans-apsa.scienc
+ esconf.org
+LOCATION:UFR STAPS de l'Université Paris Cité (France)
+URL:https://trans-apsa.sciencesconf.org
+END:VEVENT
+BEGIN:VEVENT
 UID:00891536f8db@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:10th Tutorial on Design Theory
@@ -828,8 +773,24 @@ LOCATION:Mines Paris - PSL - Paris (France)
 URL:https://tutorialondt.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
+UID:5341cf09c3fc@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:D’après nature : les artistes et leurs modèles
+DESCRIPTION:Ces journées d’étude s’inscrivent dans un contexte de cé
+ lébration de l’histoire naturelle et du vivant alors que la BnF consacr
+ e sa saison culturelle aux mondes animaux et que le Muséum national d’h
+ istoire naturelle fête ses 400 ans en 2026. Puissant vecteur de diffusion
+  des avancées scientifiques ou formidable outil de questionnement du mond
+ e par l’être humain\, l’art sera mis à l’honneur au…\nhttps://mo
+ dele-nature.sciencesconf.org
+LOCATION:- Paris (France)
+URL:https://modele-nature.sciencesconf.org
+END:VEVENT
+BEGIN:VEVENT
 UID:33abd715a151@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:20th SIG Workshop on Design Theory
@@ -845,34 +806,25 @@ LOCATION:Mines Paris - PSL\, 60 Boulevard Saint-Michel - 75006 PARIS France
 URL:https://designtheory.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
-UID:5341cf09c3fc@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:D’après nature : les artistes et leurs modèles
-DESCRIPTION:Ces journées d’étude s’inscrivent dans un contexte de cé
- lébration de l’histoire naturelle et du vivant alors que la BnF consacr
- e sa saison culturelle aux mondes animaux et que le Muséum national d’h
- istoire naturelle fête ses 400 ans en 2026. Puissant vecteur de diffusion
-  des avancées scientifiques ou formidable outil de questionnement du mond
- e par l’être humain\, l’art sera mis à l’honneur au…\nhttps://mo
- dele-nature.sciencesconf.org
-LOCATION:- Paris (France)
-URL:https://modele-nature.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
 UID:bc2cee3866ef@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:MolQIF – Molecular spin qubits for Quantum Information – 2027
-DESCRIPTION:Colloque\nhttps://molqif2027.sciencesconf.org/
-LOCATION:Paris (France)
-URL:https://molqif2027.sciencesconf.org/
+DESCRIPTION:MolQIF 2027 is the annual scientific meeting of the PEPR Quanti
+ que project MolQIF\, open to the DIM QuanTiP community. Over two and a hal
+ f days (15–17 February 2027\, Chimie ParisTech – PSL\, Paris)\, it bri
+ ngs together chemists\, theorists and experimentalists working on molecula
+ r spin qubits and their integration into quantum devices: design and solid
+ -state preparation of paramagnetic complexes…\nhttps://molqif2027.scienc
+ esconf.org
+LOCATION:Chimie ParisTech – PSL\, amphithéâtre Moissan\, 11 rue Pierre-
+ et-Marie-Curie\, 75005 Paris (France)
+URL:https://molqif2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:37537c34ae4f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Dev2A 2027: Life in a changing environment
@@ -882,7 +834,7 @@ URL:https://dev2a2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:b8b7b53aaa79@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Journée pour la science ouverte au CNRS 2027
@@ -892,7 +844,7 @@ URL:https://jso-cnrs-2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0a20966a801@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:PhD GERAS 2027 : Rencontres Doctorales Monique Mémet 2027
@@ -902,7 +854,7 @@ URL:https://phd-geras-2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:00a6434857c0@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Dark patterns : actualité du concept
@@ -912,7 +864,7 @@ URL:https://darkpatterns.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:f1027519fd4c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:1ʳᵉ édition des Rencontres de la Résilience Nationale
@@ -922,7 +874,7 @@ URL:https://resilnat.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:fcf178444bfa@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Invisible mais partout : géographie\, religieux et sacré\, quel(s
@@ -933,7 +885,7 @@ URL:https://agfreligieux.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:eee2b3573c47@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:BSAM Workshop on Nonlocal Problems: PDEs\, Analysis and Application
@@ -944,7 +896,7 @@ URL:https://bsamworkshop.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:1f59f74a7425@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:30ème Rencontre du Non-Linéaire
@@ -953,8 +905,18 @@ LOCATION:Paris (France)
 URL:https://rnl2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:993d70f00c2d@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:PEPR-H2 DAY 2027
+DESCRIPTION:Colloque\nhttps://peprh2day2027.sciencesconf.org/
+LOCATION:Paris (France)
+URL:https://peprh2day2027.sciencesconf.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:49ed542312b0@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Superspin'27 : Workshop sur la spintronique supraconductrice
@@ -964,7 +926,7 @@ URL:https://superspin.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:46762ada64be@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:PéDiPol\, Pédagogie\, Didactique et Politique / Inter-AREF 2027
@@ -974,7 +936,7 @@ URL:https://inter-aref2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:02ff6c451d7a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:3ème Journée de Recherche en sciences de gestion sur les Changeme
@@ -985,7 +947,7 @@ URL:https://jrcc3.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:3e17ff364d13@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Colloque Energie 2027
@@ -995,7 +957,7 @@ URL:https://energie2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:6dcce078f908@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:GDR MAQ-PHEE - Réunion thématique 2027 Oxydes: propriétés émer
@@ -1006,7 +968,7 @@ URL:https://maqphee-oxpro27.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:dcd7c50dfc5d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Turbulence in the upper troposphere-lower stratosphere: observation
@@ -1017,7 +979,7 @@ URL:https://fisaps-turtls.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:be04df94b9e1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:SPSG 2027 : PHILOSOPHIE(S) DU MANAGEMENT
@@ -1027,7 +989,7 @@ URL:https://spsg2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:0f0d551d9f50@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:Solar system Small bodies Exploration
@@ -1037,7 +999,7 @@ URL:https://smallbodies.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:33e8bb7f80e3@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:CISELA 2027
@@ -1047,7 +1009,7 @@ URL:https://afla2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:61a2f78fd1cc@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:SIFED 2027 : Symposium International Francophone sur l'Écrit et le
@@ -1058,7 +1020,7 @@ URL:https://sifed2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ba614a757960@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Rencontres Jeunes Chercheurs de l'ED661 2027
@@ -1068,7 +1030,7 @@ URL:https://rjc2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:64967b13ec49@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:JORRESCAM 2027
@@ -1078,7 +1040,7 @@ URL:https://jorrescam2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:59d39fe5d8c0@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Colloque Jeunes Chercheuses Jeunes Chercheurs 2027
@@ -1088,7 +1050,7 @@ URL:https://jcjc2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:7658c8e28a5c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:Performance sportive et Sciences
@@ -1098,7 +1060,7 @@ URL:https://sportperf.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:7154aa3b41af@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:Rendez-vous for Young Women in applied mathematics: probabilities a
@@ -1109,7 +1071,7 @@ URL:https://yngwomeninmaths.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:c28a2b5edd4e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Sixth European Convention on Turkic\, Ottoman and Turkish Studies (
@@ -1120,7 +1082,7 @@ URL:https://turkologentag27.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:3729c214a48b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271015
 SUMMARY:#MeToo 10 ans après\, que célèbre-t-on ?
@@ -1130,7 +1092,7 @@ URL:https://metoo10ansapres.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:8e55be6927b2@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271015
 SUMMARY:JAAN2027 : Journées Acoustique et Applications Navales
@@ -1140,7 +1102,7 @@ URL:https://jaan2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:f5f4e5a10f66@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271026
 SUMMARY:6th European Chemokine and Cell Migration Conference (ECMC 2027)
@@ -1150,7 +1112,7 @@ URL:https://ecmc2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:e10a91db01c9@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:12ème Conférence Plénière du GDR Ondes

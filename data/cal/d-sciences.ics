@@ -24,84 +24,10 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f41105b77a54@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Semaine Data-SHS Paris-Saclay 2026
-DESCRIPTION:Organisée par les plateformes universitaires de données (PUD)
-  depuis 2019 et avec le réseau des correspondants Huma-Num depuis 2025\, 
- la Semaine Data-SHS est coordonnée à l'échelle nationale par les IR* Pr
- ogedo et Huma-Num\, avec l'IR RnMSH (les Maisons des Sciences sociales et 
- des Humanités et leur réseau). Cette semaine propose une série de conf
- érences\, de présentations\, d'ateliers et de…\nhttps://datashs26-pudp
- s.sciencesconf.org
-LOCATION:- ENS Paris-Saclay\, Université Évry Paris-Saclay\, UVSQ (France
- )
-URL:https://datashs26-pudps.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
-UID:24566aef3970@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:12th EFOR Meeting\, with CELPHEDIA & EMBRC-Fr
-DESCRIPTION:Day 1 (December 7): Plenary Thematic Sessions : (1) Models for 
- studying rare diseases (2) How to use AI and deep learning to improve anal
- ysis on model organisms (3) Community session: The future of research infr
- astructures dedicated to model organisms Day 2 (December 8): Parallel Work
- shops Each workshop will focus on a specific class of models: (1) Rodents 
- (2) Fish models (3) Xenopus models (4)…\nhttps://efor2026.sciencesconf.o
- rg
-LOCATION:FIAP Paris 30 Rue Cabanis 75014 Paris (France)
-URL:https://efor2026.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
-UID:0e93a91e872d@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T090000
-DTEND;TZID=Europe/Paris:20261207T110000
-SUMMARY:Semaine de la chaire 2026
-DESCRIPTION:Semaine de la Chaire recherche-action 2026 Vous avez une activi
- té en lien avec l’enseignement dans le supérieur ? Vous êtes en prior
- ité issu·e d’un des établissements fondateurs de l’Institut Villebo
- n – Georges Charpak* ? Rejoignez notre communauté de praticien.es ! C'e
- st quoi la Chaire de recherche-action ? La Chaire de recherche-action sur 
- l'innovation pédagogique\, c'est une communauté…\nhttps://indico.ijcla
- b.in2p3.fr/event/14268/
-LOCATION:Institut Pascal
-URL:https://indico.ijclab.in2p3.fr/event/14268/
-END:VEVENT
-BEGIN:VEVENT
-UID:0b5b57403c38@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T100000
-DTEND;TZID=Europe/Paris:20261207T120000
-SUMMARY:Elemental Legacies\, Ferroptosis and Ferrology
-DESCRIPTION:Séminaire\nhttps://curie.fr/evenements-scientifiques/elemental
- -legacies-ferroptosis-and-ferrology-07-12-2026
-LOCATION:Institut Curie\, 26 rue d'Ulm\, Paris 5e
-URL:https://curie.fr/evenements-scientifiques/elemental-legacies-ferroptosi
- s-and-ferrology-07-12-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:fb93b15df449@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T100000
-DTEND;TZID=Europe/Paris:20261207T120000
-SUMMARY:Simple aspects of aging and failure in (artificial and natural) sys
- tems
-DESCRIPTION:PCC Seminar Series\nhttps://curie.fr/evenements-scientifiques/s
- imple-aspects-aging-and-failure-artificial-and-natural-systems-07-12-2026
-LOCATION:Institut Curie\, 26 rue d'Ulm\, Paris 5e
-URL:https://curie.fr/evenements-scientifiques/simple-aspects-aging-and-fail
- ure-artificial-and-natural-systems-07-12-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:feb0009cd7de@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T110000
-DTEND;TZID=Europe/Paris:20261207T120000
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:Conférences scientifiques : Jean-Charles LAMBERT (en anglais)
 DESCRIPTION:Événements scientifiques\nhttps://institutducerveau.org/agend
  a/conferences-scientifiques-jean-charles-lambert-en-anglais
@@ -110,67 +36,10 @@ URL:https://institutducerveau.org/agenda/conferences-scientifiques-jean-cha
  rles-lambert-en-anglais
 END:VEVENT
 BEGIN:VEVENT
-UID:11a34227abbb@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T110000
-DTEND;TZID=Europe/Paris:20261207T120000
-SUMMARY:Nuclear data activities at CSNS Back-n facility
-DESCRIPTION:China Spallation Neutron Source (CSNS) is a large-scale facilit
- y started commissioning in 2018. It generates neutrons by bombarding a tun
- gsten target with 1.6 GeV protons for multidisciplinary research. CSNS is 
- mainly used for materials studies using neutron scattering spectrometers\,
-  but it also supports expanded applications such as white neutron beam\, m
- uon beam and proton beam. The…\nhttps://indico.ijclab.in2p3.fr/event/150
- 90/
-LOCATION:IJCLab
-URL:https://indico.ijclab.in2p3.fr/event/15090/
-END:VEVENT
-BEGIN:VEVENT
-UID:04ff595c785a@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T110000
-DTEND;TZID=Europe/Paris:20261207T123000
-SUMMARY:Séminaires du DPhP: Latest results of the JUNO experiment
-DESCRIPTION:The Jiangmen Underground Neutrino Observatory (JUNO) is a multi
- purpose 20-kton liquid scintillator detector in China. It was primarily de
- signed to address the question of the neutrino mass ordering (NMO) by meas
- uring reactor antineutrinos at a baseline of ~52 km. Its large target mass
- \, combined with excellent energy resolution\, enables precision measureme
- nts of neutrino oscillation parameters.…\nhttps://indico.in2p3.fr/event/
- 40824/
-LOCATION:CEA Paris-Saclay
-URL:https://indico.in2p3.fr/event/40824/
-END:VEVENT
-BEGIN:VEVENT
-UID:fc55d9cbe196@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T110000
-DTEND;TZID=Europe/Paris:20261207T121500
-SUMMARY:Régulation et Environnement
-DESCRIPTION:Séminaire\nhttps://www.parisschoolofeconomics.eu/evenements/re
- gulation-et-environnement/
-LOCATION:R1-09 — Paris School of Economics\, 48 boulevard Jourdan\, Paris
-  14e
-URL:https://www.parisschoolofeconomics.eu/evenements/regulation-et-environn
- ement/
-END:VEVENT
-BEGIN:VEVENT
-UID:8dd47560c354@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T140000
-DTEND;TZID=Europe/Paris:20261207T160000
-SUMMARY:Building Life: Growth\, Morphogenesis and Physiology
-DESCRIPTION:Symposium\nhttps://curie.fr/evenements-scientifiques/building-l
- ife-growth-morphogenesis-and-physiology-07-12-2026
-LOCATION:Institut Curie\, 26 rue d'Ulm\, Paris 5e
-URL:https://curie.fr/evenements-scientifiques/building-life-growth-morphoge
- nesis-and-physiology-07-12-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:992c027a1317@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T140000
-DTEND;TZID=Europe/Paris:20261207T160000
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:La vie sensible des plantes
 DESCRIPTION:Université Ouverte · conférence gratuite · Conférences gra
  tuites\, Université ouverte L’Université Ouverte a l’honneur de rece
@@ -182,38 +51,10 @@ LOCATION:Université Ouverte — Université Paris Cité\, Paris
 URL:https://u-paris.fr/universite-ouverte/la-vie-sensible-des-plantes/
 END:VEVENT
 BEGIN:VEVENT
-UID:5ea28f263a07@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T140000
-DTEND;TZID=Europe/Paris:20261207T160000
-SUMMARY:Industrial Accelerator Act : réindustrialiser les territoires sans
-  renoncer à la transition ?
-DESCRIPTION:Conférences\nhttps://www.institutlouisbachelier.org/au-program
- me/evenements/industrial-accelerator-act-reindustrialiser-les-territoires-
- sans-renoncer-a-la-transition
-LOCATION:Caisse des Dépôts 56\, 75007 Paris
-URL:https://www.institutlouisbachelier.org/au-programme/evenements/industri
- al-accelerator-act-reindustrialiser-les-territoires-sans-renoncer-a-la-tra
- nsition
-END:VEVENT
-BEGIN:VEVENT
-UID:b7f81b577229@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T160000
-DTEND;TZID=Europe/Paris:20261207T180000
-SUMMARY:Lois d'échelle métaboliques. Loi de Kleiber
-DESCRIPTION:Cours · Bioénergétique et métabolisme\nhttps://www.college-
- de-france.fr/fr/agenda/cours/bioenergetique-et-metabolisme/lois-echelle-me
- taboliques-loi-de-kleiber
-LOCATION:Amphithéâtre Mireille-Delmas-Marty\, Site Marcelin-Berthelot
-URL:https://www.college-de-france.fr/fr/agenda/cours/bioenergetique-et-meta
- bolisme/lois-echelle-metaboliques-loi-de-kleiber
-END:VEVENT
-BEGIN:VEVENT
 UID:58f7aaff36a9@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T170000
-DTEND;TZID=Europe/Paris:20261207T174500
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:[Séance en visioconférence] Cours de bien-être – renforcement 
  musculaire & mobilité
 DESCRIPTION:Le DAPS propose des séances de bien-être en visioconférence 
@@ -230,73 +71,105 @@ URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
  etre-renforcement-musculaire-mobilite/
 END:VEVENT
 BEGIN:VEVENT
-UID:d156d828fdee@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T183000
-DTEND;TZID=Europe/Paris:20261207T203000
-SUMMARY:Your second brain: an AI that gets better the more you use it
-DESCRIPTION:https://lu.ma/euwhbn7a
-LOCATION:Institut européen d'administration des affaires\, Bd de Constance
- \, 77300 Fontainebleau\, France
-URL:https://lu.ma/euwhbn7a
+UID:0e93a91e872d@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20261207T090000
+DTEND;TZID=Europe/Paris:20261207T110000
+SUMMARY:Semaine de la chaire 2026
+DESCRIPTION:Semaine de la Chaire recherche-action 2026 Vous avez une activi
+ té en lien avec l’enseignement dans le supérieur ? Vous êtes en prior
+ ité issu·e d’un des établissements fondateurs de l’Institut Villebo
+ n – Georges Charpak* ? Rejoignez notre communauté de praticien.es ! C'e
+ st quoi la Chaire de recherche-action ? La Chaire de recherche-action sur 
+ l'innovation pédagogique\, c'est une communauté…\nhttps://indico.ijcla
+ b.in2p3.fr/event/14268/
+LOCATION:Institut Pascal
+URL:https://indico.ijclab.in2p3.fr/event/14268/
 END:VEVENT
 BEGIN:VEVENT
-UID:52db23878901@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T190000
-DTEND;TZID=Europe/Paris:20261207T210000
-SUMMARY:Ora Robotics Study Group
-DESCRIPTION:https://lu.ma/eyj910qs
-LOCATION:La Maison\, 2 Rue des Mathurins\, 75009 Paris\, France
-URL:https://lu.ma/eyj910qs
+UID:0b5b57403c38@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20261207T100000
+DTEND;TZID=Europe/Paris:20261207T120000
+SUMMARY:Elemental Legacies\, Ferroptosis and Ferrology
+DESCRIPTION:Séminaire\nhttps://curie.fr/evenements-scientifiques/elemental
+ -legacies-ferroptosis-and-ferrology-07-12-2026
+LOCATION:Institut Curie\, 26 rue d'Ulm\, Paris 5e
+URL:https://curie.fr/evenements-scientifiques/elemental-legacies-ferroptosi
+ s-and-ferrology-07-12-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:bb582c685fd5@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T190000
-DTEND;TZID=Europe/Paris:20261207T210000
-SUMMARY:Dîner Machine\, #11: Spécial fêtes (AI Safety)
-DESCRIPTION:https://lu.ma/5ewcumd2
-LOCATION:Veggie lovers\, 77 Rue Saint-Martin\, 75004 Paris\, France
-URL:https://lu.ma/5ewcumd2
+UID:fb93b15df449@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20261207T100000
+DTEND;TZID=Europe/Paris:20261207T120000
+SUMMARY:Simple aspects of aging and failure in (artificial and natural) sys
+ tems
+DESCRIPTION:PCC Seminar Series\nhttps://curie.fr/evenements-scientifiques/s
+ imple-aspects-aging-and-failure-artificial-and-natural-systems-07-12-2026
+LOCATION:Institut Curie\, 26 rue d'Ulm\, Paris 5e
+URL:https://curie.fr/evenements-scientifiques/simple-aspects-aging-and-fail
+ ure-artificial-and-natural-systems-07-12-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:ee657585c5c9@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T190000
-DTEND;TZID=Europe/Paris:20261207T210000
-SUMMARY:spektr x NEA supper club: paris
-DESCRIPTION:https://lu.ma/spektr-supper-club-paris
-LOCATION:Paris
-URL:https://lu.ma/spektr-supper-club-paris
+UID:8dd47560c354@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20261207T140000
+DTEND;TZID=Europe/Paris:20261207T160000
+SUMMARY:Building Life: Growth\, Morphogenesis and Physiology
+DESCRIPTION:Symposium\nhttps://curie.fr/evenements-scientifiques/building-l
+ ife-growth-morphogenesis-and-physiology-07-12-2026
+LOCATION:Institut Curie\, 26 rue d'Ulm\, Paris 5e
+URL:https://curie.fr/evenements-scientifiques/building-life-growth-morphoge
+ nesis-and-physiology-07-12-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:fd689c4c87cc@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T191500
-DTEND;TZID=Europe/Paris:20261207T210000
-SUMMARY:Table ronde : L’Europe est-elle plus que jamais le bon échelon e
- n matière de politique du médicament ?
-DESCRIPTION:Géopolitique du médicament - Session 2\nhttps://www.sciencesp
- o.fr/fr/evenements/table-ronde-l-europe-est-elle-plus-que-jamais-le-bon-ec
- helon-en-matiere-de-politique-du-medicament/
-LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
-URL:https://www.sciencespo.fr/fr/evenements/table-ronde-l-europe-est-elle-p
- lus-que-jamais-le-bon-echelon-en-matiere-de-politique-du-medicament/
+UID:5ea28f263a07@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20261207T140000
+DTEND;TZID=Europe/Paris:20261207T160000
+SUMMARY:Industrial Accelerator Act : réindustrialiser les territoires sans
+  renoncer à la transition ?
+DESCRIPTION:Conférences\nhttps://www.institutlouisbachelier.org/au-program
+ me/evenements/industrial-accelerator-act-reindustrialiser-les-territoires-
+ sans-renoncer-a-la-transition
+LOCATION:Caisse des Dépôts 56\, 75007 Paris
+URL:https://www.institutlouisbachelier.org/au-programme/evenements/industri
+ al-accelerator-act-reindustrialiser-les-territoires-sans-renoncer-a-la-tra
+ nsition
 END:VEVENT
 BEGIN:VEVENT
-UID:6ff67798ed5c@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20261207T193000
-DTEND;TZID=Europe/Paris:20261207T213000
-SUMMARY:Albert Founders Club x Thomas Minassian (.wave)
-DESCRIPTION:https://lu.ma/9j04ptfz
-LOCATION:18 Rue de Paradis\, 75010 Paris\, France
-URL:https://lu.ma/9j04ptfz
+UID:ce564524aef0@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20261207T172400
+DTEND;TZID=Europe/Paris:20261207T192400
+SUMMARY:Chimie\, deep learning\, maladies auto-immunes et cybersécurité :
+  le palmarès du Prix de l’innovation 2026 de l’ENS
+DESCRIPTION:École normale supérieure – PSL\nhttps://www.psl.eu/article/
+ chimie-deep-learning-maladies-auto-immunes-et-cybersecurite-le-palmares-du
+ -prix-de-linnovation-2026-de-lens/
+LOCATION:Université PSL\, 60 rue Mazarine\, Paris 6e
+URL:https://www.psl.eu/article/chimie-deep-learning-maladies-auto-immunes-e
+ t-cybersecurite-le-palmares-du-prix-de-linnovation-2026-de-lens/
+END:VEVENT
+BEGIN:VEVENT
+UID:7342e2b13e20@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Le Cnam et l’APNA renforcent leur engagement en faveur de l’év
+ olution professionnelle des pilotes de ligne
+DESCRIPTION:https://www.cnam.fr/a-propos/presse/communiques/le-cnam-et-lapn
+ a-renforcent-leur-engagement-en-faveur-de-levolution-professionnelle-des-p
+ ilotes-de-ligne
+LOCATION:Cnam\, 292 rue Saint-Martin\, Paris 3e
+URL:https://www.cnam.fr/a-propos/presse/communiques/le-cnam-et-lapna-renfor
+ cent-leur-engagement-en-faveur-de-levolution-professionnelle-des-pilotes-d
+ e-ligne
 END:VEVENT
 BEGIN:VEVENT
 UID:2ce3899783b6@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Paris Ultrasound Workshop: De la théorie au montage expérimental 
@@ -310,7 +183,7 @@ URL:https://institutducerveau.org/agenda/paris-ultrasound-workshop-theorie-
 END:VEVENT
 BEGIN:VEVENT
 UID:82cd8cc7c08e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Séminaire : ELLIS UnConference 2026
@@ -327,7 +200,7 @@ URL:https://hi-paris.fr/event/ellis-unconference-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:916edeacdf53@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Séance commune de l'Académie nationale de médecine et de la Haut
@@ -341,7 +214,7 @@ URL:https://www.academie-medecine.fr/agenda/seance-commune-de-lacademie-nat
 END:VEVENT
 BEGIN:VEVENT
 UID:cc9d4e6727f8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T090000
 DTEND;TZID=Europe/Paris:20261208T110000
 SUMMARY:Artificial intelligence and automation for smart microscopy
@@ -354,7 +227,7 @@ URL:https://research.pasteur.fr/en/event/artificial-intelligence-and-automa
 END:VEVENT
 BEGIN:VEVENT
 UID:0357db78a111@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T090000
 DTEND;TZID=Europe/Paris:20261208T110000
 SUMMARY:Luxe\, Mode & Beauté : le pouvoir des conversations sur WhatsApp
@@ -364,7 +237,7 @@ URL:https://lu.ma/j52n7xua
 END:VEVENT
 BEGIN:VEVENT
 UID:0dd50cc2cb1e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T090000
 DTEND;TZID=Europe/Paris:20261208T110000
 SUMMARY:Atelier Quantis | Adaptation & Impact Business
@@ -374,7 +247,7 @@ URL:https://lu.ma/kvqv8iz0
 END:VEVENT
 BEGIN:VEVENT
 UID:dc1491aa1bae@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T100000
 DTEND;TZID=Europe/Paris:20261208T120000
 SUMMARY:Budget énergétique cellulaire et de l'organisme
@@ -387,7 +260,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/bioenergetique-et-meta
 END:VEVENT
 BEGIN:VEVENT
 UID:5570d7a1f20b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T110000
 DTEND;TZID=Europe/Paris:20261208T130000
 SUMMARY:Studio photo du drapeau de la Terre !
@@ -398,7 +271,7 @@ URL:https://lu.ma/58vz1795
 END:VEVENT
 BEGIN:VEVENT
 UID:4ce25ccd14af@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T133000
 DTEND;TZID=Europe/Paris:20261208T153000
 SUMMARY:[Webinaire TTI.5] Sortir des ressources fossiles : moyens et consé
@@ -412,7 +285,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/webinaire-tti-5-sortir-de
 END:VEVENT
 BEGIN:VEVENT
 UID:2640b1d723cd@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T143000
 DTEND;TZID=Europe/Paris:20261208T163000
 SUMMARY:La biodiversité\, clé de notre santé
@@ -426,7 +299,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:7c1b85118ca7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T163000
 DTEND;TZID=Europe/Paris:20261208T193000
 SUMMARY:Thought Experiment #2
@@ -437,7 +310,7 @@ URL:https://www.prairie-psai.fr/agenda/thought-experiment-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:7a795e11bb06@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T170000
 DTEND;TZID=Europe/Paris:20261208T190000
 SUMMARY:Conférence "Protection de l'esprit et intelligence artificielle"
@@ -450,7 +323,7 @@ URL:https://irjs.pantheonsorbonne.fr/evenements/conference-protection-de-le
 END:VEVENT
 BEGIN:VEVENT
 UID:f12734ac9220@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T180000
 DTEND;TZID=Europe/Paris:20261208T200000
 SUMMARY:[Séance en visioconférence] Cours de bien-être – relaxation ex
@@ -470,7 +343,7 @@ URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
 END:VEVENT
 BEGIN:VEVENT
 UID:e1a7e145d673@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T180000
 DTEND;TZID=Europe/Paris:20261208T200000
 SUMMARY:Existe-t-il une médecine européenne ?
@@ -482,7 +355,7 @@ URL:https://www.ens.psl.eu/agenda/existe-t-il-une-medecine-europeenne/2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:81874ea31e11@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T180000
 DTEND;TZID=Europe/Paris:20261208T200000
 SUMMARY:Atoms + Algorithms Apéro @ NeurIPS Paris
@@ -492,7 +365,7 @@ URL:https://lu.ma/hcvc-vwk1
 END:VEVENT
 BEGIN:VEVENT
 UID:ed8b7353eadd@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T180000
 DTEND;TZID=Europe/Paris:20261208T200000
 SUMMARY:Ateliers & Networking Data / IA - Meetup 100% Chief / head Data Off
@@ -503,7 +376,7 @@ URL:https://lu.ma/el7lwzeq
 END:VEVENT
 BEGIN:VEVENT
 UID:b9ab83a8d296@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T180000
 DTEND;TZID=Europe/Paris:20261208T200000
 SUMMARY:Rencontre avec Mickael Tanter
@@ -514,7 +387,7 @@ URL:https://www.academie-sciences.fr/rencontre-avec-mickael-tanter
 END:VEVENT
 BEGIN:VEVENT
 UID:204cda8e7983@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T183000
 DTEND;TZID=Europe/Paris:20261208T210000
 SUMMARY:IA en sociétés : qu'avons nous besoin d'apprendre ensemble ?
@@ -530,7 +403,7 @@ URL:https://chiche.makesense.org/events/e/ia-en-societes-quavons-nous-besoi
 END:VEVENT
 BEGIN:VEVENT
 UID:dc830213449d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T183000
 DTEND;TZID=Europe/Paris:20261208T203000
 SUMMARY:Électrification des poids lourds : les clés pour réussir en 2027
@@ -540,7 +413,7 @@ URL:https://lu.ma/0mtp2uzl
 END:VEVENT
 BEGIN:VEVENT
 UID:18dc396f8959@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T190000
 DTEND;TZID=Europe/Paris:20261208T210000
 SUMMARY:Frontières : de la carte au territoire
@@ -554,7 +427,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:61133f811812@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T190000
 DTEND;TZID=Europe/Paris:20261208T203000
 SUMMARY:Conférence : Et si nous retournions nos excréments à la terre ? 
@@ -571,7 +444,7 @@ URL:https://www.paris.fr/evenements/et-si-nous-retournions-nos-excrements-a
 END:VEVENT
 BEGIN:VEVENT
 UID:121b58957815@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261208T190000
 DTEND;TZID=Europe/Paris:20261208T210000
 SUMMARY:JAB OPEN HOUSE #3 - Founders & Sales
@@ -580,8 +453,25 @@ LOCATION:Paris
 URL:https://lu.ma/jquzxof7
 END:VEVENT
 BEGIN:VEVENT
+UID:49ec485d86cd@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Microbiomes 2026
+DESCRIPTION:Le CNRS organise le mercredi 9 décembre 2026 un colloque inter
+ disciplinaire sur le thème du Microbiome au siège du CNRS à Paris (3 ru
+ e Michel-Ange\, 75016). Porté par la Mission pour les Initiatives Transve
+ rses et Interdisciplinaires (MITI) et la Direction de Relation avec les En
+ treprises (DRE) du CNRS\, celui-ci a pour objectif de faire interagir les 
+ acteurs académiques et économiques sur le…\nhttps://microbiomes.scienc
+ esconf.org
+LOCATION:Auditorium du siège du CNRS à Paris (3 rue Michel-Ange\, 75016) 
+ (France)
+URL:https://microbiomes.sciencesconf.org
+END:VEVENT
+BEGIN:VEVENT
 UID:397db50cb4ea@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:3rd Workshop on Artificial Intelligence with and for Learning Scien
@@ -598,25 +488,8 @@ LOCATION:Sorbonne Université - Campus Pierre et Marie Curie - 4 place Juss
 URL:https://wails2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
-UID:49ec485d86cd@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Microbiomes 2026
-DESCRIPTION:Le CNRS organise le mercredi 9 décembre 2026 un colloque inter
- disciplinaire sur le thème du Microbiome au siège du CNRS à Paris (3 ru
- e Michel-Ange\, 75016). Porté par la Mission pour les Initiatives Transve
- rses et Interdisciplinaires (MITI) et la Direction de Relation avec les En
- treprises (DRE) du CNRS\, celui-ci a pour objectif de faire interagir les 
- acteurs académiques et économiques sur le…\nhttps://microbiomes.scienc
- esconf.org
-LOCATION:Auditorium du siège du CNRS à Paris (3 rue Michel-Ange\, 75016) 
- (France)
-URL:https://microbiomes.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
 UID:27d15dbbe8e7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:PR[AI]RIE will be at NeurIPS Paris\, December 9-13
@@ -628,7 +501,7 @@ URL:https://www.prairie-psai.fr/agenda/prairie-will-be-at-neurips-paris-dec
 END:VEVENT
 BEGIN:VEVENT
 UID:80493caf6a24@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:NeurIPS Paris
@@ -640,7 +513,7 @@ URL:https://lu.ma/neurips-paris
 END:VEVENT
 BEGIN:VEVENT
 UID:6fb250ada6bc@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T083000
 DTEND;TZID=Europe/Paris:20261209T103000
 SUMMARY:Mastermind Ades · Édition 2
@@ -650,7 +523,7 @@ URL:https://lu.ma/b3o6zn5v
 END:VEVENT
 BEGIN:VEVENT
 UID:2360b9cb23f3@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T083000
 DTEND;TZID=Europe/Paris:20261209T103000
 SUMMARY:Future of Tourism Demo Day at STATION F ✨
@@ -660,7 +533,7 @@ URL:https://lu.ma/l7dd13bq
 END:VEVENT
 BEGIN:VEVENT
 UID:b28193492cb1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T090000
 DTEND;TZID=Europe/Paris:20261209T123000
 SUMMARY:[Conférence] Bâtiments\, infrastructures : comment la recherche s
@@ -676,7 +549,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/conference-batiments-infr
 END:VEVENT
 BEGIN:VEVENT
 UID:d1b3d8685070@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T090000
 DTEND;TZID=Europe/Paris:20261209T110000
 SUMMARY:AI Context Series Paris
@@ -686,7 +559,7 @@ URL:https://lu.ma/rikjfvfm
 END:VEVENT
 BEGIN:VEVENT
 UID:8cc4d047d94c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T103000
 DTEND;TZID=Europe/Paris:20261209T123000
 SUMMARY:Meet with Modal at NeurIPS Paris '26
@@ -697,7 +570,7 @@ URL:https://lu.ma/modal-bt1o
 END:VEVENT
 BEGIN:VEVENT
 UID:9e03ce174463@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T113000
 DTEND;TZID=Europe/Paris:20261209T133000
 SUMMARY:Measure\, Control\, Tune\, Repeat: Correlation and causation\, the 
@@ -711,7 +584,7 @@ URL:https://curie.fr/evenements-scientifiques/measure-control-tune-repeat-c
 END:VEVENT
 BEGIN:VEVENT
 UID:d510e230022e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T123000
 DTEND;TZID=Europe/Paris:20261209T133000
 SUMMARY:[Séance en visioconférence] Cours de bien-être – atelier respi
@@ -731,7 +604,7 @@ URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
 END:VEVENT
 BEGIN:VEVENT
 UID:99ef50ba1eb9@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T143000
 DTEND;TZID=Europe/Paris:20261209T163000
 SUMMARY:Conférence Guillaume Pitron
@@ -741,7 +614,7 @@ URL:https://lu.ma/nk61dswp
 END:VEVENT
 BEGIN:VEVENT
 UID:46650b341e82@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T144500
 DTEND;TZID=Europe/Paris:20261209T160000
 SUMMARY:Gravitational Scattering Waveform at Fourth Order in Newton's Const
@@ -758,7 +631,7 @@ URL:https://indico.math.cnrs.fr/event/17988/
 END:VEVENT
 BEGIN:VEVENT
 UID:8e321f3d92d6@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T150000
 DTEND;TZID=Europe/Paris:20261209T160000
 SUMMARY:[Séance en visioconférence] Cours de bien-être – abdos fessier
@@ -777,7 +650,7 @@ URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
 END:VEVENT
 BEGIN:VEVENT
 UID:f548c9af5625@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T150000
 DTEND;TZID=Europe/Paris:20261209T160000
 SUMMARY:À la recherche des chauves-souris dans Paris !
@@ -799,7 +672,7 @@ URL:https://www.paris.fr/evenements/a-la-recherche-des-chauves-souris-dans-
 END:VEVENT
 BEGIN:VEVENT
 UID:aad261c9d88a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T173000
 DTEND;TZID=Europe/Paris:20261209T193000
 SUMMARY:Quelle stack pour une fintech agent-ready ?
@@ -809,7 +682,7 @@ URL:https://lu.ma/z1mqi3fm
 END:VEVENT
 BEGIN:VEVENT
 UID:02c2437ea717@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T180000
 DTEND;TZID=Europe/Paris:20261209T210000
 SUMMARY:Séminaire : Arts\, écologies\, décroissances
@@ -820,7 +693,7 @@ URL:https://www.univ-paris8.fr/Seminaire-Arts-ecologies-decroissances-10861
 END:VEVENT
 BEGIN:VEVENT
 UID:9928b4b7d96e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T180000
 DTEND;TZID=Europe/Paris:20261209T190000
 SUMMARY:National - Webinaire Agir pour le climat
@@ -836,7 +709,7 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001n1vX
 END:VEVENT
 BEGIN:VEVENT
 UID:23e2ac0c8ea2@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T183000
 DTEND;TZID=Europe/Paris:20261209T203000
 SUMMARY:Company Brain Paris #1 : Qu’est-ce qu’un Company Brain ?
@@ -846,7 +719,7 @@ URL:https://lu.ma/d59s8mwi
 END:VEVENT
 BEGIN:VEVENT
 UID:287ab222d6b5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T183000
 DTEND;TZID=Europe/Paris:20261209T203000
 SUMMARY:TechBio Social @ NeurIPS Paris
@@ -856,7 +729,7 @@ URL:https://lu.ma/t5jav6bg
 END:VEVENT
 BEGIN:VEVENT
 UID:aca1da75a6c8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T183000
 DTEND;TZID=Europe/Paris:20261209T203000
 SUMMARY:The AI Ops Meetup Paris
@@ -866,7 +739,7 @@ URL:https://lu.ma/3sfaobp6
 END:VEVENT
 BEGIN:VEVENT
 UID:e528b6f02f39@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T190000
 DTEND;TZID=Europe/Paris:20261209T210000
 SUMMARY:Claude pour dirigeants : venez vous former gratuitement
@@ -876,7 +749,7 @@ URL:https://lu.ma/qpfv3vwq
 END:VEVENT
 BEGIN:VEVENT
 UID:2fdaa08ca0cd@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T190000
 DTEND;TZID=Europe/Paris:20261209T210000
 SUMMARY:Build a personal brand that sells · Free mastermind
@@ -886,7 +759,7 @@ URL:https://lu.ma/q7i5y7mg
 END:VEVENT
 BEGIN:VEVENT
 UID:f9885c5ac0bf@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T190000
 DTEND;TZID=Europe/Paris:20261209T210000
 SUMMARY:Japan Night @ NeurIPS by Rift Capital
@@ -896,7 +769,7 @@ URL:https://lu.ma/meuymlfg
 END:VEVENT
 BEGIN:VEVENT
 UID:885549010746@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T193000
 DTEND;TZID=Europe/Paris:20261209T213000
 SUMMARY:NeurIPS AI research dinner hosted by Balderton
@@ -906,7 +779,7 @@ URL:https://lu.ma/zgiisvv1
 END:VEVENT
 BEGIN:VEVENT
 UID:d9882f738941@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T193000
 DTEND;TZID=Europe/Paris:20261209T213000
 SUMMARY:Camp Code-Gen Dinner at NeurIPS 2026 Paris
@@ -916,7 +789,7 @@ URL:https://lu.ma/revelo-neurips-dinner-paris
 END:VEVENT
 BEGIN:VEVENT
 UID:e5db2e48b417@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T193000
 DTEND;TZID=Europe/Paris:20261209T213000
 SUMMARY:NeurIPS Bistro Night for Researchers & Builders
@@ -926,7 +799,7 @@ URL:https://lu.ma/massive-rapidata-neurips
 END:VEVENT
 BEGIN:VEVENT
 UID:4a2b483aa552@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T193000
 DTEND;TZID=Europe/Paris:20261209T213000
 SUMMARY:Beyond Auto : Rien ne se perd\, rien ne se crée\, tout se transfor
@@ -938,7 +811,7 @@ URL:https://lu.ma/wj0fzljn
 END:VEVENT
 BEGIN:VEVENT
 UID:1204c7c47f58@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261209T200000
 DTEND;TZID=Europe/Paris:20261209T220000
 SUMMARY:GERMAN DINNER PARIS X Mätch VC — VOL. 03
@@ -948,7 +821,7 @@ URL:https://lu.ma/mx4b9l70
 END:VEVENT
 BEGIN:VEVENT
 UID:210330874c14@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:De la démonstration à la médiation des sciences
@@ -961,7 +834,7 @@ URL:https://www.universcience.fr/fr/professionnels/remedis/actualites/collo
 END:VEVENT
 BEGIN:VEVENT
 UID:3171b6101d4e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:ChooseFIRST - Choose France International Research & Science Talent
@@ -978,35 +851,8 @@ LOCATION:Palais des Congrès (salle Passy) - 2\, Place Maillot) - 7pm-9pm -
 URL:https://choose1rst.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
-UID:a5fae12135ff@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Journée d'automne de la DCO 2026
-DESCRIPTION:Journée d'Automne 2026 de la Division de Chimie Organique de l
- a Société Chimique de France\nhttps://dco-automne2026.sciencesconf.org
-LOCATION:Université Paris Cité\, 12 rue de l'école de médecine\, 75006 
- Paris - France - Paris (France)
-URL:https://dco-automne2026.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
-UID:2ad263fbdcd3@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:International Workshop on Engineering of Quantum Emitter Properties
-  (EQEP) - 12th Edition
-DESCRIPTION:EQEP aims at gathering once per year leading experts and young 
- scientists involved in this challenging and lively field. It is the perfec
- t forum to discuss recent advances\, identify physical bottlenecks and mit
- igation strategies\, and foster new collaborations between participants.\n
- https://eqep2026.sciencesconf.org
-LOCATION:- Palaiseau (France)
-URL:https://eqep2026.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
 UID:7f51c7a3a5d8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:2026 - Maths-physics meeting on solitons in condensates and polarit
@@ -1022,8 +868,35 @@ LOCATION:Amphi Darboux - Institut Henri Poincaré - 15 rue P et M Curie- Pa
 URL:https://soliton2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
+UID:a5fae12135ff@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Journée d'automne de la DCO 2026
+DESCRIPTION:Journée d'Automne 2026 de la Division de Chimie Organique de l
+ a Société Chimique de France\nhttps://dco-automne2026.sciencesconf.org
+LOCATION:Université Paris Cité\, 12 rue de l'école de médecine\, 75006 
+ Paris - France - Paris (France)
+URL:https://dco-automne2026.sciencesconf.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2ad263fbdcd3@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:International Workshop on Engineering of Quantum Emitter Properties
+  (EQEP) - 12th Edition
+DESCRIPTION:EQEP aims at gathering once per year leading experts and young 
+ scientists involved in this challenging and lively field. It is the perfec
+ t forum to discuss recent advances\, identify physical bottlenecks and mit
+ igation strategies\, and foster new collaborations between participants.\n
+ https://eqep2026.sciencesconf.org
+LOCATION:- Palaiseau (France)
+URL:https://eqep2026.sciencesconf.org
+END:VEVENT
+BEGIN:VEVENT
 UID:63fba43d3d4a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T090000
 DTEND;TZID=Europe/Paris:20261210T110000
 SUMMARY:Océaniser l'humain
@@ -1033,7 +906,7 @@ URL:https://www.fmsh.fr/agenda/oceaniser-lhumain
 END:VEVENT
 BEGIN:VEVENT
 UID:d869064ec693@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T093000
 DTEND;TZID=Europe/Paris:20261210T123000
 SUMMARY:Assemblée Générale 2026 de la Graduate School Géosciences\, Cli
@@ -1047,7 +920,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/assemblee-generale-20
 END:VEVENT
 BEGIN:VEVENT
 UID:cc2318235a8a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T093000
 DTEND;TZID=Europe/Paris:20261210T113000
 SUMMARY:Relations logiques 2
@@ -1059,7 +932,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/equivalences-de-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:cf9890949e23@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T100000
 DTEND;TZID=Europe/Paris:20261210T120000
 SUMMARY:Collective rhythms during embryonic development
@@ -1071,7 +944,7 @@ URL:https://curie.fr/evenements-scientifiques/collective-rhythms-during-emb
 END:VEVENT
 BEGIN:VEVENT
 UID:31cf2b02295f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T110000
 DTEND;TZID=Europe/Paris:20261210T130000
 SUMMARY:Return of the Gyrase: A New Hope for Antibacterial Drug Discovery
@@ -1084,7 +957,7 @@ URL:https://research.pasteur.fr/en/event/return-of-the-gyrase-a-new-hope-fo
 END:VEVENT
 BEGIN:VEVENT
 UID:90b83242ae7b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T111500
 DTEND;TZID=Europe/Paris:20261210T131500
 SUMMARY:La sémantique de l'allocation dynamique : des noms frais aux faisc
@@ -1099,7 +972,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/equivalences-de-pr
 END:VEVENT
 BEGIN:VEVENT
 UID:dfec5e31fd67@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T123000
 DTEND;TZID=Europe/Paris:20261210T143000
 SUMMARY:Lunch&Learn | GTM Squad | How to kick start your partnership revenu
@@ -1111,7 +984,7 @@ URL:https://lu.ma/c0qf2ty9
 END:VEVENT
 BEGIN:VEVENT
 UID:7814de9138a5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T130000
 DTEND;TZID=Europe/Paris:20261210T150000
 SUMMARY:Trois dimensions pour construire l'IA de demain
@@ -1122,7 +995,7 @@ URL:https://lu.ma/fhsin1j8
 END:VEVENT
 BEGIN:VEVENT
 UID:61123de07c7d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T140000
 DTEND;TZID=Europe/Paris:20261210T150000
 SUMMARY:Four-neutron halo nuclei from universal three-body wave functions
@@ -1138,7 +1011,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14975/
 END:VEVENT
 BEGIN:VEVENT
 UID:b4dcae29d9ac@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T140000
 DTEND;TZID=Europe/Paris:20261210T160000
 SUMMARY:La matière noire de la biodiversité et l’arbre du vivant
@@ -1153,7 +1026,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-nouvelle-microbiolo
 END:VEVENT
 BEGIN:VEVENT
 UID:36e5aad78253@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T140000
 DTEND;TZID=Europe/Paris:20261210T160000
 SUMMARY:Explore Japan's Startup Ecosystem: Market Opportunities\, SusHi Tec
@@ -1163,8 +1036,24 @@ LOCATION:STATION F\, 5 Parv. Alan Turing\, 75013 Paris\, France
 URL:https://lu.ma/mpgytytr
 END:VEVENT
 BEGIN:VEVENT
+UID:c520063dfea7@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20261210T144500
+DTEND;TZID=Europe/Paris:20261210T160000
+SUMMARY:Constructing Symmetric Boundaries
+DESCRIPTION:Take a collection of 2d free fermions\, and pick an anomaly-fre
+ e symmetry G. Does there exist a boundary preserving G? And what happens w
+ hen we bounce fermions off it? These questions are important for defining 
+ 't Hooft lines in 4d gauge theories\, and for describing the low-energy ph
+ ysics of fermions scattering off a magnetic monopole. In this talk I'll gi
+ ve a general construction of many such…\nhttps://indico.math.cnrs.fr/eve
+ nt/17912/
+LOCATION:IHES
+URL:https://indico.math.cnrs.fr/event/17912/
+END:VEVENT
+BEGIN:VEVENT
 UID:70a428b29268@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T173000
 DTEND;TZID=Europe/Paris:20261210T191500
 SUMMARY:De la mécanographie à l’intelligence artificielle
@@ -1176,7 +1065,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/de-la-mecanographie
 END:VEVENT
 BEGIN:VEVENT
 UID:529aba5827da@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T180000
 DTEND;TZID=Europe/Paris:20261210T200000
 SUMMARY:Complex Intelligence Happy Hour @ NeurIPS Paris
@@ -1186,7 +1075,7 @@ URL:https://lu.ma/t2d8nz9l
 END:VEVENT
 BEGIN:VEVENT
 UID:c43337fd3d18@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T180000
 DTEND;TZID=Europe/Paris:20261210T200000
 SUMMARY:🚶Curious Walking Club — Paris 🇫🇷 · Friends of Screate L
@@ -1197,7 +1086,7 @@ URL:https://lu.ma/fq8xod9v
 END:VEVENT
 BEGIN:VEVENT
 UID:162d3aec2496@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T183000
 DTEND;TZID=Europe/Paris:20261210T203000
 SUMMARY:Voice AI Day Paris
@@ -1207,7 +1096,7 @@ URL:https://lu.ma/voiceaiday-paris
 END:VEVENT
 BEGIN:VEVENT
 UID:1972f2c04ffc@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T183000
 DTEND;TZID=Europe/Paris:20261210T203000
 SUMMARY:🍃 Apéro Adaptation et Résilience 🍃
@@ -1217,7 +1106,7 @@ URL:https://lu.ma/f8hj7pet
 END:VEVENT
 BEGIN:VEVENT
 UID:7ec88a73859e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T190000
 DTEND;TZID=Europe/Paris:20261210T210000
 SUMMARY:From Research to Company @ NeurIPS 2026 Paris
@@ -1228,7 +1117,7 @@ URL:https://lu.ma/s5ebs4ix
 END:VEVENT
 BEGIN:VEVENT
 UID:6eaeb88c82c6@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261210T193000
 DTEND;TZID=Europe/Paris:20261210T213000
 SUMMARY:Bière & Code & Beer
@@ -1238,7 +1127,7 @@ URL:https://lu.ma/60x9ck3g
 END:VEVENT
 BEGIN:VEVENT
 UID:a02b52395e9b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261211T090000
 DTEND;TZID=Europe/Paris:20261211T120000
 SUMMARY:Isolement et contention en psychiatrie : un choix de politique publ
@@ -1252,7 +1141,7 @@ URL:https://www.sciencespo.fr/fr/evenements/isolement-et-contention-en-psyc
 END:VEVENT
 BEGIN:VEVENT
 UID:3b80b0311a0c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261211T093000
 DTEND;TZID=Europe/Paris:20261211T194500
 SUMMARY:Extrêmes droites - numérique et informatique
@@ -1264,7 +1153,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/extremes-droites-numerique-et
 END:VEVENT
 BEGIN:VEVENT
 UID:3a72165a1090@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261211T103000
 DTEND;TZID=Europe/Paris:20261211T113000
 SUMMARY:Study of the Proton Charge Radius with Low-Energy Electron Scatteri
@@ -1281,7 +1170,7 @@ URL:https://indico.ijclab.in2p3.fr/event/15080/
 END:VEVENT
 BEGIN:VEVENT
 UID:db75393fadde@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261211T140000
 DTEND;TZID=Europe/Paris:20261211T160000
 SUMMARY:Discrete Diffusion Reading Group - NeurIPS Paris Meetup
@@ -1292,7 +1181,7 @@ URL:https://lu.ma/m5aa0oik
 END:VEVENT
 BEGIN:VEVENT
 UID:16612485280b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261211T183000
 DTEND;TZID=Europe/Paris:20261211T203000
 SUMMARY:AI in Bio @NeurIPS with Scienta\, Orakl Oncology and BioLabs: PRIMO
@@ -1303,7 +1192,7 @@ URL:https://lu.ma/3gube2sv
 END:VEVENT
 BEGIN:VEVENT
 UID:8e383be247ef@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Le Petit NeurIPS Dinner
@@ -1313,7 +1202,7 @@ URL:https://lu.ma/neuripsparis
 END:VEVENT
 BEGIN:VEVENT
 UID:484d71a04bee@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Stage 1re étoile le 12 décembre 2026
@@ -1330,7 +1219,7 @@ URL:https://moniledesciences.smartidf.services/agenda/10293/node%2F10293
 END:VEVENT
 BEGIN:VEVENT
 UID:1e1527af6cb3@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261212T090000
 DTEND;TZID=Europe/Paris:20261212T110000
 SUMMARY:Eiffel Founders <> Swanbase Hack 1
@@ -1339,8 +1228,19 @@ LOCATION:swanbase\, 127 Rue d'Aboukir\, 75002 Paris\, France
 URL:https://lu.ma/mmwkgh42
 END:VEVENT
 BEGIN:VEVENT
+UID:58ef88b3d6ed@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20261212T103000
+DTEND;TZID=Europe/Paris:20261212T123000
+SUMMARY:Run associatif : Noël à L’hôpital by Aïda
+DESCRIPTION:https://lu.ma/xsyybji5
+LOCATION:Rosa Bonheur Buttes Chaumont\, 2 Av. de la Cascade\, 75019 Paris\,
+  France
+URL:https://lu.ma/xsyybji5
+END:VEVENT
+BEGIN:VEVENT
 UID:fe858a384f8c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261212T110000
 DTEND;TZID=Europe/Paris:20261212T130000
 SUMMARY:Founders' Brunch Paris
@@ -1350,7 +1250,7 @@ URL:https://lu.ma/ng6lims1
 END:VEVENT
 BEGIN:VEVENT
 UID:b826023c08b5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261212T140000
 DTEND;TZID=Europe/Paris:20261212T160000
 SUMMARY:AICAF 十周年纪念活动
@@ -1360,7 +1260,7 @@ URL:https://lu.ma/xz3uij8q
 END:VEVENT
 BEGIN:VEVENT
 UID:00227a8acaa1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261212T143000
 DTEND;TZID=Europe/Paris:20261212T163000
 SUMMARY:Les arcanes de la création
@@ -1374,7 +1274,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/animations-spectacles/conf
 END:VEVENT
 BEGIN:VEVENT
 UID:96bc09f4dc4c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261212T160000
 DTEND;TZID=Europe/Paris:20261212T180000
 SUMMARY:Atelier : 1h pour reprendre la main sur son smartphone !
@@ -1384,7 +1284,7 @@ URL:https://lu.ma/9vz8k3w8
 END:VEVENT
 BEGIN:VEVENT
 UID:bec0f9c06dae@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261212T180000
 DTEND;TZID=Europe/Paris:20261212T230000
 SUMMARY:Before Planet Parade #09 X Buvette du Climat
@@ -1399,7 +1299,7 @@ URL:https://www.paris.fr/evenements/before-planet-parade-09-x-buvette-du-cl
 END:VEVENT
 BEGIN:VEVENT
 UID:1010e3d106a8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:International Conference on Molecular Electronics (ElecMol)
@@ -1415,7 +1315,7 @@ URL:https://elecmol26.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:d6c37327660e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Recent Advances in Chemistry and AI
@@ -1428,7 +1328,7 @@ URL:https://www.prairie-psai.fr/agenda/recent-advances-in-chemistry-and-ai/
 END:VEVENT
 BEGIN:VEVENT
 UID:69cefc67b30b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Cosmogold IAP 2026
@@ -1443,8 +1343,21 @@ LOCATION:98 bis Bd Arago\, 75014 Paris
 URL:https://moniledesciences.smartidf.services/agenda/9780/node%2F9780
 END:VEVENT
 BEGIN:VEVENT
+UID:b4f0f26e3248@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Régulation et Environnement
+DESCRIPTION:Séminaire\nhttps://www.parisschoolofeconomics.eu/evenements/re
+ gulation-et-environnement/
+LOCATION:R1-09 — Paris School of Economics\, 48 boulevard Jourdan\, Paris
+  14e
+URL:https://www.parisschoolofeconomics.eu/evenements/regulation-et-environn
+ ement/
+END:VEVENT
+BEGIN:VEVENT
 UID:4b7a17deaa10@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T080000
 DTEND;TZID=Europe/Paris:20261214T100000
 SUMMARY:Cosmic Rays in the Multi-Messenger Era
@@ -1460,7 +1373,7 @@ URL:https://indico.in2p3.fr/event/39812/
 END:VEVENT
 BEGIN:VEVENT
 UID:1fe2a56518cb@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T090000
 DTEND;TZID=Europe/Paris:20261214T110000
 SUMMARY:Journées des stagiaires de troisième (14-18 Dec)
@@ -1475,7 +1388,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14292/
 END:VEVENT
 BEGIN:VEVENT
 UID:a5fac9fc983c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T090000
 DTEND;TZID=Europe/Paris:20261214T183000
 SUMMARY:NeuroAIDialogues
@@ -1486,7 +1399,7 @@ URL:https://www.prairie-psai.fr/agenda/neuroaidialogues/
 END:VEVENT
 BEGIN:VEVENT
 UID:cffb90eef28b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T090000
 DTEND;TZID=Europe/Paris:20261214T123000
 SUMMARY:Les entretiens du nouveau monde industriel 2026
@@ -1497,7 +1410,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/cauaYl3
 END:VEVENT
 BEGIN:VEVENT
 UID:d0a88ea1104c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T100000
 DTEND;TZID=Europe/Paris:20261214T120000
 SUMMARY:Les Conférences de Noël de l’Institut Pasteur – La science d
@@ -1512,7 +1425,7 @@ URL:https://research.pasteur.fr/en/event/les-conferences-de-noel-de-linstit
 END:VEVENT
 BEGIN:VEVENT
 UID:c3c51df6279f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T110000
 DTEND;TZID=Europe/Paris:20261214T130000
 SUMMARY:Neutrophil migration dynamics in inflammation and trained immunity
@@ -1524,7 +1437,7 @@ URL:https://curie.fr/evenements-scientifiques/neutrophil-migration-dynamics
 END:VEVENT
 BEGIN:VEVENT
 UID:431f89179e8b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T110000
 DTEND;TZID=Europe/Paris:20261214T120000
 SUMMARY:Conférences scientifiques : Danijela GREGUREC (en anglais)
@@ -1536,7 +1449,7 @@ URL:https://institutducerveau.org/agenda/conferences-scientifiques-danijela
 END:VEVENT
 BEGIN:VEVENT
 UID:20aa8a69dff4@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T110000
 DTEND;TZID=Europe/Paris:20261214T120000
 SUMMARY:Current status of the data-driven hadronic contribution to the muon
@@ -1553,7 +1466,7 @@ URL:https://indico.ijclab.in2p3.fr/event/15067/
 END:VEVENT
 BEGIN:VEVENT
 UID:2b34f13ffff2@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T120000
 DTEND;TZID=Europe/Paris:20261214T140000
 SUMMARY:Christmas meal for international students 2026
@@ -1565,7 +1478,7 @@ URL:https://www.ens-paris-saclay.fr/agenda/christmas-meal-international-stu
 END:VEVENT
 BEGIN:VEVENT
 UID:b8aa6d8e2cb4@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T150000
 DTEND;TZID=Europe/Paris:20261214T170000
 SUMMARY:Sujet et sciences de l’homme face à l’intelligence artificiell
@@ -1578,7 +1491,7 @@ URL:https://www.fmsh.fr/agenda/sujet-et-sciences-de-lhomme-face-lintelligen
 END:VEVENT
 BEGIN:VEVENT
 UID:6d9346a8857e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T160000
 DTEND;TZID=Europe/Paris:20261214T180000
 SUMMARY:DSCB Dpt – Christmas Seminar “The Biodiversity Crisis : Facts\,
@@ -1593,7 +1506,7 @@ URL:https://research.pasteur.fr/en/event/dscb-dpt-christmas-seminar-the-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:2c9696a6bcf7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T160000
 DTEND;TZID=Europe/Paris:20261214T180000
 SUMMARY:Métabolisme des cellules cancéreuses. Effet Warburg
@@ -1606,7 +1519,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/bioenergetique-et-meta
 END:VEVENT
 BEGIN:VEVENT
 UID:6e2044b27899@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T180000
 DTEND;TZID=Europe/Paris:20261214T200000
 SUMMARY:FlexUp Startup Networking Workshop #51\, Station F (Boardroom Open 
@@ -1617,7 +1530,7 @@ URL:https://lu.ma/048jt7fu
 END:VEVENT
 BEGIN:VEVENT
 UID:2a8d6d857af7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T190000
 DTEND;TZID=Europe/Paris:20261214T210000
 SUMMARY:Nanorumeurs
@@ -1628,7 +1541,7 @@ URL:https://www.academie-sciences.fr/nanorumeurs
 END:VEVENT
 BEGIN:VEVENT
 UID:cdd684d0e926@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T190000
 DTEND;TZID=Europe/Paris:20261214T210000
 SUMMARY:61. Paris Women in Machine Learning & Data Science @Helsing
@@ -1638,7 +1551,7 @@ URL:https://lu.ma/yo5l9kgs
 END:VEVENT
 BEGIN:VEVENT
 UID:5c2f8cb97d0a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261214T193000
 DTEND;TZID=Europe/Paris:20261214T210000
 SUMMARY:Que doit-on sacrifier pour sauver le climat ?
@@ -1650,7 +1563,7 @@ URL:https://www.collegedesbernardins.fr/agenda/que-doit-on-sacrifier-pour-s
 END:VEVENT
 BEGIN:VEVENT
 UID:4c6eb8a6b1f0@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Action Nationale de Formation Renatis - Les @cteurs de l'IST
@@ -1666,7 +1579,7 @@ URL:https://anf-acteurs-ist.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:3ce2297cef25@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T083000
 DTEND;TZID=Europe/Paris:20261215T103000
 SUMMARY:La rétrospective de l’année 2026 et un décryptage des tendance
@@ -1677,7 +1590,7 @@ URL:https://lu.ma/LAnneedelaFintech2026
 END:VEVENT
 BEGIN:VEVENT
 UID:44d443e77186@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T100000
 DTEND;TZID=Europe/Paris:20261215T120000
 SUMMARY:Contraintes énergétiques
@@ -1690,7 +1603,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/bioenergetique-et-meta
 END:VEVENT
 BEGIN:VEVENT
 UID:10b4437a4da5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T123000
 DTEND;TZID=Europe/Paris:20261215T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -1702,7 +1615,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:b9ab5349f5fa@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T133000
 DTEND;TZID=Europe/Paris:20261215T153000
 SUMMARY:Les mesures de compensation écologique : concept et mise en oeuvre
@@ -1712,7 +1625,7 @@ URL:https://lu.ma/867m9jci
 END:VEVENT
 BEGIN:VEVENT
 UID:42ce10d4aba0@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T140000
 DTEND;TZID=Europe/Paris:20261215T160000
 SUMMARY:Education Webinar – Towards a vaccine against Malaria with Chetan
@@ -1725,7 +1638,7 @@ URL:https://research.pasteur.fr/en/event/education-webinar-towards-a-vaccin
 END:VEVENT
 BEGIN:VEVENT
 UID:8a68eac97e2b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T140000
 DTEND;TZID=Europe/Paris:20261215T170000
 SUMMARY:Sur invitation : Matin (remise des prix)\, Après-midi (séance sol
@@ -1739,7 +1652,7 @@ URL:https://www.academie-medecine.fr/agenda/seance-solennelle-sur-invitatio
 END:VEVENT
 BEGIN:VEVENT
 UID:3480106e11be@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T143000
 DTEND;TZID=Europe/Paris:20261215T163000
 SUMMARY:Exposer son application aux agents IA avec MCP : panorama des solut
@@ -1750,7 +1663,7 @@ URL:https://lu.ma/84juxj4i
 END:VEVENT
 BEGIN:VEVENT
 UID:057781b7e159@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T173000
 DTEND;TZID=Europe/Paris:20261215T193000
 SUMMARY:Save the date : rejoignez-nous pour la 17e édition de la cérémon
@@ -1765,7 +1678,7 @@ URL:https://curie.fr/evenements-scientifiques/save-date-rejoignez-nous-pour
 END:VEVENT
 BEGIN:VEVENT
 UID:87042c06dfea@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T174500
 DTEND;TZID=Europe/Paris:20261215T201500
 SUMMARY:Projection - documentaire : Éclaireurs
@@ -1780,7 +1693,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/project
 END:VEVENT
 BEGIN:VEVENT
 UID:8c74b6eaa728@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T183000
 DTEND;TZID=Europe/Paris:20261215T203000
 SUMMARY:The Climate Tech Observatory x France Cleantech Industries
@@ -1791,7 +1704,7 @@ URL:https://lu.ma/i5fivezu
 END:VEVENT
 BEGIN:VEVENT
 UID:1375b448988f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261215T190000
 DTEND;TZID=Europe/Paris:20261215T210000
 SUMMARY:Trust & Safety Drinks in Paris
@@ -1802,7 +1715,7 @@ URL:https://lu.ma/uktbwjb1
 END:VEVENT
 BEGIN:VEVENT
 UID:72e55cec8a74@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:RAIN: Radio Acquisition and Instrumentation to Next-generation data
@@ -1817,7 +1730,7 @@ URL:https://rain.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:496919dc3bef@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Rencontres LEGO 2026
@@ -1828,7 +1741,7 @@ URL:https://lego-fall-2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:695d044d6dcf@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:GT LEGO Machine Learning for genomics - 2026 Meeting
@@ -1838,7 +1751,7 @@ URL:https://lego-fall-2026.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:edb878b35536@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261216T113000
 DTEND;TZID=Europe/Paris:20261216T133000
 SUMMARY:Game theory as a modelling framework for living systems
@@ -1850,7 +1763,7 @@ URL:https://curie.fr/evenements-scientifiques/game-theory-modelling-framewo
 END:VEVENT
 BEGIN:VEVENT
 UID:e113b988536a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261216T120000
 DTEND;TZID=Europe/Paris:20261216T140000
 SUMMARY:Visite de la Méridienne des Grands Moulins
@@ -1868,7 +1781,7 @@ URL:https://u-paris.fr/events/évènement/visite-de-la-meridienne-des-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:80e55467730b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261216T120000
 DTEND;TZID=Europe/Paris:20261216T140000
 SUMMARY:Vaccination : info ou intox ? Démêlons le vrai du faux
@@ -1880,7 +1793,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/vaccination-info-ou-i
 END:VEVENT
 BEGIN:VEVENT
 UID:ca79f366727e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261216T140000
 DTEND;TZID=Europe/Paris:20261216T175000
 SUMMARY:AG du Pôle Ingénierie
@@ -1890,7 +1803,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14266/
 END:VEVENT
 BEGIN:VEVENT
 UID:ea261fc27487@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261216T140000
 DTEND;TZID=Europe/Paris:20261216T171500
 SUMMARY:[Colloque] Conseil Scientifique Think Smartgrids
@@ -1901,8 +1814,20 @@ URL:https://www.minesparis.psl.eu/blog/evenements/colloque-conseil-scientif
  ique-think-smartgrids/
 END:VEVENT
 BEGIN:VEVENT
+UID:4dcdb282b110@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20261216T180000
+DTEND;TZID=Europe/Paris:20261216T200000
+SUMMARY:S’engager aujourd’hui dans les métiers de l’environnement ?
+DESCRIPTION:https://www.ens.psl.eu/agenda/s-engager-aujourd-hui-dans-les-me
+ tiers-de-l-environnement/2026-12-16t170000
+LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
+URL:https://www.ens.psl.eu/agenda/s-engager-aujourd-hui-dans-les-metiers-de
+ -l-environnement/2026-12-16t170000
+END:VEVENT
+BEGIN:VEVENT
 UID:8a6e5d933de8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261216T180000
 DTEND;TZID=Europe/Paris:20261216T200000
 SUMMARY:L’intelligence artificielle au travail : une transformation ingou
@@ -1918,7 +1843,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/lintell
 END:VEVENT
 BEGIN:VEVENT
 UID:618bfe56969b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T093000
 DTEND;TZID=Europe/Paris:20261217T113000
 SUMMARY:Logiques de programmes relationnelles
@@ -1931,7 +1856,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/equivalences-de-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:bc198d400098@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T103000
 DTEND;TZID=Europe/Paris:20261217T113000
 SUMMARY:Structure of multi-neutron systems and future perspectives
@@ -1947,7 +1872,7 @@ URL:https://indico.ijclab.in2p3.fr/event/15137/
 END:VEVENT
 BEGIN:VEVENT
 UID:578b26644c1b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T110000
 DTEND;TZID=Europe/Paris:20261217T120000
 SUMMARY:Maxime LEULIET (FOP\, LTE) - Spectroscopy at 9 µm: saturated absor
@@ -1958,7 +1883,7 @@ URL:https://indico.obspm.fr/event/3465/
 END:VEVENT
 BEGIN:VEVENT
 UID:bab4ce0a05e9@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T111500
 DTEND;TZID=Europe/Paris:20261217T131500
 SUMMARY:Équivalences de programmes (7)
@@ -1971,7 +1896,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/equivalences-de-pr
 END:VEVENT
 BEGIN:VEVENT
 UID:617b4b1111c1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T120000
 DTEND;TZID=Europe/Paris:20261217T153000
 SUMMARY:Repas de fin d'année APC
@@ -1983,7 +1908,7 @@ URL:https://indico.in2p3.fr/event/41521/
 END:VEVENT
 BEGIN:VEVENT
 UID:8a008ada5305@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T120000
 DTEND;TZID=Europe/Paris:20261217T140000
 SUMMARY:Hoche Hour with Alexis Mourre: Unpacking existential threats to int
@@ -1994,7 +1919,7 @@ URL:https://lu.ma/hoche-hour-alexis-mourre
 END:VEVENT
 BEGIN:VEVENT
 UID:185018557b0b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T140000
 DTEND;TZID=Europe/Paris:20261217T160000
 SUMMARY:Interactions entre micro-organismes
@@ -2008,7 +1933,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-nouvelle-microbiolo
 END:VEVENT
 BEGIN:VEVENT
 UID:d6499a9467fc@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T141500
 DTEND;TZID=Europe/Paris:20261217T161500
 SUMMARY:[Webinaire] Frontiers in Artificial Intelligence
@@ -2020,7 +1945,7 @@ URL:https://u-paris.fr/events/évènement/serie-de-webinaires-frontiers-in-
 END:VEVENT
 BEGIN:VEVENT
 UID:b8b0c07e8180@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T150000
 DTEND;TZID=Europe/Paris:20261217T170000
 SUMMARY:Advent Of Cyber THM
@@ -2030,7 +1955,7 @@ URL:https://lu.ma/fy6uz5i1
 END:VEVENT
 BEGIN:VEVENT
 UID:b68bd4983412@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T170000
 DTEND;TZID=Europe/Paris:20261217T190000
 SUMMARY:Données et infrastructures numériques. Séminaire interdisciplina
@@ -2044,7 +1969,7 @@ URL:https://isjps.pantheonsorbonne.fr/evenements/donnees-et-infrastructures
 END:VEVENT
 BEGIN:VEVENT
 UID:af943c6c0935@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T180000
 DTEND;TZID=Europe/Paris:20261217T200000
 SUMMARY:Conférence Scientifique Grand Public & Performance Artistique – 
@@ -2061,7 +1986,7 @@ URL:https://research.pasteur.fr/en/event/conference-scientifique-grand-publ
 END:VEVENT
 BEGIN:VEVENT
 UID:082ba69cd17f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T180000
 DTEND;TZID=Europe/Paris:20261217T200000
 SUMMARY:ROAST MY STARTUP
@@ -2071,7 +1996,7 @@ URL:https://lu.ma/ox9e5uuu
 END:VEVENT
 BEGIN:VEVENT
 UID:7e7ab2861598@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T180000
 DTEND;TZID=Europe/Paris:20261217T200000
 SUMMARY:La géopolitique de l'océan Indien et du Sri Lanka
@@ -2083,7 +2008,7 @@ URL:https://www.fmsh.fr/agenda/la-geopolitique-de-locean-indien-et-du-sri-l
 END:VEVENT
 BEGIN:VEVENT
 UID:05bda0081752@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T183000
 DTEND;TZID=Europe/Paris:20261217T203000
 SUMMARY:AD8 Meetup #001
@@ -2093,7 +2018,7 @@ URL:https://lu.ma/q7pi17qx
 END:VEVENT
 BEGIN:VEVENT
 UID:4113e3829d6f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261217T190000
 DTEND;TZID=Europe/Paris:20261217T203000
 SUMMARY:Un cycle pour explorer la démocratie au Théâtre de la Concorde
@@ -2109,7 +2034,7 @@ URL:https://www.paris.fr/evenements/cycle-la-democratie-pour-tous-102572
 END:VEVENT
 BEGIN:VEVENT
 UID:92acd8deb6f7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:bioinfomnhn2026 : Rencontres Bioinformatiques du MNHN - 18 décembr
@@ -2127,7 +2052,7 @@ URL:https://bioinfomnhn2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:55d70d8256c3@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261218T100000
 DTEND;TZID=Europe/Paris:20261218T120000
 SUMMARY:New insights into regenerative programs driving cancer plasticity
@@ -2139,7 +2064,7 @@ URL:https://curie.fr/evenements-scientifiques/new-insights-regenerative-pro
 END:VEVENT
 BEGIN:VEVENT
 UID:2abd7bf1191b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261218T110000
 DTEND;TZID=Europe/Paris:20261218T130000
 SUMMARY:December 2027 n.ICE Seminar: “Instruct-ERIC: Funded Access to Tec
@@ -2150,7 +2075,7 @@ URL:https://research.pasteur.fr/en/event/n-ice-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:9e1ead008564@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261218T140000
 DTEND;TZID=Europe/Paris:20261218T160000
 SUMMARY:Biogenèse et biologie du globule rouge et pathologies associées (
@@ -2166,7 +2091,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/biogenese-et-biologie-
 END:VEVENT
 BEGIN:VEVENT
 UID:eeefb3685748@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261218T153000
 DTEND;TZID=Europe/Paris:20261218T173000
 SUMMARY:Biogenèse et biologie du globule rouge et pathologies associées (
@@ -2182,7 +2107,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/biogenese-et-biolo
 END:VEVENT
 BEGIN:VEVENT
 UID:7c224962fa7a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261218T190000
 DTEND;TZID=Europe/Paris:20261218T210000
 SUMMARY:After de l’Hacienda // Spécial INSIDERS
@@ -2192,7 +2117,7 @@ URL:https://lu.ma/tee4pj91
 END:VEVENT
 BEGIN:VEVENT
 UID:52e3195438c4@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261219T143000
 DTEND;TZID=Europe/Paris:20261219T160000
 SUMMARY:L'Agora stoïcienne de Guillaume Beauquesne au Théâtre de la Conc
@@ -2205,7 +2130,7 @@ URL:https://www.paris.fr/evenements/agora-stoicienne-104325
 END:VEVENT
 BEGIN:VEVENT
 UID:e5dc4d1cc661@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261221T090000
 DTEND;TZID=Europe/Paris:20261221T170000
 SUMMARY:Workshop IA
@@ -2215,7 +2140,7 @@ URL:https://www.ens-paris-saclay.fr/agenda/workshop-ia
 END:VEVENT
 BEGIN:VEVENT
 UID:1a7fae4c102f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261221T180000
 DTEND;TZID=Europe/Paris:20261221T200000
 SUMMARY:Assemblée générale Team for the Planet
@@ -2225,7 +2150,7 @@ URL:https://lu.ma/team-93qc
 END:VEVENT
 BEGIN:VEVENT
 UID:b53fe15476c4@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261223T180000
 DTEND;TZID=Europe/Paris:20261223T200000
 SUMMARY:Startup Pitch & Networking in Paris
@@ -2235,7 +2160,7 @@ URL:https://lu.ma/buv0u2qs
 END:VEVENT
 BEGIN:VEVENT
 UID:a5c74eb5c3bc@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20261224T160000
 DTEND;TZID=Europe/Paris:20261224T183000
 SUMMARY:Victor Malka " Enjeux et défis des accélérateurs laser-plasma "
@@ -2245,7 +2170,7 @@ URL:https://indico.ijclab.in2p3.fr/event/11451/
 END:VEVENT
 BEGIN:VEVENT
 UID:90f7d6a8fb4a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270104T110000
 DTEND;TZID=Europe/Paris:20270104T123000
 SUMMARY:Séminaires du DPhP: Petrole et ressources
@@ -2255,7 +2180,7 @@ URL:https://indico.in2p3.fr/event/41619/
 END:VEVENT
 BEGIN:VEVENT
 UID:2271ef303705@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270105T123000
 DTEND;TZID=Europe/Paris:20270105T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -2267,7 +2192,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:ab6902dbedc4@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270105T140000
 DTEND;TZID=Europe/Paris:20270105T170000
 SUMMARY:Séance inaugurale
@@ -2278,7 +2203,7 @@ URL:https://www.academie-medecine.fr/agenda/seance-inaugurale/
 END:VEVENT
 BEGIN:VEVENT
 UID:abf492c01506@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270106T093000
 DTEND;TZID=Europe/Paris:20270106T113000
 SUMMARY:Biogenèse et biologie du globule rouge et pathologies associées (
@@ -2294,7 +2219,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/biogenese-et-biologie-
 END:VEVENT
 BEGIN:VEVENT
 UID:d77c02c5021a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270106T110000
 DTEND;TZID=Europe/Paris:20270106T130000
 SUMMARY:Biogenèse et biologie du globule rouge et pathologies associées (
@@ -2310,7 +2235,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/biogenese-et-biolo
 END:VEVENT
 BEGIN:VEVENT
 UID:6b421775fe0e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270106T170000
 DTEND;TZID=Europe/Paris:20270106T190000
 SUMMARY:La femme est-elle un Homme préhistorique comme les autres ? (1)
@@ -2325,7 +2250,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-femme-est-elle-un-h
 END:VEVENT
 BEGIN:VEVENT
 UID:193eaa91bd00@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:La Sécurité sociale\, 80 ans après : dimensions et horizons de l
@@ -2341,7 +2266,7 @@ URL:https://secu80universel.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:c06b48bab0eb@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270107T140000
 DTEND;TZID=Europe/Paris:20270107T160000
 SUMMARY:Interactions entre micro-organismes et leurs hôtes : pathogenèse 
@@ -2357,7 +2282,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-nouvelle-microbiolo
 END:VEVENT
 BEGIN:VEVENT
 UID:03ab97186776@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Stage 1re étoile le 9 janvier 2027
@@ -2374,7 +2299,7 @@ URL:https://moniledesciences.smartidf.services/agenda/10815/node%2F10815
 END:VEVENT
 BEGIN:VEVENT
 UID:93ddb15311b1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270109T143000
 DTEND;TZID=Europe/Paris:20270109T163000
 SUMMARY:Année 2026 en sciences : la rétrospective
@@ -2387,7 +2312,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:63e3044f7ac1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270111T150000
 DTEND;TZID=Europe/Paris:20270111T170000
 SUMMARY:Sujet et sciences de l’homme face à l’intelligence artificiell
@@ -2400,7 +2325,7 @@ URL:https://www.fmsh.fr/agenda/sujet-et-sciences-de-lhomme-face-lintelligen
 END:VEVENT
 BEGIN:VEVENT
 UID:f9494b18536e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270111T190000
 DTEND;TZID=Europe/Paris:20270111T200000
 SUMMARY:Poétisation du vivant
@@ -2412,7 +2337,7 @@ URL:https://www.mnhn.fr/fr/rencontre/poetisation-du-vivant
 END:VEVENT
 BEGIN:VEVENT
 UID:c4012016e898@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[SECRE 2027] Colloque Situations Extrêmes\, Crise et Résilience
@@ -2426,7 +2351,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/secre-2027-colloque-situa
 END:VEVENT
 BEGIN:VEVENT
 UID:6a774c9a3408@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270112T083000
 DTEND;TZID=Europe/Paris:20270112T103000
 SUMMARY:What’s Next at Corma? Paris Breakfast
@@ -2436,7 +2361,7 @@ URL:https://lu.ma/38cknocv
 END:VEVENT
 BEGIN:VEVENT
 UID:c99ae45c1a40@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270112T140000
 DTEND;TZID=Europe/Paris:20270112T170000
 SUMMARY:Séance dédiée : « Les lésions intracrâniennes de découverte 
@@ -2455,7 +2380,7 @@ URL:https://www.academie-medecine.fr/agenda/seance-dediee-les-lesions-intra
 END:VEVENT
 BEGIN:VEVENT
 UID:56afa842a87f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270112T180000
 DTEND;TZID=Europe/Paris:20270112T200000
 SUMMARY:Startup Pitch & Networking in Paris
@@ -2465,7 +2390,7 @@ URL:https://lu.ma/0ej4x53e
 END:VEVENT
 BEGIN:VEVENT
 UID:4c26dbe4d808@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270112T193000
 DTEND;TZID=Europe/Paris:20270112T210000
 SUMMARY:Université populaire de la rationalité et de l'esprit critique
@@ -2478,8 +2403,8 @@ URL:https://www.paris.fr/evenements/universite-populaire-de-la-rationalite-
  et-de-l-esprit-critique-128609
 END:VEVENT
 BEGIN:VEVENT
-UID:74b047114804@paris-academique
-DTSTAMP:20261207T151158Z
+UID:2e6172466e7d@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270113T093000
 DTEND;TZID=Europe/Paris:20270113T113000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (1)
@@ -2493,8 +2418,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeles-de-diffusion-e
  on-multi-echelles-1
 END:VEVENT
 BEGIN:VEVENT
-UID:2e6172466e7d@paris-academique
-DTSTAMP:20261207T151158Z
+UID:74d5d4c3a4fd@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270113T110000
 DTEND;TZID=Europe/Paris:20270113T130000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (1)
@@ -2509,7 +2434,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/modeles-de-diffusi
 END:VEVENT
 BEGIN:VEVENT
 UID:7e5be01ee515@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270113T170000
 DTEND;TZID=Europe/Paris:20270113T190000
 SUMMARY:La femme est-elle un Homme préhistorique comme les autres ? (2)
@@ -2524,7 +2449,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-femme-est-elle-un-h
 END:VEVENT
 BEGIN:VEVENT
 UID:43b1022beac1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Alphy 2027
@@ -2538,7 +2463,7 @@ URL:https://alphy2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:9917c6115131@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270114T083000
 DTEND;TZID=Europe/Paris:20270114T103000
 SUMMARY:Les Matinales du Hub France IA : "Manager à l’ère de l’IA" en
@@ -2549,7 +2474,7 @@ URL:https://lu.ma/60x63dy8
 END:VEVENT
 BEGIN:VEVENT
 UID:8bd75dce8f1f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270114T083000
 DTEND;TZID=Europe/Paris:20270114T103000
 SUMMARY:🥐 De l'appel à projets au sourcing : comment les fondations ré
@@ -2560,7 +2485,7 @@ URL:https://lu.ma/1u4sfhdp
 END:VEVENT
 BEGIN:VEVENT
 UID:9c4e37747185@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270114T113000
 DTEND;TZID=Europe/Paris:20270114T133000
 SUMMARY:Golden Ticket Servier #4 - Award Ceremony
@@ -2570,7 +2495,7 @@ URL:https://lu.ma/eaam6iil
 END:VEVENT
 BEGIN:VEVENT
 UID:5b0591771a92@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270114T140000
 DTEND;TZID=Europe/Paris:20270114T160000
 SUMMARY:Biofilms et microbiotes\, le collectif microbien
@@ -2585,7 +2510,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-nouvelle-microbiolo
 END:VEVENT
 BEGIN:VEVENT
 UID:3f791c7cbd6c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270114T160000
 DTEND;TZID=Europe/Paris:20270114T180000
 SUMMARY:Emilia Robin "Comment on a construit Orsay"
@@ -2595,7 +2520,7 @@ URL:https://indico.ijclab.in2p3.fr/event/13925/
 END:VEVENT
 BEGIN:VEVENT
 UID:85077394c972@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270114T180000
 DTEND;TZID=Europe/Paris:20270114T200000
 SUMMARY:Rencontre autour du livre Informations toxiques – Sauvons le déb
@@ -2608,7 +2533,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/rencontre-autour-du-livre
 END:VEVENT
 BEGIN:VEVENT
 UID:dd12f5bbd184@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270114T180000
 DTEND;TZID=Europe/Paris:20270114T200000
 SUMMARY:Meetup Agents IA #2 — Ce qui marche (et ce qui coince) en product
@@ -2619,7 +2544,7 @@ URL:https://lu.ma/meetup-agents-ia-2-ce-qui-marche-et-ce-qui-coince
 END:VEVENT
 BEGIN:VEVENT
 UID:a2192185228d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270114T183000
 DTEND;TZID=Europe/Paris:20270114T203000
 SUMMARY:Animation et IA générative
@@ -2631,7 +2556,7 @@ URL:https://www.mcjp.fr/fr/la-mcjp/actualites/animation-et-ia-generative
 END:VEVENT
 BEGIN:VEVENT
 UID:3b4e666479e7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270114T183000
 DTEND;TZID=Europe/Paris:20270114T203000
 SUMMARY:Claude Office Hours · Crée ton premier agent IA en 1 h
@@ -2641,7 +2566,7 @@ URL:https://lu.ma/ek2a3u8i
 END:VEVENT
 BEGIN:VEVENT
 UID:c5a31a1bfc78@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270114T183000
 DTEND;TZID=Europe/Paris:20270114T203000
 SUMMARY:Se réorienter vers le numérique · Start Your Career in Tech
@@ -2652,7 +2577,7 @@ URL:https://lu.ma/avxbto69
 END:VEVENT
 BEGIN:VEVENT
 UID:6efa8c25a2da@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Stage 1re étoile le 16 janvier 2027
@@ -2669,7 +2594,7 @@ URL:https://moniledesciences.smartidf.services/agenda/10816/node%2F10816
 END:VEVENT
 BEGIN:VEVENT
 UID:a9d57558c7c1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270116T100000
 DTEND;TZID=Europe/Paris:20270116T113000
 SUMMARY:Conférence : Enjeux économiques et sociaux des évolutions démog
@@ -2683,7 +2608,7 @@ URL:https://www.paris.fr/evenements/enjeux-economiques-et-sociaux-des-evolu
 END:VEVENT
 BEGIN:VEVENT
 UID:e0b5a361d18f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Les forces en jeu aux différentes échelles du vivant
@@ -2701,7 +2626,7 @@ URL:https://forcesoflife.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:e7dafe142bd4@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270118T083000
 DTEND;TZID=Europe/Paris:20270118T103000
 SUMMARY:Kinetic theory: from long-range interactions to turbulence and quan
@@ -2718,7 +2643,7 @@ URL:https://indico.math.cnrs.fr/event/15606/
 END:VEVENT
 BEGIN:VEVENT
 UID:33df4052ba89@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270118T083000
 DTEND;TZID=Europe/Paris:20270118T173000
 SUMMARY:Journée scientifique en l’honneur de Carl Graham
@@ -2734,7 +2659,7 @@ URL:https://indico.math.cnrs.fr/event/17966/
 END:VEVENT
 BEGIN:VEVENT
 UID:f9dc94ae83d2@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270119T093000
 DTEND;TZID=Europe/Paris:20270119T113000
 SUMMARY:Intermédiaires cationiques : générations et applications
@@ -2747,7 +2672,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/especes-reactives-et-i
 END:VEVENT
 BEGIN:VEVENT
 UID:01817f190e96@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270119T104500
 DTEND;TZID=Europe/Paris:20270119T124500
 SUMMARY:Espèces réactives et intermédiaires (2) (1)
@@ -2760,7 +2685,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/especes-reactives-
 END:VEVENT
 BEGIN:VEVENT
 UID:c3e881d10972@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270119T120000
 DTEND;TZID=Europe/Paris:20270119T140000
 SUMMARY:Visite de la Méridienne des Grands Moulins
@@ -2778,7 +2703,7 @@ URL:https://u-paris.fr/events/évènement/visite-de-la-meridienne-des-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:e63c91276537@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270119T123000
 DTEND;TZID=Europe/Paris:20270119T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -2789,8 +2714,23 @@ LOCATION:EHESS\, Centre de colloques\, Cours des humanités 93300 Aubervill
 URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
+UID:e36e36417cf4@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20270119T124500
+DTEND;TZID=Europe/Paris:20270119T133000
+SUMMARY:Présentation de l’ouvrage de Juliette Bessette\, « Pop Écologi
+ e. Le design global de John McHale » (2026)
+DESCRIPTION:À livres ouverts\nhttps://www.inha.fr/agenda/presentation-de-l
+ ouvrage-de-juliette-bessette-pop-ecologie-le-design-global-de-john-mchale-
+ 2026/
+LOCATION:INHA\, galerie Colbert\, studiolo Guillaume Guillon Lethière — 
+ INHA\, 2 rue Vivienne\, Paris 2e
+URL:https://www.inha.fr/agenda/presentation-de-louvrage-de-juliette-bessett
+ e-pop-ecologie-le-design-global-de-john-mchale-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:e0c16173a3fe@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270119T140000
 DTEND;TZID=Europe/Paris:20270119T170000
 SUMMARY:Séance de l'Académie nationale de médecine
@@ -2806,7 +2746,7 @@ URL:https://www.academie-medecine.fr/agenda/seance-a-14h-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:387407b7c6c8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270119T140000
 DTEND;TZID=Europe/Paris:20270119T160000
 SUMMARY:Musique et intelligence artificielle avec Jean-Marc Chouvel
@@ -2822,7 +2762,7 @@ URL:https://www.paris.fr/evenements/musique-et-intelligence-artificielle-av
 END:VEVENT
 BEGIN:VEVENT
 UID:98f3d0f9d833@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270119T140000
 DTEND;TZID=Europe/Paris:20270119T160000
 SUMMARY:Test Forward 2027 - Software Quality in the Age of AI
@@ -2832,7 +2772,7 @@ URL:https://lu.ma/p7en2ff5
 END:VEVENT
 BEGIN:VEVENT
 UID:583a87bc2d0c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270119T143000
 DTEND;TZID=Europe/Paris:20270119T163000
 SUMMARY:2nd DecaLog Community Workshop (DCW)
@@ -2842,7 +2782,7 @@ URL:https://indico.in2p3.fr/event/41481/
 END:VEVENT
 BEGIN:VEVENT
 UID:3c47ad4e4920@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270120T083000
 DTEND;TZID=Europe/Paris:20270120T103000
 SUMMARY:39ème séminaire de mécanique des fluides numérique - édition 2
@@ -2858,8 +2798,8 @@ LOCATION:Île-de-France — lieu précisé sur la page de l'événement
 URL:https://indico.math.cnrs.fr/event/17558/
 END:VEVENT
 BEGIN:VEVENT
-UID:a8f07cf60094@paris-academique
-DTSTAMP:20261207T151158Z
+UID:86ea93726db2@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270120T093000
 DTEND;TZID=Europe/Paris:20270120T113000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (2)
@@ -2873,8 +2813,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeles-de-diffusion-e
  on-multi-echelles-2
 END:VEVENT
 BEGIN:VEVENT
-UID:86ea93726db2@paris-academique
-DTSTAMP:20261207T151158Z
+UID:d5cc83fcf9b0@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270120T110000
 DTEND;TZID=Europe/Paris:20270120T130000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (2)
@@ -2889,7 +2829,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/modeles-de-diffusi
 END:VEVENT
 BEGIN:VEVENT
 UID:5cbe97512b61@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270120T170000
 DTEND;TZID=Europe/Paris:20270120T190000
 SUMMARY:La femme est-elle un Homme préhistorique comme les autres ? (3)
@@ -2904,7 +2844,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-femme-est-elle-un-h
 END:VEVENT
 BEGIN:VEVENT
 UID:2623f35a8019@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270121T093000
 DTEND;TZID=Europe/Paris:20270121T113000
 SUMMARY:Euclid-DESI data synergies
@@ -2919,8 +2859,18 @@ LOCATION:Lumen\, Gif-sur-Yvette
 URL:https://indico.in2p3.fr/event/40887/
 END:VEVENT
 BEGIN:VEVENT
+UID:a11ce69d0532@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20270121T100000
+DTEND;TZID=Europe/Paris:20270121T120000
+SUMMARY:Provisoire : l'impact de l'AI générative
+DESCRIPTION:https://indico.ijclab.in2p3.fr/event/15151/
+LOCATION:IJCLab
+URL:https://indico.ijclab.in2p3.fr/event/15151/
+END:VEVENT
+BEGIN:VEVENT
 UID:ee78e9bcd520@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270121T133000
 DTEND;TZID=Europe/Paris:20270121T153000
 SUMMARY:Product liability in the age of artificial intelligence
@@ -2933,7 +2883,7 @@ URL:https://www.assas-universite.fr/fr/evenements/product-liability-age-art
 END:VEVENT
 BEGIN:VEVENT
 UID:a5032778cb4b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270121T140000
 DTEND;TZID=Europe/Paris:20270121T160000
 SUMMARY:Les micro-organismes\, architectes des écosystèmes
@@ -2948,7 +2898,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-nouvelle-microbiolo
 END:VEVENT
 BEGIN:VEVENT
 UID:4967c4d12d98@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270121T143000
 DTEND;TZID=Europe/Paris:20270121T163000
 SUMMARY:Séminaire Raul Fernandez
@@ -2958,7 +2908,7 @@ URL:https://indico.ijclab.in2p3.fr/event/15131/
 END:VEVENT
 BEGIN:VEVENT
 UID:7be3d203b70a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270121T160000
 DTEND;TZID=Europe/Paris:20270121T200000
 SUMMARY:Marc Mézard : "La physique peut-elle aider à comprendre la nouvel
@@ -2969,7 +2919,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14960/
 END:VEVENT
 BEGIN:VEVENT
 UID:7fcba8e324ae@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270121T160000
 DTEND;TZID=Europe/Paris:20270121T180000
 SUMMARY:Les environnements face au numérique
@@ -2981,7 +2931,7 @@ URL:https://www.ens.psl.eu/agenda/les-environnements-face-au-numerique/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:4f8b3af647e0@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270121T173000
 DTEND;TZID=Europe/Paris:20270121T193000
 SUMMARY:Afterwork Communauté Le Club des RH x Lucca
@@ -2992,7 +2942,7 @@ URL:https://lu.ma/fwua824m
 END:VEVENT
 BEGIN:VEVENT
 UID:b268948dfb91@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270121T180000
 DTEND;TZID=Europe/Paris:20270121T200000
 SUMMARY:Cycle de conférences du CERES : Les environnements face au numéri
@@ -3008,7 +2958,7 @@ URL:https://ceres.ens.psl.eu/./?Cycle-de-conferences-du-CERES-2026-2027-Les
 END:VEVENT
 BEGIN:VEVENT
 UID:975c949e2d95@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270121T180000
 DTEND;TZID=Europe/Paris:20270121T200000
 SUMMARY:Étudier la propagation des maladies infectieuses : à la croisée 
@@ -3025,7 +2975,7 @@ URL:https://www.college-de-france.fr/fr/agenda/lecon-inaugurale/etudier-la-
 END:VEVENT
 BEGIN:VEVENT
 UID:a9c770c26cf0@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Journée UFR de Chimie / UFR de Physique - 4ème édition
@@ -3038,7 +2988,7 @@ URL:https://su-chim-phys.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:435e50c4950f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270122T083000
 DTEND;TZID=Europe/Paris:20270122T183000
 SUMMARY:Hackathon Démocratie et Environnement
@@ -3051,7 +3001,7 @@ URL:https://www.sciencespo.fr/fr/evenements/hackathon-democratie-et-environ
 END:VEVENT
 BEGIN:VEVENT
 UID:77f717eaeefd@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270122T190000
 DTEND;TZID=Europe/Paris:20270122T210000
 SUMMARY:Le Système Invisible qui fabrique nos décisions
@@ -3061,7 +3011,7 @@ URL:https://lu.ma/jop3265e
 END:VEVENT
 BEGIN:VEVENT
 UID:cb939c898f69@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270123T173000
 DTEND;TZID=Europe/Paris:20270123T210000
 SUMMARY:Nuits de la lecture 2027 - L'enfance
@@ -3076,7 +3026,7 @@ URL:https://www.paris.fr/evenements/nuits-de-la-lecture-2025-musiques-et-pl
 END:VEVENT
 BEGIN:VEVENT
 UID:1066f1e5030b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Label de Chimie Théorique 2027\, Nord-Ile de France
@@ -3093,7 +3043,7 @@ URL:https://label-nordidf26.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:cb576646b33b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270125T090000
 DTEND;TZID=Europe/Paris:20270125T110000
 SUMMARY:6th Smilei user & training workshop
@@ -3109,7 +3059,7 @@ URL:https://indico.math.cnrs.fr/event/17096/
 END:VEVENT
 BEGIN:VEVENT
 UID:01ad3a0b1560@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270125T110000
 DTEND;TZID=Europe/Paris:20270125T123000
 SUMMARY:Séminaires du DPhP: Construction of an 171Yb Optical Lattice Clock
@@ -3126,7 +3076,7 @@ URL:https://indico.in2p3.fr/event/40825/
 END:VEVENT
 BEGIN:VEVENT
 UID:028b918177a1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270125T110000
 DTEND;TZID=Europe/Paris:20270125T130000
 SUMMARY:Comment apprécier les risques associés aux maladies infectieuses 
@@ -3142,7 +3092,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeliser-les-epidemie
 END:VEVENT
 BEGIN:VEVENT
 UID:6d2abfeea5b8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270125T163000
 DTEND;TZID=Europe/Paris:20270125T190000
 SUMMARY:Jamboree Physique Théorique à la SFP
@@ -3152,7 +3102,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14978/
 END:VEVENT
 BEGIN:VEVENT
 UID:8b9045a8995d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270126T080000
 DTEND;TZID=Europe/Paris:20270126T100000
 SUMMARY:Annual meeting of the AC41 ANRS Emerging Infectious Diseases – Ja
@@ -3167,7 +3117,7 @@ URL:https://research.pasteur.fr/en/event/annual-meeting-of-the-ac41-anrs-em
 END:VEVENT
 BEGIN:VEVENT
 UID:802315a07a2b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270126T093000
 DTEND;TZID=Europe/Paris:20270126T113000
 SUMMARY:Nouvelles méthodes de générations d’espèces radicalaires
@@ -3180,7 +3130,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/especes-reactives-et-i
 END:VEVENT
 BEGIN:VEVENT
 UID:f8733402eaab@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270126T104500
 DTEND;TZID=Europe/Paris:20270126T124500
 SUMMARY:Espèces réactives et intermédiaires (2) (2)
@@ -3193,7 +3143,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/especes-reactives-
 END:VEVENT
 BEGIN:VEVENT
 UID:cc8f1cacc1ca@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270126T140000
 DTEND;TZID=Europe/Paris:20270126T170000
 SUMMARY:Séance dédiée : « Les maladies psychiatriques émergentes »
@@ -3210,8 +3160,23 @@ URL:https://www.academie-medecine.fr/agenda/seance-dediee-les-maladies-psyc
  hiatriques-emergentes-a-14h/
 END:VEVENT
 BEGIN:VEVENT
+UID:1a9303e9c495@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20270126T170000
+DTEND;TZID=Europe/Paris:20270126T183000
+SUMMARY:Annoter les images pour l’intelligence artificielle : quelle sém
+ antique commune pour la recherche patrimoniale ?
+DESCRIPTION:Séminaire\nhttps://www.inha.fr/agenda/annoter-les-images-pour-
+ lintelligence-artificielle-quelle-semantique-commune-pour-la-recherche-pat
+ rimoniale/
+LOCATION:INHA\, galerie Colbert\, salle Walter Benjamin — INHA\, 2 rue Vi
+ vienne\, Paris 2e
+URL:https://www.inha.fr/agenda/annoter-les-images-pour-lintelligence-artifi
+ cielle-quelle-semantique-commune-pour-la-recherche-patrimoniale/
+END:VEVENT
+BEGIN:VEVENT
 UID:0bcbf86d09f9@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270126T180000
 DTEND;TZID=Europe/Paris:20270126T200000
 SUMMARY:Le Café de l’Agentique - Spécial NRF 2027
@@ -3221,7 +3186,7 @@ URL:https://lu.ma/m5q37kcf
 END:VEVENT
 BEGIN:VEVENT
 UID:bf38f4201ae3@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:4th colloquium of the GdR TeQ "Quantum Technologies"
@@ -3236,8 +3201,8 @@ LOCATION:ENS Paris-Saclay - Gif-sur-Yvette (France)
 URL:https://gdrteq2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
-UID:8cf6410cdb02@paris-academique
-DTSTAMP:20261207T151158Z
+UID:0a5f7f8f6f5f@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270127T093000
 DTEND;TZID=Europe/Paris:20270127T113000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (3)
@@ -3251,8 +3216,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeles-de-diffusion-e
  on-multi-echelles-3
 END:VEVENT
 BEGIN:VEVENT
-UID:0a5f7f8f6f5f@paris-academique
-DTSTAMP:20261207T151158Z
+UID:d3df1ac59336@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270127T110000
 DTEND;TZID=Europe/Paris:20270127T130000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (3)
@@ -3267,7 +3232,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/modeles-de-diffusi
 END:VEVENT
 BEGIN:VEVENT
 UID:9877bbaa5ae1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270127T170000
 DTEND;TZID=Europe/Paris:20270127T190000
 SUMMARY:La femme est-elle un Homme préhistorique comme les autres ? (4)
@@ -3282,7 +3247,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-femme-est-elle-un-h
 END:VEVENT
 BEGIN:VEVENT
 UID:df25a05877ea@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Journée thématique sur les Interférences Électromagnétiques In
@@ -3300,7 +3265,7 @@ URL:https://iemi27.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:024b57c4b8fb@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Les personnes trans et les activités physiques\, sportives et arti
@@ -3312,7 +3277,7 @@ URL:https://trans-apsa.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:97b854e3155b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270128T084500
 DTEND;TZID=Europe/Paris:20270128T104500
 SUMMARY:Quelle place pour les juniors dans les entreprises de demain ?
@@ -3323,7 +3288,7 @@ URL:https://lu.ma/15kfvhjm
 END:VEVENT
 BEGIN:VEVENT
 UID:802d6d34745b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270128T140000
 DTEND;TZID=Europe/Paris:20270128T160000
 SUMMARY:Une planète microbienne
@@ -3336,7 +3301,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-nouvelle-microbiolo
 END:VEVENT
 BEGIN:VEVENT
 UID:34496c0e228d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270128T180000
 DTEND;TZID=Europe/Paris:20270128T200000
 SUMMARY:Startup Pitch Events Paris: 5 Founders on Stage
@@ -3347,7 +3312,7 @@ URL:https://lu.ma/d1w9xnv1
 END:VEVENT
 BEGIN:VEVENT
 UID:c4bab81dd2f7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270128T180000
 DTEND;TZID=Europe/Paris:20270128T200000
 SUMMARY:Reemo Connect⚡
@@ -3357,7 +3322,7 @@ URL:https://lu.ma/83hj846u
 END:VEVENT
 BEGIN:VEVENT
 UID:b8ec600f561f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270129T190000
 DTEND;TZID=Europe/Paris:20270129T210000
 SUMMARY:EWiT Paris Awards Gala 2026 🇫🇷🥂
@@ -3367,7 +3332,7 @@ URL:https://lu.ma/g1hkt0v9
 END:VEVENT
 BEGIN:VEVENT
 UID:a89d9bbbd33f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270201T110000
 DTEND;TZID=Europe/Paris:20270201T123000
 SUMMARY:Séminaires du DPhP: Quasi-star
@@ -3377,7 +3342,7 @@ URL:https://indico.in2p3.fr/event/41620/
 END:VEVENT
 BEGIN:VEVENT
 UID:8b607b030a4c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270201T110000
 DTEND;TZID=Europe/Paris:20270201T130000
 SUMMARY:Comment la démographie et la géographie affectent-elles la propag
@@ -3394,7 +3359,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeliser-les-epidemie
 END:VEVENT
 BEGIN:VEVENT
 UID:5b9b768b72ae@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270201T160000
 DTEND;TZID=Europe/Paris:20270201T180000
 SUMMARY:Anodes au lithium métallique : premiers développements\, défis e
@@ -3413,7 +3378,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/passer-des-batteries-s
 END:VEVENT
 BEGIN:VEVENT
 UID:403eb187bf7b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270201T170000
 DTEND;TZID=Europe/Paris:20270201T190000
 SUMMARY:Le cauchemar de développer une technologie Li-métal
@@ -3428,7 +3393,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/avancees-recentes-
 END:VEVENT
 BEGIN:VEVENT
 UID:3aef9258b9f2@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270201T173000
 DTEND;TZID=Europe/Paris:20270201T193000
 SUMMARY:Avancées récentes sur le stockage électrochimique (1)
@@ -3443,7 +3408,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/avancees-recentes-
 END:VEVENT
 BEGIN:VEVENT
 UID:9bf19f0f8b50@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270202T093000
 DTEND;TZID=Europe/Paris:20270202T113000
 SUMMARY:Observer des intermédiaires
@@ -3456,7 +3421,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/especes-reactives-et-i
 END:VEVENT
 BEGIN:VEVENT
 UID:d77796021cc3@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270202T110000
 DTEND;TZID=Europe/Paris:20270202T130000
 SUMMARY:Apports de la spectrométrie de masse à la compréhension de la r
@@ -3472,7 +3437,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/especes-reactives-
 END:VEVENT
 BEGIN:VEVENT
 UID:003fd346f86b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270202T110000
 DTEND;TZID=Europe/Paris:20270202T130000
 SUMMARY:Espèces réactives et intermédiaires (2) (3)
@@ -3485,7 +3450,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/especes-reactives-
 END:VEVENT
 BEGIN:VEVENT
 UID:f0564692556e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270202T123000
 DTEND;TZID=Europe/Paris:20270202T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -3497,7 +3462,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:17d6eef258e9@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270202T140000
 DTEND;TZID=Europe/Paris:20270202T170000
 SUMMARY:Séance dédiée : Registres
@@ -3509,7 +3474,7 @@ URL:https://www.academie-medecine.fr/agenda/seance-dediee-registres-a-14h/
 END:VEVENT
 BEGIN:VEVENT
 UID:0febe84a2a3e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270202T183000
 DTEND;TZID=Europe/Paris:20270202T220000
 SUMMARY:Chaillot invite Maison des Pratiques Artistiques Amateurs
@@ -3527,7 +3492,7 @@ URL:https://www.paris.fr/evenements/chaillot-invite-maison-des-pratiques-ar
 END:VEVENT
 BEGIN:VEVENT
 UID:555d56442946@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270202T190000
 DTEND;TZID=Europe/Paris:20270202T210000
 SUMMARY:L'autre guérison : Avicenne et le Canon de la médecine
@@ -3539,8 +3504,8 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/autre-guerison-a
  vicenne-et-canon-medecine
 END:VEVENT
 BEGIN:VEVENT
-UID:55f6ec541ffe@paris-academique
-DTSTAMP:20261207T151158Z
+UID:78ca9be7131c@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270203T093000
 DTEND;TZID=Europe/Paris:20270203T113000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (4)
@@ -3554,8 +3519,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeles-de-diffusion-e
  on-multi-echelles-4
 END:VEVENT
 BEGIN:VEVENT
-UID:78ca9be7131c@paris-academique
-DTSTAMP:20261207T151158Z
+UID:9c8449a2b430@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270203T110000
 DTEND;TZID=Europe/Paris:20270203T130000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (4)
@@ -3570,7 +3535,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/modeles-de-diffusi
 END:VEVENT
 BEGIN:VEVENT
 UID:c4959c4c1ec5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270204T140000
 DTEND;TZID=Europe/Paris:20270204T160000
 SUMMARY:Microbiologie et bouleversements planétaires
@@ -3585,7 +3550,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-nouvelle-microbiolo
 END:VEVENT
 BEGIN:VEVENT
 UID:a0bd2c3f476c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270204T180000
 DTEND;TZID=Europe/Paris:20270204T200000
 SUMMARY:Fluides\, matière décomplexée
@@ -3597,7 +3562,7 @@ URL:https://www.college-de-france.fr/fr/agenda/lecon-inaugurale/fluides-mat
 END:VEVENT
 BEGIN:VEVENT
 UID:dd5cf79e657f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270204T190000
 DTEND;TZID=Europe/Paris:20270204T210000
 SUMMARY:The Network Effect - Edition 2027
@@ -3607,7 +3572,7 @@ URL:https://lu.ma/p20ff70h
 END:VEVENT
 BEGIN:VEVENT
 UID:1e975ec46190@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270205T090000
 DTEND;TZID=Europe/Paris:20270205T170000
 SUMMARY:D'après nature : les artistes et leurs modèles
@@ -3620,7 +3585,7 @@ URL:https://www.mnhn.fr/fr/conference/d-apres-nature-les-artistes-et-leurs-
 END:VEVENT
 BEGIN:VEVENT
 UID:06d348434d2f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270205T110000
 DTEND;TZID=Europe/Paris:20270205T120000
 SUMMARY:(high-Q/high-G SRF cavities)
@@ -3630,7 +3595,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14382/
 END:VEVENT
 BEGIN:VEVENT
 UID:20b8d36668fc@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270205T150000
 DTEND;TZID=Europe/Paris:20270205T170000
 SUMMARY:Climats et sociétés humaines depuis deux mille ans (suite) (1)
@@ -3645,7 +3610,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/climats-et-societes-hu
 END:VEVENT
 BEGIN:VEVENT
 UID:6be6fd2f903a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Stage 1re étoile le 6 février 2027
@@ -3662,7 +3627,7 @@ URL:https://moniledesciences.smartidf.services/agenda/10852/node%2F10852
 END:VEVENT
 BEGIN:VEVENT
 UID:a91ffaf3650e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270208T090000
 DTEND;TZID=Europe/Paris:20270208T180000
 SUMMARY:Que peuvent les approches critiques de la psychiatrie ?
@@ -3674,7 +3639,7 @@ URL:https://www.ens.psl.eu/agenda/que-peuvent-les-approches-critiques-de-la
 END:VEVENT
 BEGIN:VEVENT
 UID:53fcb2f2dfbd@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270208T150000
 DTEND;TZID=Europe/Paris:20270208T170000
 SUMMARY:Sujet et sciences de l’homme face à l’intelligence artificiell
@@ -3687,7 +3652,7 @@ URL:https://www.fmsh.fr/agenda/sujet-et-sciences-de-lhomme-face-lintelligen
 END:VEVENT
 BEGIN:VEVENT
 UID:fb21e6a38aa5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270208T160000
 DTEND;TZID=Europe/Paris:20270208T180000
 SUMMARY:Du lithium métallique aux matériaux carbonés et au graphite
@@ -3703,7 +3668,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/passer-des-batteries-s
 END:VEVENT
 BEGIN:VEVENT
 UID:517892864d3a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270208T170000
 DTEND;TZID=Europe/Paris:20270208T190000
 SUMMARY:Comment la théorie peut aider à la compréhension et à l’amél
@@ -3719,7 +3684,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/avancees-recentes-
 END:VEVENT
 BEGIN:VEVENT
 UID:e17469358706@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270208T173000
 DTEND;TZID=Europe/Paris:20270208T193000
 SUMMARY:Avancées récentes sur le stockage électrochimique (2)
@@ -3734,7 +3699,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/avancees-recentes-
 END:VEVENT
 BEGIN:VEVENT
 UID:14975cb5f75e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270209T140000
 DTEND;TZID=Europe/Paris:20270209T170000
 SUMMARY:Séance dédiée : « La mort subite cardiaque de l’adulte »
@@ -3752,7 +3717,7 @@ URL:https://www.academie-medecine.fr/agenda/seance-dediee-la-mort-subite-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:444ffd65c23a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270209T143000
 DTEND;TZID=Europe/Paris:20270209T163000
 SUMMARY:Osmose(s) et forces entropiques (1)
@@ -3765,7 +3730,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/osmoses-et-forces-entr
 END:VEVENT
 BEGIN:VEVENT
 UID:07c16b999676@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270209T163000
 DTEND;TZID=Europe/Paris:20270209T183000
 SUMMARY:Forces entropiques et leurs applications (1)
@@ -3779,7 +3744,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/forces-entropiques
 END:VEVENT
 BEGIN:VEVENT
 UID:767448f9f4c6@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270209T180000
 DTEND;TZID=Europe/Paris:20270209T200000
 SUMMARY:Startup Pitch & Networking in Paris
@@ -3788,8 +3753,8 @@ LOCATION:Hexa (eFounders)\, 12 Rue Martel\, 75010 Paris\, France
 URL:https://lu.ma/2lm6xoda
 END:VEVENT
 BEGIN:VEVENT
-UID:3ed71c538a05@paris-academique
-DTSTAMP:20261207T151158Z
+UID:d507d0726274@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270210T093000
 DTEND;TZID=Europe/Paris:20270210T113000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (5)
@@ -3803,8 +3768,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeles-de-diffusion-e
  on-multi-echelles-5
 END:VEVENT
 BEGIN:VEVENT
-UID:d507d0726274@paris-academique
-DTSTAMP:20261207T151158Z
+UID:c602f11c4f8a@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270210T110000
 DTEND;TZID=Europe/Paris:20270210T130000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (5)
@@ -3819,7 +3784,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/modeles-de-diffusi
 END:VEVENT
 BEGIN:VEVENT
 UID:d6c592615c24@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270211T150000
 DTEND;TZID=Europe/Paris:20270211T170000
 SUMMARY:De la recherche en microbiologie au monde de demain
@@ -3834,7 +3799,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-nouvelle-microbiolo
 END:VEVENT
 BEGIN:VEVENT
 UID:2d46e4a14e76@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270212T150000
 DTEND;TZID=Europe/Paris:20270212T170000
 SUMMARY:Climats et sociétés humaines depuis deux mille ans (suite) (2)
@@ -3849,7 +3814,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/climats-et-societes-hu
 END:VEVENT
 BEGIN:VEVENT
 UID:02a35f58262c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Stage 1re étoile le 13 février 2027
@@ -3866,17 +3831,24 @@ URL:https://moniledesciences.smartidf.services/agenda/10853/node%2F10853
 END:VEVENT
 BEGIN:VEVENT
 UID:bc2cee3866ef@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:MolQIF – Molecular spin qubits for Quantum Information – 2027
-DESCRIPTION:Colloque\nhttps://molqif2027.sciencesconf.org/
-LOCATION:Paris (France)
-URL:https://molqif2027.sciencesconf.org/
+DESCRIPTION:MolQIF 2027 is the annual scientific meeting of the PEPR Quanti
+ que project MolQIF\, open to the DIM QuanTiP community. Over two and a hal
+ f days (15–17 February 2027\, Chimie ParisTech – PSL\, Paris)\, it bri
+ ngs together chemists\, theorists and experimentalists working on molecula
+ r spin qubits and their integration into quantum devices: design and solid
+ -state preparation of paramagnetic complexes…\nhttps://molqif2027.scienc
+ esconf.org
+LOCATION:Chimie ParisTech – PSL\, amphithéâtre Moissan\, 11 rue Pierre-
+ et-Marie-Curie\, 75005 Paris (France)
+URL:https://molqif2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:7b4e99e0adb6@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270215T110000
 DTEND;TZID=Europe/Paris:20270215T130000
 SUMMARY:Modéliser les épidémies dans une population hétérogène
@@ -3891,7 +3863,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeliser-les-epidemie
 END:VEVENT
 BEGIN:VEVENT
 UID:c4725d72da67@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270215T160000
 DTEND;TZID=Europe/Paris:20270215T180000
 SUMMARY:Des anodes de carbone aux composites SiOX/C et aux anodes composite
@@ -3910,7 +3882,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/passer-des-batteries-s
 END:VEVENT
 BEGIN:VEVENT
 UID:95aafe8d613a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270215T170000
 DTEND;TZID=Europe/Paris:20270215T190000
 SUMMARY:LPA laser driver system engineering
@@ -3921,7 +3893,7 @@ URL:https://indico.ijclab.in2p3.fr/event/15140/
 END:VEVENT
 BEGIN:VEVENT
 UID:4dd16ee61c9d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270215T170000
 DTEND;TZID=Europe/Paris:20270215T190000
 SUMMARY:Développement des approches in situ et operando en spectroscopies 
@@ -3937,7 +3909,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/avancees-recentes-
 END:VEVENT
 BEGIN:VEVENT
 UID:c8c41bc84d68@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270215T173000
 DTEND;TZID=Europe/Paris:20270215T193000
 SUMMARY:Avancées récentes sur le stockage électrochimique (3)
@@ -3952,7 +3924,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/avancees-recentes-
 END:VEVENT
 BEGIN:VEVENT
 UID:77fb301b44d5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270216T093000
 DTEND;TZID=Europe/Paris:20270216T113000
 SUMMARY:Hacktelier - HETIC - 3 jours pour passer de l’idée au projet
@@ -3962,7 +3934,7 @@ URL:https://lu.ma/hx1aj1zt
 END:VEVENT
 BEGIN:VEVENT
 UID:6cbfca8f4c46@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270216T123000
 DTEND;TZID=Europe/Paris:20270216T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -3974,7 +3946,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:94595695ea7e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270216T143000
 DTEND;TZID=Europe/Paris:20270216T163000
 SUMMARY:Osmose(s) et forces entropiques (2)
@@ -3987,7 +3959,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/osmoses-et-forces-entr
 END:VEVENT
 BEGIN:VEVENT
 UID:354bcb575b54@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270216T163000
 DTEND;TZID=Europe/Paris:20270216T183000
 SUMMARY:Forces entropiques et leurs applications (2)
@@ -4000,8 +3972,8 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/forces-entropiques
  -et-leurs-applications/forces-entropiques-et-leurs-applications-2
 END:VEVENT
 BEGIN:VEVENT
-UID:6e2d941b6721@paris-academique
-DTSTAMP:20261207T151158Z
+UID:cde6b5975b91@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270217T093000
 DTEND;TZID=Europe/Paris:20270217T113000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (6)
@@ -4015,8 +3987,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeles-de-diffusion-e
  on-multi-echelles-6
 END:VEVENT
 BEGIN:VEVENT
-UID:cde6b5975b91@paris-academique
-DTSTAMP:20261207T151158Z
+UID:b85c0807d10e@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270217T110000
 DTEND;TZID=Europe/Paris:20270217T130000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (6)
@@ -4031,7 +4003,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/modeles-de-diffusi
 END:VEVENT
 BEGIN:VEVENT
 UID:aa718593f487@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270218T180000
 DTEND;TZID=Europe/Paris:20270218T200000
 SUMMARY:Les données : deuxième monde numérique
@@ -4044,7 +4016,7 @@ URL:https://www.college-de-france.fr/fr/agenda/lecon-inaugurale/les-donnees
 END:VEVENT
 BEGIN:VEVENT
 UID:5dc97b03dbdc@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270219T150000
 DTEND;TZID=Europe/Paris:20270219T170000
 SUMMARY:Climats et sociétés humaines depuis deux mille ans (suite) (3)
@@ -4059,7 +4031,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/climats-et-societes-hu
 END:VEVENT
 BEGIN:VEVENT
 UID:aa18d14e4ae1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270222T090000
 DTEND;TZID=Europe/Paris:20270222T110000
 SUMMARY:DAp SciAI Days — From Scratch to Research Tools
@@ -4075,7 +4047,7 @@ URL:https://indico.in2p3.fr/event/41418/
 END:VEVENT
 BEGIN:VEVENT
 UID:bc851cb665de@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270222T110000
 DTEND;TZID=Europe/Paris:20270222T123000
 SUMMARY:Séminaires du DPhP: Quantum computing
@@ -4085,7 +4057,7 @@ URL:https://indico.in2p3.fr/event/41621/
 END:VEVENT
 BEGIN:VEVENT
 UID:b40ca15c2417@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270222T110000
 DTEND;TZID=Europe/Paris:20270222T130000
 SUMMARY:Étudier les déterminants de la transmission à partir de données
@@ -4101,7 +4073,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeliser-les-epidemie
 END:VEVENT
 BEGIN:VEVENT
 UID:9520b89d864a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270222T160000
 DTEND;TZID=Europe/Paris:20270222T180000
 SUMMARY:Le retour en force des anodes au lithium-métal et des technologies
@@ -4120,7 +4092,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/passer-des-batteries-s
 END:VEVENT
 BEGIN:VEVENT
 UID:438fe0d592b7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270222T170000
 DTEND;TZID=Europe/Paris:20270222T190000
 SUMMARY:État de l’art de la technologie Na-ion et difficulté à commerc
@@ -4136,7 +4108,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/avancees-recentes-
 END:VEVENT
 BEGIN:VEVENT
 UID:12ede849f1f4@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270222T173000
 DTEND;TZID=Europe/Paris:20270222T193000
 SUMMARY:Avancées récentes sur le stockage électrochimique (4)
@@ -4151,7 +4123,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/avancees-recentes-
 END:VEVENT
 BEGIN:VEVENT
 UID:00c16860fc9e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270223T083000
 DTEND;TZID=Europe/Paris:20270223T103000
 SUMMARY:Prévention vaccinale\, infos voyageurs - Centre Vaugirard et campu
@@ -4165,7 +4137,7 @@ URL:https://www.assas-universite.fr/fr/evenements/prevention-vaccinale-info
 END:VEVENT
 BEGIN:VEVENT
 UID:ec73053aa543@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270223T093000
 DTEND;TZID=Europe/Paris:20270223T113000
 SUMMARY:Monter en échelle
@@ -4178,7 +4150,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/especes-reactives-et-i
 END:VEVENT
 BEGIN:VEVENT
 UID:a813636b0d69@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270223T100000
 DTEND;TZID=Europe/Paris:20270223T120000
 SUMMARY:Modéliser par les données
@@ -4190,23 +4162,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-gestion-des-donnees
  -expressivite-et-performance/modeliser-par-les-donnees
 END:VEVENT
 BEGIN:VEVENT
-UID:90c9aea43a09@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20270223T110000
-DTEND;TZID=Europe/Paris:20270223T130000
-SUMMARY:Le développement et l’enseignement des mathématiques (1)
-DESCRIPTION:Cours · Le développement et l’enseignement des mathématiqu
- es\nhttps://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-e
- nseignement-des-mathematiques/le-developpement-et-enseignement-des-mathema
- tiques-1
-LOCATION:Amphithéâtre Marguerite-de-Navarre\, Site Marcelin-Berthelot
-URL:https://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-en
- seignement-des-mathematiques/le-developpement-et-enseignement-des-mathemat
- iques-1
-END:VEVENT
-BEGIN:VEVENT
 UID:f677601f5229@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270223T110000
 DTEND;TZID=Europe/Paris:20270223T130000
 SUMMARY:La gestion des données : expressivité et performance (1)
@@ -4220,8 +4177,23 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-gestion-des-don
  rformance-1
 END:VEVENT
 BEGIN:VEVENT
+UID:90c9aea43a09@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20270223T110000
+DTEND;TZID=Europe/Paris:20270223T130000
+SUMMARY:Le développement et l’enseignement des mathématiques (1)
+DESCRIPTION:Cours · Le développement et l’enseignement des mathématiqu
+ es\nhttps://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-e
+ nseignement-des-mathematiques/le-developpement-et-enseignement-des-mathema
+ tiques-1
+LOCATION:Amphithéâtre Marguerite-de-Navarre\, Site Marcelin-Berthelot
+URL:https://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-en
+ seignement-des-mathematiques/le-developpement-et-enseignement-des-mathemat
+ iques-1
+END:VEVENT
+BEGIN:VEVENT
 UID:1a43963dc2dc@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270223T110000
 DTEND;TZID=Europe/Paris:20270223T130000
 SUMMARY:La photochimie en flux au service de la chimie verte : quels défis
@@ -4237,7 +4209,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/especes-reactives-
 END:VEVENT
 BEGIN:VEVENT
 UID:b6a477d5510a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270223T110000
 DTEND;TZID=Europe/Paris:20270223T130000
 SUMMARY:Espèces réactives et intermédiaires (2) (4)
@@ -4250,7 +4222,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/especes-reactives-
 END:VEVENT
 BEGIN:VEVENT
 UID:c117a403a0bd@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270223T120000
 DTEND;TZID=Europe/Paris:20270223T140000
 SUMMARY:Visite de la Méridienne des Grands Moulins
@@ -4268,7 +4240,7 @@ URL:https://u-paris.fr/events/évènement/visite-de-la-meridienne-des-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:c5e5a5d1a64e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270223T140000
 DTEND;TZID=Europe/Paris:20270223T170000
 SUMMARY:Séance dédiée : « Détresse psychologique des professionnels de
@@ -4288,7 +4260,7 @@ URL:https://www.academie-medecine.fr/agenda/seance-dediee-detresse-psycholo
 END:VEVENT
 BEGIN:VEVENT
 UID:286286c9c2ec@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270223T143000
 DTEND;TZID=Europe/Paris:20270223T163000
 SUMMARY:Osmose(s) et forces entropiques (3)
@@ -4301,7 +4273,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/osmoses-et-forces-entr
 END:VEVENT
 BEGIN:VEVENT
 UID:b7c6e5f25259@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270223T163000
 DTEND;TZID=Europe/Paris:20270223T183000
 SUMMARY:Forces entropiques et leurs applications (3)
@@ -4315,7 +4287,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/forces-entropiques
 END:VEVENT
 BEGIN:VEVENT
 UID:bfe3166f61a9@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270223T190000
 DTEND;TZID=Europe/Paris:20270223T210000
 SUMMARY:Dîner-conférence - Faire gagner la RSE dans les COMEX
@@ -4325,8 +4297,8 @@ LOCATION:La Caserne - incubateur mode responsable\, 12 Rue Philippe de Gira
 URL:https://lu.ma/evenem-amsr
 END:VEVENT
 BEGIN:VEVENT
-UID:6ea912bf9fed@paris-academique
-DTSTAMP:20261207T151158Z
+UID:af8a702d0755@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270224T093000
 DTEND;TZID=Europe/Paris:20270224T113000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (7)
@@ -4341,7 +4313,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeles-de-diffusion-e
 END:VEVENT
 BEGIN:VEVENT
 UID:cb2adf8c82fa@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270224T100000
 DTEND;TZID=Europe/Paris:20270224T120000
 SUMMARY:Électrification : le renouveau (mondial) du nucléaire
@@ -4355,8 +4327,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-transition-energeti
  ire
 END:VEVENT
 BEGIN:VEVENT
-UID:af8a702d0755@paris-academique
-DTSTAMP:20261207T151158Z
+UID:4347d5a825be@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270224T110000
 DTEND;TZID=Europe/Paris:20270224T130000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (7)
@@ -4371,7 +4343,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/modeles-de-diffusi
 END:VEVENT
 BEGIN:VEVENT
 UID:645695151682@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270224T110000
 DTEND;TZID=Europe/Paris:20270224T130000
 SUMMARY:Une politique énergétique au service d’une ambition productive
@@ -4386,7 +4358,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-transition-ener
 END:VEVENT
 BEGIN:VEVENT
 UID:ebb6ca381c0f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270224T110000
 DTEND;TZID=Europe/Paris:20270224T130000
 SUMMARY:La transition énergétique : aujourd’hui et demain (4) (1)
@@ -4401,7 +4373,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-transition-ener
 END:VEVENT
 BEGIN:VEVENT
 UID:19e1d5d53fa7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270225T083000
 DTEND;TZID=Europe/Paris:20270225T103000
 SUMMARY:Prévention vaccinale\, infos voyageurs - Centre Assas
@@ -4413,7 +4385,7 @@ URL:https://www.assas-universite.fr/fr/evenements/prevention-vaccinale-info
 END:VEVENT
 BEGIN:VEVENT
 UID:628e5216db41@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270225T093000
 DTEND;TZID=Europe/Paris:20270225T113000
 SUMMARY:Comment s'adapter au changement climatique ?
@@ -4425,7 +4397,7 @@ URL:https://www.sorbonne-universite.fr/evenements/comment-sadapter-au-chang
 END:VEVENT
 BEGIN:VEVENT
 UID:6ecca54fa8de@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270225T100000
 DTEND;TZID=Europe/Paris:20270225T120000
 SUMMARY:Relire Darwin aujourd’hui (1)
@@ -4438,7 +4410,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/relire-darwin-aujourd-
 END:VEVENT
 BEGIN:VEVENT
 UID:b1d73cc20fb3@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270225T173000
 DTEND;TZID=Europe/Paris:20270225T193000
 SUMMARY:Créer son premier agent IA sans coder · Build Your First AI Agent
@@ -4450,7 +4422,7 @@ URL:https://lu.ma/3wftn8z5
 END:VEVENT
 BEGIN:VEVENT
 UID:9c332d6c3234@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270226T150000
 DTEND;TZID=Europe/Paris:20270226T170000
 SUMMARY:Climats et sociétés humaines depuis deux mille ans (suite) (4)
@@ -4465,7 +4437,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/climats-et-societes-hu
 END:VEVENT
 BEGIN:VEVENT
 UID:069f7e5e251a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270301T083000
 DTEND;TZID=Europe/Paris:20270301T103000
 SUMMARY:Classical Transport and Dynamical Evolution in the Statistical Phys
@@ -4482,7 +4454,7 @@ URL:https://indico.math.cnrs.fr/event/15608/
 END:VEVENT
 BEGIN:VEVENT
 UID:3268af5c8194@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270301T110000
 DTEND;TZID=Europe/Paris:20270301T130000
 SUMMARY:Évaluer l’impact des interventions durant les épidémies (1) : 
@@ -4498,7 +4470,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeliser-les-epidemie
 END:VEVENT
 BEGIN:VEVENT
 UID:e7c34cc5bdb6@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270301T120000
 DTEND;TZID=Europe/Paris:20270301T140000
 SUMMARY:DeMythif.AI Winter School 2027
@@ -4514,7 +4486,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14997/
 END:VEVENT
 BEGIN:VEVENT
 UID:e5324ff1dc6a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270301T160000
 DTEND;TZID=Europe/Paris:20270301T180000
 SUMMARY:Les technologies à « anode free » – Laquelle à base d’élec
@@ -4533,7 +4505,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/passer-des-batteries-s
 END:VEVENT
 BEGIN:VEVENT
 UID:b161d2b4d6ac@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270301T170000
 DTEND;TZID=Europe/Paris:20270301T190000
 SUMMARY:Au cœur des interfaces : approches operando (Raman et autres) pour
@@ -4549,7 +4521,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/avancees-recentes-
 END:VEVENT
 BEGIN:VEVENT
 UID:51dbf53a3a73@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270301T173000
 DTEND;TZID=Europe/Paris:20270301T193000
 SUMMARY:Avancées récentes sur le stockage électrochimique (5)
@@ -4564,7 +4536,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/avancees-recentes-
 END:VEVENT
 BEGIN:VEVENT
 UID:0d39b201368f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270302T090000
 DTEND;TZID=Europe/Paris:20270302T180000
 SUMMARY:Masterclass 2027 (session LHCb) Capacité maximale atteinte
@@ -4580,7 +4552,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14981/
 END:VEVENT
 BEGIN:VEVENT
 UID:9f475055c1f4@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270302T093000
 DTEND;TZID=Europe/Paris:20270302T113000
 SUMMARY:Modélisation d’intermédiaires
@@ -4593,7 +4565,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/especes-reactives-et-i
 END:VEVENT
 BEGIN:VEVENT
 UID:0fa0bac802ca@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270302T100000
 DTEND;TZID=Europe/Paris:20270302T120000
 SUMMARY:Stocker\, indexer\, retrouver
@@ -4605,23 +4577,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-gestion-des-donnees
  -expressivite-et-performance/stocker-indexer-retrouver
 END:VEVENT
 BEGIN:VEVENT
-UID:463f542a16b8@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20270302T110000
-DTEND;TZID=Europe/Paris:20270302T130000
-SUMMARY:Le développement et l’enseignement des mathématiques (2)
-DESCRIPTION:Cours · Le développement et l’enseignement des mathématiqu
- es\nhttps://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-e
- nseignement-des-mathematiques/le-developpement-et-enseignement-des-mathema
- tiques-2
-LOCATION:Amphithéâtre Marguerite-de-Navarre\, Site Marcelin-Berthelot
-URL:https://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-en
- seignement-des-mathematiques/le-developpement-et-enseignement-des-mathemat
- iques-2
-END:VEVENT
-BEGIN:VEVENT
 UID:078e76be3ea3@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270302T110000
 DTEND;TZID=Europe/Paris:20270302T130000
 SUMMARY:La gestion des données : expressivité et performance (2)
@@ -4635,8 +4592,23 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-gestion-des-don
  rformance-2
 END:VEVENT
 BEGIN:VEVENT
+UID:463f542a16b8@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20270302T110000
+DTEND;TZID=Europe/Paris:20270302T130000
+SUMMARY:Le développement et l’enseignement des mathématiques (2)
+DESCRIPTION:Cours · Le développement et l’enseignement des mathématiqu
+ es\nhttps://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-e
+ nseignement-des-mathematiques/le-developpement-et-enseignement-des-mathema
+ tiques-2
+LOCATION:Amphithéâtre Marguerite-de-Navarre\, Site Marcelin-Berthelot
+URL:https://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-en
+ seignement-des-mathematiques/le-developpement-et-enseignement-des-mathemat
+ iques-2
+END:VEVENT
+BEGIN:VEVENT
 UID:edf929b689c7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270302T110000
 DTEND;TZID=Europe/Paris:20270302T130000
 SUMMARY:La réaction de Grignard avec les outils de modélisation du XXIe s
@@ -4652,7 +4624,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/especes-reactives-
 END:VEVENT
 BEGIN:VEVENT
 UID:61e8e24b90d2@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270302T110000
 DTEND;TZID=Europe/Paris:20270302T130000
 SUMMARY:Espèces réactives et intermédiaires (2) (5)
@@ -4665,7 +4637,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/especes-reactives-
 END:VEVENT
 BEGIN:VEVENT
 UID:6579c810570d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270302T123000
 DTEND;TZID=Europe/Paris:20270302T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -4677,7 +4649,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:b9c3291f9c83@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270302T190000
 DTEND;TZID=Europe/Paris:20270302T210000
 SUMMARY:Dîner-conférence - Reprendre une entreprise : un moment clé pour
@@ -4688,8 +4660,8 @@ LOCATION:La Caserne - incubateur mode responsable\, 12 Rue Philippe de Gira
 URL:https://lu.ma/c2q11jc5
 END:VEVENT
 BEGIN:VEVENT
-UID:670063f96e67@paris-academique
-DTSTAMP:20261207T151158Z
+UID:1d8ad8f3545c@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270303T093000
 DTEND;TZID=Europe/Paris:20270303T113000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (8)
@@ -4704,7 +4676,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeles-de-diffusion-e
 END:VEVENT
 BEGIN:VEVENT
 UID:e66577e0f7b5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270303T100000
 DTEND;TZID=Europe/Paris:20270303T120000
 SUMMARY:Les réacteurs à neutrons thermiques (I) : le cycle du combustible
@@ -4718,8 +4690,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-transition-energeti
  u-combustible
 END:VEVENT
 BEGIN:VEVENT
-UID:1d8ad8f3545c@paris-academique
-DTSTAMP:20261207T151158Z
+UID:a64073a4014a@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270303T110000
 DTEND;TZID=Europe/Paris:20270303T130000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (8)
@@ -4734,7 +4706,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/modeles-de-diffusi
 END:VEVENT
 BEGIN:VEVENT
 UID:353de6dfdadc@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270303T110000
 DTEND;TZID=Europe/Paris:20270303T130000
 SUMMARY:Cigéo\, stockage de déchets nucléaires de hautes activités en F
@@ -4750,7 +4722,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-transition-ener
 END:VEVENT
 BEGIN:VEVENT
 UID:eb67aa7c475a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270303T110000
 DTEND;TZID=Europe/Paris:20270303T130000
 SUMMARY:La transition énergétique : aujourd’hui et demain (4) (2)
@@ -4765,7 +4737,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-transition-ener
 END:VEVENT
 BEGIN:VEVENT
 UID:f625a6412ba4@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270304T090000
 DTEND;TZID=Europe/Paris:20270304T180000
 SUMMARY:Masterclass 2027 (session ALICE) Capacité maximale atteinte
@@ -4781,7 +4753,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14982/
 END:VEVENT
 BEGIN:VEVENT
 UID:b3778fb82a40@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270304T100000
 DTEND;TZID=Europe/Paris:20270304T120000
 SUMMARY:Relire Darwin aujourd’hui (2)
@@ -4794,7 +4766,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/relire-darwin-aujourd-
 END:VEVENT
 BEGIN:VEVENT
 UID:fa7e54fd1209@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270305T100000
 DTEND;TZID=Europe/Paris:20270305T120000
 SUMMARY:Comment la régulation des gènes façonne la diversité humaine (1
@@ -4810,7 +4782,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/comment-la-regulation-
 END:VEVENT
 BEGIN:VEVENT
 UID:3250227b0227@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270305T150000
 DTEND;TZID=Europe/Paris:20270305T170000
 SUMMARY:Climats et sociétés humaines depuis deux mille ans (suite) (5)
@@ -4825,7 +4797,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/climats-et-societes-hu
 END:VEVENT
 BEGIN:VEVENT
 UID:7711470cd0d9@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270308T110000
 DTEND;TZID=Europe/Paris:20270308T123000
 SUMMARY:Séminaires du DPhP: 70 ans du Neutrino
@@ -4834,8 +4806,22 @@ LOCATION:CEA Paris-Saclay
 URL:https://indico.in2p3.fr/event/41622/
 END:VEVENT
 BEGIN:VEVENT
+UID:cead740b8984@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20270308T133000
+DTEND;TZID=Europe/Paris:20270308T150000
+SUMMARY:Sous la cataracte. Tracer la vie sociale des images à l’ère de 
+ l’intelligence artificielle
+DESCRIPTION:Les lundis numériques de l'INHA\nhttps://www.inha.fr/agenda/so
+ us-la-cataracte-tracer-la-vie-sociale-des-images-a-lere-de-lintelligence-a
+ rtificielle/
+LOCATION:Webinaire — INHA\, 2 rue Vivienne\, Paris 2e
+URL:https://www.inha.fr/agenda/sous-la-cataracte-tracer-la-vie-sociale-des-
+ images-a-lere-de-lintelligence-artificielle/
+END:VEVENT
+BEGIN:VEVENT
 UID:89710e189857@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270308T140000
 DTEND;TZID=Europe/Paris:20270308T160000
 SUMMARY:Évaluer l’impact des interventions durant les épidémies (2) : 
@@ -4852,7 +4838,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeliser-les-epidemie
 END:VEVENT
 BEGIN:VEVENT
 UID:d5ec608a0e30@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270308T160000
 DTEND;TZID=Europe/Paris:20270308T180000
 SUMMARY:Le concept d’« anode free » en milieu aqueux\, à travers l’e
@@ -4871,7 +4857,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/passer-des-batteries-s
 END:VEVENT
 BEGIN:VEVENT
 UID:061d986cb22e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270308T170000
 DTEND;TZID=Europe/Paris:20270308T190000
 SUMMARY:Assemblage de batteries Li-ion\, d’un procédé humide à un proc
@@ -4887,7 +4873,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/avancees-recentes-
 END:VEVENT
 BEGIN:VEVENT
 UID:2e42c9e97f05@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270308T173000
 DTEND;TZID=Europe/Paris:20270308T193000
 SUMMARY:Avancées récentes sur le stockage électrochimique (6)
@@ -4902,7 +4888,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/avancees-recentes-
 END:VEVENT
 BEGIN:VEVENT
 UID:5eb30d5ad071@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270309T093000
 DTEND;TZID=Europe/Paris:20270309T113000
 SUMMARY:Biosynthèse et catalyse enzymatique
@@ -4915,7 +4901,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/especes-reactives-et-i
 END:VEVENT
 BEGIN:VEVENT
 UID:e08ab7a65b4a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270309T100000
 DTEND;TZID=Europe/Paris:20270309T120000
 SUMMARY:Optimiser l’évaluation des requêtes
@@ -4927,23 +4913,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-gestion-des-donnees
  -expressivite-et-performance/optimiser-evaluation-des-requetes
 END:VEVENT
 BEGIN:VEVENT
-UID:5d6f3e8a2a1a@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20270309T110000
-DTEND;TZID=Europe/Paris:20270309T130000
-SUMMARY:Le développement et l’enseignement des mathématiques (3)
-DESCRIPTION:Cours · Le développement et l’enseignement des mathématiqu
- es\nhttps://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-e
- nseignement-des-mathematiques/le-developpement-et-enseignement-des-mathema
- tiques-3
-LOCATION:Amphithéâtre Marguerite-de-Navarre\, Site Marcelin-Berthelot
-URL:https://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-en
- seignement-des-mathematiques/le-developpement-et-enseignement-des-mathemat
- iques-3
-END:VEVENT
-BEGIN:VEVENT
 UID:3fa0686d5c27@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270309T110000
 DTEND;TZID=Europe/Paris:20270309T130000
 SUMMARY:La gestion des données : expressivité et performance (3)
@@ -4957,8 +4928,23 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-gestion-des-don
  rformance-3
 END:VEVENT
 BEGIN:VEVENT
+UID:5d6f3e8a2a1a@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20270309T110000
+DTEND;TZID=Europe/Paris:20270309T130000
+SUMMARY:Le développement et l’enseignement des mathématiques (3)
+DESCRIPTION:Cours · Le développement et l’enseignement des mathématiqu
+ es\nhttps://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-e
+ nseignement-des-mathematiques/le-developpement-et-enseignement-des-mathema
+ tiques-3
+LOCATION:Amphithéâtre Marguerite-de-Navarre\, Site Marcelin-Berthelot
+URL:https://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-en
+ seignement-des-mathematiques/le-developpement-et-enseignement-des-mathemat
+ iques-3
+END:VEVENT
+BEGIN:VEVENT
 UID:a9664f153f8f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270309T110000
 DTEND;TZID=Europe/Paris:20270309T130000
 SUMMARY:Nouvelles frontières de la biocatalyse radicalaire
@@ -4971,7 +4957,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/especes-reactives-
 END:VEVENT
 BEGIN:VEVENT
 UID:fd2d0fb5e68f@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270309T120000
 DTEND;TZID=Europe/Paris:20270309T140000
 SUMMARY:Festin du mardi midi : Celles qui cherchent (extrait)
@@ -4984,7 +4970,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/festin-du-mardi-midi-
 END:VEVENT
 BEGIN:VEVENT
 UID:abf091cb5f89@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270309T143000
 DTEND;TZID=Europe/Paris:20270309T163000
 SUMMARY:Osmose(s) et forces entropiques (4)
@@ -4997,7 +4983,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/osmoses-et-forces-entr
 END:VEVENT
 BEGIN:VEVENT
 UID:728ed7bd56c7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270309T163000
 DTEND;TZID=Europe/Paris:20270309T183000
 SUMMARY:Forces entropiques et leurs applications (4)
@@ -5011,7 +4997,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/forces-entropiques
 END:VEVENT
 BEGIN:VEVENT
 UID:489c4707c303@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270309T180000
 DTEND;TZID=Europe/Paris:20270309T200000
 SUMMARY:Startup Pitch & Networking in Paris
@@ -5021,7 +5007,7 @@ URL:https://lu.ma/mil4bfo3
 END:VEVENT
 BEGIN:VEVENT
 UID:efa04bfc9907@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270309T200000
 DTEND;TZID=Europe/Paris:20270309T220000
 SUMMARY:Celles qui cherchent
@@ -5033,7 +5019,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/celles-qui-cherchent
 END:VEVENT
 BEGIN:VEVENT
 UID:a4d62a00c520@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:22nd Cours d’épigénétique 2027 : Vers une compréhension quant
@@ -5048,8 +5034,8 @@ URL:https://curie.fr/evenements-scientifiques/22nd-cours-depigenetique-2027
  -03-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:7091c2b8af0d@paris-academique
-DTSTAMP:20261207T151158Z
+UID:2eb54a1ab0a1@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270310T093000
 DTEND;TZID=Europe/Paris:20270310T113000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (9)
@@ -5064,7 +5050,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeles-de-diffusion-e
 END:VEVENT
 BEGIN:VEVENT
 UID:ce709c83fb9d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270310T100000
 DTEND;TZID=Europe/Paris:20270310T120000
 SUMMARY:Les réacteurs à neutrons thermiques (II) : inertie et modulation
@@ -5078,8 +5064,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-transition-energeti
  t-modulation
 END:VEVENT
 BEGIN:VEVENT
-UID:2eb54a1ab0a1@paris-academique
-DTSTAMP:20261207T151158Z
+UID:967e453c38f5@paris-academique
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270310T110000
 DTEND;TZID=Europe/Paris:20270310T130000
 SUMMARY:Modèles de diffusion en IA et information multi-échelles (9)
@@ -5094,7 +5080,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/modeles-de-diffusi
 END:VEVENT
 BEGIN:VEVENT
 UID:c864fd026f17@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270310T110000
 DTEND;TZID=Europe/Paris:20270310T130000
 SUMMARY:Stabilité des réseaux électriques : que reste-t-il de nos repèr
@@ -5111,7 +5097,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-transition-ener
 END:VEVENT
 BEGIN:VEVENT
 UID:79782c27be9c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270310T110000
 DTEND;TZID=Europe/Paris:20270310T130000
 SUMMARY:La transition énergétique : aujourd’hui et demain (4) (3)
@@ -5126,7 +5112,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-transition-ener
 END:VEVENT
 BEGIN:VEVENT
 UID:b579d0bcb66a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270311T100000
 DTEND;TZID=Europe/Paris:20270311T120000
 SUMMARY:Relire Darwin aujourd’hui (3)
@@ -5139,7 +5125,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/relire-darwin-aujourd-
 END:VEVENT
 BEGIN:VEVENT
 UID:53f71be14412@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270311T180000
 DTEND;TZID=Europe/Paris:20270311T200000
 SUMMARY:Cycle de conférences du CERES : Les environnements face au numéri
@@ -5155,7 +5141,7 @@ URL:https://ceres.ens.psl.eu/./?Cycle-de-conferences-du-CERES-2026-2027-Les
 END:VEVENT
 BEGIN:VEVENT
 UID:bb194f0fca5b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Sciences et Recherches Participatives : les Journées nationales 20
@@ -5169,7 +5155,7 @@ URL:https://www.mnhn.fr/fr/rencontre/sciences-et-recherches-participatives-
 END:VEVENT
 BEGIN:VEVENT
 UID:629b1f340aa8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270312T100000
 DTEND;TZID=Europe/Paris:20270312T120000
 SUMMARY:Comment la régulation des gènes façonne la diversité humaine (2
@@ -5185,7 +5171,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/comment-la-regulation-
 END:VEVENT
 BEGIN:VEVENT
 UID:d1b12d461353@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270312T150000
 DTEND;TZID=Europe/Paris:20270312T170000
 SUMMARY:Climats et sociétés humaines depuis deux mille ans (suite) (6)
@@ -5200,7 +5186,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/climats-et-societes-hu
 END:VEVENT
 BEGIN:VEVENT
 UID:61a9e841e87e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270315T090000
 DTEND;TZID=Europe/Paris:20270315T180000
 SUMMARY:Masterclass 2027 (session ATLAS Z) Capacité maximale atteinte
@@ -5216,7 +5202,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14983/
 END:VEVENT
 BEGIN:VEVENT
 UID:826132afbc5e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270315T110000
 DTEND;TZID=Europe/Paris:20270315T130000
 SUMMARY:Prévisions du devenir des épidémies et apport de l’intelligenc
@@ -5232,7 +5218,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeliser-les-epidemie
 END:VEVENT
 BEGIN:VEVENT
 UID:e1af81b886ef@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270316T083000
 DTEND;TZID=Europe/Paris:20270316T190000
 SUMMARY:Journée SFP 2027 : Le futur de la physique des particules
@@ -5246,7 +5232,7 @@ URL:https://indico.in2p3.fr/event/41140/
 END:VEVENT
 BEGIN:VEVENT
 UID:86f1b45107f6@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270316T100000
 DTEND;TZID=Europe/Paris:20270316T120000
 SUMMARY:L’intégration de données
@@ -5258,23 +5244,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-gestion-des-donnees
  -expressivite-et-performance/integration-de-donnees
 END:VEVENT
 BEGIN:VEVENT
-UID:e905e5b34fc9@paris-academique
-DTSTAMP:20261207T151158Z
-DTSTART;TZID=Europe/Paris:20270316T110000
-DTEND;TZID=Europe/Paris:20270316T130000
-SUMMARY:Le développement et l’enseignement des mathématiques (4)
-DESCRIPTION:Cours · Le développement et l’enseignement des mathématiqu
- es\nhttps://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-e
- nseignement-des-mathematiques/le-developpement-et-enseignement-des-mathema
- tiques-4
-LOCATION:Amphithéâtre Marguerite-de-Navarre\, Site Marcelin-Berthelot
-URL:https://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-en
- seignement-des-mathematiques/le-developpement-et-enseignement-des-mathemat
- iques-4
-END:VEVENT
-BEGIN:VEVENT
 UID:52d7ad94e99e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270316T110000
 DTEND;TZID=Europe/Paris:20270316T130000
 SUMMARY:La gestion des données : expressivité et performance (4)
@@ -5288,8 +5259,23 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-gestion-des-don
  rformance-4-0
 END:VEVENT
 BEGIN:VEVENT
+UID:e905e5b34fc9@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20270316T110000
+DTEND;TZID=Europe/Paris:20270316T130000
+SUMMARY:Le développement et l’enseignement des mathématiques (4)
+DESCRIPTION:Cours · Le développement et l’enseignement des mathématiqu
+ es\nhttps://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-e
+ nseignement-des-mathematiques/le-developpement-et-enseignement-des-mathema
+ tiques-4
+LOCATION:Amphithéâtre Marguerite-de-Navarre\, Site Marcelin-Berthelot
+URL:https://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-en
+ seignement-des-mathematiques/le-developpement-et-enseignement-des-mathemat
+ iques-4
+END:VEVENT
+BEGIN:VEVENT
 UID:d2c40489bbff@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270316T123000
 DTEND;TZID=Europe/Paris:20270316T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -5301,7 +5287,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:8c90b535082e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270316T143000
 DTEND;TZID=Europe/Paris:20270316T163000
 SUMMARY:Osmose(s) et forces entropiques (5)
@@ -5314,7 +5300,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/osmoses-et-forces-entr
 END:VEVENT
 BEGIN:VEVENT
 UID:a01cfae77142@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270316T163000
 DTEND;TZID=Europe/Paris:20270316T183000
 SUMMARY:Forces entropiques et leurs applications (5)
@@ -5328,7 +5314,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/forces-entropiques
 END:VEVENT
 BEGIN:VEVENT
 UID:9eaf6b40d423@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270317T100000
 DTEND;TZID=Europe/Paris:20270317T120000
 SUMMARY:Métaux pour la transition énergétique : une transition minérale
@@ -5344,7 +5330,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-transition-energeti
 END:VEVENT
 BEGIN:VEVENT
 UID:145677d1cab5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270317T110000
 DTEND;TZID=Europe/Paris:20270317T130000
 SUMMARY:Territoires marins\, technologies\, connaissances : comment le part
@@ -5360,7 +5346,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-transition-ener
 END:VEVENT
 BEGIN:VEVENT
 UID:9d273f25a4ec@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270317T110000
 DTEND;TZID=Europe/Paris:20270317T130000
 SUMMARY:La transition énergétique : aujourd’hui et demain (4) (4)
@@ -5375,7 +5361,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-transition-ener
 END:VEVENT
 BEGIN:VEVENT
 UID:d6e1ecde21f5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270318T100000
 DTEND;TZID=Europe/Paris:20270318T120000
 SUMMARY:Relire Darwin aujourd’hui (4)
@@ -5388,7 +5374,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/relire-darwin-aujourd-
 END:VEVENT
 BEGIN:VEVENT
 UID:237e8600d282@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270318T180000
 DTEND;TZID=Europe/Paris:20270318T200000
 SUMMARY:Cycle de conférences du CERES : Les environnements face au numéri
@@ -5404,7 +5390,7 @@ URL:https://ceres.ens.psl.eu/./?Cycle-de-conferences-du-CERES-2026-2027-Les
 END:VEVENT
 BEGIN:VEVENT
 UID:c488c0fc240a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270319T100000
 DTEND;TZID=Europe/Paris:20270319T120000
 SUMMARY:Comment la régulation des gènes façonne la diversité humaine (3
@@ -5420,7 +5406,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/comment-la-regulation-
 END:VEVENT
 BEGIN:VEVENT
 UID:b64cbb610b1b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270322T083000
 DTEND;TZID=Europe/Paris:20270322T103000
 SUMMARY:Effective theories in quantum matter
@@ -5434,7 +5420,7 @@ URL:https://indico.math.cnrs.fr/event/15609/
 END:VEVENT
 BEGIN:VEVENT
 UID:4bc98aa821be@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270322T090000
 DTEND;TZID=Europe/Paris:20270322T180000
 SUMMARY:Masterclass 2027 (session ATLAS Z) Capacité maximale atteinte
@@ -5449,8 +5435,24 @@ LOCATION:IJCLab
 URL:https://indico.ijclab.in2p3.fr/event/14988/
 END:VEVENT
 BEGIN:VEVENT
+UID:bfd7e7fe4efc@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20270322T090000
+DTEND;TZID=Europe/Paris:20270322T110000
+SUMMARY:i2i 2027
+DESCRIPTION:IJCLab's Computer Science Department\, in collaboration with th
+ e PHENIICS Doctoral School and the LoOPS network\, offers a sequence of ha
+ lf-day training modules\, about software and computing. It is primarily ai
+ med at non-IT PhD candidates at large. The PhD candidates registered on AD
+ UM will have total priority (reserved seats in the room). Beyond that\, we
+  also welcome all interested persons…\nhttps://indico.ijclab.in2p3.fr/ev
+ ent/15153/
+LOCATION:IJCLab
+URL:https://indico.ijclab.in2p3.fr/event/15153/
+END:VEVENT
+BEGIN:VEVENT
 UID:e73d2902e199@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270322T110000
 DTEND;TZID=Europe/Paris:20270322T130000
 SUMMARY:Mieux prendre en compte les comportements dans les modèles épidé
@@ -5466,7 +5468,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/modeliser-les-epidemie
 END:VEVENT
 BEGIN:VEVENT
 UID:49ed542312b0@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Superspin'27 : Workshop sur la spintronique supraconductrice
@@ -5475,8 +5477,23 @@ LOCATION:Orsay (France)
 URL:https://superspin.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:3a13bc55679b@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20270323T083000
+DTEND;TZID=Europe/Paris:20270323T103000
+SUMMARY:La conciliation entre protection des personnes et libre circulation
+  des données de santé: un modèle pertinent?
+DESCRIPTION:Colloque\nhttps://isjps.pantheonsorbonne.fr/evenements/la-conci
+ liation-entre-protection-personnes-et-libre-circulation-donnees-de-sante-m
+ odele
+LOCATION:Université Paris 1 Panthéon-Sorbonne\, 12 place du Panthéon\, P
+ aris 5e
+URL:https://isjps.pantheonsorbonne.fr/evenements/la-conciliation-entre-prot
+ ection-personnes-et-libre-circulation-donnees-de-sante-modele
+END:VEVENT
+BEGIN:VEVENT
 UID:66448aa8a6a7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270323T100000
 DTEND;TZID=Europe/Paris:20270323T120000
 SUMMARY:L’analyse des données pour le journalisme
@@ -5489,7 +5506,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-gestion-des-donnees
 END:VEVENT
 BEGIN:VEVENT
 UID:d48dae450614@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270323T110000
 DTEND;TZID=Europe/Paris:20270323T130000
 SUMMARY:La gestion des données : expressivité et performance (5)
@@ -5504,7 +5521,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-gestion-des-don
 END:VEVENT
 BEGIN:VEVENT
 UID:f5c34624382d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270323T110000
 DTEND;TZID=Europe/Paris:20270323T130000
 SUMMARY:Le développement et l’enseignement des mathématiques (5)
@@ -5519,7 +5536,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-en
 END:VEVENT
 BEGIN:VEVENT
 UID:e39db318d23c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270323T120000
 DTEND;TZID=Europe/Paris:20270323T140000
 SUMMARY:Visite de la Méridienne des Grands Moulins
@@ -5537,7 +5554,7 @@ URL:https://u-paris.fr/events/évènement/visite-de-la-meridienne-des-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:d4bdd6d8eee8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270323T143000
 DTEND;TZID=Europe/Paris:20270323T163000
 SUMMARY:Osmose(s) et forces entropiques (6)
@@ -5550,7 +5567,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/osmoses-et-forces-entr
 END:VEVENT
 BEGIN:VEVENT
 UID:f050a41c9764@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270323T163000
 DTEND;TZID=Europe/Paris:20270323T183000
 SUMMARY:Forces entropiques et leurs applications
@@ -5562,8 +5579,22 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/forces-entropiques
  -et-leurs-applications/forces-entropiques-et-leurs-applications
 END:VEVENT
 BEGIN:VEVENT
+UID:50285f18bd82@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;TZID=Europe/Paris:20270323T170000
+DTEND;TZID=Europe/Paris:20270323T183000
+SUMMARY:Pour une iconologie artificielle : de Panofsky à l’intelligence 
+ artificielle
+DESCRIPTION:Séminaire\nhttps://www.inha.fr/agenda/pour-une-iconologie-arti
+ ficielle-de-panofsky-a-lintelligence-artificielle/
+LOCATION:INHA\, galerie Colbert\, salle Walter Benjamin — INHA\, 2 rue Vi
+ vienne\, Paris 2e
+URL:https://www.inha.fr/agenda/pour-une-iconologie-artificielle-de-panofsky
+ -a-lintelligence-artificielle/
+END:VEVENT
+BEGIN:VEVENT
 UID:879f8a81a02c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270324T100000
 DTEND;TZID=Europe/Paris:20270324T120000
 SUMMARY:Métaux pour la transition énergétique : une transition minérale
@@ -5579,7 +5610,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-transition-energeti
 END:VEVENT
 BEGIN:VEVENT
 UID:ab9bfa02e680@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270324T110000
 DTEND;TZID=Europe/Paris:20270324T130000
 SUMMARY:La fusion nucléaire : de la promesse scientifique à une nouvelle 
@@ -5595,7 +5626,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-transition-ener
 END:VEVENT
 BEGIN:VEVENT
 UID:cabdefc43b2c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270324T110000
 DTEND;TZID=Europe/Paris:20270324T130000
 SUMMARY:La transition énergétique : aujourd’hui et demain (4) (5)
@@ -5610,7 +5641,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-transition-ener
 END:VEVENT
 BEGIN:VEVENT
 UID:99873aadf6bb@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270325T100000
 DTEND;TZID=Europe/Paris:20270325T120000
 SUMMARY:Relire Darwin aujourd’hui (5)
@@ -5623,7 +5654,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/relire-darwin-aujourd-
 END:VEVENT
 BEGIN:VEVENT
 UID:590cde8384be@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270326T100000
 DTEND;TZID=Europe/Paris:20270326T120000
 SUMMARY:Comment la régulation des gènes façonne la diversité humaine (4
@@ -5639,7 +5670,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/comment-la-regulation-
 END:VEVENT
 BEGIN:VEVENT
 UID:51332c037f3a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270330T100000
 DTEND;TZID=Europe/Paris:20270330T120000
 SUMMARY:Open Source Intelligence ou OSINT
@@ -5652,7 +5683,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-gestion-des-donnees
 END:VEVENT
 BEGIN:VEVENT
 UID:d8f9808a1810@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270330T100000
 DTEND;TZID=Europe/Paris:20270330T120000
 SUMMARY:Les réacteurs à neutrons rapides (sodium) : pour un nucléaire du
@@ -5668,7 +5699,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-transition-energeti
 END:VEVENT
 BEGIN:VEVENT
 UID:36dd3d8453bc@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270330T110000
 DTEND;TZID=Europe/Paris:20270330T130000
 SUMMARY:La gestion des données : expressivité et performance (6)
@@ -5683,7 +5714,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-gestion-des-don
 END:VEVENT
 BEGIN:VEVENT
 UID:75898c998c0d@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270330T110000
 DTEND;TZID=Europe/Paris:20270330T130000
 SUMMARY:Le développement et l’enseignement des mathématiques (6)
@@ -5698,7 +5729,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/le-developpement-et-en
 END:VEVENT
 BEGIN:VEVENT
 UID:574003de37d1@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270330T110000
 DTEND;TZID=Europe/Paris:20270330T130000
 SUMMARY:Nucléaire du futur et futur du nucléaire : promesses et challenge
@@ -5714,7 +5745,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-transition-ener
 END:VEVENT
 BEGIN:VEVENT
 UID:40cb23541b94@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270330T110000
 DTEND;TZID=Europe/Paris:20270330T130000
 SUMMARY:La transition énergétique : aujourd’hui et demain (4) (6)
@@ -5729,7 +5760,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-transition-ener
 END:VEVENT
 BEGIN:VEVENT
 UID:423bb4318dee@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270330T123000
 DTEND;TZID=Europe/Paris:20270330T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -5741,7 +5772,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:35723ff78e22@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270401T100000
 DTEND;TZID=Europe/Paris:20270401T120000
 SUMMARY:Relire Darwin aujourd’hui (6)
@@ -5753,8 +5784,42 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/relire-darwin-aujourd-
  hui/relire-darwin-aujourd-hui-6
 END:VEVENT
 BEGIN:VEVENT
+UID:5307074f213a@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Stage 1re étoile le 3 avril 2027
+DESCRIPTION:À destination de celles et ceux qui souhaitent s’initier à 
+ l’observation du ciel\, à l’utilisation de sa lunette ou de son téle
+ scope. Vous y apprendrez comment choisir son oculaire\, comment lire des 
+ éphémérides\, comment préparer une soirée d’observation\, comment m
+ ettre en station son instrument… Seront abordées également des notions
+  de mécanique céleste\, d’optique (grossissements\, focale\, etc.)…\
+ nhttps://moniledesciences.smartidf.services/agenda/10863/node%2F10863
+LOCATION:Parc Montsouris (locaux de l'AFA) 17 rue Emile Deutsch-de-la-Meurt
+ he\, Paris
+URL:https://moniledesciences.smartidf.services/agenda/10863/node%2F10863
+END:VEVENT
+BEGIN:VEVENT
+UID:98f2d53de539@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Stage 1re étoile le 10 avril 2027
+DESCRIPTION:À destination de celles et ceux qui souhaitent s’initier à 
+ l’observation du ciel\, à l’utilisation de sa lunette ou de son téle
+ scope. Vous y apprendrez comment choisir son oculaire\, comment lire des 
+ éphémérides\, comment préparer une soirée d’observation\, comment m
+ ettre en station son instrument… Seront abordées également des notions
+  de mécanique céleste\, d’optique (grossissements\, focale\, etc.)…\
+ nhttps://moniledesciences.smartidf.services/agenda/10864/node%2F10864
+LOCATION:Parc Montsouris (locaux de l'AFA) 17 rue Emile Deutsch-de-la-Meurt
+ he\, Paris
+URL:https://moniledesciences.smartidf.services/agenda/10864/node%2F10864
+END:VEVENT
+BEGIN:VEVENT
 UID:40e71c848d4b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270412T090000
 DTEND;TZID=Europe/Paris:20270412T110000
 SUMMARY:Sharpening Predictions for the Gravitational-Wave Era [SharPredGW]
@@ -5770,7 +5835,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14294/
 END:VEVENT
 BEGIN:VEVENT
 UID:b32301b0b466@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270414T110000
 DTEND;TZID=Europe/Paris:20270414T120000
 SUMMARY:AI Seminar Cycle: Nuria Oliver (ELLIS Alicante)
@@ -5784,7 +5849,7 @@ URL:https://hi-paris.fr/event/ai-seminar-cycle-nuria-oliver-ellis-alicante/
 END:VEVENT
 BEGIN:VEVENT
 UID:6fd3adf1c2a8@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:7ème édition - Instabilité des Génomes & Pathologies Humaines
@@ -5797,7 +5862,7 @@ URL:https://curie.fr/evenements-scientifiques/7eme-edition-instabilite-des-
 END:VEVENT
 BEGIN:VEVENT
 UID:0f093aa35f3e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270420T100000
 DTEND;TZID=Europe/Paris:20270420T120000
 SUMMARY:Des tableaux aux données : trouver\, comprendre\, interroger les f
@@ -5813,7 +5878,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-gestion-des-donnees
 END:VEVENT
 BEGIN:VEVENT
 UID:d04adbead94e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270420T110000
 DTEND;TZID=Europe/Paris:20270420T130000
 SUMMARY:La gestion des données : expressivité et performance (7)
@@ -5828,7 +5893,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-gestion-des-don
 END:VEVENT
 BEGIN:VEVENT
 UID:44c254a5a3b5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270420T120000
 DTEND;TZID=Europe/Paris:20270420T140000
 SUMMARY:Visite de la Méridienne des Grands Moulins
@@ -5846,7 +5911,7 @@ URL:https://u-paris.fr/events/évènement/visite-de-la-meridienne-des-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:3d9f390e2db2@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270422T180000
 DTEND;TZID=Europe/Paris:20270422T200000
 SUMMARY:Cycle de conférences du CERES : Les environnements face au numéri
@@ -5862,7 +5927,7 @@ URL:https://ceres.ens.psl.eu/./?Cycle-de-conferences-du-CERES-2026-2027-Les
 END:VEVENT
 BEGIN:VEVENT
 UID:904c8930cb8e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270427T100000
 DTEND;TZID=Europe/Paris:20270427T120000
 SUMMARY:Exploration des données
@@ -5875,7 +5940,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/la-gestion-des-donnees
 END:VEVENT
 BEGIN:VEVENT
 UID:ee80d77730db@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270427T110000
 DTEND;TZID=Europe/Paris:20270427T130000
 SUMMARY:La gestion des données : expressivité et performance (8)
@@ -5890,7 +5955,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/la-gestion-des-don
 END:VEVENT
 BEGIN:VEVENT
 UID:c2d2b0df6769@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270510T100000
 DTEND;TZID=Europe/Paris:20270510T120000
 SUMMARY:Quand la génétique ne suffit plus (1)
@@ -5903,7 +5968,7 @@ URL:https://www.college-de-france.fr/fr/agenda/grand-evenement/quand-la-gen
 END:VEVENT
 BEGIN:VEVENT
 UID:b44338983398@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270518T120000
 DTEND;TZID=Europe/Paris:20270518T140000
 SUMMARY:Visite de la Méridienne des Grands Moulins
@@ -5921,7 +5986,7 @@ URL:https://u-paris.fr/events/évènement/visite-de-la-meridienne-des-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:45a609a2f9cb@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270520T160000
 DTEND;TZID=Europe/Paris:20270520T190000
 SUMMARY:Antoine Kouchner : "l'astronomie des neutrinos"
@@ -5931,7 +5996,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14962/
 END:VEVENT
 BEGIN:VEVENT
 UID:ceb626725275@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270524T090000
 DTEND;TZID=Europe/Paris:20270524T110000
 SUMMARY:BIDT 2027 "Building the Inflammation Digital Twin"
@@ -5947,7 +6012,7 @@ URL:https://indico.ijclab.in2p3.fr/event/13993/
 END:VEVENT
 BEGIN:VEVENT
 UID:6b54f72b5779@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270524T100000
 DTEND;TZID=Europe/Paris:20270524T120000
 SUMMARY:Quand la génétique ne suffit plus (2)
@@ -5960,7 +6025,7 @@ URL:https://www.college-de-france.fr/fr/agenda/grand-evenement/quand-la-gen
 END:VEVENT
 BEGIN:VEVENT
 UID:dbc79e397f12@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270527T180000
 DTEND;TZID=Europe/Paris:20270527T200000
 SUMMARY:Cycle de conférences du CERES : Les environnements face au numéri
@@ -5976,7 +6041,7 @@ URL:https://ceres.ens.psl.eu/./?Cycle-de-conferences-du-CERES-2026-2027-Les
 END:VEVENT
 BEGIN:VEVENT
 UID:0200cb08a92b@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270602T090000
 DTEND;TZID=Europe/Paris:20270602T110000
 SUMMARY:Symposium – Philippe Bousso\, A guiding light for immunology
@@ -5989,7 +6054,7 @@ URL:https://research.pasteur.fr/en/event/symposium-philippe-bousso-a-guidin
 END:VEVENT
 BEGIN:VEVENT
 UID:64c4c5a6b7bc@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270608T150000
 DTEND;TZID=Europe/Paris:20270608T161500
 SUMMARY:Guy Wormser : 50 ans de Physique des particules à Orsay
@@ -5999,7 +6064,7 @@ URL:https://indico.ijclab.in2p3.fr/event/15008/
 END:VEVENT
 BEGIN:VEVENT
 UID:90c6943adde5@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270614T093000
 DTEND;TZID=Europe/Paris:20270614T113000
 SUMMARY:Stage lycée (2nde) LUX-UNIDIA à Meudon du 14 au 25 juin 2027
@@ -6015,7 +6080,7 @@ URL:https://indico.obspm.fr/event/3430/
 END:VEVENT
 BEGIN:VEVENT
 UID:eb5676809ac7@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:5th International Conference on Pediatrics and Pediatrics Healthcar
@@ -6030,7 +6095,7 @@ URL:https://www.longdom.com/pediatrics/about
 END:VEVENT
 BEGIN:VEVENT
 UID:50e6bd279145@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270621T090000
 DTEND;TZID=Europe/Paris:20270621T110000
 SUMMARY:STORMICANA "Storms & Cyclones in the Anthropocene"
@@ -6046,7 +6111,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14286/
 END:VEVENT
 BEGIN:VEVENT
 UID:830c37f697b6@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270621T170000
 DTEND;TZID=Europe/Paris:20270621T190000
 SUMMARY:Bootstrap 2027
@@ -6062,7 +6127,7 @@ URL:https://indico.in2p3.fr/event/41391/
 END:VEVENT
 BEGIN:VEVENT
 UID:c70795e49faf@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270622T120000
 DTEND;TZID=Europe/Paris:20270622T140000
 SUMMARY:Visite de la Méridienne des Grands Moulins
@@ -6080,7 +6145,7 @@ URL:https://u-paris.fr/events/évènement/visite-de-la-meridienne-des-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:aa6341f653b9@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270712T090000
 DTEND;TZID=Europe/Paris:20270712T110000
 SUMMARY:Young Measured Group Theory (YMGT)
@@ -6096,7 +6161,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14161/
 END:VEVENT
 BEGIN:VEVENT
 UID:1b94c526388e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270907T130000
 DTEND;TZID=Europe/Paris:20270907T150000
 SUMMARY:SIMDET2027
@@ -6112,7 +6177,7 @@ URL:https://indico.in2p3.fr/event/41568/
 END:VEVENT
 BEGIN:VEVENT
 UID:122b5c12b56a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270913T083000
 DTEND;TZID=Europe/Paris:20270913T103000
 SUMMARY:Advances in Quantum Cryptography\, Paris
@@ -6128,7 +6193,7 @@ URL:https://indico.math.cnrs.fr/event/16600/
 END:VEVENT
 BEGIN:VEVENT
 UID:60fccaea0a4a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20270915T090000
 DTEND;TZID=Europe/Paris:20270915T110000
 SUMMARY:Higgs Hunting 2027
@@ -6144,7 +6209,7 @@ URL:https://indico.ijclab.in2p3.fr/event/14221/
 END:VEVENT
 BEGIN:VEVENT
 UID:d5ce763387db@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20271011T083000
 DTEND;TZID=Europe/Paris:20271011T103000
 SUMMARY:Advances in Quantum Cryptography: Information-theoretic Foundations
@@ -6157,7 +6222,7 @@ URL:https://indico.math.cnrs.fr/event/16601/
 END:VEVENT
 BEGIN:VEVENT
 UID:0d05527703bb@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20271019T090000
 DTEND;TZID=Europe/Paris:20271019T110000
 SUMMARY:Imaging Sensors for Precision Astronomy 2027
@@ -6173,7 +6238,7 @@ URL:https://indico.in2p3.fr/event/41169/
 END:VEVENT
 BEGIN:VEVENT
 UID:f5f4e5a10f66@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271026
 SUMMARY:6th European Chemokine and Cell Migration Conference (ECMC 2027)
@@ -6183,7 +6248,7 @@ URL:https://ecmc2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:abfd0ada993c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20271115T083000
 DTEND;TZID=Europe/Paris:20271115T103000
 SUMMARY:Advances in Quantum Cryptography: Complexity-theoretic Foundations
@@ -6196,7 +6261,7 @@ URL:https://indico.math.cnrs.fr/event/16602/
 END:VEVENT
 BEGIN:VEVENT
 UID:602523910b20@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20271115T090000
 DTEND;TZID=Europe/Paris:20271115T110000
 SUMMARY:STORI'27
@@ -6211,7 +6276,7 @@ URL:https://indico.in2p3.fr/event/41548/
 END:VEVENT
 BEGIN:VEVENT
 UID:32681769782e@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;TZID=Europe/Paris:20271129T083000
 DTEND;TZID=Europe/Paris:20271129T103000
 SUMMARY:Advances in Quantum Cryptography: Computational and Interactive Pri

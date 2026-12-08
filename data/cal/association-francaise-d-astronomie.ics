@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:484d71a04bee@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Stage 1re étoile le 12 décembre 2026
@@ -42,7 +42,7 @@ URL:https://moniledesciences.smartidf.services/agenda/10293/node%2F10293
 END:VEVENT
 BEGIN:VEVENT
 UID:03ab97186776@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Stage 1re étoile le 9 janvier 2027
@@ -59,7 +59,7 @@ URL:https://moniledesciences.smartidf.services/agenda/10815/node%2F10815
 END:VEVENT
 BEGIN:VEVENT
 UID:6efa8c25a2da@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Stage 1re étoile le 16 janvier 2027
@@ -76,7 +76,7 @@ URL:https://moniledesciences.smartidf.services/agenda/10816/node%2F10816
 END:VEVENT
 BEGIN:VEVENT
 UID:6be6fd2f903a@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Stage 1re étoile le 6 février 2027
@@ -93,7 +93,7 @@ URL:https://moniledesciences.smartidf.services/agenda/10852/node%2F10852
 END:VEVENT
 BEGIN:VEVENT
 UID:02a35f58262c@paris-academique
-DTSTAMP:20261207T151158Z
+DTSTAMP:20261208T153247Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Stage 1re étoile le 13 février 2027
@@ -107,5 +107,39 @@ DESCRIPTION:À destination de celles et ceux qui souhaitent s’initier à
 LOCATION:Parc Montsouris (locaux de l'AFA) 17 rue Emile Deutsch-de-la-Meurt
  he\, Paris
 URL:https://moniledesciences.smartidf.services/agenda/10853/node%2F10853
+END:VEVENT
+BEGIN:VEVENT
+UID:5307074f213a@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Stage 1re étoile le 3 avril 2027
+DESCRIPTION:À destination de celles et ceux qui souhaitent s’initier à 
+ l’observation du ciel\, à l’utilisation de sa lunette ou de son téle
+ scope. Vous y apprendrez comment choisir son oculaire\, comment lire des 
+ éphémérides\, comment préparer une soirée d’observation\, comment m
+ ettre en station son instrument… Seront abordées également des notions
+  de mécanique céleste\, d’optique (grossissements\, focale\, etc.)…\
+ nhttps://moniledesciences.smartidf.services/agenda/10863/node%2F10863
+LOCATION:Parc Montsouris (locaux de l'AFA) 17 rue Emile Deutsch-de-la-Meurt
+ he\, Paris
+URL:https://moniledesciences.smartidf.services/agenda/10863/node%2F10863
+END:VEVENT
+BEGIN:VEVENT
+UID:98f2d53de539@paris-academique
+DTSTAMP:20261208T153247Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Stage 1re étoile le 10 avril 2027
+DESCRIPTION:À destination de celles et ceux qui souhaitent s’initier à 
+ l’observation du ciel\, à l’utilisation de sa lunette ou de son téle
+ scope. Vous y apprendrez comment choisir son oculaire\, comment lire des 
+ éphémérides\, comment préparer une soirée d’observation\, comment m
+ ettre en station son instrument… Seront abordées également des notions
+  de mécanique céleste\, d’optique (grossissements\, focale\, etc.)…\
+ nhttps://moniledesciences.smartidf.services/agenda/10864/node%2F10864
+LOCATION:Parc Montsouris (locaux de l'AFA) 17 rue Emile Deutsch-de-la-Meurt
+ he\, Paris
+URL:https://moniledesciences.smartidf.services/agenda/10864/node%2F10864
 END:VEVENT
 END:VCALENDAR
