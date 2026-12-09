@@ -24,28 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:58f7aaff36a9@paris-academique
-DTSTAMP:20261208T153247Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:[Séance en visioconférence] Cours de bien-être – renforcement 
- musculaire & mobilité
-DESCRIPTION:Le DAPS propose des séances de bien-être en visioconférence 
- pour favoriser la pratique d'une activité physique régulière et entrete
- nir une dynamique sportive au quotidien. Dans le cadre de ses séances de 
- bien-être\, le Département des activités physiques et sportives (DAPS) 
- propose un cours de renforcement musculaire et de mobilité animé par Chr
- istopher Fixot. Cette séance est accessible à…\nhttps://www.univ-spn.f
- r/events/seance-en-visioconference-cours-de-bien-etre-renforcement-muscula
- ire-mobilite/
-LOCATION:En visioconférence (Teams)\, Université Sorbonne Paris Nord\, 99
-  avenue Jean-Baptiste Clément\, Villetaneuse
-URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
- etre-renforcement-musculaire-mobilite/
-END:VEVENT
-BEGIN:VEVENT
 UID:f12734ac9220@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261208T180000
 DTEND;TZID=Europe/Paris:20261208T200000
 SUMMARY:[Séance en visioconférence] Cours de bien-être – relaxation ex
@@ -65,7 +45,7 @@ URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
 END:VEVENT
 BEGIN:VEVENT
 UID:d510e230022e@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261209T123000
 DTEND;TZID=Europe/Paris:20261209T133000
 SUMMARY:[Séance en visioconférence] Cours de bien-être – atelier respi
@@ -85,7 +65,7 @@ URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
 END:VEVENT
 BEGIN:VEVENT
 UID:8e321f3d92d6@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261209T150000
 DTEND;TZID=Europe/Paris:20261209T160000
 SUMMARY:[Séance en visioconférence] Cours de bien-être – abdos fessier

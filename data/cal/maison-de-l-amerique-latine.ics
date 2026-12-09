@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4fb86bc97548@paris-academique
-DTSTAMP:20261208T153247Z
-DTSTART;TZID=Europe/Paris:20261208T190000
-DTEND;TZID=Europe/Paris:20261208T210000
-SUMMARY:Construction collaborative — au Venezuela
-DESCRIPTION:Architecture\nhttps://www.mal217.org/fr/agenda/rehabiliter-au-v
- enezuela
-LOCATION:Maison de l'Amérique latine\, 217 boulevard Saint-Germain\, Paris
-  7e
-URL:https://www.mal217.org/fr/agenda/rehabiliter-au-venezuela
-END:VEVENT
-BEGIN:VEVENT
 UID:5310c750bd79@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261209T190000
 DTEND;TZID=Europe/Paris:20261209T210000
 SUMMARY:Amazonie : — du mythe aux enjeux de demain
@@ -49,7 +37,7 @@ URL:https://www.mal217.org/fr/agenda/amazonie-du-mythe-aux-enjeux-de-demain
 END:VEVENT
 BEGIN:VEVENT
 UID:3c5d92f16a43@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261211T190000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Glicéria Tupinambá et Benilda Vergilio : — voix autochtones con
@@ -62,7 +50,7 @@ URL:https://www.mal217.org/fr/agenda/gliceria-tupinamba-et-trudrua-dorrico
 END:VEVENT
 BEGIN:VEVENT
 UID:9a286c4b45f6@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261214T190000
 DTEND;TZID=Europe/Paris:20261214T210000
 SUMMARY:Acte II. IA et Littérature — À quoi ressemble une voix humaine 
@@ -75,7 +63,7 @@ URL:https://www.mal217.org/fr/agenda/acte-ii-d-ia-et-litterature
 END:VEVENT
 BEGIN:VEVENT
 UID:90e7966ec4c0@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261215T190000
 DTEND;TZID=Europe/Paris:20261215T210000
 SUMMARY:Séminaire dialogues philosophiques — Dialogues entre l’Amériq
@@ -89,7 +77,7 @@ URL:https://www.mal217.org/fr/agenda/seminaire-dialogues-philosophiques-c3d
 END:VEVENT
 BEGIN:VEVENT
 UID:f7c441e41838@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261215T210000
 DTEND;TZID=Europe/Paris:20261215T230000
 SUMMARY:Signature du réel. Écriture. Symptôme. Patronyme — Écritures 

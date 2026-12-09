@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c406e042b807@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261210T183000
 DTEND;TZID=Europe/Paris:20261210T203000
 SUMMARY:Élargir l’Europe ? Quelle Union européenne voulons-nous bâtir 
@@ -38,7 +38,7 @@ URL:https://www.jean-jaures.org/agenda/elargir-leurope-quelle-union-europee
 END:VEVENT
 BEGIN:VEVENT
 UID:aa57f1ee8ee9@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261211T093000
 DTEND;TZID=Europe/Paris:20261211T170000
 SUMMARY:Journée Maurice Agulhon
@@ -50,7 +50,7 @@ URL:https://www.jean-jaures.org/agenda/journee-maurice-agulhon/
 END:VEVENT
 BEGIN:VEVENT
 UID:41b6d1ae423a@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261211T193000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Le procès de la déconnexion des élites
@@ -62,7 +62,7 @@ URL:https://www.jean-jaures.org/agenda/le-proces-de-la-deconnexion-des-elit
 END:VEVENT
 BEGIN:VEVENT
 UID:24eaf4bae71a@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261212T143000
 DTEND;TZID=Europe/Paris:20261212T190000
 SUMMARY:Qui raconte la France ?

@@ -434,7 +434,10 @@
   48.867402,
   2.352054
  ],
- "abricot, 189 rue saint-maur, 75010 paris, france": null,
+ "abricot, 189 rue saint-maur, 75010 paris, france": [
+  48.871377,
+  2.372193
+ ],
  "290 bd voltaire, 75011 paris, france": [
   48.849269,
   2.394027
@@ -6591,5 +6594,33 @@
  "frac bretagne — inha, 2 rue vivienne, paris 2e": [
   48.86653,
   2.339109
+ ],
+ "saucony le marais, 9 rue de poitou, 75003 paris, france": [
+  48.861389,
+  2.36384
+ ],
+ "villette, 75019 paris, france": [
+  48.895378,
+  2.382656
+ ],
+ "la terrasse maillot, 76 av. de la grande armée, 75017 paris, france": [
+  48.877363,
+  2.284864
+ ],
+ "grof café, 127 rue d'aboukir, 75002 paris, france": [
+  48.868912,
+  2.350696
+ ],
+ "le bateau ivre, 40 rue descartes, 75005 paris, france": [
+  48.845669,
+  2.349099
+ ],
+ "conseil national de l'ordre des experts-comptables, 200-216 rue raymond losserand, 75014 paris, france": [
+  48.836413,
+  2.322544
+ ],
+ "novadis, 14-16 rue clément bayard, 92300 levallois-perret, france": [
+  48.897713,
+  2.281313
  ]
 }

@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f06a9cdef250@paris-academique
-DTSTAMP:20261208T153247Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Patrimoines spoliés : restituer\, réparer\, raconter
-DESCRIPTION:https://www.sorbonne-universite.fr/evenements/patrimoines-spoli
- es-restituer-reparer-raconter
-LOCATION:Sorbonne Université\, Paris
-URL:https://www.sorbonne-universite.fr/evenements/patrimoines-spolies-resti
- tuer-reparer-raconter
-END:VEVENT
-BEGIN:VEVENT
 UID:310ec1097a4d@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270121T200000
 DTEND;TZID=Europe/Paris:20270121T213000
 SUMMARY:Quelle Europe face à l'essor des nationalismes ?
@@ -49,7 +37,7 @@ URL:https://www.sorbonne-universite.fr/evenements/quelle-europe-face-lessor
 END:VEVENT
 BEGIN:VEVENT
 UID:08c78c8ebaa2@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270121T200000
 DTEND;TZID=Europe/Paris:20270121T213000
 SUMMARY:Europe et nations : fédérer ou diviser ?
@@ -61,7 +49,7 @@ URL:https://www.sorbonne-universite.fr/evenements/europe-et-nations-federer
 END:VEVENT
 BEGIN:VEVENT
 UID:b2d817e574f2@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270125T180000
 DTEND;TZID=Europe/Paris:20270125T193000
 SUMMARY:Du laboratoire à TikTok : la science en 30 secondes ?
@@ -73,7 +61,7 @@ URL:https://www.sorbonne-universite.fr/evenements/du-laboratoire-tiktok-la-
 END:VEVENT
 BEGIN:VEVENT
 UID:528b65234098@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270202T183000
 DTEND;TZID=Europe/Paris:20270202T213000
 SUMMARY:Faut-il chercher une nouvelle planète ou réapprendre à habiter l
@@ -86,7 +74,7 @@ URL:https://www.sorbonne-universite.fr/evenements/faut-il-chercher-une-nouv
 END:VEVENT
 BEGIN:VEVENT
 UID:be8abd913a51@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270202T183000
 DTEND;TZID=Europe/Paris:20270202T213000
 SUMMARY:Face aux bouleversements du monde\, comment survivre\, migrer\, s
@@ -99,7 +87,7 @@ URL:https://www.sorbonne-universite.fr/evenements/face-aux-bouleversements-
 END:VEVENT
 BEGIN:VEVENT
 UID:93628d1ed577@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270222T180000
 DTEND;TZID=Europe/Paris:20270222T193000
 SUMMARY:La guerre des images : peut-on encore croire ce que l’on voit ?
@@ -111,7 +99,7 @@ URL:https://www.sorbonne-universite.fr/evenements/la-guerre-des-images-peut
 END:VEVENT
 BEGIN:VEVENT
 UID:628e5216db41@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270225T093000
 DTEND;TZID=Europe/Paris:20270225T113000
 SUMMARY:Comment s'adapter au changement climatique ?

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:26b70ed28f45@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Construire la trame de mon CV📍Paris 13
@@ -39,7 +39,7 @@ URL:https://chiche.makesense.org/events/e/construire-la-trame-de-mon-cvpari
 END:VEVENT
 BEGIN:VEVENT
 UID:4b8dd67a201e@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261208T110000
 DTEND;TZID=Europe/Paris:20261208T130000
 SUMMARY:Activ'Go - Réfléchir à la mise en œuvre de son projet entrepren
@@ -54,7 +54,7 @@ URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:af80a6a93d70@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261208T110000
 DTEND;TZID=Europe/Paris:20261208T130000
 SUMMARY:Mémoires vives : se souvenir des exclusions d’hier pour agir auj
@@ -69,7 +69,7 @@ URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:46e8ad000a37@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261208T110000
 DTEND;TZID=Europe/Paris:20261208T130000
 SUMMARY:Se repérer dans les procédures collectives - tout ce que vous vou
@@ -84,7 +84,7 @@ URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:204cda8e7983@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261208T183000
 DTEND;TZID=Europe/Paris:20261208T210000
 SUMMARY:IA en sociétés : qu'avons nous besoin d'apprendre ensemble ?
@@ -100,7 +100,7 @@ URL:https://chiche.makesense.org/events/e/ia-en-societes-quavons-nous-besoi
 END:VEVENT
 BEGIN:VEVENT
 UID:8fcc17b2d17c@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🏠Et toi\, tu connais notre maison ? - makesense space
@@ -115,7 +115,7 @@ URL:https://chiche.makesense.org/events/e/et-toi-tu-connais-notre-maison-ma
 END:VEVENT
 BEGIN:VEVENT
 UID:e9045aebdf04@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261210T142000
 DTEND;TZID=Europe/Paris:20261210T162000
 SUMMARY:Atelier - Concevoir son bénévolat

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5bc4ce70b687@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261208T124500
 DTEND;TZID=Europe/Paris:20261208T133000
 SUMMARY:Présentation de l’ouvrage C.A.S.A Casablanca Art School Archives
@@ -39,7 +39,7 @@ URL:https://www.inha.fr/agenda/presentation-de-louvrage-c-a-s-a-casablanca-
 END:VEVENT
 BEGIN:VEVENT
 UID:151652e91b82@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261208T140000
 DTEND;TZID=Europe/Paris:20261208T160000
 SUMMARY:Débat public de Perspective\, no 2027-1 : Histoire de l’art et a
@@ -52,7 +52,7 @@ URL:https://www.inha.fr/agenda/debat_perspective_2027-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:83d4529060da@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261210T093000
 DTEND;TZID=Europe/Paris:20261210T180000
 SUMMARY:Zone de conflit : patrimoine et institutions au Sénégal pendant l
@@ -66,7 +66,7 @@ URL:https://www.inha.fr/agenda/zone-de-conflit-institutions-et-patrimoine-a
 END:VEVENT
 BEGIN:VEVENT
 UID:25fab80aad7b@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261210T163000
 DTEND;TZID=Europe/Paris:20261210T180000
 SUMMARY:La peinture au Mexique et dans les Amériques espagnoles au XVIIIe 
@@ -81,7 +81,7 @@ URL:https://www.inha.fr/agenda/la-peinture-au-mexique-et-dans-les-ameriques
 END:VEVENT
 BEGIN:VEVENT
 UID:ef707536e69c@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261214T133000
 DTEND;TZID=Europe/Paris:20261214T150000
 SUMMARY:DesignSHS : une plateforme dédiée aux travaux du Laboratoire grap
@@ -95,7 +95,7 @@ URL:https://www.inha.fr/agenda/designshs-une-plateforme-dediee-aux-travaux-
 END:VEVENT
 BEGIN:VEVENT
 UID:e1b4e4bf4ea1@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261215T090000
 DTEND;TZID=Europe/Paris:20261215T180000
 SUMMARY:Tout ce qui brille n’est pas d’or… Stratégies de l’éclat 
@@ -109,7 +109,7 @@ URL:https://www.inha.fr/agenda/tout-ce-qui-brille-nest-pas-dor-strategies-d
 END:VEVENT
 BEGIN:VEVENT
 UID:d83d3e540673@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261215T170000
 DTEND;TZID=Europe/Paris:20261215T183000
 SUMMARY:Archaeological Interactive Report (AIR) : un outil d’annotation 3
@@ -122,7 +122,7 @@ URL:https://www.inha.fr/agenda/archaeological-interactive-report/
 END:VEVENT
 BEGIN:VEVENT
 UID:aa284cd8bbaf@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261215T170000
 DTEND;TZID=Europe/Paris:20261215T183000
 SUMMARY:Annoter les images : humanités numériques\, histoire de l’art e
@@ -136,7 +136,7 @@ URL:https://www.inha.fr/agenda/annoter-les-images-humanites-numeriques-hist
 END:VEVENT
 BEGIN:VEVENT
 UID:ef032a508413@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261216T100000
 DTEND;TZID=Europe/Paris:20261216T120000
 SUMMARY:AGORHA : formation à la recherche et à la consultation des ressou
@@ -150,7 +150,7 @@ URL:https://www.inha.fr/agenda/formation-agorha-recherche-peinture-decembre
 END:VEVENT
 BEGIN:VEVENT
 UID:90a262e4febf@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261216T140000
 DTEND;TZID=Europe/Paris:20261216T160000
 SUMMARY:Initiation au droit des images : utiliser des reproductions d’oeu
@@ -163,7 +163,7 @@ URL:https://www.inha.fr/agenda/formation-droit-des-images-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:563bc8f11fb8@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261217T140000
 DTEND;TZID=Europe/Paris:20261217T160000
 SUMMARY:Les territoires croisés de l’architecture et de l’archéologie
@@ -176,7 +176,7 @@ URL:https://www.inha.fr/agenda/les-territoires-croises-de-larchitecture-et-
 END:VEVENT
 BEGIN:VEVENT
 UID:52c93549d3b4@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261217T160000
 DTEND;TZID=Europe/Paris:20261217T180000
 SUMMARY:Ethnographie et acquisitions d’œuvres africaines dans les musée
@@ -190,7 +190,7 @@ URL:https://www.inha.fr/agenda/ethnographie-et-acquisitions-doeuvres-africa
 END:VEVENT
 BEGIN:VEVENT
 UID:18858ca0f64c@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20261217T183000
 DTEND;TZID=Europe/Paris:20261217T193000
 SUMMARY:Présentation de l’ouvrage Histoire de l’art (Seuil\, 2026)
@@ -203,7 +203,7 @@ URL:https://www.inha.fr/agenda/presentation-de-louvrage-histoire-de-lart-se
 END:VEVENT
 BEGIN:VEVENT
 UID:7e41cbf91030@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270105T124500
 DTEND;TZID=Europe/Paris:20270105T133000
 SUMMARY:Présentation de l’ouvrage de Jean-Baptiste Carobolante\, « La p
@@ -218,7 +218,7 @@ URL:https://www.inha.fr/agenda/presentation-de-louvrage-de-jean-baptiste-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:7da14690afa6@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270111T133000
 DTEND;TZID=Europe/Paris:20270111T150000
 SUMMARY:Panoptic : explorer et annoter de grands corpus d’images pour les
@@ -232,7 +232,7 @@ URL:https://www.inha.fr/agenda/panoptic-explorer-et-annoter-de-grands-corpu
 END:VEVENT
 BEGIN:VEVENT
 UID:9e803d2dab6c@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270112T181500
 DTEND;TZID=Europe/Paris:20270112T193000
 SUMMARY:« L’Œil’s de Moscou »
@@ -244,7 +244,7 @@ URL:https://www.inha.fr/agenda/loeils-de-moscou/
 END:VEVENT
 BEGIN:VEVENT
 UID:8bd54c272a01@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270113T100000
 DTEND;TZID=Europe/Paris:20270113T120000
 SUMMARY:Numériser et manipuler les images
@@ -257,7 +257,7 @@ URL:https://www.inha.fr/agenda/formation-manipuler-images-recherche-janvier
 END:VEVENT
 BEGIN:VEVENT
 UID:e34c29cc35b8@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270113T160000
 DTEND;TZID=Europe/Paris:20270113T183000
 SUMMARY:Objets minoritaires ? Étudier et exposer des vies non-normatives
@@ -270,7 +270,7 @@ URL:https://www.inha.fr/agenda/objets-minoritaires-etudier-et-exposer-des-v
 END:VEVENT
 BEGIN:VEVENT
 UID:3f605385c72a@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270114T183000
 DTEND;TZID=Europe/Paris:20270114T193000
 SUMMARY:Désaliéner l’art brut : entre soin et réparation
@@ -283,7 +283,7 @@ URL:https://www.inha.fr/agenda/desaliener-lart-brut-entre-soin-et-reparatio
 END:VEVENT
 BEGIN:VEVENT
 UID:220d3ffbb2be@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270119T090000
 DTEND;TZID=Europe/Paris:20270119T190000
 SUMMARY:Zurbarán et le paradigme de l’artiste dévot
@@ -294,7 +294,7 @@ URL:https://www.inha.fr/agenda/zurbaran-et-le-paradigme-de-lartiste-devot/
 END:VEVENT
 BEGIN:VEVENT
 UID:e36e36417cf4@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270119T124500
 DTEND;TZID=Europe/Paris:20270119T133000
 SUMMARY:Présentation de l’ouvrage de Juliette Bessette\, « Pop Écologi
@@ -309,7 +309,7 @@ URL:https://www.inha.fr/agenda/presentation-de-louvrage-de-juliette-bessett
 END:VEVENT
 BEGIN:VEVENT
 UID:b07eaf10cfcd@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270119T160000
 DTEND;TZID=Europe/Paris:20270119T190000
 SUMMARY:Les modalités de circulation et d’exportation des antiquités é
@@ -323,7 +323,7 @@ URL:https://www.inha.fr/agenda/les-modalites-de-circulation-et-dexportation
 END:VEVENT
 BEGIN:VEVENT
 UID:44a83474b936@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270120T090000
 DTEND;TZID=Europe/Paris:20270120T184000
 SUMMARY:Zurbarán et le paradigme de l’artiste dévot
@@ -334,7 +334,7 @@ URL:https://www.inha.fr/agenda/zurbaran-et-le-paradigme-de-lartiste-devot/
 END:VEVENT
 BEGIN:VEVENT
 UID:e3e11c76eda5@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270123T210000
 DTEND;TZID=Europe/Paris:20270123T220000
 SUMMARY:Les Nuits de la lecture – Grandir et devenir poète au Liban d’
@@ -346,7 +346,7 @@ URL:https://www.inha.fr/agenda/les-nuits-de-la-lecture-lenfance/
 END:VEVENT
 BEGIN:VEVENT
 UID:07857ca78a41@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270126T170000
 DTEND;TZID=Europe/Paris:20270126T190000
 SUMMARY:Faire\, écrire et transmettre l’histoire des arts à Madagascar 
@@ -360,7 +360,7 @@ URL:https://www.inha.fr/agenda/faire-ecrire-et-transmettre-lhistoire-des-ar
 END:VEVENT
 BEGIN:VEVENT
 UID:1a9303e9c495@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270126T170000
 DTEND;TZID=Europe/Paris:20270126T183000
 SUMMARY:Annoter les images pour l’intelligence artificielle : quelle sém
@@ -375,7 +375,7 @@ URL:https://www.inha.fr/agenda/annoter-les-images-pour-lintelligence-artifi
 END:VEVENT
 BEGIN:VEVENT
 UID:aa2a2e4abcae@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270202T124500
 DTEND;TZID=Europe/Paris:20270202T133000
 SUMMARY:Présentation de l’édition critique des « Notes préliminaires 
@@ -390,7 +390,7 @@ URL:https://www.inha.fr/agenda/presentation-de-ledition-critique-des-notes-
 END:VEVENT
 BEGIN:VEVENT
 UID:256fe1f6c1f8@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270202T181500
 DTEND;TZID=Europe/Paris:20270202T193000
 SUMMARY:Les Épîtres de saint Cyprien (BnF\, Latin 1659) : un manifeste de
@@ -404,7 +404,7 @@ URL:https://www.inha.fr/agenda/les-epitres-de-saint-cyprien-bnf-latin-1659-
 END:VEVENT
 BEGIN:VEVENT
 UID:ed70f01da8ba@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270202T183000
 DTEND;TZID=Europe/Paris:20270202T200000
 SUMMARY:Débat public de Perspective\, no 2027-2 : Formes animales
@@ -417,7 +417,7 @@ URL:https://www.inha.fr/agenda/debat-public-de-perspective-no-2027-2-formes
 END:VEVENT
 BEGIN:VEVENT
 UID:ae0d8fbc32e6@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270204T180000
 DTEND;TZID=Europe/Paris:20270204T193000
 SUMMARY:Peintures italiennes : dialogues entre catalogues imprimés et rép
@@ -431,7 +431,7 @@ URL:https://www.inha.fr/agenda/peintures-italiennes-dialogues-entre-catalog
 END:VEVENT
 BEGIN:VEVENT
 UID:49b201b2fb6c@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270208T133000
 DTEND;TZID=Europe/Paris:20270208T150000
 SUMMARY:*DE-BIAS : un outil plus inclusif et respectueux dans la descriptio
@@ -445,7 +445,7 @@ URL:https://www.inha.fr/agenda/de-bias-un-outil-plus-inclusif-et-respectueu
 END:VEVENT
 BEGIN:VEVENT
 UID:6663956fd615@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270211T183000
 DTEND;TZID=Europe/Paris:20270211T193000
 SUMMARY:Faire dialoguer les historiennes et les historiens de l’archéolo
@@ -460,7 +460,7 @@ URL:https://www.inha.fr/agenda/faire-dialoguer-les-historiennes-et-les-hist
 END:VEVENT
 BEGIN:VEVENT
 UID:f41bc42aaca1@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270211T183000
 DTEND;TZID=Europe/Paris:20270211T193000
 SUMMARY:Écrire au croisement des disciplines : enjeux et rôles de l’his
@@ -475,7 +475,7 @@ URL:https://www.inha.fr/agenda/ecrire-au-croisement-des-disciplines-enjeux-
 END:VEVENT
 BEGIN:VEVENT
 UID:12b1246ed92d@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270212T140000
 DTEND;TZID=Europe/Paris:20270212T180000
 SUMMARY:Faire dialoguer les historiennes et les historiens de l’archéolo
@@ -490,7 +490,7 @@ URL:https://www.inha.fr/agenda/faire-dialoguer-les-historiennes-et-les-hist
 END:VEVENT
 BEGIN:VEVENT
 UID:e4a51eea948b@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270225T163000
 DTEND;TZID=Europe/Paris:20270225T180000
 SUMMARY:De quoi l’hispano-mauresque est-il le nom ? Réflexion sur une ca
@@ -505,7 +505,7 @@ URL:https://www.inha.fr/agenda/de-quoi-lhispano-mauresque-est-il-le-nom-ref
 END:VEVENT
 BEGIN:VEVENT
 UID:c9ff07a8acec@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270302T124500
 DTEND;TZID=Europe/Paris:20270302T133000
 SUMMARY:Présentation de l’ouvrage de Laurent Haumesser\, « La Dame de N
@@ -519,7 +519,7 @@ URL:https://www.inha.fr/agenda/presentation-de-louvrage-de-laurent-haumesse
 END:VEVENT
 BEGIN:VEVENT
 UID:509da10f6bb1@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270303T160000
 DTEND;TZID=Europe/Paris:20270303T183000
 SUMMARY:Pratiques et usages des fonds photographiques lesbiens et queer (av
@@ -534,7 +534,7 @@ URL:https://www.inha.fr/agenda/pratiques-et-usages-des-fonds-photographique
 END:VEVENT
 BEGIN:VEVENT
 UID:d50e9f04b4fd@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270303T160000
 DTEND;TZID=Europe/Paris:20270303T190000
 SUMMARY:Les objets « orphelins » : défis méthodologiques et nouvelles p
@@ -548,7 +548,7 @@ URL:https://www.inha.fr/agenda/les-objets-orphelins-defis-methodologiques-e
 END:VEVENT
 BEGIN:VEVENT
 UID:d25817556031@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270304T090000
 DTEND;TZID=Europe/Paris:20270304T180000
 SUMMARY:L’histoire de l’art ukrainien à l’épreuve des incertitudes
@@ -561,7 +561,7 @@ URL:https://www.inha.fr/agenda/lhistoire-de-lart-ukrainien-a-lepreuve-des-i
 END:VEVENT
 BEGIN:VEVENT
 UID:cead740b8984@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270308T133000
 DTEND;TZID=Europe/Paris:20270308T150000
 SUMMARY:Sous la cataracte. Tracer la vie sociale des images à l’ère de 
@@ -575,7 +575,7 @@ URL:https://www.inha.fr/agenda/sous-la-cataracte-tracer-la-vie-sociale-des-
 END:VEVENT
 BEGIN:VEVENT
 UID:f24c39d8c747@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270311T090000
 DTEND;TZID=Europe/Paris:20270311T173000
 SUMMARY:La vie des sculptures. « Réemployer » et « recycler » la sculp
@@ -590,7 +590,7 @@ URL:https://www.inha.fr/agenda/la-vie-des-sculptures-reemployer-et-recycler
 END:VEVENT
 BEGIN:VEVENT
 UID:2b426d059742@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270311T183000
 DTEND;TZID=Europe/Paris:20270311T193000
 SUMMARY:Les voix des histoires en Méditerranée : récits contemporains ra
@@ -605,7 +605,7 @@ URL:https://www.inha.fr/agenda/les-voix-des-histoires-en-mediterranee-recit
 END:VEVENT
 BEGIN:VEVENT
 UID:1c3641667087@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270317T183000
 DTEND;TZID=Europe/Paris:20270317T200000
 SUMMARY:Rencontres d’art contemporain : Dialogue entre Alessandro Gallicc
@@ -620,7 +620,7 @@ URL:https://www.inha.fr/agenda/ce-qui-demeure-vivant-rencontres-dart-contem
 END:VEVENT
 BEGIN:VEVENT
 UID:a7e4ae0a4189@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270319T163000
 DTEND;TZID=Europe/Paris:20270319T180000
 SUMMARY:Aux armes et aux arts. La réaction du roi absolutiste Ferdinand VI
@@ -635,7 +635,7 @@ URL:https://www.inha.fr/agenda/aux-armes-et-aux-arts-la-reaction-du-roi-abs
 END:VEVENT
 BEGIN:VEVENT
 UID:0d92bc4e3d4a@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270322T140000
 DTEND;TZID=Europe/Paris:20270322T170000
 SUMMARY:Biographie d’objet : une méthode en question
@@ -647,7 +647,7 @@ URL:https://www.inha.fr/agenda/biographie-dobjet-une-methode-en-question/
 END:VEVENT
 BEGIN:VEVENT
 UID:50285f18bd82@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270323T170000
 DTEND;TZID=Europe/Paris:20270323T183000
 SUMMARY:Pour une iconologie artificielle : de Panofsky à l’intelligence 
@@ -661,7 +661,7 @@ URL:https://www.inha.fr/agenda/pour-une-iconologie-artificielle-de-panofsky
 END:VEVENT
 BEGIN:VEVENT
 UID:0886fc8ca96d@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270324T090000
 DTEND;TZID=Europe/Paris:20270324T200000
 SUMMARY:Sous nos yeux. Deux siècles d’archives photographiques. Colloque
@@ -678,7 +678,7 @@ URL:https://www.inha.fr/agenda/sous-nos-yeux-deux-siecles-darchives-photogr
 END:VEVENT
 BEGIN:VEVENT
 UID:532be7a3dd8e@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270324T160000
 DTEND;TZID=Europe/Paris:20270324T183000
 SUMMARY:Ephemera du cinéma queer (avec Pierre Eugène)
@@ -690,7 +690,7 @@ URL:https://www.inha.fr/agenda/ephemera-du-cinema-queer-avec-pierre-eugene/
 END:VEVENT
 BEGIN:VEVENT
 UID:c70b88e7262c@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270325T110000
 DTEND;TZID=Europe/Paris:20270325T180000
 SUMMARY:Histoire des expositions\, critique d’art et historiographie : pe
@@ -704,7 +704,7 @@ URL:https://www.inha.fr/agenda/histoire-des-expositions-critique-dart-et-hi
 END:VEVENT
 BEGIN:VEVENT
 UID:bc00f9788cc6@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270330T181500
 DTEND;TZID=Europe/Paris:20270330T193000
 SUMMARY:« Confucius ou la science des princes » (1687)\, traduit par Fran
@@ -719,7 +719,7 @@ URL:https://www.inha.fr/agenda/confucius-ou-la-science-des-princes-1687-tra
 END:VEVENT
 BEGIN:VEVENT
 UID:8e91f520b527@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270407T140000
 DTEND;TZID=Europe/Paris:20270407T160000
 SUMMARY:Les collections patrimoniales de la bibliothèque
@@ -732,7 +732,7 @@ URL:https://www.inha.fr/agenda/formation-collections-patrimoniales-biblioth
 END:VEVENT
 BEGIN:VEVENT
 UID:963fa14d3045@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;TZID=Europe/Paris:20270421T140000
 DTEND;TZID=Europe/Paris:20270421T160000
 SUMMARY:Les collections patrimoniales de la bibliothèque

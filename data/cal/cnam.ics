@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7342e2b13e20@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Le Cnam et l’APNA renforcent leur engagement en faveur de l’év
@@ -40,7 +40,7 @@ URL:https://www.cnam.fr/a-propos/presse/communiques/le-cnam-et-lapna-renfor
 END:VEVENT
 BEGIN:VEVENT
 UID:c4a8b0d310c5@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Contaminants et colorants alimentaires : de nouveaux liens avec le 
@@ -55,7 +55,7 @@ URL:https://www.cnam.fr/a-propos/presse/communiques/contaminants-et-coloran
 END:VEVENT
 BEGIN:VEVENT
 UID:82c23cbffba2@paris-academique
-DTSTAMP:20261208T153247Z
+DTSTAMP:20261209T091637Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:2è Séminaire SPID
