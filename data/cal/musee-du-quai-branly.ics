@@ -23,20 +23,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:a7129bd2cf8d@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;TZID=Europe/Paris:20261208T170000
-DTEND;TZID=Europe/Paris:20261208T184500
-SUMMARY:Au cœur du dialogue des cultures
-DESCRIPTION:Les RDV du salon de lecture Jacques Kerchache\nhttps://www.quai
- branly.fr/fr/expositions-evenements/au-musee/rendez-vous-du-salon-de-lectu
- re-jacques-kerchache/details-de-levenement/e/au-coeur-du-dialogue-des-cult
- ures-41079
-LOCATION:Musée du quai Branly – Jacques Chirac\, 37 quai Branly\, Paris 
- 7e
-URL:https://www.quaibranly.fr/fr/expositions-evenements/au-musee/rendez-vou
- s-du-salon-de-lecture-jacques-kerchache/details-de-levenement/e/au-coeur-d
- u-dialogue-des-cultures-41079
-END:VEVENT
 END:VCALENDAR

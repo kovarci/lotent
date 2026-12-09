@@ -24,25 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c691d340d5ab@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;TZID=Europe/Paris:20261208T190000
-DTEND;TZID=Europe/Paris:20261208T210000
-SUMMARY:Running Club
-DESCRIPTION:🏃‍♀️ Envie de courir ? Rejoignez le Running club du Cr
- ous de Paris ! Débutant ou déjà adepte de la course à pied\, venez cou
- rir\, vous dépenser et progresser lors des séances de Running club propo
- sées par le Crous de Paris et le Paris Université Club (PUC) ! Flavie\, 
- coach d’athlétisme\, vous accompagne à chaque entraînement dans une a
- mbiance motivante et conviviale. 📅 Tous les mardis\, de 19h à…\nhttp
- s://www.crous-paris.fr/evenement/running-club/2026-12-08/
-LOCATION:Stade Charlety – Entrée principale 17\, avenue Pierre de Couber
- tin\, 75013 Paris
-URL:https://www.crous-paris.fr/evenement/running-club/2026-12-08/
-END:VEVENT
-BEGIN:VEVENT
 UID:c327a6774804@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261209T183000
 DTEND;TZID=Europe/Paris:20261209T210000
 SUMMARY:Atelier de cuisine durable à la résidence Métropolitaine
@@ -59,8 +42,28 @@ URL:https://www.crous-paris.fr/evenement/atelier-de-cuisine-durable-a-la-re
  sidence-metropolitaine/
 END:VEVENT
 BEGIN:VEVENT
+UID:5f5856c405ff@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261210T113000
+DTEND;TZID=Europe/Paris:20261210T140000
+SUMMARY:Menu de Noël : un repas de fête dans votre restaurant universitai
+ re
+DESCRIPTION:🎄 Les fêtes approchent à grands pas et les assiettes vont 
+ être festives dans nos restaurants universitaires. Pour clôturer l’ann
+ ée en beauté\, les chefs des restaurants universitaires du Crous de Pari
+ s ont concocté des menus de Noël spéciaux\, gourmands et festifs. Trois
+  restaurants universitaires vous accueillent jeudi 10 décembre pour un me
+ nu riche en saveurs : Restaurant universitaire Halle aux…\nhttps://www.c
+ rous-paris.fr/evenement/menu-de-noel-un-repas-de-fete-dans-votre-restauran
+ t-universitaire/
+LOCATION:Restaurant universitaire Halle aux farines\, 3 esplanade Pierre Vi
+ dal Naquet 75013 Paris
+URL:https://www.crous-paris.fr/evenement/menu-de-noel-un-repas-de-fete-dans
+ -votre-restaurant-universitaire/
+END:VEVENT
+BEGIN:VEVENT
 UID:a702cec13557@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261210T180000
 DTEND;TZID=Europe/Paris:20261210T184500
 SUMMARY:Toutes en forme
@@ -77,7 +80,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2026-12-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:5864b2afc8e9@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261211T190000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Fête foraine à l’Espace Cîteaux vendredi 11 décembre
@@ -94,8 +97,48 @@ URL:https://www.crous-paris.fr/evenement/fete-foraine-a-lespace-citeaux-ven
  dredi-11-decembre/
 END:VEVENT
 BEGIN:VEVENT
+UID:3c1ecac0dcb3@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261214T113000
+DTEND;TZID=Europe/Paris:20261214T140000
+SUMMARY:Menu de Noël : un repas de fête dans votre restaurant universitai
+ re
+DESCRIPTION:🎄 Les fêtes approchent à grands pas et les assiettes vont 
+ être festives dans nos restaurants universitaires. Pour clôturer l’ann
+ ée en beauté\, les chefs des restaurants universitaires du Crous de Pari
+ s ont concocté des menus de Noël spéciaux\, gourmands et festifs. Le re
+ staurant universitaire vous accueille lundi 14 décembre pour un menu rich
+ e en saveurs : Restaurant administratif Necker Toute…\nhttps://www.crous
+ -paris.fr/evenement/menu-de-noel-un-repas-de-fete-dans-votre-restaurant-un
+ iversitaire-4/
+LOCATION:160 rue de Vaugirard 75015 Paris\, 160 rue de Vaugirard\, 75015\, 
+ Paris
+URL:https://www.crous-paris.fr/evenement/menu-de-noel-un-repas-de-fete-dans
+ -votre-restaurant-universitaire-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:e79c14d82d6a@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261215T113000
+DTEND;TZID=Europe/Paris:20261215T140000
+SUMMARY:Menu de Noël : un repas de fête dans votre restaurant universitai
+ re
+DESCRIPTION:🎄 Les fêtes approchent à grands pas et les assiettes vont 
+ être festives dans nos restaurants universitaires. Pour clôturer l’ann
+ ée en beauté\, les chefs des restaurants universitaires du Crous de Pari
+ s ont concocté des menus de Noël spéciaux\, gourmands et festifs. Les r
+ estaurants universitaires vous accueillent mardi 15 décembre pour un menu
+  riche en saveurs : Restaurant universitaire Barge…\nhttps://www.crous-p
+ aris.fr/evenement/menu-de-noel-un-repas-de-fete-dans-votre-restaurant-univ
+ ersitaire-5/
+LOCATION:à la Barge du Crous de Paris\, Quai François Mauriac\, Port de l
+ a Gare\, 75013 Paris
+URL:https://www.crous-paris.fr/evenement/menu-de-noel-un-repas-de-fete-dans
+ -votre-restaurant-universitaire-5/
+END:VEVENT
+BEGIN:VEVENT
 UID:bc94cc776244@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261215T190000
 DTEND;TZID=Europe/Paris:20261215T210000
 SUMMARY:Running Club
@@ -111,8 +154,27 @@ LOCATION:Stade Charlety – Entrée principale 17\, avenue Pierre de Couber
 URL:https://www.crous-paris.fr/evenement/running-club/2026-12-15/
 END:VEVENT
 BEGIN:VEVENT
+UID:4ae60fa934e7@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261217T113000
+DTEND;TZID=Europe/Paris:20261217T140000
+SUMMARY:Menu de Noël : un repas de fête dans votre restaurant universitai
+ re
+DESCRIPTION:🎄 Les fêtes approchent à grands pas et les assiettes vont 
+ être festives dans nos restaurants universitaires. Pour clôturer l’ann
+ ée en beauté\, les chefs des restaurants universitaires du Crous de Pari
+ s ont concocté des menus de Noël spéciaux\, gourmands et festifs. Le re
+ staurant universitaire vous accueille jeudi 17 décembre pour un menu rich
+ e en saveurs : Restaurant universitaire Bullier Toute…\nhttps://www.crou
+ s-paris.fr/evenement/menu-de-noel-un-repas-de-fete-dans-votre-restaurant-u
+ niversitaire-12/
+LOCATION:39 avenue Georges Bernanos 75005 Paris
+URL:https://www.crous-paris.fr/evenement/menu-de-noel-un-repas-de-fete-dans
+ -votre-restaurant-universitaire-12/
+END:VEVENT
+BEGIN:VEVENT
 UID:213898364053@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261217T180000
 DTEND;TZID=Europe/Paris:20261217T184500
 SUMMARY:Toutes en forme
@@ -129,7 +191,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2026-12-17/
 END:VEVENT
 BEGIN:VEVENT
 UID:5381a91ef086@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261222T190000
 DTEND;TZID=Europe/Paris:20261222T210000
 SUMMARY:Running Club
@@ -146,7 +208,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2026-12-22/
 END:VEVENT
 BEGIN:VEVENT
 UID:f9d64f415a07@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261224T180000
 DTEND;TZID=Europe/Paris:20261224T184500
 SUMMARY:Toutes en forme
@@ -163,7 +225,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2026-12-24/
 END:VEVENT
 BEGIN:VEVENT
 UID:67600518d6fd@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261229T190000
 DTEND;TZID=Europe/Paris:20261229T210000
 SUMMARY:Running Club
@@ -180,7 +242,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2026-12-29/
 END:VEVENT
 BEGIN:VEVENT
 UID:f305391490e3@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261231T180000
 DTEND;TZID=Europe/Paris:20261231T184500
 SUMMARY:Toutes en forme
@@ -197,7 +259,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2026-12-31/
 END:VEVENT
 BEGIN:VEVENT
 UID:8abf75605861@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270105T190000
 DTEND;TZID=Europe/Paris:20270105T210000
 SUMMARY:Running Club
@@ -214,7 +276,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-01-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:c236bac53a9d@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270107T180000
 DTEND;TZID=Europe/Paris:20270107T184500
 SUMMARY:Toutes en forme
@@ -231,7 +293,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-01-07/
 END:VEVENT
 BEGIN:VEVENT
 UID:578a43f4ea74@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270108T090000
 DTEND;TZID=Europe/Paris:20270108T180000
 SUMMARY:Le salon Postbac revient les 8 et 9 janvier à la Grande Halle de l
@@ -250,7 +312,7 @@ URL:https://www.crous-paris.fr/evenement/le-salon-postbac-revient-les-8-et-
 END:VEVENT
 BEGIN:VEVENT
 UID:7a7ee20b586b@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270109T090000
 DTEND;TZID=Europe/Paris:20270109T180000
 SUMMARY:Le salon Postbac revient les 8 et 9 janvier à la Grande Halle de l
@@ -269,7 +331,7 @@ URL:https://www.crous-paris.fr/evenement/le-salon-postbac-revient-les-8-et-
 END:VEVENT
 BEGIN:VEVENT
 UID:b269d1bd4e69@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270112T190000
 DTEND;TZID=Europe/Paris:20270112T210000
 SUMMARY:Running Club
@@ -286,7 +348,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-01-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:340a071e3fb7@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270114T180000
 DTEND;TZID=Europe/Paris:20270114T184500
 SUMMARY:Toutes en forme
@@ -303,7 +365,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-01-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:5b62f466198c@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270119T190000
 DTEND;TZID=Europe/Paris:20270119T210000
 SUMMARY:Running Club
@@ -320,7 +382,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-01-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:be6162330913@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270121T180000
 DTEND;TZID=Europe/Paris:20270121T184500
 SUMMARY:Toutes en forme
@@ -337,7 +399,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-01-21/
 END:VEVENT
 BEGIN:VEVENT
 UID:1a8763f48084@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270126T190000
 DTEND;TZID=Europe/Paris:20270126T210000
 SUMMARY:Running Club
@@ -354,7 +416,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-01-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:a4f872d7fca3@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270128T180000
 DTEND;TZID=Europe/Paris:20270128T184500
 SUMMARY:Toutes en forme
@@ -371,7 +433,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-01-28/
 END:VEVENT
 BEGIN:VEVENT
 UID:db57ef2317f0@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270202T190000
 DTEND;TZID=Europe/Paris:20270202T210000
 SUMMARY:Running Club
@@ -388,7 +450,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-02-02/
 END:VEVENT
 BEGIN:VEVENT
 UID:ad3f7f685443@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270204T180000
 DTEND;TZID=Europe/Paris:20270204T184500
 SUMMARY:Toutes en forme
@@ -405,7 +467,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-02-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:62bc5ec4ed89@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270209T190000
 DTEND;TZID=Europe/Paris:20270209T210000
 SUMMARY:Running Club
@@ -422,7 +484,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-02-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:dcfbe1f20de8@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270211T180000
 DTEND;TZID=Europe/Paris:20270211T184500
 SUMMARY:Toutes en forme
@@ -439,7 +501,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-02-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:7fc596c7e023@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270216T190000
 DTEND;TZID=Europe/Paris:20270216T210000
 SUMMARY:Running Club
@@ -456,7 +518,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-02-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:222088af5300@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270218T180000
 DTEND;TZID=Europe/Paris:20270218T184500
 SUMMARY:Toutes en forme
@@ -473,7 +535,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-02-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:0f0a420be1cc@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270223T190000
 DTEND;TZID=Europe/Paris:20270223T210000
 SUMMARY:Running Club
@@ -490,7 +552,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-02-23/
 END:VEVENT
 BEGIN:VEVENT
 UID:dd5f47983a46@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270225T180000
 DTEND;TZID=Europe/Paris:20270225T184500
 SUMMARY:Toutes en forme
@@ -507,7 +569,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-02-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:d36b70394fd9@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270302T190000
 DTEND;TZID=Europe/Paris:20270302T210000
 SUMMARY:Running Club
@@ -524,7 +586,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-03-02/
 END:VEVENT
 BEGIN:VEVENT
 UID:d9f28504ab3a@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270304T180000
 DTEND;TZID=Europe/Paris:20270304T184500
 SUMMARY:Toutes en forme
@@ -541,7 +603,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-03-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:691653a6c116@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270309T190000
 DTEND;TZID=Europe/Paris:20270309T210000
 SUMMARY:Running Club
@@ -558,7 +620,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-03-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:1aed8ee318a1@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270311T180000
 DTEND;TZID=Europe/Paris:20270311T184500
 SUMMARY:Toutes en forme
@@ -575,7 +637,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-03-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:a73412dff44a@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270316T190000
 DTEND;TZID=Europe/Paris:20270316T210000
 SUMMARY:Running Club
@@ -592,7 +654,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-03-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:98ac268a4b46@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270318T180000
 DTEND;TZID=Europe/Paris:20270318T184500
 SUMMARY:Toutes en forme
@@ -609,7 +671,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-03-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:d3bf51e584d6@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270323T190000
 DTEND;TZID=Europe/Paris:20270323T210000
 SUMMARY:Running Club
@@ -626,7 +688,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-03-23/
 END:VEVENT
 BEGIN:VEVENT
 UID:5835de74bd41@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270325T180000
 DTEND;TZID=Europe/Paris:20270325T184500
 SUMMARY:Toutes en forme
@@ -643,7 +705,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-03-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:0cfcdcff93c7@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270330T190000
 DTEND;TZID=Europe/Paris:20270330T210000
 SUMMARY:Running Club
@@ -660,7 +722,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-03-30/
 END:VEVENT
 BEGIN:VEVENT
 UID:a8d7ddd1e615@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270401T180000
 DTEND;TZID=Europe/Paris:20270401T184500
 SUMMARY:Toutes en forme
@@ -677,7 +739,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-04-01/
 END:VEVENT
 BEGIN:VEVENT
 UID:d01234635419@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270406T190000
 DTEND;TZID=Europe/Paris:20270406T210000
 SUMMARY:Running Club
@@ -694,7 +756,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-04-06/
 END:VEVENT
 BEGIN:VEVENT
 UID:3a676d941e1b@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270408T180000
 DTEND;TZID=Europe/Paris:20270408T184500
 SUMMARY:Toutes en forme
@@ -711,7 +773,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-04-08/
 END:VEVENT
 BEGIN:VEVENT
 UID:57574207f224@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270413T190000
 DTEND;TZID=Europe/Paris:20270413T210000
 SUMMARY:Running Club
@@ -728,7 +790,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-04-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:e59ae0e1b122@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270415T180000
 DTEND;TZID=Europe/Paris:20270415T184500
 SUMMARY:Toutes en forme
@@ -745,7 +807,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-04-15/
 END:VEVENT
 BEGIN:VEVENT
 UID:6a21cad9561d@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270420T190000
 DTEND;TZID=Europe/Paris:20270420T210000
 SUMMARY:Running Club
@@ -762,7 +824,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-04-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:1af999770f9d@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270422T180000
 DTEND;TZID=Europe/Paris:20270422T184500
 SUMMARY:Toutes en forme
@@ -779,7 +841,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-04-22/
 END:VEVENT
 BEGIN:VEVENT
 UID:da1361bf90b6@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270427T190000
 DTEND;TZID=Europe/Paris:20270427T210000
 SUMMARY:Running Club
@@ -796,7 +858,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-04-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:38c086427b80@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270429T180000
 DTEND;TZID=Europe/Paris:20270429T184500
 SUMMARY:Toutes en forme
@@ -813,7 +875,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-04-29/
 END:VEVENT
 BEGIN:VEVENT
 UID:7413ae8fd566@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270504T190000
 DTEND;TZID=Europe/Paris:20270504T210000
 SUMMARY:Running Club
@@ -830,7 +892,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-05-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:0a3e924fad60@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270506T180000
 DTEND;TZID=Europe/Paris:20270506T184500
 SUMMARY:Toutes en forme
@@ -847,7 +909,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-05-06/
 END:VEVENT
 BEGIN:VEVENT
 UID:99c082a22749@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270511T190000
 DTEND;TZID=Europe/Paris:20270511T210000
 SUMMARY:Running Club
@@ -864,7 +926,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-05-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:63a57441d4b0@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270513T180000
 DTEND;TZID=Europe/Paris:20270513T184500
 SUMMARY:Toutes en forme
@@ -881,7 +943,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-05-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:76c9b9e3f78f@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270518T190000
 DTEND;TZID=Europe/Paris:20270518T210000
 SUMMARY:Running Club
@@ -898,7 +960,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-05-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:0f827d2e0708@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270520T180000
 DTEND;TZID=Europe/Paris:20270520T184500
 SUMMARY:Toutes en forme
@@ -915,7 +977,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-05-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:037dc32bd9cb@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270525T190000
 DTEND;TZID=Europe/Paris:20270525T210000
 SUMMARY:Running Club
@@ -932,7 +994,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-05-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:b3541a8f030e@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270527T180000
 DTEND;TZID=Europe/Paris:20270527T184500
 SUMMARY:Toutes en forme
@@ -949,7 +1011,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-05-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:b801c2a2f8f6@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270601T190000
 DTEND;TZID=Europe/Paris:20270601T210000
 SUMMARY:Running Club
@@ -966,7 +1028,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-06-01/
 END:VEVENT
 BEGIN:VEVENT
 UID:71e6ae24763d@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270603T180000
 DTEND;TZID=Europe/Paris:20270603T184500
 SUMMARY:Toutes en forme
@@ -983,7 +1045,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-06-03/
 END:VEVENT
 BEGIN:VEVENT
 UID:5a34d0df0678@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270608T190000
 DTEND;TZID=Europe/Paris:20270608T210000
 SUMMARY:Running Club
@@ -1000,7 +1062,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-06-08/
 END:VEVENT
 BEGIN:VEVENT
 UID:ab89a26a170e@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270610T180000
 DTEND;TZID=Europe/Paris:20270610T184500
 SUMMARY:Toutes en forme
@@ -1017,7 +1079,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-06-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:d549bc726178@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270615T190000
 DTEND;TZID=Europe/Paris:20270615T210000
 SUMMARY:Running Club
@@ -1034,7 +1096,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-06-15/
 END:VEVENT
 BEGIN:VEVENT
 UID:476016cfe715@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270617T180000
 DTEND;TZID=Europe/Paris:20270617T184500
 SUMMARY:Toutes en forme
@@ -1051,7 +1113,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-06-17/
 END:VEVENT
 BEGIN:VEVENT
 UID:7240ffd6e0fe@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270622T190000
 DTEND;TZID=Europe/Paris:20270622T210000
 SUMMARY:Running Club
@@ -1068,7 +1130,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-06-22/
 END:VEVENT
 BEGIN:VEVENT
 UID:cdde752db53e@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270624T180000
 DTEND;TZID=Europe/Paris:20270624T184500
 SUMMARY:Toutes en forme
@@ -1085,7 +1147,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-06-24/
 END:VEVENT
 BEGIN:VEVENT
 UID:f8e99ba7d7de@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270629T190000
 DTEND;TZID=Europe/Paris:20270629T210000
 SUMMARY:Running Club
@@ -1102,7 +1164,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-06-29/
 END:VEVENT
 BEGIN:VEVENT
 UID:5c2ef0a330f6@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270701T180000
 DTEND;TZID=Europe/Paris:20270701T184500
 SUMMARY:Toutes en forme
@@ -1119,7 +1181,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-07-01/
 END:VEVENT
 BEGIN:VEVENT
 UID:8df139499e7f@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270706T190000
 DTEND;TZID=Europe/Paris:20270706T210000
 SUMMARY:Running Club
@@ -1136,7 +1198,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-07-06/
 END:VEVENT
 BEGIN:VEVENT
 UID:fa6d26568a79@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270708T180000
 DTEND;TZID=Europe/Paris:20270708T184500
 SUMMARY:Toutes en forme
@@ -1153,7 +1215,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-07-08/
 END:VEVENT
 BEGIN:VEVENT
 UID:1cf38aea1234@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270713T190000
 DTEND;TZID=Europe/Paris:20270713T210000
 SUMMARY:Running Club
@@ -1170,7 +1232,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-07-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:6e70af06ea9e@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270715T180000
 DTEND;TZID=Europe/Paris:20270715T184500
 SUMMARY:Toutes en forme
@@ -1187,7 +1249,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-07-15/
 END:VEVENT
 BEGIN:VEVENT
 UID:a4739ce47087@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270720T190000
 DTEND;TZID=Europe/Paris:20270720T210000
 SUMMARY:Running Club
@@ -1204,7 +1266,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-07-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:4e4e7089c11f@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270722T180000
 DTEND;TZID=Europe/Paris:20270722T184500
 SUMMARY:Toutes en forme
@@ -1221,7 +1283,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-07-22/
 END:VEVENT
 BEGIN:VEVENT
 UID:394b52788a28@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270727T190000
 DTEND;TZID=Europe/Paris:20270727T210000
 SUMMARY:Running Club
@@ -1238,7 +1300,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-07-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:636d90f71c2a@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270729T180000
 DTEND;TZID=Europe/Paris:20270729T184500
 SUMMARY:Toutes en forme
@@ -1255,7 +1317,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-07-29/
 END:VEVENT
 BEGIN:VEVENT
 UID:ffb115548724@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270803T190000
 DTEND;TZID=Europe/Paris:20270803T210000
 SUMMARY:Running Club
@@ -1272,7 +1334,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-08-03/
 END:VEVENT
 BEGIN:VEVENT
 UID:078efdeec3d2@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270805T180000
 DTEND;TZID=Europe/Paris:20270805T184500
 SUMMARY:Toutes en forme
@@ -1289,7 +1351,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-08-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:cf6ff7499986@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270810T190000
 DTEND;TZID=Europe/Paris:20270810T210000
 SUMMARY:Running Club
@@ -1306,7 +1368,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-08-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:8dc4a586b769@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270812T180000
 DTEND;TZID=Europe/Paris:20270812T184500
 SUMMARY:Toutes en forme
@@ -1323,7 +1385,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-08-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:9ec9cd11d92d@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270817T190000
 DTEND;TZID=Europe/Paris:20270817T210000
 SUMMARY:Running Club
@@ -1340,7 +1402,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-08-17/
 END:VEVENT
 BEGIN:VEVENT
 UID:08af22efe56d@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270819T180000
 DTEND;TZID=Europe/Paris:20270819T184500
 SUMMARY:Toutes en forme
@@ -1357,7 +1419,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-08-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:30b335820323@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270824T190000
 DTEND;TZID=Europe/Paris:20270824T210000
 SUMMARY:Running Club
@@ -1374,7 +1436,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-08-24/
 END:VEVENT
 BEGIN:VEVENT
 UID:1d1a75ffea0a@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270826T180000
 DTEND;TZID=Europe/Paris:20270826T184500
 SUMMARY:Toutes en forme
@@ -1391,7 +1453,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-08-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:97195e797250@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270831T190000
 DTEND;TZID=Europe/Paris:20270831T210000
 SUMMARY:Running Club
@@ -1408,7 +1470,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-08-31/
 END:VEVENT
 BEGIN:VEVENT
 UID:d8a81f503846@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270902T180000
 DTEND;TZID=Europe/Paris:20270902T184500
 SUMMARY:Toutes en forme
@@ -1425,7 +1487,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-09-02/
 END:VEVENT
 BEGIN:VEVENT
 UID:b6170dad2eb6@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270907T190000
 DTEND;TZID=Europe/Paris:20270907T210000
 SUMMARY:Running Club
@@ -1442,7 +1504,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-09-07/
 END:VEVENT
 BEGIN:VEVENT
 UID:358660b027b5@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270909T180000
 DTEND;TZID=Europe/Paris:20270909T184500
 SUMMARY:Toutes en forme
@@ -1459,7 +1521,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-09-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:5ac6cf2a2cda@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270914T190000
 DTEND;TZID=Europe/Paris:20270914T210000
 SUMMARY:Running Club
@@ -1476,7 +1538,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-09-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:3ce472b15c69@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270916T180000
 DTEND;TZID=Europe/Paris:20270916T184500
 SUMMARY:Toutes en forme
@@ -1493,7 +1555,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-09-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:8aead715eafe@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270921T190000
 DTEND;TZID=Europe/Paris:20270921T210000
 SUMMARY:Running Club
@@ -1510,7 +1572,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-09-21/
 END:VEVENT
 BEGIN:VEVENT
 UID:2a48f0b6e7ad@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270923T180000
 DTEND;TZID=Europe/Paris:20270923T184500
 SUMMARY:Toutes en forme
@@ -1527,7 +1589,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-09-23/
 END:VEVENT
 BEGIN:VEVENT
 UID:9c4944554791@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270928T190000
 DTEND;TZID=Europe/Paris:20270928T210000
 SUMMARY:Running Club
@@ -1544,7 +1606,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-09-28/
 END:VEVENT
 BEGIN:VEVENT
 UID:55475a45da6e@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270930T180000
 DTEND;TZID=Europe/Paris:20270930T184500
 SUMMARY:Toutes en forme
@@ -1561,7 +1623,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-09-30/
 END:VEVENT
 BEGIN:VEVENT
 UID:6b41f0ca0dbd@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271005T190000
 DTEND;TZID=Europe/Paris:20271005T210000
 SUMMARY:Running Club
@@ -1578,7 +1640,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-10-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:3dafd2c4b90f@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271007T180000
 DTEND;TZID=Europe/Paris:20271007T184500
 SUMMARY:Toutes en forme
@@ -1595,7 +1657,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-10-07/
 END:VEVENT
 BEGIN:VEVENT
 UID:f18b3d4ef662@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271012T190000
 DTEND;TZID=Europe/Paris:20271012T210000
 SUMMARY:Running Club
@@ -1612,7 +1674,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-10-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:7c496641c425@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271014T180000
 DTEND;TZID=Europe/Paris:20271014T184500
 SUMMARY:Toutes en forme
@@ -1629,7 +1691,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-10-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:23e97eb392ef@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271019T190000
 DTEND;TZID=Europe/Paris:20271019T210000
 SUMMARY:Running Club
@@ -1646,7 +1708,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-10-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:3b24365ea7e4@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271021T180000
 DTEND;TZID=Europe/Paris:20271021T184500
 SUMMARY:Toutes en forme
@@ -1663,7 +1725,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-10-21/
 END:VEVENT
 BEGIN:VEVENT
 UID:14da3796c121@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271026T190000
 DTEND;TZID=Europe/Paris:20271026T210000
 SUMMARY:Running Club
@@ -1680,7 +1742,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-10-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:2d886113b4c8@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271028T180000
 DTEND;TZID=Europe/Paris:20271028T184500
 SUMMARY:Toutes en forme
@@ -1697,7 +1759,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-10-28/
 END:VEVENT
 BEGIN:VEVENT
 UID:141690de1640@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271102T190000
 DTEND;TZID=Europe/Paris:20271102T210000
 SUMMARY:Running Club
@@ -1714,7 +1776,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-11-02/
 END:VEVENT
 BEGIN:VEVENT
 UID:10fce4bc4c68@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271104T180000
 DTEND;TZID=Europe/Paris:20271104T184500
 SUMMARY:Toutes en forme
@@ -1731,7 +1793,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-11-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:11e4dfe3b946@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271109T190000
 DTEND;TZID=Europe/Paris:20271109T210000
 SUMMARY:Running Club
@@ -1748,7 +1810,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-11-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:c3a2d5145fb5@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271111T180000
 DTEND;TZID=Europe/Paris:20271111T184500
 SUMMARY:Toutes en forme
@@ -1765,7 +1827,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-11-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:3fdfbf6c81b1@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271116T190000
 DTEND;TZID=Europe/Paris:20271116T210000
 SUMMARY:Running Club
@@ -1782,7 +1844,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-11-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:2cceb7c61b7e@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271118T180000
 DTEND;TZID=Europe/Paris:20271118T184500
 SUMMARY:Toutes en forme
@@ -1799,7 +1861,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-11-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:3f15c124fff1@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271123T190000
 DTEND;TZID=Europe/Paris:20271123T210000
 SUMMARY:Running Club
@@ -1816,7 +1878,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-11-23/
 END:VEVENT
 BEGIN:VEVENT
 UID:a29a3fcd50ad@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271125T180000
 DTEND;TZID=Europe/Paris:20271125T184500
 SUMMARY:Toutes en forme
@@ -1833,7 +1895,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-11-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:9aace75a12a6@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271130T190000
 DTEND;TZID=Europe/Paris:20271130T210000
 SUMMARY:Running Club
@@ -1850,7 +1912,7 @@ URL:https://www.crous-paris.fr/evenement/running-club/2027-11-30/
 END:VEVENT
 BEGIN:VEVENT
 UID:f87f3e97b9d0@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271202T180000
 DTEND;TZID=Europe/Paris:20271202T184500
 SUMMARY:Toutes en forme
@@ -1867,7 +1929,7 @@ URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-12-02/
 END:VEVENT
 BEGIN:VEVENT
 UID:2e8506829311@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20271207T190000
 DTEND;TZID=Europe/Paris:20271207T210000
 SUMMARY:Running Club
@@ -1881,5 +1943,22 @@ DESCRIPTION:🏃‍♀️ Envie de courir ? Rejoignez le Running club du Cr
 LOCATION:Stade Charlety – Entrée principale 17\, avenue Pierre de Couber
  tin\, 75013 Paris
 URL:https://www.crous-paris.fr/evenement/running-club/2027-12-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:039e7dd28f14@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20271209T180000
+DTEND;TZID=Europe/Paris:20271209T184500
+SUMMARY:Toutes en forme
+DESCRIPTION:💥 Du sport\, de l’énergie et zéro pression ! Envie de vo
+ us dépenser et de vous sentir plus forte ? Le Crous de Paris et le PUC vo
+ us proposent un cycle de 6 séances de cardio training et de renforcement 
+ musculaire réservées aux étudiantes\, dans un cadre bienveillant et inc
+ lusif. 📅 Tous les jeudis\, du 5 novembre au 17 décembre ⏱️ 2 crén
+ eaux de 45 min : 18h–18h45 ou 18h45–19h30 📍 Centre Sportif…\nhttp
+ s://www.crous-paris.fr/evenement/toutes-en-forme/2027-12-09/
+LOCATION:Centre Sportif Universitaire Jean Sarrailh\, 39 av Bernanos 75005 
+ Paris
+URL:https://www.crous-paris.fr/evenement/toutes-en-forme/2027-12-09/
 END:VEVENT
 END:VCALENDAR

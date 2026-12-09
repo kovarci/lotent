@@ -24,43 +24,19 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2d998364fb52@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;TZID=Europe/Paris:20261208T140000
-DTEND;TZID=Europe/Paris:20261208T160000
-SUMMARY:Soutenance de thèse d'Aftou COLY
-DESCRIPTION:https://www.inalco.fr/evenements/soutenance-de-these-daftou-col
- y
+UID:2cbdf1141186@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261209T130000
+DTEND;TZID=Europe/Paris:20261209T150000
+SUMMARY:Soutenance de thèse de Raphael OTHO
+DESCRIPTION:https://www.inalco.fr/evenements/soutenance-de-these-de-raphael
+ -otho
 LOCATION:Maison de la Recherche - 2 rue de Lille - 75007 Paris
-URL:https://www.inalco.fr/evenements/soutenance-de-these-daftou-coly
-END:VEVENT
-BEGIN:VEVENT
-UID:d5c8604357ce@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;TZID=Europe/Paris:20261208T140000
-DTEND;TZID=Europe/Paris:20261208T160000
-SUMMARY:Soutenance d'HDR de Stefano MANFREDI
-DESCRIPTION:https://www.inalco.fr/evenements/soutenance-dhdr-de-stefano-man
- fredi
-LOCATION:Maison de la Recherche - 2 rue de Lille - 75007 Paris
-URL:https://www.inalco.fr/evenements/soutenance-dhdr-de-stefano-manfredi
-END:VEVENT
-BEGIN:VEVENT
-UID:a384f3c8540d@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;TZID=Europe/Paris:20261208T170000
-DTEND;TZID=Europe/Paris:20261208T194000
-SUMMARY:Journée d’hommage à l’occasion du cinquantenaire de la dispar
- ition de Taos Amrouche
-DESCRIPTION:https://www.inalco.fr/evenements/journee-dhommage-loccasion-du-
- cinquantenaire-de-la-disparition-de-taos-amrouche
-LOCATION:Maison de la recherche (2\, rue de Lille - 75007 Paris)
-URL:https://www.inalco.fr/evenements/journee-dhommage-loccasion-du-cinquant
- enaire-de-la-disparition-de-taos-amrouche
+URL:https://www.inalco.fr/evenements/soutenance-de-these-de-raphael-otho
 END:VEVENT
 BEGIN:VEVENT
 UID:54481dfd565b@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261209T140000
 DTEND;TZID=Europe/Paris:20261209T160000
 SUMMARY:Soutenance de Raphael OTHO
@@ -69,8 +45,18 @@ LOCATION:Maison de la Recherche - 2 rue de Lille - 75007 Paris
 URL:https://www.inalco.fr/evenements/soutenance-de-raphael-otho
 END:VEVENT
 BEGIN:VEVENT
+UID:b406229cf732@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261209T143000
+DTEND;TZID=Europe/Paris:20261209T163000
+SUMMARY:Soutenance d'HDR d'Amar AMEZIANE
+DESCRIPTION:https://www.inalco.fr/evenements/soutenance-dhdr-damar-ameziane
+LOCATION:Maison de la Recherche - 2 rue de Lille - 75007 Paris
+URL:https://www.inalco.fr/evenements/soutenance-dhdr-damar-ameziane
+END:VEVENT
+BEGIN:VEVENT
 UID:3196ca3d38c6@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Langue\, norme et société : le Cercle linguistique de Prague (192
@@ -83,7 +69,7 @@ URL:https://www.inalco.fr/evenements/langue-norme-et-societe-le-cercle-ling
 END:VEVENT
 BEGIN:VEVENT
 UID:9f5c13069525@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:La littérature japonaise en migration 移動する日本文学
@@ -96,7 +82,7 @@ URL:https://www.inalco.fr/evenements/la-litterature-japonaise-en-migration-
 END:VEVENT
 BEGIN:VEVENT
 UID:1f338fc929f9@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261210T180000
 DTEND;TZID=Europe/Paris:20261210T200000
 SUMMARY:Raconter le refuge de montagne : La survie des Arméniens entre deu
@@ -109,7 +95,7 @@ URL:https://www.inalco.fr/evenements/raconter-le-refuge-de-montagne-la-surv
 END:VEVENT
 BEGIN:VEVENT
 UID:b9d0e5d6e196@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261211T140000
 DTEND;TZID=Europe/Paris:20261211T160000
 SUMMARY:Soutenance de thèse de Raphaël DA SILVA
@@ -121,7 +107,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-de-raphael-da-silv
 END:VEVENT
 BEGIN:VEVENT
 UID:c5788f9446a6@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261212T140000
 DTEND;TZID=Europe/Paris:20261212T160000
 SUMMARY:Soutenance de thèse d'Olcay KARABAG
@@ -132,7 +118,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-dolcay-karabag
 END:VEVENT
 BEGIN:VEVENT
 UID:a2569ea6ce12@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261215T140000
 DTEND;TZID=Europe/Paris:20261215T160000
 SUMMARY:Soutenance de thèse d'Issa MAIGA
@@ -144,7 +130,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-dissa-maiga
 END:VEVENT
 BEGIN:VEVENT
 UID:5ecb267256f1@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261216T143000
 DTEND;TZID=Europe/Paris:20261216T163000
 SUMMARY:Soutenance de thèse de Théophile MOYO MALANDA
@@ -155,8 +141,19 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-de-theophile-moyo-
  malanda
 END:VEVENT
 BEGIN:VEVENT
+UID:a605798b1bd9@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261217T083000
+DTEND;TZID=Europe/Paris:20261217T103000
+SUMMARY:Soutenance de thèse de Zhijian XU
+DESCRIPTION:https://www.inalco.fr/evenements/soutenance-de-these-de-zhijian
+ -xu
+LOCATION:Maison de la Recherche - 2 rue de Lille - 75007 Paris
+URL:https://www.inalco.fr/evenements/soutenance-de-these-de-zhijian-xu
+END:VEVENT
+BEGIN:VEVENT
 UID:68760825f187@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261217T093000
 DTEND;TZID=Europe/Paris:20261217T170000
 SUMMARY:Politiques migratoires en Asie de l’Est : discours\, acteurs et m
@@ -169,7 +166,7 @@ URL:https://www.inalco.fr/evenements/politiques-migratoires-en-asie-de-lest
 END:VEVENT
 BEGIN:VEVENT
 UID:bb5b6562a484@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261217T150000
 DTEND;TZID=Europe/Paris:20261217T170000
 SUMMARY:Retraités et révolutionnaires ? Usages politiques d’un nouvelle
@@ -181,8 +178,33 @@ URL:https://www.inalco.fr/evenements/retraites-et-revolutionnaires-usages-p
  olitiques-dun-nouvelle-categorie-de
 END:VEVENT
 BEGIN:VEVENT
+UID:a94dc9acc48e@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261222T140000
+DTEND;TZID=Europe/Paris:20261222T160000
+SUMMARY:Soutenance de thèse de Chika Kennedy AJEDE
+DESCRIPTION:https://www.inalco.fr/evenements/soutenance-de-these-de-chika-k
+ ennedy-ajede
+LOCATION:Maison de la Recherche - 2 rue de Lille - 75007 Paris
+URL:https://www.inalco.fr/evenements/soutenance-de-these-de-chika-kennedy-a
+ jede
+END:VEVENT
+BEGIN:VEVENT
+UID:7feeb36fc508@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20270125T170000
+DTEND;TZID=Europe/Paris:20270125T183000
+SUMMARY:Traduire le monde malais : médiations linguistiques et culturelles
+  dans l’espace hispanophone
+DESCRIPTION:https://www.inalco.fr/evenements/traduire-le-monde-malais-media
+ tions-linguistiques-et-culturelles-dans-lespace
+LOCATION:Inalco\, 2 rue de Lille\, 75007 Paris
+URL:https://www.inalco.fr/evenements/traduire-le-monde-malais-mediations-li
+ nguistiques-et-culturelles-dans-lespace
+END:VEVENT
+BEGIN:VEVENT
 UID:600f6114a50e@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270130T091500
 DTEND;TZID=Europe/Paris:20270130T170000
 SUMMARY:Journée des Portes Ouvertes et de l'Orientation 2027
@@ -195,7 +217,7 @@ URL:https://www.inalco.fr/evenements/journee-des-portes-ouvertes-et-de-lori
 END:VEVENT
 BEGIN:VEVENT
 UID:9224e8e46737@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270130T091500
 DTEND;TZID=Europe/Paris:20270130T170000
 SUMMARY:Journée portes ouvertes 2027
@@ -206,7 +228,7 @@ URL:https://www.inalco.fr/evenements/journee-portes-ouvertes-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:3060761e249e@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270205T093000
 DTEND;TZID=Europe/Paris:20270205T123000
 SUMMARY:Regards sur le système éducatif japonais (1) : perspectives histo
@@ -219,7 +241,7 @@ URL:https://www.inalco.fr/evenements/regards-sur-le-systeme-educatif-japona
 END:VEVENT
 BEGIN:VEVENT
 UID:9f25d9a66824@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270226T130000
 DTEND;TZID=Europe/Paris:20270226T160000
 SUMMARY:L’enfance et l’enseignement en Chine : récits de vie
@@ -231,7 +253,7 @@ URL:https://www.inalco.fr/evenements/lenfance-et-lenseignement-en-chine-rec
 END:VEVENT
 BEGIN:VEVENT
 UID:9dc7d6c6b5dc@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270303T170000
 DTEND;TZID=Europe/Paris:20270303T190000
 SUMMARY:1968 à Tokyo
@@ -240,8 +262,34 @@ LOCATION:Maison de la Recherche\, 2 rue de Lille\, 75007 Paris
 URL:https://www.inalco.fr/evenements/1968-tokyo
 END:VEVENT
 BEGIN:VEVENT
+UID:0af46cf02317@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20270312T093000
+DTEND;TZID=Europe/Paris:20270312T123000
+SUMMARY:L’école en question(s) : missions\, pratiques et controverses au
+  Japon et à Taïwan
+DESCRIPTION:https://www.inalco.fr/evenements/lecole-en-questions-missions-p
+ ratiques-et-controverses-au-japon-et-taiwan
+LOCATION:Maison de la Recherche\, 2 rue de Lille\, 75007 Paris
+URL:https://www.inalco.fr/evenements/lecole-en-questions-missions-pratiques
+ -et-controverses-au-japon-et-taiwan
+END:VEVENT
+BEGIN:VEVENT
+UID:d4057a385e6d@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20270326T093000
+DTEND;TZID=Europe/Paris:20270326T123000
+SUMMARY:Regards sur le système éducatif japonais (2) : acteurs et structu
+ re
+DESCRIPTION:https://www.inalco.fr/evenements/regards-sur-le-systeme-educati
+ f-japonais-2-acteurs-et-structure
+LOCATION:Maison de la Recherche\, 2 rue de Lille\, 75007 Paris
+URL:https://www.inalco.fr/evenements/regards-sur-le-systeme-educatif-japona
+ is-2-acteurs-et-structure
+END:VEVENT
+BEGIN:VEVENT
 UID:19d6c98268d7@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:En hommage à János Kornai (1928–2021)

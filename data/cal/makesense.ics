@@ -24,83 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:26b70ed28f45@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Construire la trame de mon CV📍Paris 13
-DESCRIPTION:Organisé par Raphaëlle Afota — L’Activ’CV\, c'est l’a
- telier pour construire ensemble la trame de ton CV !2h45 d’atelier colle
- ctif pour :\nhttps://chiche.makesense.org/events/e/construire-la-trame-de-
- mon-cvparis-13-6aaaa965ca9188000759ca4f
-LOCATION:13 Rue Annie Girardot\, 75013 Paris\, France
-URL:https://chiche.makesense.org/events/e/construire-la-trame-de-mon-cvpari
- s-13-6aaaa965ca9188000759ca4f
-END:VEVENT
-BEGIN:VEVENT
-UID:4b8dd67a201e@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;TZID=Europe/Paris:20261208T110000
-DTEND;TZID=Europe/Paris:20261208T130000
-SUMMARY:Activ'Go - Réfléchir à la mise en œuvre de son projet entrepren
- eurial 📍 Paris 19
-DESCRIPTION:Organisé par Raphaëlle Afota — L’Activ’Go\, c’est l
- ’atelier du parcours Activ’Entrepreneurs pour définir les besoins de 
- son projet et trouver des opportunités pour passer de l’idée à l’ac
- tion\nhttps://chiche.makesense.org/events
-LOCATION:Cité des Sciences et de l'Industrie\, 30 Av. Corentin Cariou\, 75
- 019 Paris\, France
-URL:https://chiche.makesense.org/events
-END:VEVENT
-BEGIN:VEVENT
-UID:af80a6a93d70@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;TZID=Europe/Paris:20261208T110000
-DTEND;TZID=Europe/Paris:20261208T130000
-SUMMARY:Mémoires vives : se souvenir des exclusions d’hier pour agir auj
- ourd’hui
-DESCRIPTION:Organisé par Hélène Binet — [Rencontre régénérationnell
- e] “Les humains doivent se reconnaître dans leur humanité commune\, en
-  même temps que reconnaître leur diversité tant individuelle que cultur
- elle\,” rappelait Edgar Morin. Pourtant auj\nhttps://chiche.makesense.or
- g/events
-LOCATION:3bis Rue Papin\, 75003 Paris\, France
-URL:https://chiche.makesense.org/events
-END:VEVENT
-BEGIN:VEVENT
-UID:46e8ad000a37@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;TZID=Europe/Paris:20261208T110000
-DTEND;TZID=Europe/Paris:20261208T130000
-SUMMARY:Se repérer dans les procédures collectives - tout ce que vous vou
- lez savoir et ce qu'on ne vous a jamais dit
-DESCRIPTION:Organisé par Paloma Baumgartner — Renaud a fermé le Social 
- Bar en octobre\, après dix ans. Il vient raconter comment il a vu les sig
- naux venir\, ce qu'il a décidé\, et comment il a organisé la sortie san
- s brûler ce qu'il avait construit. Paco\, avocat\, met les mots du droit 
- sur tout ç\nhttps://chiche.makesense.org/events
-LOCATION:11 Rue Biscornet\, 75012 Paris\, France
-URL:https://chiche.makesense.org/events
-END:VEVENT
-BEGIN:VEVENT
-UID:204cda8e7983@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;TZID=Europe/Paris:20261208T183000
-DTEND;TZID=Europe/Paris:20261208T210000
-SUMMARY:IA en sociétés : qu'avons nous besoin d'apprendre ensemble ?
-DESCRIPTION:Organisé par Maison de la Conversation — Quand l’IA appren
- d à notre place\, qu’avons-nous encore besoin d’apprendre ensemble ?4
-  invités\, 4 regards sur l’apprentissage à l’ère de l’IA. Alors q
- ue former à l’IA ne suffit plus\, quels savoirs\, savoir-être e\nhttps
- ://chiche.makesense.org/events/e/ia-en-societes-quavons-nous-besoin-dappre
- ndre-ensemble-6ae8b70217f53d0008b4fe90
-LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
-URL:https://chiche.makesense.org/events/e/ia-en-societes-quavons-nous-besoi
- n-dapprendre-ensemble-6ae8b70217f53d0008b4fe90
-END:VEVENT
-BEGIN:VEVENT
 UID:8fcc17b2d17c@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🏠Et toi\, tu connais notre maison ? - makesense space
@@ -115,7 +40,7 @@ URL:https://chiche.makesense.org/events/e/et-toi-tu-connais-notre-maison-ma
 END:VEVENT
 BEGIN:VEVENT
 UID:e9045aebdf04@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261210T142000
 DTEND;TZID=Europe/Paris:20261210T162000
 SUMMARY:Atelier - Concevoir son bénévolat
@@ -127,5 +52,66 @@ DESCRIPTION:Organisé par Les Canaux — Appréhender la notion de Promesse
 LOCATION:6 Quai de la Seine\, 75019 Paris\, France
 URL:https://chiche.makesense.org/events/e/atelier-concevoir-son-benevolat-6
  ae1c3f8c579900008ad9d65
+END:VEVENT
+BEGIN:VEVENT
+UID:38836189993a@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261211T173000
+DTEND;TZID=Europe/Paris:20261211T210000
+SUMMARY:Le Marché de Noël qui fait du bien des Canaux
+DESCRIPTION:Organisé par Les Canaux — Du 11 au 13 décembre 2026\, l’a
+ ssociation Les Canaux organise son « Marché de Noël qui fait du bien »
+ \, un marché beau\, durable et solidaire.Noël\, moment de convivialité\
+ , peut vite devenir une course effrénée à la consommation et générer 
+ de l\nhttps://chiche.makesense.org/events/e/le-marche-de-noel-qui-fait-du-
+ bien-des-canaux-6afc2697e900400007223769
+LOCATION:6 Quai de la Seine\, 75019 Paris\, France
+URL:https://chiche.makesense.org/events/e/le-marche-de-noel-qui-fait-du-bie
+ n-des-canaux-6afc2697e900400007223769
+END:VEVENT
+BEGIN:VEVENT
+UID:a2248ad1814e@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261211T190000
+DTEND;TZID=Europe/Paris:20261211T210000
+SUMMARY:Soirée holiday party : Le MEETUP x maison de la Conversation
+DESCRIPTION:Organisé par Maison de la Conversation — Le vendredi 11 déc
+ embre\, la maison de la Conversation et Le MEETUP réunissent leurs commun
+ autés pour regarder le chemin parcouru ensemble et célébrer ce que ces 
+ rencontres ont rendu possible.Cette année\, vous avez poussé la porte\nh
+ ttps://chiche.makesense.org/events/e/soiree-holiday-party-le-meetup-x-mais
+ on-de-la-conversation-6b16dc3ff2b8b100073a3bb1
+LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
+URL:https://chiche.makesense.org/events/e/soiree-holiday-party-le-meetup-x-
+ maison-de-la-conversation-6b16dc3ff2b8b100073a3bb1
+END:VEVENT
+BEGIN:VEVENT
+UID:31234c1d9e30@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Culture & Language Exchange
+DESCRIPTION:Organisé par Elle Janour — Hi everyone!New to Paris\, lookin
+ g to meet people\, or simply craving more meaningful connections?\nhttps:/
+ /chiche.makesense.org/events
+LOCATION:136 Rue Saint-Maur\, 75011 Paris\, France
+URL:https://chiche.makesense.org/events
+END:VEVENT
+BEGIN:VEVENT
+UID:f1f30096b6ac@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261214T174500
+DTEND;TZID=Europe/Paris:20261214T203000
+SUMMARY:Le Pot du Nouveau Départ : engagez-vous pour une retraite à taux 
+ plein de sens
+DESCRIPTION:Organisé par Clémence Picard — 🥂 Et si votre retraite co
+ mmençait par une fête utile ?Vous approchez de la fin de votre carrière
+  ou avez récemment franchi le cap ? Vous avez accumulé des années d’e
+ xpérience\, de compétences et d’énergie\, et vous vous dema\nhttps://
+ chiche.makesense.org/events/e/le-pot-du-nouveau-depart-engagez-vous-pour-u
+ ne-retraite-a-taux-plein-de-sens-6afd8666040f5c0007cba02b
+LOCATION:6 Quai de la Seine\, 75019 Paris\, France
+URL:https://chiche.makesense.org/events/e/le-pot-du-nouveau-depart-engagez-
+ vous-pour-une-retraite-a-taux-plein-de-sens-6afd8666040f5c0007cba02b
 END:VEVENT
 END:VCALENDAR

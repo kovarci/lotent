@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4cda72013f25@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261208T190000
 DTEND;TZID=Europe/Paris:20261208T210000
 SUMMARY:#Restitutions. Les objets d'art en question
@@ -36,7 +36,7 @@ URL:https://www.fmsh.fr/agenda/restitutions-les-objets-dart-en-question
 END:VEVENT
 BEGIN:VEVENT
 UID:f8657a0ef76e@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261209T134500
 DTEND;TZID=Europe/Paris:20261209T154500
 SUMMARY:Les perspectives de l'idéologie
@@ -47,7 +47,7 @@ URL:https://www.fmsh.fr/agenda/les-perspectives-de-lideologie-1
 END:VEVENT
 BEGIN:VEVENT
 UID:1b664f35a8b8@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261209T180000
 DTEND;TZID=Europe/Paris:20261209T200000
 SUMMARY:Adieu ma Russie. Mémoires orphelines
@@ -58,7 +58,7 @@ URL:https://www.fmsh.fr/agenda/adieu-ma-russie-memoires-orphelines
 END:VEVENT
 BEGIN:VEVENT
 UID:63fba43d3d4a@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261210T090000
 DTEND;TZID=Europe/Paris:20261210T110000
 SUMMARY:Océaniser l'humain
@@ -68,7 +68,7 @@ URL:https://www.fmsh.fr/agenda/oceaniser-lhumain
 END:VEVENT
 BEGIN:VEVENT
 UID:8da24e527f24@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261210T180000
 DTEND;TZID=Europe/Paris:20261210T200000
 SUMMARY:Pratiques religieuses en Inde du Nord et en Himalaya
@@ -80,7 +80,7 @@ URL:https://www.fmsh.fr/agenda/pratiques-religieuses-en-inde-du-nord-et-en-
 END:VEVENT
 BEGIN:VEVENT
 UID:7da0f631f8aa@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261210T180000
 DTEND;TZID=Europe/Paris:20261210T200000
 SUMMARY:Les sakhī : alternative ascétique pour femmes « transgenres »
@@ -92,7 +92,7 @@ URL:https://www.fmsh.fr/agenda/les-sakhi-alternative-ascetique-pour-femmes-
 END:VEVENT
 BEGIN:VEVENT
 UID:b8aa6d8e2cb4@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261214T150000
 DTEND;TZID=Europe/Paris:20261214T170000
 SUMMARY:Sujet et sciences de l’homme face à l’intelligence artificiell
@@ -105,7 +105,7 @@ URL:https://www.fmsh.fr/agenda/sujet-et-sciences-de-lhomme-face-lintelligen
 END:VEVENT
 BEGIN:VEVENT
 UID:46baf15c2f29@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261214T153000
 DTEND;TZID=Europe/Paris:20261214T173000
 SUMMARY:Journées d'étude : Exils enchevêtrés
@@ -116,7 +116,7 @@ URL:https://www.fmsh.fr/agenda/journees-detude-exils-enchevetres
 END:VEVENT
 BEGIN:VEVENT
 UID:1893eada5701@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261215T093000
 DTEND;TZID=Europe/Paris:20261215T113000
 SUMMARY:« Irréparable ». Traces\, silences et fantômes. Pour une épist
@@ -129,7 +129,7 @@ URL:https://www.fmsh.fr/agenda/irreparable-traces-silences-et-fantomes-pour
 END:VEVENT
 BEGIN:VEVENT
 UID:56bb6cfd2ddd@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261215T183000
 DTEND;TZID=Europe/Paris:20261215T203000
 SUMMARY:Plastiques\, des révélateurs de la crise éthique de notre relati
@@ -142,7 +142,7 @@ URL:https://www.fmsh.fr/agenda/plastiques-des-revelateurs-de-la-crise-ethiq
 END:VEVENT
 BEGIN:VEVENT
 UID:3bb91986b900@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261216T133000
 DTEND;TZID=Europe/Paris:20261216T153000
 SUMMARY:Cultures & Conflits : 35 ans pour penser les conflictualités conte
@@ -155,18 +155,19 @@ URL:https://www.fmsh.fr/agenda/cultures-conflits-35-ans-pour-penser-les-con
 END:VEVENT
 BEGIN:VEVENT
 UID:568a35df8de1@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261217T093000
 DTEND;TZID=Europe/Paris:20261217T113000
-SUMMARY:La régulation des risques collectifs
-DESCRIPTION:Séminaire\nhttps://www.fmsh.fr/agenda/la-regulation-des-risque
- s-collectifs
+SUMMARY:Repenser la régulation des risques collectifs
+DESCRIPTION:Séminaire\nhttps://www.fmsh.fr/agenda/repenser-la-regulation-d
+ es-risques-collectifs
 LOCATION:FMSH\, 54 boulevard Raspail\, Paris 6e
-URL:https://www.fmsh.fr/agenda/la-regulation-des-risques-collectifs
+URL:https://www.fmsh.fr/agenda/repenser-la-regulation-des-risques-collectif
+ s
 END:VEVENT
 BEGIN:VEVENT
 UID:687ff9aacf07@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261217T180000
 DTEND;TZID=Europe/Paris:20261217T200000
 SUMMARY:Le corps du chercheur en équilibre
@@ -177,7 +178,7 @@ URL:https://www.fmsh.fr/agenda/le-corps-du-chercheur-en-equilibre
 END:VEVENT
 BEGIN:VEVENT
 UID:7e7ab2861598@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261217T180000
 DTEND;TZID=Europe/Paris:20261217T200000
 SUMMARY:La géopolitique de l'océan Indien et du Sri Lanka
@@ -189,7 +190,7 @@ URL:https://www.fmsh.fr/agenda/la-geopolitique-de-locean-indien-et-du-sri-l
 END:VEVENT
 BEGIN:VEVENT
 UID:06508c812e37@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261217T190000
 DTEND;TZID=Europe/Paris:20261217T210000
 SUMMARY:Immer-son. Écouter aux pages des romans (Jane Eyre et Dracula)
@@ -201,7 +202,7 @@ URL:https://www.fmsh.fr/agenda/immer-son-ecouter-aux-pages-des-romans-jane-
 END:VEVENT
 BEGIN:VEVENT
 UID:92a0cb9dd2ab@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261218T100000
 DTEND;TZID=Europe/Paris:20261218T120000
 SUMMARY:Épluchage\, rituel et politique
@@ -212,7 +213,7 @@ URL:https://www.fmsh.fr/agenda/epluchage-rituel-et-politique
 END:VEVENT
 BEGIN:VEVENT
 UID:63e3044f7ac1@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270111T150000
 DTEND;TZID=Europe/Paris:20270111T170000
 SUMMARY:Sujet et sciences de l’homme face à l’intelligence artificiell
@@ -225,7 +226,7 @@ URL:https://www.fmsh.fr/agenda/sujet-et-sciences-de-lhomme-face-lintelligen
 END:VEVENT
 BEGIN:VEVENT
 UID:4007157136b5@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270113T134500
 DTEND;TZID=Europe/Paris:20270113T154500
 SUMMARY:Les perspectives de l'idéologie
@@ -236,7 +237,7 @@ URL:https://www.fmsh.fr/agenda/les-perspectives-de-lideologie-2
 END:VEVENT
 BEGIN:VEVENT
 UID:88b875120f03@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270122T100000
 DTEND;TZID=Europe/Paris:20270122T120000
 SUMMARY:Mondes oniriques en Amérique latine
@@ -247,7 +248,7 @@ URL:https://www.fmsh.fr/agenda/mondes-oniriques-en-amerique-latine
 END:VEVENT
 BEGIN:VEVENT
 UID:00fd0db2404d@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270127T134500
 DTEND;TZID=Europe/Paris:20270127T154500
 SUMMARY:Les perspectives de l'idéologie
@@ -258,7 +259,7 @@ URL:https://www.fmsh.fr/agenda/les-perspectives-de-lideologie-3
 END:VEVENT
 BEGIN:VEVENT
 UID:53fcb2f2dfbd@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270208T150000
 DTEND;TZID=Europe/Paris:20270208T170000
 SUMMARY:Sujet et sciences de l’homme face à l’intelligence artificiell
@@ -271,7 +272,7 @@ URL:https://www.fmsh.fr/agenda/sujet-et-sciences-de-lhomme-face-lintelligen
 END:VEVENT
 BEGIN:VEVENT
 UID:f26acc2ca1e8@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270210T134500
 DTEND;TZID=Europe/Paris:20270210T154500
 SUMMARY:Les perspectives de l'idéologie

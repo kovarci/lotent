@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4ce25ccd14af@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;TZID=Europe/Paris:20261208T133000
-DTEND;TZID=Europe/Paris:20261208T153000
-SUMMARY:[Webinaire TTI.5] Sortir des ressources fossiles : moyens et consé
- quences
-DESCRIPTION:The Transition Institute 1.5 vous invite à son 20ème webinair
- e le 8 décembre prochain.\nhttps://www.minesparis.psl.eu/blog/evenements/
- webinaire-tti-5-sortir-des-ressources-fossiles-moyens-et-consequences/
-LOCATION:Mines Paris – PSL\, 60 boulevard Saint-Michel\, Paris 6e
-URL:https://www.minesparis.psl.eu/blog/evenements/webinaire-tti-5-sortir-de
- s-ressources-fossiles-moyens-et-consequences/
-END:VEVENT
-BEGIN:VEVENT
 UID:b28193492cb1@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261209T090000
 DTEND;TZID=Europe/Paris:20261209T123000
 SUMMARY:[Conférence] Bâtiments\, infrastructures : comment la recherche s
@@ -55,7 +41,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/conference-batiments-infr
 END:VEVENT
 BEGIN:VEVENT
 UID:324b203b7f58@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261215T180000
 DTEND;TZID=Europe/Paris:20261215T193000
 SUMMARY:[Conférence] L’histoire de la bibliothèque de l’École des mi
@@ -71,7 +57,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/conference-lhistoire-de-l
 END:VEVENT
 BEGIN:VEVENT
 UID:ea261fc27487@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261216T140000
 DTEND;TZID=Europe/Paris:20261216T171500
 SUMMARY:[Colloque] Conseil Scientifique Think Smartgrids
@@ -83,7 +69,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/colloque-conseil-scientif
 END:VEVENT
 BEGIN:VEVENT
 UID:c4012016e898@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[SECRE 2027] Colloque Situations Extrêmes\, Crise et Résilience
@@ -97,7 +83,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/secre-2027-colloque-situa
 END:VEVENT
 BEGIN:VEVENT
 UID:85077394c972@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270114T180000
 DTEND;TZID=Europe/Paris:20270114T200000
 SUMMARY:Rencontre autour du livre Informations toxiques – Sauvons le déb

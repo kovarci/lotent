@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:55ee1a296ea2@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261211T090000
 DTEND;TZID=Europe/Paris:20261211T180000
 SUMMARY:Négocier les mémoires et écrire l’histoire dans les arts funé
@@ -38,7 +38,7 @@ URL:https://www.paris-iea.fr/fr/evenements/negocier-les-memoires-et-ecrire-
 END:VEVENT
 BEGIN:VEVENT
 UID:1b8de2642d75@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261223T180000
 DTEND;TZID=Europe/Paris:20261223T200000
 SUMMARY:Fermeture hivernale
@@ -48,7 +48,7 @@ URL:https://www.paris-iea.fr/fr/evenements/fermeture-hivernale
 END:VEVENT
 BEGIN:VEVENT
 UID:008435d47bae@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270108T140000
 DTEND;TZID=Europe/Paris:20270108T160000
 SUMMARY:What is Artifactual Epistemology?
@@ -59,7 +59,7 @@ URL:https://www.paris-iea.fr/fr/evenements/what-is-artifactual-epistemology
 END:VEVENT
 BEGIN:VEVENT
 UID:989eda094ecf@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270121T090000
 DTEND;TZID=Europe/Paris:20270121T180000
 SUMMARY:Création de richesse et conscience morale. Injonctions paradoxales

@@ -24,25 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:82cd8cc7c08e@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Séminaire : ELLIS UnConference 2026
-DESCRIPTION:The ELLIS UnConference 2026 will bring together the European ma
- chine learning community for a one-day event in Paris on December 8\, 2026
- \, at the Palais des Congrès de Paris\, just ahead of the NeurIPS satelli
- te event . The program will be built around 20 community-led sessions cove
- ring a broad range of machine learning topics\, alongside a poster session
-  where participants can present papers…\nhttps://hi-paris.fr/event/ellis
- -unconference-2026/
-LOCATION:Palais des Congrès de Paris\, 2 Place de la Porte Maillot\, 75017
- \, Paris
-URL:https://hi-paris.fr/event/ellis-unconference-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:b32301b0b466@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270414T110000
 DTEND;TZID=Europe/Paris:20270414T120000
 SUMMARY:AI Seminar Cycle: Nuria Oliver (ELLIS Alicante)

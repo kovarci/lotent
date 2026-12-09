@@ -24,19 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b9ab83a8d296@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;TZID=Europe/Paris:20261208T180000
-DTEND;TZID=Europe/Paris:20261208T200000
-SUMMARY:Rencontre avec Mickael Tanter
-DESCRIPTION:Rencontres\nhttps://www.academie-sciences.fr/rencontre-avec-mic
- kael-tanter
-LOCATION:Grande salle des séances - Institut de France - 23 quai de Conti
-URL:https://www.academie-sciences.fr/rencontre-avec-mickael-tanter
-END:VEVENT
-BEGIN:VEVENT
 UID:2a8d6d857af7@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261214T190000
 DTEND;TZID=Europe/Paris:20261214T210000
 SUMMARY:Nanorumeurs

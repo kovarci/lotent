@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:École de la Médiation · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d16b7abc71d9@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:[Formation] Réaliser des ateliers de créativité technique
+DESCRIPTION:Bricoler\, explorer\, créer : une autre façon d’accompagner
+  les publics Le "Tinkering" ou créativité technique est une pédagogie d
+ ’atelier qui est avant tout manuelle dans lequel les participant·es ré
+ fléchissent en faisant\, en expérimentant directement avec leurs mains e
+ t les matériaux mis à leur disposition. Un défi ouvert leur est propos
+ é\; par exemple réaliser une sculpture qui produit un son…\nhttps://mo
+ niledesciences.smartidf.services/agenda/10837/node%2F10837
+LOCATION:Cité des sciences et de l'industrie - 30 avenue Corentin Cariou\,
+  Paris
+URL:https://moniledesciences.smartidf.services/agenda/10837/node%2F10837
+END:VEVENT
+END:VCALENDAR

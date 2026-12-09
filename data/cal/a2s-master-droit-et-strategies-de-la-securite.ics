@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:A2S (Master Droit et stratégies de la sécurité) · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dce6edfafbb3@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261208T190000
+DTEND;TZID=Europe/Paris:20261208T210000
+SUMMARY:Les enjeux de communication au sein des forces de sécurité intér
+ ieure
+DESCRIPTION:Conférence — Conférence sur la communication dans la police
+  et la gendarmerie. Inscription obligatoire\, réservée aux étudiants de
+  l'université Panthéon-Assas.\nhttps://www.assas-universite.fr/fr/evenem
+ ents/enjeux-communication-au-sein-forces-securite-interieure
+LOCATION:Salle 214\, centre Assas\, 92 rue d'Assas\, Paris 6e
+URL:https://www.assas-universite.fr/fr/evenements/enjeux-communication-au-s
+ ein-forces-securite-interieure
+END:VEVENT
+END:VCALENDAR

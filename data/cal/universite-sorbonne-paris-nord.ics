@@ -25,9 +25,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f12734ac9220@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;TZID=Europe/Paris:20261208T180000
-DTEND;TZID=Europe/Paris:20261208T200000
+DTSTAMP:20261209T180012Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
 SUMMARY:[Séance en visioconférence] Cours de bien-être – relaxation ex
  press
 DESCRIPTION:Le DAPS propose des séances de bien-être en visioconférence 
@@ -45,7 +45,7 @@ URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
 END:VEVENT
 BEGIN:VEVENT
 UID:d510e230022e@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261209T123000
 DTEND;TZID=Europe/Paris:20261209T133000
 SUMMARY:[Séance en visioconférence] Cours de bien-être – atelier respi
@@ -65,7 +65,7 @@ URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
 END:VEVENT
 BEGIN:VEVENT
 UID:8e321f3d92d6@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261209T150000
 DTEND;TZID=Europe/Paris:20261209T160000
 SUMMARY:[Séance en visioconférence] Cours de bien-être – abdos fessier

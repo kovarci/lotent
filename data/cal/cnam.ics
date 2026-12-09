@@ -24,38 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7342e2b13e20@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Le Cnam et l’APNA renforcent leur engagement en faveur de l’év
- olution professionnelle des pilotes de ligne
-DESCRIPTION:https://www.cnam.fr/a-propos/presse/communiques/le-cnam-et-lapn
- a-renforcent-leur-engagement-en-faveur-de-levolution-professionnelle-des-p
- ilotes-de-ligne
-LOCATION:Cnam\, 292 rue Saint-Martin\, Paris 3e
-URL:https://www.cnam.fr/a-propos/presse/communiques/le-cnam-et-lapna-renfor
- cent-leur-engagement-en-faveur-de-levolution-professionnelle-des-pilotes-d
- e-ligne
-END:VEVENT
-BEGIN:VEVENT
-UID:c4a8b0d310c5@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Contaminants et colorants alimentaires : de nouveaux liens avec le 
- diabète de type 2\, l’hypertension et les maladies cardiovasculaires
-DESCRIPTION:https://www.cnam.fr/a-propos/presse/communiques/contaminants-et
- -colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhyper
- tension-et-les-maladies-cardiovasculaires
-LOCATION:Cnam\, 292 rue Saint-Martin\, Paris 3e
-URL:https://www.cnam.fr/a-propos/presse/communiques/contaminants-et-coloran
- ts-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-
- et-les-maladies-cardiovasculaires
-END:VEVENT
-BEGIN:VEVENT
 UID:82c23cbffba2@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:2è Séminaire SPID

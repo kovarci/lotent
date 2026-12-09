@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cc9d4e6727f8@paris-academique
-DTSTAMP:20261209T091637Z
-DTSTART;TZID=Europe/Paris:20261208T090000
-DTEND;TZID=Europe/Paris:20261208T110000
-SUMMARY:Artificial intelligence and automation for smart microscopy
-DESCRIPTION:conference\nhttps://research.pasteur.fr/en/event/artificial-int
- elligence-and-automation-for-smart-microscopy/
-LOCATION:Amphitheater (bâtiment François Jacob) — 205 Rue de Vaugirard\
- , Paris
-URL:https://research.pasteur.fr/en/event/artificial-intelligence-and-automa
- tion-for-smart-microscopy/
-END:VEVENT
-BEGIN:VEVENT
 UID:31cf2b02295f@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261210T110000
 DTEND;TZID=Europe/Paris:20261210T130000
 SUMMARY:Return of the Gyrase: A New Hope for Antibacterial Drug Discovery
@@ -50,8 +37,23 @@ URL:https://research.pasteur.fr/en/event/return-of-the-gyrase-a-new-hope-fo
  r-antibacterial-drug-discovery/
 END:VEVENT
 BEGIN:VEVENT
+UID:d7eb036d517f@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261210T120000
+DTEND;TZID=Europe/Paris:20261210T140000
+SUMMARY:Multi-modal and Sensory Approaches to Disasters and Health Emergenc
+ ies – Benedetta Lana\, Anna Christina Maukner\, Emilie Venables\, Tanja 
+ Bukovčan\, Chiara Piccolo
+DESCRIPTION:seminar\nhttps://research.pasteur.fr/en/event/multi-modal-and-s
+ ensory-approaches-to-disasters-and-health-emergencies/
+LOCATION:Online Webinar — Institut Pasteur\, 25-28 rue du Docteur Roux\, 
+ Paris 15e
+URL:https://research.pasteur.fr/en/event/multi-modal-and-sensory-approaches
+ -to-disasters-and-health-emergencies/
+END:VEVENT
+BEGIN:VEVENT
 UID:d0a88ea1104c@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261214T100000
 DTEND;TZID=Europe/Paris:20261214T120000
 SUMMARY:Les Conférences de Noël de l’Institut Pasteur – La science d
@@ -66,7 +68,7 @@ URL:https://research.pasteur.fr/en/event/les-conferences-de-noel-de-linstit
 END:VEVENT
 BEGIN:VEVENT
 UID:6d9346a8857e@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261214T160000
 DTEND;TZID=Europe/Paris:20261214T180000
 SUMMARY:DSCB Dpt – Christmas Seminar “The Biodiversity Crisis : Facts\,
@@ -80,8 +82,22 @@ URL:https://research.pasteur.fr/en/event/dscb-dpt-christmas-seminar-the-bio
  diversity-crisis-facts-consequences-solutions-by-emmanuelle-porcher/
 END:VEVENT
 BEGIN:VEVENT
+UID:ecf326471f86@paris-academique
+DTSTAMP:20261209T180012Z
+DTSTART;TZID=Europe/Paris:20261215T123000
+DTEND;TZID=Europe/Paris:20261215T143000
+SUMMARY:The Ring as Accelerator: Ebola Vaccines and the Remaking of Researc
+ h as Emergency Response – Ann Kelly
+DESCRIPTION:seminar\nhttps://research.pasteur.fr/en/event/the-ring-as-accel
+ erator-ebola-vaccines-and-the-remaking-of-research-as-emergency-response/
+LOCATION:Online webinar — Institut Pasteur\, 25-28 rue du Docteur Roux\, 
+ Paris 15e
+URL:https://research.pasteur.fr/en/event/the-ring-as-accelerator-ebola-vacc
+ ines-and-the-remaking-of-research-as-emergency-response/
+END:VEVENT
+BEGIN:VEVENT
 UID:42ce10d4aba0@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261215T140000
 DTEND;TZID=Europe/Paris:20261215T160000
 SUMMARY:Education Webinar – Towards a vaccine against Malaria with Chetan
@@ -94,7 +110,7 @@ URL:https://research.pasteur.fr/en/event/education-webinar-towards-a-vaccin
 END:VEVENT
 BEGIN:VEVENT
 UID:af943c6c0935@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261217T180000
 DTEND;TZID=Europe/Paris:20261217T200000
 SUMMARY:Conférence Scientifique Grand Public & Performance Artistique – 
@@ -111,7 +127,7 @@ URL:https://research.pasteur.fr/en/event/conference-scientifique-grand-publ
 END:VEVENT
 BEGIN:VEVENT
 UID:2abd7bf1191b@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20261218T110000
 DTEND;TZID=Europe/Paris:20261218T130000
 SUMMARY:December 2027 n.ICE Seminar: “Instruct-ERIC: Funded Access to Tec
@@ -122,7 +138,7 @@ URL:https://research.pasteur.fr/en/event/n-ice-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:8b9045a8995d@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270126T080000
 DTEND;TZID=Europe/Paris:20270126T100000
 SUMMARY:Annual meeting of the AC41 ANRS Emerging Infectious Diseases – Ja
@@ -137,7 +153,7 @@ URL:https://research.pasteur.fr/en/event/annual-meeting-of-the-ac41-anrs-em
 END:VEVENT
 BEGIN:VEVENT
 UID:0200cb08a92b@paris-academique
-DTSTAMP:20261209T091637Z
+DTSTAMP:20261209T180012Z
 DTSTART;TZID=Europe/Paris:20270602T090000
 DTEND;TZID=Europe/Paris:20270602T110000
 SUMMARY:Symposium – Philippe Bousso\, A guiding light for immunology
