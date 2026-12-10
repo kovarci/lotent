@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8fcc17b2d17c@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🏠Et toi\, tu connais notre maison ? - makesense space
-DESCRIPTION:Organisé par Laura Groen — Et toi\, tu connais notre maison 
- ?Chaque 2nds mercredi du mois\, à 16h30\, on ouvre les portes du makesens
- e space\, notre tiers lieu…Le makesense_spac\nhttps://chiche.makesense.o
- rg/events/e/et-toi-tu-connais-notre-maison-makesense-space-6b05b970a756b60
- 008e6e028
-LOCATION:11 Rue Biscornet\, 75012 Paris\, France
-URL:https://chiche.makesense.org/events/e/et-toi-tu-connais-notre-maison-ma
- kesense-space-6b05b970a756b60008e6e028
-END:VEVENT
-BEGIN:VEVENT
 UID:e9045aebdf04@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261210T142000
 DTEND;TZID=Europe/Paris:20261210T162000
 SUMMARY:Atelier - Concevoir son bénévolat
@@ -55,7 +40,7 @@ URL:https://chiche.makesense.org/events/e/atelier-concevoir-son-benevolat-6
 END:VEVENT
 BEGIN:VEVENT
 UID:38836189993a@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261211T173000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Le Marché de Noël qui fait du bien des Canaux
@@ -71,7 +56,7 @@ URL:https://chiche.makesense.org/events/e/le-marche-de-noel-qui-fait-du-bie
 END:VEVENT
 BEGIN:VEVENT
 UID:a2248ad1814e@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261211T190000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Soirée holiday party : Le MEETUP x maison de la Conversation
@@ -87,7 +72,7 @@ URL:https://chiche.makesense.org/events/e/soiree-holiday-party-le-meetup-x-
 END:VEVENT
 BEGIN:VEVENT
 UID:31234c1d9e30@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Culture & Language Exchange
@@ -98,8 +83,23 @@ LOCATION:136 Rue Saint-Maur\, 75011 Paris\, France
 URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
+UID:6f51f99080f5@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;TZID=Europe/Paris:20261214T164500
+DTEND;TZID=Europe/Paris:20261214T184500
+SUMMARY:[COMPLET] Le Pot du Nouveau Départ : engagez-vous pour une retrait
+ e à taux plein de sens
+DESCRIPTION:Organisé par Clémence Picard — [COMPLET]🥂 Et si votre re
+ traite commençait par une fête utile ?Vous approchez de la fin de votre 
+ carrière ou avez récemment franchi le cap ? Vous avez accumulé des ann
+ ées d’expérience\, de compétences et d’énergie\, e\nhttps://chiche
+ .makesense.org/events
+LOCATION:6 Quai de la Seine\, 75019 Paris\, France
+URL:https://chiche.makesense.org/events
+END:VEVENT
+BEGIN:VEVENT
 UID:f1f30096b6ac@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261214T174500
 DTEND;TZID=Europe/Paris:20261214T203000
 SUMMARY:Le Pot du Nouveau Départ : engagez-vous pour une retraite à taux 
@@ -113,5 +113,116 @@ DESCRIPTION:Organisé par Clémence Picard — 🥂 Et si votre retraite co
 LOCATION:6 Quai de la Seine\, 75019 Paris\, France
 URL:https://chiche.makesense.org/events/e/le-pot-du-nouveau-depart-engagez-
  vous-pour-une-retraite-a-taux-plein-de-sens-6afd8666040f5c0007cba02b
+END:VEVENT
+BEGIN:VEVENT
+UID:1db5edfc20e7@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Planet is the limit\, dans les coulisses des reportages WE DEMAIN
+DESCRIPTION:Organisé par Hélène Binet — Le 15 décembre\, WE DEMAIN et
+  makesense vous invitent à une soirée immersive où les journalistes sur
+  scène pour raconter les coulisses de leurs enquêtes.Depuis plu\nhttps:/
+ /chiche.makesense.org/events/e/planet-is-the-limit-dans-les-coulisses-des-
+ reportages-we-demain-6af1d779c252ca000762afe2
+LOCATION:3bis Rue Papin\, 75003 Paris\, France
+URL:https://chiche.makesense.org/events/e/planet-is-the-limit-dans-les-coul
+ isses-des-reportages-we-demain-6af1d779c252ca000762afe2
+END:VEVENT
+BEGIN:VEVENT
+UID:06a34c136ae4@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;TZID=Europe/Paris:20261215T133000
+DTEND;TZID=Europe/Paris:20261215T143000
+SUMMARY:☕ Café Equilibra I Groupe de parole sur la parentalité : parent
+ s égaux\, parents heureux ?
+DESCRIPTION:Organisé par Boost Balance — A l'échelle individuelle et co
+ llective\, dans la sphère privée et publique\, est-ce que le «pessimism
+ e parental» serait une spécialité française en raison de l'égalité q
+ ui s'arrête aux portes de la maison et/ou du travail ?Et si on pr\nhttps:
+ //chiche.makesense.org/events/e/cafe-equilibra-i-groupe-de-parole-sur-la-p
+ arentalite-parents-egaux-parents-heureux-6b106df21091e300078ecb08
+LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
+URL:https://chiche.makesense.org/events/e/cafe-equilibra-i-groupe-de-parole
+ -sur-la-parentalite-parents-egaux-parents-heureux-6b106df21091e300078ecb08
+END:VEVENT
+BEGIN:VEVENT
+UID:a495f3c2cf72@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;TZID=Europe/Paris:20261215T180000
+DTEND;TZID=Europe/Paris:20261215T200000
+SUMMARY:Laboratoire des conflictualités
+DESCRIPTION:Organisé par Maison de la Conversation — Quelles places ont 
+ les conflictualités dans nos vies ? Comment mieux vivre avec ? Comment le
+ s concevoir\, non plus comme pathologies\, mais comme des épreuves ayant 
+ un pouvoir de transformation ?Lena Karson\, art\nhttps://chiche.makesense.
+ org/events/e/laboratoire-des-conflictualites-6b1692074211fe0008b0c320
+LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
+URL:https://chiche.makesense.org/events/e/laboratoire-des-conflictualites-6
+ b1692074211fe0008b0c320
+END:VEVENT
+BEGIN:VEVENT
+UID:f21e0453b41b@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;TZID=Europe/Paris:20261215T190000
+DTEND;TZID=Europe/Paris:20261215T210000
+SUMMARY:Le pouvoir d'achat : baisse-t-il vraiment ?
+DESCRIPTION:Organisé par Maison de la Conversation — Un cycle d'ateliers
+  mêlant théâtre\, improvisation et débat pour préparer la présidenti
+ elle 2027\, en partenariat avec l'Academie citoyenne.Déconstruire pour mi
+ eux construire ensemble ! 🎭L’Académie citoyenne et la maison de\nhtt
+ ps://chiche.makesense.org/events/e/le-pouvoir-dachat-baisse-t-il-vraiment-
+ 6ac3b608cc49190007c3f47f
+LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
+URL:https://chiche.makesense.org/events/e/le-pouvoir-dachat-baisse-t-il-vra
+ iment-6ac3b608cc49190007c3f47f
+END:VEVENT
+BEGIN:VEVENT
+UID:897a6dc08499@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Formaliser et prendre confiance en son projet entrepreneurial 📍P
+ aris 12
+DESCRIPTION:Organisé par Raphaëlle Afota — L’Activ’Déclic\, c’es
+ t l’atelier du parcours Activ’Entrepreneurs pour clarifier et formalis
+ er son projet entrepreneurial !3h15\nhttps://chiche.makesense.org/events/e
+ /formaliser-et-prendre-confiance-en-son-projet-entrepreneurial-paris-12-6a
+ aaa9e519fd1c000884bcd0
+LOCATION:40 Av. des Terroirs de France\, 75012 Paris\, France
+URL:https://chiche.makesense.org/events/e/formaliser-et-prendre-confiance-e
+ n-son-projet-entrepreneurial-paris-12-6aaaa9e519fd1c000884bcd0
+END:VEVENT
+BEGIN:VEVENT
+UID:ce499bbda6a4@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Partie du Jeu de l'Entraide (version sur table) à Paris
+DESCRIPTION:Organisé par Olivier Ménicot — Le Jeu de l’Entraide est u
+ n jeu sérieux\, effrayant et drôle\, pour explorer\, dans le partage\, n
+ os réactions face à une crise. Vos maitres du jeu pour cette session ser
+ ont Julien Lecaille et Olivier Ménico\nhttps://chiche.makesense.org/event
+ s/e/partie-du-jeu-de-lentraide-version-sur-table-a-paris-6b0eaea2c9004d000
+ 84023f9
+LOCATION:Paris\, France
+URL:https://chiche.makesense.org/events/e/partie-du-jeu-de-lentraide-versio
+ n-sur-table-a-paris-6b0eaea2c9004d00084023f9
+END:VEVENT
+BEGIN:VEVENT
+UID:fac51d238ecf@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;TZID=Europe/Paris:20261216T190000
+DTEND;TZID=Europe/Paris:20261216T213000
+SUMMARY:Cercle Nayoki - cercle de parole en mixité
+DESCRIPTION:Organisé par Maison de la Conversation — Un moment d’écha
+ nge et de partage pour croiser nos regards sur les sujets qui façonnent n
+ os vies et nous éprouvent différemment : culture\, éducation\, travail\
+ , relations\, spiritualité…Une opportunité pour :Explorer\nhttps://chi
+ che.makesense.org/events/e/cercle-nayoki-cercle-de-parole-en-mixite-6b1697
+ aef2b8b10007382853
+LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
+URL:https://chiche.makesense.org/events/e/cercle-nayoki-cercle-de-parole-en
+ -mixite-6b1697aef2b8b10007382853
 END:VEVENT
 END:VCALENDAR

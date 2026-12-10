@@ -24,30 +24,10 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f12734ac9220@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:[Séance en visioconférence] Cours de bien-être – relaxation ex
- press
-DESCRIPTION:Le DAPS propose des séances de bien-être en visioconférence 
- pour favoriser la pratique d'une activité physique régulière et entrete
- nir une dynamique sportive au quotidien. Dans le cadre de ses séances de 
- bien-être\, le Département des activités physiques et sportives (DAPS) 
- propose un cours de yoga relaxation animé par Iman Miaci. Cette séance e
- st accessible à distance via Microsoft Teams. Lien…\nhttps://www.univ-s
- pn.fr/events/seance-en-visioconference-cours-de-bien-etre-relaxation-expre
- ss/
-LOCATION:En visioconférence (Teams)\, Université Sorbonne Paris Nord\, 99
-  avenue Jean-Baptiste Clément\, Villetaneuse
-URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
- etre-relaxation-express/
-END:VEVENT
-BEGIN:VEVENT
 UID:d510e230022e@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;TZID=Europe/Paris:20261209T123000
-DTEND;TZID=Europe/Paris:20261209T133000
+DTSTAMP:20261210T193940Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
 SUMMARY:[Séance en visioconférence] Cours de bien-être – atelier respi
  ration
 DESCRIPTION:Le DAPS propose des séances de bien-être en visioconférence 
@@ -65,9 +45,9 @@ URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
 END:VEVENT
 BEGIN:VEVENT
 UID:8e321f3d92d6@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;TZID=Europe/Paris:20261209T150000
-DTEND;TZID=Europe/Paris:20261209T160000
+DTSTAMP:20261210T193940Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
 SUMMARY:[Séance en visioconférence] Cours de bien-être – abdos fessier
  s
 DESCRIPTION:Le DAPS propose des séances de bien-être en visioconférence 

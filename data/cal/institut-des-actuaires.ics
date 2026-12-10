@@ -24,15 +24,15 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1cc1e06d5944@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;TZID=Europe/Paris:20261209T090000
-DTEND;TZID=Europe/Paris:20261209T110000
-SUMMARY:Colloque Actuariat 2026 et remise du Prix SCOR de l’actuariat
-DESCRIPTION:https://www.institutdesactuaires.com/agenda/colloque-actuariat-
- 2026-et-remise-du-prix-scor-de-l-actuariat-8203
+UID:be35b448775a@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;TZID=Europe/Paris:20261212T090000
+DTEND;TZID=Europe/Paris:20261212T110000
+SUMMARY:Acturunners social run #17
+DESCRIPTION:https://www.institutdesactuaires.com/agenda/acturunners-social-
+ run-17-8307
 LOCATION:Paris — lieu précisé sur la page de l'événement
-URL:https://www.institutdesactuaires.com/agenda/colloque-actuariat-2026-et-
- remise-du-prix-scor-de-l-actuariat-8203
+URL:https://www.institutdesactuaires.com/agenda/acturunners-social-run-17-8
+ 307
 END:VEVENT
 END:VCALENDAR

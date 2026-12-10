@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3afc0f008bf0@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;TZID=Europe/Paris:20261208T113000
-DTEND;TZID=Europe/Paris:20261208T133000
-SUMMARY:Atelier-rencontre de l'IISMM "Penser le droit et l’État en Iran"
-DESCRIPTION:Rencontre · Table ronde\nhttps://www.ehess.fr/jcms/323165_JEve
- nt/fr/atelier-rencontre-de-l-iismm-penser-le-droit-et-l-etat-en-iran
-LOCATION:EHESS\, 54 boulevard Raspail\, Paris 6e
-URL:https://www.ehess.fr/jcms/323165_JEvent/fr/atelier-rencontre-de-l-iismm
- -penser-le-droit-et-l-etat-en-iran
-END:VEVENT
-BEGIN:VEVENT
 UID:8a1bb38da24d@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261209T120000
 DTEND;TZID=Europe/Paris:20261209T140000
 SUMMARY:Atelier-rencontre de l'IISMM "Changer d’alphabet. Turquie 1850-19
@@ -49,20 +37,8 @@ URL:https://www.ehess.fr/jcms/302060_JEvent/fr/atelier-rencontre-de-l-iismm
  -changer-d-alphabet-turquie-1850-1950
 END:VEVENT
 BEGIN:VEVENT
-UID:e931f209406d@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;TZID=Europe/Paris:20261209T173000
-DTEND;TZID=Europe/Paris:20261209T193000
-SUMMARY:Voix aux Chapitres #24 autour de l'ouvrage "Coluche"
-DESCRIPTION:Rencontre\nhttps://www.ehess.fr/jcms/296757_JEvent/fr/voix-aux-
- chapitres-24-autour-de-l-ouvrage-coluche
-LOCATION:EHESS\, 54 boulevard Raspail\, Paris 6e
-URL:https://www.ehess.fr/jcms/296757_JEvent/fr/voix-aux-chapitres-24-autour
- -de-l-ouvrage-coluche
-END:VEVENT
-BEGIN:VEVENT
 UID:f41ef83512d7@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261209T183000
 DTEND;TZID=Europe/Paris:20261209T203000
 SUMMARY:Écologismes des guerres et des conflits au Moyen-Orient et en Méd
@@ -75,7 +51,7 @@ URL:https://www.ehess.fr/jcms/319184_JEvent/fr/ecologismes-des-guerres-et-d
 END:VEVENT
 BEGIN:VEVENT
 UID:86b1986cf948@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261215T090000
 DTEND;TZID=Europe/Paris:20261215T110000
 SUMMARY:Les violences en milieux éducatifs : quelle histoire\, quelles act

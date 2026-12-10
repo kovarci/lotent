@@ -24,41 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:616cfd93963c@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Ciné-club - Le jour et la nuit - Saison 2026-2027
-DESCRIPTION:https://www.univ-paris8.fr/Cine-club-Le-jour-et-la-nuit-Saison-
- 2026-2027
-LOCATION:Université Paris 8\, 2 rue de la Liberté\, Saint-Denis
-URL:https://www.univ-paris8.fr/Cine-club-Le-jour-et-la-nuit-Saison-2026-202
- 7
-END:VEVENT
-BEGIN:VEVENT
-UID:a59bb7fca88f@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:ERUA Day 2026
-DESCRIPTION:https://www.univ-paris8.fr/ERUA-Day-2026
-LOCATION:Université Paris 8\, 2 rue de la Liberté\, Saint-Denis
-URL:https://www.univ-paris8.fr/ERUA-Day-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:02c2437ea717@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;TZID=Europe/Paris:20261209T180000
-DTEND;TZID=Europe/Paris:20261209T210000
-SUMMARY:Séminaire : Arts\, écologies\, décroissances
-DESCRIPTION:https://www.univ-paris8.fr/Seminaire-Arts-ecologies-decroissanc
- es-10861
-LOCATION:Université Paris 8\, 2 rue de la Liberté\, Saint-Denis
-URL:https://www.univ-paris8.fr/Seminaire-Arts-ecologies-decroissances-10861
-END:VEVENT
-BEGIN:VEVENT
 UID:7a0cea55c740@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Ce que le cinéma français doit aux femmes. Dialogues entre archiv
@@ -70,7 +37,7 @@ URL:https://www.univ-paris8.fr/Ce-que-le-cinema-francais-doit-aux-femmes
 END:VEVENT
 BEGIN:VEVENT
 UID:8fb3144c9a81@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261210T103000
 DTEND;TZID=Europe/Paris:20261210T180000
 SUMMARY:La bibliothèque francophone : poésie de Palestine
@@ -82,7 +49,7 @@ URL:https://www.univ-paris8.fr/La-bibliotheque-francophone-poesie-de-Palest
 END:VEVENT
 BEGIN:VEVENT
 UID:4b578ace8006@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Comment décrire une société en période de globalisation ?
@@ -94,7 +61,7 @@ URL:https://www.univ-paris8.fr/Comment-decrire-une-societe-en-periode-de-gl
 END:VEVENT
 BEGIN:VEVENT
 UID:46ec23d4176c@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Escrituras y Formas del Descentramiento de la Hispanofonía Global
@@ -106,9 +73,9 @@ URL:https://www.univ-paris8.fr/Seminaire-en-ligne-Escrituras-y-Formas-del-D
 END:VEVENT
 BEGIN:VEVENT
 UID:4ebeed7be5da@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTAMP:20261210T193940Z
+DTSTART;TZID=Europe/Paris:20261215T100000
+DTEND;TZID=Europe/Paris:20261215T130000
 SUMMARY:Manifestation scientifique et artistique - Le Navire de Thésée ve
  rs le futur
 DESCRIPTION:https://www.univ-paris8.fr/Manifestation-scientifique-et-artist
@@ -118,8 +85,20 @@ URL:https://www.univ-paris8.fr/Manifestation-scientifique-et-artistique-Le-
  Navire-de-Thesee-vers-le-futur
 END:VEVENT
 BEGIN:VEVENT
+UID:af3e85bb72ae@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Ciné-club - Le jour et la nuit - Saison 2026-2027
+DESCRIPTION:https://www.univ-paris8.fr/Cine-club-Le-jour-et-la-nuit-Saison-
+ 2026-2027
+LOCATION:Université Paris 8\, 2 rue de la Liberté\, Saint-Denis
+URL:https://www.univ-paris8.fr/Cine-club-Le-jour-et-la-nuit-Saison-2026-202
+ 7
+END:VEVENT
+BEGIN:VEVENT
 UID:bc98f734bbe8@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Data sur le pouce
@@ -130,7 +109,7 @@ URL:https://www.univ-paris8.fr/Les-rendez-vous-de-la-BU-Data-sur-le-pouce
 END:VEVENT
 BEGIN:VEVENT
 UID:8f7ca3591f23@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Permanences RePOD
@@ -141,7 +120,7 @@ URL:https://www.univ-paris8.fr/La-BU-vous-accueille-aux-permanences-RePOD
 END:VEVENT
 BEGIN:VEVENT
 UID:1e323efe93c9@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271009
 SUMMARY:Lancement de l’appel à projets Fonds vert 2027

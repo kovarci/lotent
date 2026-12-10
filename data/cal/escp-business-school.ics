@@ -23,15 +23,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:894ea8804b85@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;TZID=Europe/Paris:20261209T060000
-DTEND;TZID=Europe/Paris:20261209T080000
-SUMMARY:Prochain événement dans
-DESCRIPTION:https://escp.eu/fr/events/linnovation-va-t-elle-tuer-le-progres
-LOCATION:Campus Paris Montparnasse\, 3 rue Armand Moisant\, 75015 Paris\, F
- rance
-URL:https://escp.eu/fr/events/linnovation-va-t-elle-tuer-le-progres
-END:VEVENT
 END:VCALENDAR

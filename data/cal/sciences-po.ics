@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:41ab1cdb46c6@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;TZID=Europe/Paris:20261209T170000
-DTEND;TZID=Europe/Paris:20261209T190000
-SUMMARY:After Antalya: What COP31 Delivered and the Road to COP32
-DESCRIPTION:Hybrid conference organised as part of the "Environment and Int
- ernational Relations" seminar.\nhttps://www.sciencespo.fr/fr/evenements/af
- ter-antalya-what-cop-31-delivered-and-the-road-to-cop-32/
-LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
-URL:https://www.sciencespo.fr/fr/evenements/after-antalya-what-cop-31-deliv
- ered-and-the-road-to-cop-32/
-END:VEVENT
-BEGIN:VEVENT
 UID:757ad73a7fda@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261210T084500
 DTEND;TZID=Europe/Paris:20261210T190000
 SUMMARY:Educating for an AI-Transformed World
@@ -51,7 +38,7 @@ URL:https://www.sciencespo.fr/fr/evenements/educating-for-an-ai-transformed
 END:VEVENT
 BEGIN:VEVENT
 UID:2d82f8787be4@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261210T090000
 DTEND;TZID=Europe/Paris:20261210T100000
 SUMMARY:Immigration les médias polarisent-ils les Français(e)s ?
@@ -66,7 +53,7 @@ URL:https://www.sciencespo.fr/fr/evenements/immigration-les-medias-polarise
 END:VEVENT
 BEGIN:VEVENT
 UID:236fc4a9bbed@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261210T101500
 DTEND;TZID=Europe/Paris:20261210T113000
 SUMMARY:Justice algorithmique des élections : une approche interdisciplina
@@ -80,7 +67,7 @@ URL:https://www.sciencespo.fr/fr/evenements/justice-algorithmique-des-elect
 END:VEVENT
 BEGIN:VEVENT
 UID:0041d07baf91@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261210T140000
 DTEND;TZID=Europe/Paris:20261210T160000
 SUMMARY:Orthodox Christianity in Minority Contexts: Community Formation\, S
@@ -100,7 +87,7 @@ URL:https://www.sciencespo.fr/fr/evenements/orthodox-christianity-in-minori
 END:VEVENT
 BEGIN:VEVENT
 UID:f259816930f7@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261210T170000
 DTEND;TZID=Europe/Paris:20261210T183000
 SUMMARY:How to make Europe’s economy thrive
@@ -113,7 +100,7 @@ URL:https://www.sciencespo.fr/fr/evenements/how-to-make-europe-s-economy-th
 END:VEVENT
 BEGIN:VEVENT
 UID:7c3c288ac61b@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261210T170000
 DTEND;TZID=Europe/Paris:20261210T183000
 SUMMARY:La mutation climatique : perspectives multilatérales après la cop
@@ -129,7 +116,7 @@ URL:https://www.sciencespo.fr/fr/evenements/la-mutation-climatique-perspect
 END:VEVENT
 BEGIN:VEVENT
 UID:8abf1994cde5@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261211T090000
 DTEND;TZID=Europe/Paris:20261211T123000
 SUMMARY:Caste in India today
@@ -141,7 +128,7 @@ URL:https://www.sciencespo.fr/fr/evenements/caste-in-india-today/
 END:VEVENT
 BEGIN:VEVENT
 UID:a02b52395e9b@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261211T090000
 DTEND;TZID=Europe/Paris:20261211T120000
 SUMMARY:Isolement et contention en psychiatrie : un choix de politique publ
@@ -155,7 +142,7 @@ URL:https://www.sciencespo.fr/fr/evenements/isolement-et-contention-en-psyc
 END:VEVENT
 BEGIN:VEVENT
 UID:e0c82af955e5@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261211T100000
 DTEND;TZID=Europe/Paris:20261211T183000
 SUMMARY:International Conference : "ACCOUNTABILITY"
@@ -171,7 +158,7 @@ URL:https://www.sciencespo.fr/fr/evenements/international-conference-accoun
 END:VEVENT
 BEGIN:VEVENT
 UID:77314b184ad9@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261211T140000
 DTEND;TZID=Europe/Paris:20261211T153000
 SUMMARY:Long-problems? Nuclear waste and future generations
@@ -183,7 +170,7 @@ URL:https://www.sciencespo.fr/fr/evenements/long-problems-nuclear-waste-and
 END:VEVENT
 BEGIN:VEVENT
 UID:c7e931eec17b@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261214T170000
 DTEND;TZID=Europe/Paris:20261214T190000
 SUMMARY:Israeli Diaspora in a Time of Change – Identity\, Mobilization an
@@ -198,7 +185,7 @@ URL:https://www.sciencespo.fr/fr/evenements/israeli-diaspora-in-a-time-of-c
 END:VEVENT
 BEGIN:VEVENT
 UID:2a83b2e63323@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261214T180000
 DTEND;TZID=Europe/Paris:20261214T200000
 SUMMARY:Régimes politiques en transition au Moyen-Orient : perspectives co
@@ -216,7 +203,7 @@ URL:https://www.sciencespo.fr/fr/evenements/regimes-politiques-en-transitio
 END:VEVENT
 BEGIN:VEVENT
 UID:3fd63dbd1bb4@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261214T191500
 DTEND;TZID=Europe/Paris:20261214T204500
 SUMMARY:[Les Lundis du CEVIPOF] "Ce qui rassemble et ce qui divise les Fran
@@ -234,7 +221,7 @@ URL:https://www.sciencespo.fr/fr/evenements/les-lundis-du-cevipof-ce-qui-ra
 END:VEVENT
 BEGIN:VEVENT
 UID:f9ed614b3633@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261215T120000
 DTEND;TZID=Europe/Paris:20261215T133000
 SUMMARY:Constructing Legitimacy from Below
@@ -246,11 +233,11 @@ URL:https://www.sciencespo.fr/fr/evenements/constructing-legitimacy-from-be
 END:VEVENT
 BEGIN:VEVENT
 UID:ff61b9f67899@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261216T170000
 DTEND;TZID=Europe/Paris:20261216T180000
-SUMMARY:A Beleaguered Trump Faces a Democratic Congress Implications for th
- e Indo-Pacific
+SUMMARY:A Beleaguered Trump Faces a Democratic Congress : Implications for 
+ the Indo-Pacific
 DESCRIPTION:Online event organised as part of the Indo-Pacific Project.\nht
  tps://www.sciencespo.fr/fr/evenements/a-beleaguered-trump-faces-a-democrat
  ic-congress-implications-for-the-indo-pacific/
@@ -260,10 +247,10 @@ URL:https://www.sciencespo.fr/fr/evenements/a-beleaguered-trump-faces-a-dem
 END:VEVENT
 BEGIN:VEVENT
 UID:1ef29f6aa60e@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261217T090000
 DTEND;TZID=Europe/Paris:20261217T110000
-SUMMARY:The rule of law in South Asia
+SUMMARY:The Rule of Law in South Asia
 DESCRIPTION:In-person annual Conference of the Sciences Po South Asia Progr
  am\nhttps://www.sciencespo.fr/fr/evenements/the-rule-of-law-in-south-asia/
 LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
@@ -271,7 +258,7 @@ URL:https://www.sciencespo.fr/fr/evenements/the-rule-of-law-in-south-asia/
 END:VEVENT
 BEGIN:VEVENT
 UID:01c9c9c57e75@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261217T094500
 DTEND;TZID=Europe/Paris:20261217T114500
 SUMMARY:[Doctoral Research Day] Connecting Citizens and Politics: Mediation
@@ -283,7 +270,7 @@ URL:https://www.sciencespo.fr/fr/evenements/doctoral-research-days-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2dd3e450a411@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261217T160000
 DTEND;TZID=Europe/Paris:20261217T180000
 SUMMARY:Book discussion "Lebanon: Anatomy of a Collapse"
@@ -296,7 +283,7 @@ URL:https://www.sciencespo.fr/fr/evenements/book-discussion-lebanon-anatomy
 END:VEVENT
 BEGIN:VEVENT
 UID:715bc25f5dc2@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270108T160000
 DTEND;TZID=Europe/Paris:20270108T180000
 SUMMARY:Lancement de l'axe méthodes d'évaluations d’impacts du LIEPP: e
@@ -312,7 +299,7 @@ URL:https://www.sciencespo.fr/fr/evenements/lancement-de-l-axe-methodes-d-e
 END:VEVENT
 BEGIN:VEVENT
 UID:c3f91d5812f6@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270111T093000
 DTEND;TZID=Europe/Paris:20270111T113000
 SUMMARY:Democratic Commons: AI for Democracy
@@ -324,8 +311,25 @@ URL:https://www.sciencespo.fr/fr/evenements/democratic-commons-ai-for-democ
  racy/
 END:VEVENT
 BEGIN:VEVENT
+UID:4fd46b387d57@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;TZID=Europe/Paris:20270112T190000
+DTEND;TZID=Europe/Paris:20270112T210000
+SUMMARY:CERI-Cinéclub : Vesna de Rostislav Kirpičenko
+DESCRIPTION:Le CERI-Cinéclub\, organisé en collaboration avec le cinéma 
+ l'Entrepôt\, veut établir un pont entre le cinéma et les sciences humai
+ nes et sociales\, ouvert sur le monde entier. A travers des histoires part
+ iculières et des personnages ancrés dans la vie\, le cinéma fait appel 
+ naturellement à la sensibilité\, rendant ainsi plus intelligibles et acc
+ essibles des réalités humaines et sociales aussi…\nhttps://www.science
+ spo.fr/fr/evenements/ceri-cineclub-vesna-de-rostislav-kirpicenko/
+LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
+URL:https://www.sciencespo.fr/fr/evenements/ceri-cineclub-vesna-de-rostisla
+ v-kirpicenko/
+END:VEVENT
+BEGIN:VEVENT
 UID:435e50c4950f@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270122T083000
 DTEND;TZID=Europe/Paris:20270122T183000
 SUMMARY:Hackathon Démocratie et Environnement

@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2ce3899783b6@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Paris Ultrasound Workshop: De la théorie au montage expérimental 
- avancé et à l'analyse des données
-DESCRIPTION:Événements scientifiques\nhttps://institutducerveau.org/agend
- a/paris-ultrasound-workshop-theorie-au-montage-experimental-avance-et-lana
- lyse-donnees
-LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
-URL:https://institutducerveau.org/agenda/paris-ultrasound-workshop-theorie-
- au-montage-experimental-avance-et-lanalyse-donnees
-END:VEVENT
-BEGIN:VEVENT
 UID:4a7106657c5b@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261210T083000
 DTEND;TZID=Europe/Paris:20261210T180000
 SUMMARY:Journée d’histoire des neurosciences : La dégénérescence
@@ -51,7 +37,7 @@ URL:https://institutducerveau.org/agenda/journee-dhistoire-neurosciences-de
 END:VEVENT
 BEGIN:VEVENT
 UID:431f89179e8b@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261214T110000
 DTEND;TZID=Europe/Paris:20261214T120000
 SUMMARY:Conférences scientifiques : Danijela GREGUREC (en anglais)
@@ -63,7 +49,7 @@ URL:https://institutducerveau.org/agenda/conferences-scientifiques-danijela
 END:VEVENT
 BEGIN:VEVENT
 UID:bf480719d384@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270121T180000
 DTEND;TZID=Europe/Paris:20270121T190000
 SUMMARY:L'Illusion
@@ -74,7 +60,7 @@ URL:https://institutducerveau.org/agenda/lillusion
 END:VEVENT
 BEGIN:VEVENT
 UID:809d766e84d6@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270318T180000
 DTEND;TZID=Europe/Paris:20270318T190000
 SUMMARY:La dépression
@@ -85,7 +71,7 @@ URL:https://institutducerveau.org/agenda/depression
 END:VEVENT
 BEGIN:VEVENT
 UID:f63e4a8ea877@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270520T180000
 DTEND;TZID=Europe/Paris:20270520T190000
 SUMMARY:La mémoire dans tous ses états

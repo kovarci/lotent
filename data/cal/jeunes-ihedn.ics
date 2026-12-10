@@ -24,24 +24,10 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9465ad33be04@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;TZID=Europe/Paris:20261209T184500
-DTEND;TZID=Europe/Paris:20261209T204500
-SUMMARY:Table ronde sur les dépendances spatiales européennes et les levi
- ers d’autonomie stratégique
-DESCRIPTION:Table ronde\nhttps://www.jeunes-ihedn.org/events/table-ronde-su
- r-les-dependances-spatiales-europeennes-et-les-leviers-dautonomie-strategi
- que/
-LOCATION:Paris
-URL:https://www.jeunes-ihedn.org/events/table-ronde-sur-les-dependances-spa
- tiales-europeennes-et-les-leviers-dautonomie-strategique/
-END:VEVENT
-BEGIN:VEVENT
-UID:c8ba821ffdb4@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;TZID=Europe/Paris:20261209T193000
-DTEND;TZID=Europe/Paris:20261209T213000
+UID:735ef7390a2e@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;TZID=Europe/Paris:20270113T193000
+DTEND;TZID=Europe/Paris:20270113T213000
 SUMMARY:Popote Générale
 DESCRIPTION:Afterwork\nhttps://www.jeunes-ihedn.org/events/popote-generale-
  5/

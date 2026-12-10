@@ -6635,5 +6635,29 @@
   48.868266,
   2.375146
  ],
- "160 rue de vaugirard 75015 paris, 160 rue de vaugirard, 75015, paris": null
+ "160 rue de vaugirard 75015 paris, 160 rue de vaugirard, 75015, paris": [
+  48.843334,
+  2.3135
+ ],
+ "39 avenue georges bernanos 75005 paris": [
+  48.840093,
+  2.337512
+ ],
+ "28-01-01b (bâtiment 28 cfj) — institut pasteur, 25-28 rue du docteur roux, paris 15e": [
+  48.840778,
+  2.311264
+ ],
+ "ullmann auditorium (bâtiment monod building) — institut pasteur, 25-28 rue du docteur roux, paris 15e": [
+  48.840778,
+  2.311264
+ ],
+ "13 rue archangé, orsay": [
+  48.697525,
+  2.186467
+ ],
+ "afa 17 rue emile deutsch de la meurthe, paris": [],
+ "cité des sciences et de l'industrie - 30 avenue corentin cariou, paris": [
+  48.895752,
+  2.387976
+ ]
 }

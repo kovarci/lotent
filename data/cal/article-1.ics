@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7e93833d3a2a@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;TZID=Europe/Paris:20261208T183000
-DTEND;TZID=Europe/Paris:20261208T193000
-SUMMARY:WEBINAIRE : NEGOCIATION SALARIALE
-DESCRIPTION:Deux webinaires pour passer de la théorie à la pratique sur l
- a négociation salariale ! Rejoins - nous les mardis 8 et 15 décembre\, d
- e 18 h 30 à 19 h 30\, pour un parcours en deux temps animé par notre int
- ervenant Rami DEBBOUZ\nhttps://article1.my.salesforce-sites.com/AG_VFP_Qui
- z?cid=701IV00001pAsPX&id=a1NIV00000ByteP&base=base5&form=jeune
-LOCATION:En ligne
-URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001pAsP
- X&id=a1NIV00000ByteP&base=base5&form=jeune
-END:VEVENT
-BEGIN:VEVENT
 UID:9928b4b7d96e@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261209T180000
 DTEND;TZID=Europe/Paris:20261209T190000
 SUMMARY:National - Webinaire Agir pour le climat
@@ -56,7 +41,7 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001n1vX
 END:VEVENT
 BEGIN:VEVENT
 UID:55e349ce291c@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261209T181500
 DTEND;TZID=Europe/Paris:20261209T201500
 SUMMARY:Visite guidée du Louvre
@@ -68,22 +53,8 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001wcop
  x&id=a1NIV00000CXwfp&base=base5&form=jeune
 END:VEVENT
 BEGIN:VEVENT
-UID:cf36e851eb13@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;TZID=Europe/Paris:20261209T183000
-DTEND;TZID=Europe/Paris:20261209T210000
-SUMMARY:Visite du Musée du Louvre - en Nocturne
-DESCRIPTION:"Ces femmes qui nous regardent" : Viens visiter le Louvre avec 
- une médiation proposée par les supers bénévoles d'Art explora\nhttps:/
- /article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001tRYwh&id=a1NIV
- 00000CGFfJ&base=base5&form=jeune
-LOCATION:Paris
-URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001tRYw
- h&id=a1NIV00000CGFfJ&base=base5&form=jeune
-END:VEVENT
-BEGIN:VEVENT
 UID:2d4e5e4eded2@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261212T110000
 DTEND;TZID=Europe/Paris:20261212T130000
 SUMMARY:Les drôles de petites bêtes à la Philharmonie de Paris !
@@ -96,7 +67,7 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001yhJ2
 END:VEVENT
 BEGIN:VEVENT
 UID:279dba1ec8ed@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20261214T180000
 DTEND;TZID=Europe/Paris:20261214T190000
 SUMMARY:Webinaire Méthodologie
@@ -112,7 +83,7 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001pD9u
 END:VEVENT
 BEGIN:VEVENT
 UID:bb14f846e15d@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Paris - Stage IPESUP Noel 26
@@ -128,7 +99,7 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001timn
 END:VEVENT
 BEGIN:VEVENT
 UID:f5a3e257200c@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270104T180000
 DTEND;TZID=Europe/Paris:20270104T193000
 SUMMARY:BOOST MON CV
@@ -143,7 +114,7 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001pAsP
 END:VEVENT
 BEGIN:VEVENT
 UID:be179ab07ef3@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270113T180000
 DTEND;TZID=Europe/Paris:20270113T193000
 SUMMARY:BOOST MY RESUME
@@ -156,7 +127,7 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001pAsP
 END:VEVENT
 BEGIN:VEVENT
 UID:82b63b4f5dbc@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270113T183000
 DTEND;TZID=Europe/Paris:20270113T223000
 SUMMARY:Galette des binômes
@@ -170,7 +141,7 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001yKha
 END:VEVENT
 BEGIN:VEVENT
 UID:112704b18e40@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270114T183000
 DTEND;TZID=Europe/Paris:20270114T193000
 SUMMARY:Webinaire Gestion de Stress Session 1
@@ -183,7 +154,7 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001n0wy
 END:VEVENT
 BEGIN:VEVENT
 UID:cb33c13ece47@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270121T183000
 DTEND;TZID=Europe/Paris:20270121T193000
 SUMMARY:Webinaire Gestion de stress Session 2
@@ -195,8 +166,22 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001n1kH
  0&id=a1NIV00000BytT7&base=base5&form=jeune
 END:VEVENT
 BEGIN:VEVENT
+UID:e34a23c3b539@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;TZID=Europe/Paris:20270129T100000
+DTEND;TZID=Europe/Paris:20270129T210000
+SUMMARY:FORUM DES OPPORTUNITES - 29-01-2027 - 29-01-2027
+DESCRIPTION:Le Forum des opportunités est une journée dédiée aux rencon
+ tres entre jeunes et entreprises partenaires d’Article 1.\nhttps://artic
+ le1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001pDVOH&id=a1NIV00000B
+ yteP&base=base5&form=jeune
+LOCATION:National
+URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001pDVO
+ H&id=a1NIV00000ByteP&base=base5&form=jeune
+END:VEVENT
+BEGIN:VEVENT
 UID:c0f07056b6d2@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270129T100000
 DTEND;TZID=Europe/Paris:20270129T170000
 SUMMARY:CAMPUS INSERTION PROFESSIONNELLE
@@ -210,22 +195,8 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001pPYa
  6&id=a1NIV00000ByteP&base=base5&form=jeune
 END:VEVENT
 BEGIN:VEVENT
-UID:e34a23c3b539@paris-academique
-DTSTAMP:20261209T180012Z
-DTSTART;TZID=Europe/Paris:20270129T100000
-DTEND;TZID=Europe/Paris:20270129T210000
-SUMMARY:FORUM DES OPPORTUNITES - 29-01-2027 - 29-01-2027
-DESCRIPTION:Le Forum des opportunités est une journée dédiée aux rencon
- tres entre jeunes et entreprises partenaires d’Article 1.\nhttps://artic
- le1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001pDVOH&id=a1NIV00000B
- yteP&base=base5&form=jeune
-LOCATION:National
-URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001pDVO
- H&id=a1NIV00000ByteP&base=base5&form=jeune
-END:VEVENT
-BEGIN:VEVENT
 UID:4c89c5d7d96a@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270203T180000
 DTEND;TZID=Europe/Paris:20270203T190000
 SUMMARY:Ready set go
@@ -238,8 +209,22 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001r25Z
  G&id=a1NIV0000098qCL&base=base5&form=jeune
 END:VEVENT
 BEGIN:VEVENT
+UID:8e5919799c33@paris-academique
+DTSTAMP:20261210T193940Z
+DTSTART;TZID=Europe/Paris:20270301T183000
+DTEND;TZID=Europe/Paris:20270301T200000
+SUMMARY:BOOST MON ENTRETIEN
+DESCRIPTION:🔥 Prêt·e à cartonner ton entretien ? Ton entretien\, c’
+ est l’étape clé qui transforme une candidature en opportunité. Pas qu
+ estion de le laisser au hasard !\nhttps://article1.my.salesforce-sites.com
+ /AG_VFP_Quiz?cid=701IV00001pAsPZ&id=a1NIV00000ByteP&base=base5&form=jeune
+LOCATION:En ligne
+URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001pAsP
+ Z&id=a1NIV00000ByteP&base=base5&form=jeune
+END:VEVENT
+BEGIN:VEVENT
 UID:39b2174729ab@paris-academique
-DTSTAMP:20261209T180012Z
+DTSTAMP:20261210T193940Z
 DTSTART;TZID=Europe/Paris:20270331T180000
 DTEND;TZID=Europe/Paris:20270331T190000
 SUMMARY:Ready set go
