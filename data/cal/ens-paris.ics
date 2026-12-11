@@ -24,73 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:345dd9f690f7@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T090000
-DTEND;TZID=Europe/Paris:20261210T150000
-SUMMARY:Vente de Noël des éditions Rue d’Ulm
-DESCRIPTION:https://www.ens.psl.eu/agenda/vente-de-noel-des-editions-rue-d-
- ulm/2026-12-10t080000
-LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
-URL:https://www.ens.psl.eu/agenda/vente-de-noel-des-editions-rue-d-ulm/2026
- -12-10t080000
-END:VEVENT
-BEGIN:VEVENT
-UID:425dff2cd4dd@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T133000
-DTEND;TZID=Europe/Paris:20261210T180000
-SUMMARY:Jerome Rothenberg’s Zeitgeist (on the occasion of his 95th birthd
- ay)
-DESCRIPTION:https://www.ens.psl.eu/agenda/jerome-rothenberg-s-zeitgeist-occ
- asion-his-95th-birthday/2026-12-10t123000
-LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
-URL:https://www.ens.psl.eu/agenda/jerome-rothenberg-s-zeitgeist-occasion-hi
- s-95th-birthday/2026-12-10t123000
-END:VEVENT
-BEGIN:VEVENT
-UID:cb8a8860849f@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T140000
-DTEND;TZID=Europe/Paris:20261210T163000
-SUMMARY:Hors-tout et débordements : démarches d’émancipation du medium
-  photographique \; Présentation de l’atelier Georges Rousse par GEORGES
-  ROUSSE
-DESCRIPTION:ITEM — Institut des textes et manuscrits modernes\nhttps://ww
- w.item.ens.fr/aurele-crasson-item-ens-delphine-desveaux-collection-roger-v
- iollet-bhvp-hors-tout-et-debordements-demarches-demancipation-du-medium-ph
- otographique-presentation-de-l
-LOCATION:ENS\, 29 rue d'Ulm 75005 Paris. Salle Paul Langevin
-URL:https://www.item.ens.fr/aurele-crasson-item-ens-delphine-desveaux-colle
- ction-roger-viollet-bhvp-hors-tout-et-debordements-demarches-demancipation
- -du-medium-photographique-presentation-de-l
-END:VEVENT
-BEGIN:VEVENT
-UID:ac02c46f5f9b@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T160000
-DTEND;TZID=Europe/Paris:20261210T180000
-SUMMARY:Souveraineté : Entre métaphysiques\, théologies et politiques
-DESCRIPTION:https://www.ens.psl.eu/agenda/souverainete-entre-metaphysiques-
- theologies-et-politiques/2026-12-10t150000
-LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
-URL:https://www.ens.psl.eu/agenda/souverainete-entre-metaphysiques-theologi
- es-et-politiques/2026-12-10t150000
-END:VEVENT
-BEGIN:VEVENT
-UID:2ef95e97468f@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T170000
-DTEND;TZID=Europe/Paris:20261210T190000
-SUMMARY:Histoires de genre
-DESCRIPTION:https://www.ens.psl.eu/agenda/histoires-de-genre/2026-12-10t160
- 000
-LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
-URL:https://www.ens.psl.eu/agenda/histoires-de-genre/2026-12-10t160000
-END:VEVENT
-BEGIN:VEVENT
 UID:40492c5710a1@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Bourbaki et la théorie des catégories
@@ -100,8 +35,20 @@ LOCATION:ITEM (ENS-CNRS)\, 45 rue d'Ulm\, Paris 5e
 URL:https://www.item.ens.fr/bourbaki-et-la-theorie-des-categories
 END:VEVENT
 BEGIN:VEVENT
+UID:1fdcdbd6953e@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20261211T100000
+DTEND;TZID=Europe/Paris:20261211T120000
+SUMMARY:Transferts Culturels – Kulturtransfer – Intercultural Transfers
+DESCRIPTION:https://www.ens.psl.eu/agenda/transferts-culturels-kulturtransf
+ er-intercultural-transfers/2026-12-11t090000
+LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
+URL:https://www.ens.psl.eu/agenda/transferts-culturels-kulturtransfer-inter
+ cultural-transfers/2026-12-11t090000
+END:VEVENT
+BEGIN:VEVENT
 UID:7b76a31387b5@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261211T100000
 DTEND;TZID=Europe/Paris:20261211T120000
 SUMMARY:Émile Zola. Scènes d’une vie d’écrivain
@@ -113,20 +60,8 @@ URL:https://www.item.ens.fr/alain-pages-sorbonne-nouvelle-emile-zola-scenes
  -dune-vie-decrivain
 END:VEVENT
 BEGIN:VEVENT
-UID:1fdcdbd6953e@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261211T100000
-DTEND;TZID=Europe/Paris:20261211T120000
-SUMMARY:Transferts Culturels – Kulturtransfer – Intercultural Transfers
-DESCRIPTION:https://www.ens.psl.eu/agenda/transferts-culturels-kulturtransf
- er-intercultural-transfers/2026-12-11t090000
-LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
-URL:https://www.ens.psl.eu/agenda/transferts-culturels-kulturtransfer-inter
- cultural-transfers/2026-12-11t090000
-END:VEVENT
-BEGIN:VEVENT
 UID:94bff533d668@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261211T180000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Littérature et Cinéma chinois - Regards croisés entre texte et 
@@ -139,7 +74,7 @@ URL:https://www.ens.psl.eu/agenda/litterature-et-cinema-chinois-regards-cro
 END:VEVENT
 BEGIN:VEVENT
 UID:d525c2145b09@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Mission : retrouver les héroïnes oubliées !
@@ -151,7 +86,7 @@ URL:https://www.ens.psl.eu/agenda/mission-retrouver-les-heroines-oubliees/2
 END:VEVENT
 BEGIN:VEVENT
 UID:6bca89657f79@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261212T140000
 DTEND;TZID=Europe/Paris:20261212T170000
 SUMMARY:L’ENS au musée de Cluny - L'art à l'œuvre
@@ -162,8 +97,21 @@ URL:https://www.ens.psl.eu/agenda/l-ens-au-musee-de-cluny-l-art-l-oeuvre/20
  26-12-12t130000
 END:VEVENT
 BEGIN:VEVENT
+UID:185921b47d47@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20261215T090000
+DTEND;TZID=Europe/Paris:20261215T170000
+SUMMARY:La chimie au XIXe siècle : perspectives scientifiques\, historique
+ s et ontologiques
+DESCRIPTION:https://www.ens.psl.eu/agenda/la-chimie-au-xixe-siecle-perspect
+ ives-scientifiques-historiques-et-ontologiques/2026-12
+LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
+URL:https://www.ens.psl.eu/agenda/la-chimie-au-xixe-siecle-perspectives-sci
+ entifiques-historiques-et-ontologiques/2026-12
+END:VEVENT
+BEGIN:VEVENT
 UID:10b4437a4da5@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261215T123000
 DTEND;TZID=Europe/Paris:20261215T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -174,8 +122,20 @@ LOCATION:EHESS\, Centre de colloques\, Cours des humanités 93300 Aubervill
 URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
+UID:95c9a11eb696@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20261215T180000
+DTEND;TZID=Europe/Paris:20261215T200000
+SUMMARY:Existe-t-il une médecine européenne ?
+DESCRIPTION:https://www.ens.psl.eu/agenda/existe-t-il-une-medecine-europeen
+ ne/2026-12-15t170000
+LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
+URL:https://www.ens.psl.eu/agenda/existe-t-il-une-medecine-europeenne/2026-
+ 12-15t170000
+END:VEVENT
+BEGIN:VEVENT
 UID:6c9c6d0df75f@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261215T180000
 DTEND;TZID=Europe/Paris:20261215T200000
 SUMMARY:Présentation-débat-projection du livre "Histoire de l'art" (Seuil
@@ -188,7 +148,7 @@ URL:https://www.ens.psl.eu/agenda/presentation-debat-projection-du-livre-hi
 END:VEVENT
 BEGIN:VEVENT
 UID:a707d8443ba1@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261216T093000
 DTEND;TZID=Europe/Paris:20261216T113000
 SUMMARY:Michel Foucault\, émergence et actualité
@@ -199,8 +159,46 @@ URL:https://www.ens.psl.eu/agenda/michel-foucault-emergence-et-actualite/20
  26-12-16t083000
 END:VEVENT
 BEGIN:VEVENT
+UID:83d8822db736@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20261216T110000
+DTEND;TZID=Europe/Paris:20261216T120000
+SUMMARY:Federico Scavia\, raconte-moi le problème du relèvement des repr
+ ésentations galoisiennes !
+DESCRIPTION:| Soient p un nombre premier et F un corps. Khare et Serre ont 
+ posé la question suivante : est-ce que toute représentation continue mod
+ ulo p du groupe de Galois absolu de F se relève modulo p 2 ? Ils ont mont
+ ré que la réponse est positive pour les représentations de dimension 2.
+  Je montrerai comment l’étude des classes de cohomologie négligeables\
+ , au sens de Serre\, permet de construire\, pour…\nhttps://www.math.ens.
+ psl.eu/evenement/federico-scavia-raconte-moi-le-probleme-du-relevement-des
+ -representations-galoisiennes/
+LOCATION:Salle W toits du DMA\, ENS\, 45 rue d'Ulm\, Paris 5e
+URL:https://www.math.ens.psl.eu/evenement/federico-scavia-raconte-moi-le-pr
+ obleme-du-relevement-des-representations-galoisiennes/
+END:VEVENT
+BEGIN:VEVENT
+UID:97f63984f864@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20261216T131500
+DTEND;TZID=Europe/Paris:20261216T141500
+SUMMARY:Gaëtan Chenevier – L’hypothèse de Riemann\, ou l’analyse de
+ s nombres premiers
+DESCRIPTION:| L’hypothèse de Riemann a fait la une des médias ces derni
+ ères semaines. Vous avez peut-être des parents\, amis\, ou voisins\, qui
+  vous demandent ce qu’elle affirme\, et bien entendu\, « à quoi ça se
+ rt ? ». Le but de cet exposé sera de tenter de répondre à ces question
+ s\, en retraçant l’histoire de cette « hypothèse »\, d’Euler à no
+ s jours. Ajouter au calendrier Google Calendar iCalendar Outlook 365…\nh
+ ttps://www.math.ens.psl.eu/evenement/gaetan-chenevier-lhypothese-de-rieman
+ n-ou-lanalyse-des-nombres-premiers/
+LOCATION:ENS — amphi Galois\, 45 rue d'Ulm\, Paris
+URL:https://www.math.ens.psl.eu/evenement/gaetan-chenevier-lhypothese-de-ri
+ emann-ou-lanalyse-des-nombres-premiers/
+END:VEVENT
+BEGIN:VEVENT
 UID:4dcdb282b110@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261216T180000
 DTEND;TZID=Europe/Paris:20261216T200000
 SUMMARY:S’engager aujourd’hui dans les métiers de l’environnement ?
@@ -211,8 +209,19 @@ URL:https://www.ens.psl.eu/agenda/s-engager-aujourd-hui-dans-les-metiers-de
  -l-environnement/2026-12-16t170000
 END:VEVENT
 BEGIN:VEVENT
+UID:773b134f6c1f@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20261217T170000
+DTEND;TZID=Europe/Paris:20261217T200000
+SUMMARY:Histoires de genre
+DESCRIPTION:https://www.ens.psl.eu/agenda/histoires-de-genre/2026-12-17t160
+ 000
+LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
+URL:https://www.ens.psl.eu/agenda/histoires-de-genre/2026-12-17t160000
+END:VEVENT
+BEGIN:VEVENT
 UID:7881f56ed5cc@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261217T183000
 DTEND;TZID=Europe/Paris:20261217T203000
 SUMMARY:Les limites à la croissance des finances publiques : Etat capable 
@@ -225,7 +234,7 @@ URL:https://www.ens.psl.eu/agenda/les-limites-la-croissance-des-finances-pu
 END:VEVENT
 BEGIN:VEVENT
 UID:dc38423886ea@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261217T190000
 DTEND;TZID=Europe/Paris:20261217T204500
 SUMMARY:Construire des passerelles\, ouvrir l'École : soirée de soutien a
@@ -238,7 +247,7 @@ URL:https://www.ens.psl.eu/agenda/construire-des-passerelles-ouvrir-l-ecole
 END:VEVENT
 BEGIN:VEVENT
 UID:7461fa96b215@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261218T110000
 DTEND;TZID=Europe/Paris:20261218T120000
 SUMMARY:Automath! François Charles – Three examples of AI-assisted resea
@@ -257,8 +266,19 @@ URL:https://www.math.ens.psl.eu/evenement/automath-francois-charles-three-e
  -the-results/
 END:VEVENT
 BEGIN:VEVENT
+UID:a814832daf5e@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270104T170000
+DTEND;TZID=Europe/Paris:20270104T190000
+SUMMARY:Lectures lévinassiennes
+DESCRIPTION:https://www.ens.psl.eu/agenda/lectures-levinassiennes/2027-01-0
+ 4t160000
+LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
+URL:https://www.ens.psl.eu/agenda/lectures-levinassiennes/2027-01-04t160000
+END:VEVENT
+BEGIN:VEVENT
 UID:2271ef303705@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270105T123000
 DTEND;TZID=Europe/Paris:20270105T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -270,7 +290,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:3134ffdccb22@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270108T090000
 DTEND;TZID=Europe/Paris:20270108T173000
 SUMMARY:Journée Georges Bram 2027
@@ -282,7 +302,7 @@ URL:https://www.ens.psl.eu/agenda/journee-georges-bram-2027/2027-01-08t0800
 END:VEVENT
 BEGIN:VEVENT
 UID:8ea205fa18a8@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270111T100000
 DTEND;TZID=Europe/Paris:20270111T130000
 SUMMARY:Atelier Bergson 2026-2027
@@ -293,8 +313,20 @@ URL:https://www.ens.psl.eu/agenda/atelier-bergson-2026-2027/2027-01-11t0900
  00
 END:VEVENT
 BEGIN:VEVENT
+UID:d61455aa0def@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270115T100000
+DTEND;TZID=Europe/Paris:20270115T120000
+SUMMARY:Transferts Culturels – Kulturtransfer – Intercultural Transfers
+DESCRIPTION:https://www.ens.psl.eu/agenda/transferts-culturels-kulturtransf
+ er-intercultural-transfers/2027-01-15t090000
+LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
+URL:https://www.ens.psl.eu/agenda/transferts-culturels-kulturtransfer-inter
+ cultural-transfers/2027-01-15t090000
+END:VEVENT
+BEGIN:VEVENT
 UID:7df3ccb882ae@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270115T100000
 DTEND;TZID=Europe/Paris:20270115T120000
 SUMMARY:Conférence de Tanja Bosch (Université du Cap (UCT)
@@ -306,7 +338,7 @@ URL:https://www.ens.psl.eu/agenda/conference-de-tanja-bosch-universite-du-c
 END:VEVENT
 BEGIN:VEVENT
 UID:fd75aa2b1a7b@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270119T093000
 DTEND;TZID=Europe/Paris:20270119T123000
 SUMMARY:Helmut Abels – Diffuse Interface Models and their Sharp Interface
@@ -324,7 +356,7 @@ URL:https://www.math.ens.psl.eu/evenement/helmut-abels-universitat-regensbu
 END:VEVENT
 BEGIN:VEVENT
 UID:e63c91276537@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270119T123000
 DTEND;TZID=Europe/Paris:20270119T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -336,7 +368,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:7b054a057293@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270119T170000
 DTEND;TZID=Europe/Paris:20270119T190000
 SUMMARY:Présentation du n°63 de Genesis : « La Vie des œuvres »
@@ -348,7 +380,7 @@ URL:https://www.item.ens.fr/presentation-du-n63-de-genesis-la-vie-des-oeuvr
 END:VEVENT
 BEGIN:VEVENT
 UID:2f9fc0ec5d4f@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270121T090000
 DTEND;TZID=Europe/Paris:20270121T154500
 SUMMARY:Atelier Digit_Hum 2026
@@ -358,8 +390,32 @@ LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
 URL:https://www.ens.psl.eu/agenda/atelier-digithum-2026/2027-01-21t080000
 END:VEVENT
 BEGIN:VEVENT
+UID:f334de0c85ad@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270121T140000
+DTEND;TZID=Europe/Paris:20270121T183000
+SUMMARY:« Hors tout et débordements »
+DESCRIPTION:https://www.ens.psl.eu/agenda/hors-tout-et-debordements/2027-01
+ -21t130000
+LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
+URL:https://www.ens.psl.eu/agenda/hors-tout-et-debordements/2027-01-21t1300
+ 00
+END:VEVENT
+BEGIN:VEVENT
+UID:3faf7bce19b0@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270121T160000
+DTEND;TZID=Europe/Paris:20270121T180000
+SUMMARY:Souveraineté : Entre métaphysiques\, théologies et politiques
+DESCRIPTION:https://www.ens.psl.eu/agenda/souverainete-entre-metaphysiques-
+ theologies-et-politiques/2027-01-21t150000
+LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
+URL:https://www.ens.psl.eu/agenda/souverainete-entre-metaphysiques-theologi
+ es-et-politiques/2027-01-21t150000
+END:VEVENT
+BEGIN:VEVENT
 UID:7fcba8e324ae@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270121T160000
 DTEND;TZID=Europe/Paris:20270121T180000
 SUMMARY:Les environnements face au numérique
@@ -371,7 +427,7 @@ URL:https://www.ens.psl.eu/agenda/les-environnements-face-au-numerique/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:b268948dfb91@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270121T180000
 DTEND;TZID=Europe/Paris:20270121T200000
 SUMMARY:Cycle de conférences du CERES : Les environnements face au numéri
@@ -387,7 +443,7 @@ URL:https://ceres.ens.psl.eu/./?Cycle-de-conferences-du-CERES-2026-2027-Les
 END:VEVENT
 BEGIN:VEVENT
 UID:ffdbe012b2fc@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270122T100000
 DTEND;TZID=Europe/Paris:20270122T120000
 SUMMARY:D’où viennent les stylèmes naturalistes ?
@@ -399,8 +455,32 @@ URL:https://www.item.ens.fr/dominique-legallois-sorbonne-nouvelle-dou-vienn
  ent-les-stylemes-naturalistes
 END:VEVENT
 BEGIN:VEVENT
+UID:121843e18549@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270126T170000
+DTEND;TZID=Europe/Paris:20270126T190000
+SUMMARY:L’Histoire transnationale\, impériale et globale
+DESCRIPTION:https://www.ens.psl.eu/agenda/l-histoire-transnationale-imperia
+ le-et-globale/2027-01-26t160000
+LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
+URL:https://www.ens.psl.eu/agenda/l-histoire-transnationale-imperiale-et-gl
+ obale/2027-01-26t160000
+END:VEVENT
+BEGIN:VEVENT
+UID:a5fd3fc3e529@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270126T180000
+DTEND;TZID=Europe/Paris:20270126T200000
+SUMMARY:À nouvelle guerre\, nouveau soin ?
+DESCRIPTION:https://www.ens.psl.eu/agenda/nouvelle-guerre-nouveau-soin/2027
+ -01-26t170000
+LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
+URL:https://www.ens.psl.eu/agenda/nouvelle-guerre-nouveau-soin/2027-01-26t1
+ 70000
+END:VEVENT
+BEGIN:VEVENT
 UID:50b96e6e179f@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270127T160000
 DTEND;TZID=Europe/Paris:20270127T190000
 SUMMARY:Histoire de la médecine et de la santé : perspectives transnation
@@ -412,8 +492,20 @@ URL:https://www.ens.psl.eu/agenda/histoire-de-la-medecine-et-de-la-sante-pe
  rspectives-transnationales/2027-01-27t090000
 END:VEVENT
 BEGIN:VEVENT
+UID:8173a9ab9b4f@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270127T183000
+DTEND;TZID=Europe/Paris:20270127T200000
+SUMMARY:Romanticism across Borders
+DESCRIPTION:https://www.ens.psl.eu/agenda/romanticism-across-borders/2027-0
+ 1-27t173000
+LOCATION:ENS\, 45 rue d'Ulm\, Paris 5e
+URL:https://www.ens.psl.eu/agenda/romanticism-across-borders/2027-01-27t173
+ 000
+END:VEVENT
+BEGIN:VEVENT
 UID:a89400697c8d@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270128T160000
 DTEND;TZID=Europe/Paris:20270128T180000
 SUMMARY:Les Jeudis de l’Histoire et de la Philosophie des Sciences
@@ -425,7 +517,7 @@ URL:https://www.ens.psl.eu/agenda/les-jeudis-de-l-histoire-et-de-la-philoso
 END:VEVENT
 BEGIN:VEVENT
 UID:999266bf789d@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270129T160000
 DTEND;TZID=Europe/Paris:20270129T180000
 SUMMARY:« Possible\, puissance\, pouvoir : de l’ontologie au politique 
@@ -438,7 +530,7 @@ URL:https://www.ens.psl.eu/agenda/possible-puissance-pouvoir-de-l-ontologie
 END:VEVENT
 BEGIN:VEVENT
 UID:18d74e187473@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270202T093000
 DTEND;TZID=Europe/Paris:20270202T123000
 SUMMARY:Séminaire Analyse non linéaire et EDP : Alexander Kiselev (Duke U
@@ -452,7 +544,7 @@ URL:https://www.math.ens.psl.eu/evenement/alexander-kiselev-duke-university
 END:VEVENT
 BEGIN:VEVENT
 UID:f0564692556e@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270202T123000
 DTEND;TZID=Europe/Paris:20270202T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -464,7 +556,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:4ee3679e40a2@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Yves Chemla et Alba Pessini : « Les manuscrits de Jean-Claude Char
@@ -478,7 +570,7 @@ URL:https://www.item.ens.fr/yves-chemla-et-alba-pessini-les-manuscrits-de-j
 END:VEVENT
 BEGIN:VEVENT
 UID:a91ffaf3650e@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270208T090000
 DTEND;TZID=Europe/Paris:20270208T180000
 SUMMARY:Que peuvent les approches critiques de la psychiatrie ?
@@ -490,7 +582,7 @@ URL:https://www.ens.psl.eu/agenda/que-peuvent-les-approches-critiques-de-la
 END:VEVENT
 BEGIN:VEVENT
 UID:6cbfca8f4c46@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270216T123000
 DTEND;TZID=Europe/Paris:20270216T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -502,7 +594,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:5e27a8a58aaa@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270222T170000
 DTEND;TZID=Europe/Paris:20270222T190000
 SUMMARY:Olivier Cadiot (écrivain et traducteur) en dialogue avec Nathalie 
@@ -516,7 +608,7 @@ URL:https://www.item.ens.fr/olivier-cadiot-en-dialogue-avec-nathalie-koble-
 END:VEVENT
 BEGIN:VEVENT
 UID:71b3e6b68897@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270226T100000
 DTEND;TZID=Europe/Paris:20270226T120000
 SUMMARY:Marie Duval – « Dreyfus au théâtre et au cinéma : un héros o
@@ -529,7 +621,7 @@ URL:https://www.item.ens.fr/marie-duval-dreyfus-au-theatre-et-au-cinema-un-
 END:VEVENT
 BEGIN:VEVENT
 UID:6579c810570d@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270302T123000
 DTEND;TZID=Europe/Paris:20270302T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -541,7 +633,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:61cb6c4028cb@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270310T160000
 DTEND;TZID=Europe/Paris:20270310T180000
 SUMMARY:Michaël Ferrier\, Jean-Pierre Orban\, Jérôme Villeminoz : « L
@@ -554,7 +646,7 @@ URL:https://www.item.ens.fr/michael-ferrier-jean-pierre-orban-jerome-villem
 END:VEVENT
 BEGIN:VEVENT
 UID:53f71be14412@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270311T180000
 DTEND;TZID=Europe/Paris:20270311T200000
 SUMMARY:Cycle de conférences du CERES : Les environnements face au numéri
@@ -570,7 +662,7 @@ URL:https://ceres.ens.psl.eu/./?Cycle-de-conferences-du-CERES-2026-2027-Les
 END:VEVENT
 BEGIN:VEVENT
 UID:8f511442023e@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270312T160000
 DTEND;TZID=Europe/Paris:20270312T180000
 SUMMARY:« Y a-t-il une politique néoplatonicienne ? »
@@ -582,7 +674,7 @@ URL:https://www.ens.psl.eu/agenda/y-t-il-une-politique-neoplatonicienne/202
 END:VEVENT
 BEGIN:VEVENT
 UID:ca2d9349158f@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270316T093000
 DTEND;TZID=Europe/Paris:20270316T123000
 SUMMARY:Séminaire Analyse non linéaire et EDP : Pin Yu (Tsinghua Universi
@@ -595,7 +687,7 @@ URL:https://www.math.ens.psl.eu/evenement/pin-yu-tsinghua-university/
 END:VEVENT
 BEGIN:VEVENT
 UID:d2c40489bbff@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270316T123000
 DTEND;TZID=Europe/Paris:20270316T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -607,7 +699,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:d30e1064bd01@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270316T170000
 DTEND;TZID=Europe/Paris:20270316T190000
 SUMMARY:(sur Gustave Roud\, poète)
@@ -618,7 +710,7 @@ URL:https://www.item.ens.fr/sur-gustave-roud-poete
 END:VEVENT
 BEGIN:VEVENT
 UID:237e8600d282@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270318T180000
 DTEND;TZID=Europe/Paris:20270318T200000
 SUMMARY:Cycle de conférences du CERES : Les environnements face au numéri
@@ -634,7 +726,7 @@ URL:https://ceres.ens.psl.eu/./?Cycle-de-conferences-du-CERES-2026-2027-Les
 END:VEVENT
 BEGIN:VEVENT
 UID:ea618c01a3c1@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270326T100000
 DTEND;TZID=Europe/Paris:20270326T120000
 SUMMARY:Julia Daudet : Un siècle de vie littéraire
@@ -647,7 +739,7 @@ URL:https://www.item.ens.fr/anne-simone-pierre-dufief-universite-dangers-et
 END:VEVENT
 BEGIN:VEVENT
 UID:423bb4318dee@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270330T123000
 DTEND;TZID=Europe/Paris:20270330T143000
 SUMMARY:Séminaire Futurs écologiques
@@ -659,7 +751,7 @@ URL:https://ceres.ens.psl.eu/./?Seminaire-Futurs-ecologiques-768
 END:VEVENT
 BEGIN:VEVENT
 UID:cb868de7ebd4@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270401T090000
 DTEND;TZID=Europe/Paris:20270401T180000
 SUMMARY:Machiavel\, 500 ans après sa mort : entre républicanisme et démo
@@ -672,7 +764,7 @@ URL:https://www.ens.psl.eu/agenda/machiavel-500-ans-apres-sa-mort-entre-rep
 END:VEVENT
 BEGIN:VEVENT
 UID:e95bc09f8370@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270420T093000
 DTEND;TZID=Europe/Paris:20270420T123000
 SUMMARY:Séminaire Analyse non linéaire et EDP : Michael Goldman (École P
@@ -686,7 +778,7 @@ URL:https://www.math.ens.psl.eu/evenement/michael-goldman-ecole-polytechniq
 END:VEVENT
 BEGIN:VEVENT
 UID:921c238ed86a@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270421T160000
 DTEND;TZID=Europe/Paris:20270421T180000
 SUMMARY:Habib Tengour et Hervé Sanson : « Habib Tengour à l’œuvre » 
@@ -698,7 +790,7 @@ URL:https://www.item.ens.fr/habib-tengour-et-herve-sanson
 END:VEVENT
 BEGIN:VEVENT
 UID:3d9f390e2db2@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270422T180000
 DTEND;TZID=Europe/Paris:20270422T200000
 SUMMARY:Cycle de conférences du CERES : Les environnements face au numéri
@@ -714,7 +806,7 @@ URL:https://ceres.ens.psl.eu/./?Cycle-de-conferences-du-CERES-2026-2027-Les
 END:VEVENT
 BEGIN:VEVENT
 UID:ed7ead670914@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270423T100000
 DTEND;TZID=Europe/Paris:20270423T120000
 SUMMARY:La première version connue d’ Une vie de Maupassant. Les débuts
@@ -727,7 +819,7 @@ URL:https://www.item.ens.fr/antonia-fonyi-cnrs-genese-dune-vie-de-maupassan
 END:VEVENT
 BEGIN:VEVENT
 UID:af3ac93ede28@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270427T170000
 DTEND;TZID=Europe/Paris:20270427T190000
 SUMMARY:Belinda Cannone (romancière et essayiste)
@@ -738,7 +830,7 @@ URL:https://www.item.ens.fr/belinda-cannone-romanciere-et-essayiste
 END:VEVENT
 BEGIN:VEVENT
 UID:4706b2fc7b0c@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270518T093000
 DTEND;TZID=Europe/Paris:20270518T123000
 SUMMARY:Séminaire Analyse non linéaire et EDP : Louise Gassot (Universit
@@ -752,7 +844,7 @@ URL:https://www.math.ens.psl.eu/evenement/louise-gassot-universite-de-renne
 END:VEVENT
 BEGIN:VEVENT
 UID:dbc79e397f12@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270527T180000
 DTEND;TZID=Europe/Paris:20270527T200000
 SUMMARY:Cycle de conférences du CERES : Les environnements face au numéri
@@ -768,7 +860,7 @@ URL:https://ceres.ens.psl.eu/./?Cycle-de-conferences-du-CERES-2026-2027-Les
 END:VEVENT
 BEGIN:VEVENT
 UID:50ad2b156f5d@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270601T093000
 DTEND;TZID=Europe/Paris:20270601T123000
 SUMMARY:Séminaire Analyse non linéaire et EDP : Leonid Berlyand (Penn Sta
@@ -780,7 +872,7 @@ URL:https://www.math.ens.psl.eu/evenement/leonid-berlyand/
 END:VEVENT
 BEGIN:VEVENT
 UID:da96b7a614d7@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270608T170000
 DTEND;TZID=Europe/Paris:20270608T190000
 SUMMARY:Présentation du n°64 de Genesis : « Jeux vidéo »
@@ -791,7 +883,7 @@ URL:https://www.item.ens.fr/presentation-du-n64-de-genesis-jeux-video
 END:VEVENT
 BEGIN:VEVENT
 UID:1f472bb88620@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Journée sur les archives de Claude Chevalley
@@ -802,7 +894,7 @@ URL:https://www.item.ens.fr/journee-sur-les-archives-de-claude-chevalley
 END:VEVENT
 BEGIN:VEVENT
 UID:002bc0e4e2cc@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270622T093000
 DTEND;TZID=Europe/Paris:20270622T123000
 SUMMARY:Séminaire Analyse non linéaire et EDP : Mihaela Ifrim (University

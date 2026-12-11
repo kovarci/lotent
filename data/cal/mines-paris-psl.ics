@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:324b203b7f58@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261215T180000
 DTEND;TZID=Europe/Paris:20261215T193000
 SUMMARY:[Conférence] L’histoire de la bibliothèque de l’École des mi
@@ -41,19 +41,21 @@ URL:https://www.minesparis.psl.eu/blog/evenements/conference-lhistoire-de-l
 END:VEVENT
 BEGIN:VEVENT
 UID:ea261fc27487@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261216T140000
 DTEND;TZID=Europe/Paris:20261216T171500
-SUMMARY:[Colloque] Conseil Scientifique Think Smartgrids
-DESCRIPTION:https://www.minesparis.psl.eu/blog/evenements/colloque-conseil-
- scientifique-think-smartgrids/
+SUMMARY:[Colloque] L’électrification : le chemin vers la décarbonation
+DESCRIPTION:Le Conseil scientifique de Think Smartgrids organise son colloq
+ ue annuel le 16 décembre 2026 à Mines Paris – PSL\, autour des enjeux 
+ de l’électrificati...\nhttps://www.minesparis.psl.eu/blog/evenements/co
+ lloque-conseil-scientifique-think-smartgrids/
 LOCATION:Mines Paris – PSL\, 60 boulevard Saint-Michel\, Paris 6e
 URL:https://www.minesparis.psl.eu/blog/evenements/colloque-conseil-scientif
  ique-think-smartgrids/
 END:VEVENT
 BEGIN:VEVENT
 UID:c4012016e898@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[SECRE 2027] Colloque Situations Extrêmes\, Crise et Résilience
@@ -67,7 +69,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/secre-2027-colloque-situa
 END:VEVENT
 BEGIN:VEVENT
 UID:85077394c972@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270114T180000
 DTEND;TZID=Europe/Paris:20270114T200000
 SUMMARY:Rencontre autour du livre Informations toxiques – Sauvons le déb

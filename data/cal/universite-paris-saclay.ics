@@ -24,47 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d869064ec693@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T093000
-DTEND;TZID=Europe/Paris:20261210T123000
-SUMMARY:Assemblée Générale 2026 de la Graduate School Géosciences\, Cli
- mat\, Environnement\, Planètes
-DESCRIPTION:https://www.universite-paris-saclay.fr/evenements/assemblee-gen
- erale-2026-de-la-graduate-school-geosciences-climat-environnement-planetes
-LOCATION:Amphithéâtre Mégi - Bâtiment Chantal Claud - OVSQ — Universi
- té Paris-Saclay\, Gif-sur-Yvette
-URL:https://www.universite-paris-saclay.fr/evenements/assemblee-generale-20
- 26-de-la-graduate-school-geosciences-climat-environnement-planetes
-END:VEVENT
-BEGIN:VEVENT
-UID:22c310dfc131@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T120000
-DTEND;TZID=Europe/Paris:20261210T140000
-SUMMARY:Cartographier les inégalités de l’IA dans l’espace francophon
- e
-DESCRIPTION:https://www.universite-paris-saclay.fr/evenements/cartographier
- -les-inegalites-de-lia-dans-lespace-francophone
-LOCATION:ENS Paris Saclay — Université Paris-Saclay\, Gif-sur-Yvette
-URL:https://www.universite-paris-saclay.fr/evenements/cartographier-les-ine
- galites-de-lia-dans-lespace-francophone
-END:VEVENT
-BEGIN:VEVENT
-UID:619ac7bad439@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T190000
-DTEND;TZID=Europe/Paris:20261210T210000
-SUMMARY:Eurêkartes - Faut-il végétaliser les villes ?
-DESCRIPTION:https://www.universite-paris-saclay.fr/evenements/eurekartes-fa
- ut-il-vegetaliser-les-villes
-LOCATION:Drakkar Ludik' — Université Paris-Saclay\, Gif-sur-Yvette
-URL:https://www.universite-paris-saclay.fr/evenements/eurekartes-faut-il-ve
- getaliser-les-villes
-END:VEVENT
-BEGIN:VEVENT
 UID:bebea3d5292c@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261212T150000
 DTEND;TZID=Europe/Paris:20261212T170000
 SUMMARY:Le ciné-rencontre des enfants « Petit Malabar »\, 12 déc 2026 
@@ -78,7 +39,7 @@ URL:https://www.universite-paris-saclay.fr/evenements-de-lumen/le-cine-renc
 END:VEVENT
 BEGIN:VEVENT
 UID:7b493eea3559@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261213T120000
 DTEND;TZID=Europe/Paris:20261213T140000
 SUMMARY:L'orchestre du campus d'Orsay fête ses 50ans: quand musique et sci
@@ -92,7 +53,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/lorchestre-du-campus-
 END:VEVENT
 BEGIN:VEVENT
 UID:5cd4b0e68d31@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261214T120000
 DTEND;TZID=Europe/Paris:20261214T140000
 SUMMARY:SÉMINAIRE 14/12 - Les Lundis de l'IPSIT
@@ -105,7 +66,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/seminaire-14/12-les-l
 END:VEVENT
 BEGIN:VEVENT
 UID:d18631f9d83b@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261215T120000
 DTEND;TZID=Europe/Paris:20261215T140000
 SUMMARY:Concert-sandwich 15/12/26
@@ -117,7 +78,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/concert-sandwich-15/1
 END:VEVENT
 BEGIN:VEVENT
 UID:2b4798ca79ce@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261215T120000
 DTEND;TZID=Europe/Paris:20261215T140000
 SUMMARY:Festin du mardi midi : Zarlor
@@ -130,7 +91,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/festin-du-mardi-midi-
 END:VEVENT
 BEGIN:VEVENT
 UID:c5d7d8c73621@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261215T120000
 DTEND;TZID=Europe/Paris:20261215T140000
 SUMMARY:Café des LaboS Soutenables - CLASS
@@ -142,7 +103,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/cafe-des-labos-souten
 END:VEVENT
 BEGIN:VEVENT
 UID:42f7eec97a2c@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261215T120000
 DTEND;TZID=Europe/Paris:20261215T140000
 SUMMARY:Séance "Patrimoines et santé mentale : créer\, protéger\, prend
@@ -155,7 +116,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/seance-patrimoines-et
 END:VEVENT
 BEGIN:VEVENT
 UID:80e55467730b@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261216T120000
 DTEND;TZID=Europe/Paris:20261216T140000
 SUMMARY:Vaccination : info ou intox ? Démêlons le vrai du faux
@@ -167,7 +128,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/vaccination-info-ou-i
 END:VEVENT
 BEGIN:VEVENT
 UID:772ade4fc4ec@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261216T140000
 DTEND;TZID=Europe/Paris:20261216T160000
 SUMMARY:E-Conférence sur les Objectifs de Développement Durable : ODD n°
@@ -180,7 +141,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/e-conference-sur-les-
 END:VEVENT
 BEGIN:VEVENT
 UID:24498d07ae61@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261217T193000
 DTEND;TZID=Europe/Paris:20261217T213000
 SUMMARY:Yalda - soirée de poésie persane
@@ -193,7 +154,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/yalda-soiree-de-poesi
 END:VEVENT
 BEGIN:VEVENT
 UID:bcf07fb975de@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270104T090000
 DTEND;TZID=Europe/Paris:20270104T110000
 SUMMARY:Les inscriptions aux ateliers culturels sont ouvertes !
@@ -205,7 +166,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/les-inscriptions-aux-
 END:VEVENT
 BEGIN:VEVENT
 UID:9db53a3ceaac@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270107T140000
 DTEND;TZID=Europe/Paris:20270107T160000
 SUMMARY:CaféScience@CentraleSupélec
@@ -218,7 +179,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/cafesciencecentralesu
 END:VEVENT
 BEGIN:VEVENT
 UID:12e7ac6042a9@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270112T120000
 DTEND;TZID=Europe/Paris:20270112T140000
 SUMMARY:Parcours Valorisation : Nouvelle édition 2027
@@ -231,7 +192,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/parcours-valorisation
 END:VEVENT
 BEGIN:VEVENT
 UID:0c4d06ee9764@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270112T120000
 DTEND;TZID=Europe/Paris:20270112T140000
 SUMMARY:Péritopie 2
@@ -242,7 +203,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/peritopie-2-0
 END:VEVENT
 BEGIN:VEVENT
 UID:d7574b88ac3c@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270115T120000
 DTEND;TZID=Europe/Paris:20270115T140000
 SUMMARY:Conférence Hervé THIS "Nourrir la planète en 2050"
@@ -255,7 +216,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/conference-herve-nour
 END:VEVENT
 BEGIN:VEVENT
 UID:f91b000042ed@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270115T120000
 DTEND;TZID=Europe/Paris:20270115T140000
 SUMMARY:(Dé)phasé
@@ -266,7 +227,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/dephase
 END:VEVENT
 BEGIN:VEVENT
 UID:96b815b0114d@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270118T120000
 DTEND;TZID=Europe/Paris:20270118T140000
 SUMMARY:Café des LaboS Soutenables - CLASS
@@ -278,7 +239,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/cafe-des-labos-souten
 END:VEVENT
 BEGIN:VEVENT
 UID:ed3cddf39193@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270122T213000
 DTEND;TZID=Europe/Paris:20270122T233000
 SUMMARY:L'Afreubo joue aux jeux vidéos
@@ -291,7 +252,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/lafreubo-joue-aux-jeu
 END:VEVENT
 BEGIN:VEVENT
 UID:b6c52a47aa6a@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270123T120000
 DTEND;TZID=Europe/Paris:20270123T140000
 SUMMARY:À ma place
@@ -302,7 +263,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/ma-place
 END:VEVENT
 BEGIN:VEVENT
 UID:ecbc9028f51e@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270126T120000
 DTEND;TZID=Europe/Paris:20270126T140000
 SUMMARY:Étudier en entreprendre
@@ -313,8 +274,20 @@ URL:https://www.universite-paris-saclay.fr/evenements/etudier-en-entreprend
  re
 END:VEVENT
 BEGIN:VEVENT
+UID:2aeddf0a19bc@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270126T183000
+DTEND;TZID=Europe/Paris:20270126T203000
+SUMMARY:Scroll\, like\, repeat : sommes-nous tous devenus accros ?
+DESCRIPTION:https://www.universite-paris-saclay.fr/evenements-ufr-pharmacie
+ /scroll-repeat-sommes-nous-tous-devenus-accros
+LOCATION:En ligne — Université Paris-Saclay\, Gif-sur-Yvette
+URL:https://www.universite-paris-saclay.fr/evenements-ufr-pharmacie/scroll-
+ repeat-sommes-nous-tous-devenus-accros
+END:VEVENT
+BEGIN:VEVENT
 UID:6b55ff5d277b@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270126T200000
 DTEND;TZID=Europe/Paris:20270126T220000
 SUMMARY:Panaris
@@ -325,7 +298,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/panaris
 END:VEVENT
 BEGIN:VEVENT
 UID:362509c2315b@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270128T123000
 DTEND;TZID=Europe/Paris:20270128T143000
 SUMMARY:Le Rendez-vous des asso étudiantes
@@ -337,7 +310,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/le-rendez-vous-des-as
 END:VEVENT
 BEGIN:VEVENT
 UID:a106d35611d2@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270130T120000
 DTEND;TZID=Europe/Paris:20270130T140000
 SUMMARY:NoctiRaid 2027\, le raid multisport de l'université
@@ -350,7 +323,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/noctiraid-2027-le-rai
 END:VEVENT
 BEGIN:VEVENT
 UID:21d81c040b9c@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270130T213000
 DTEND;TZID=Europe/Paris:20270130T233000
 SUMMARY:Joseph Haydn La Création
@@ -363,7 +336,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/joseph-haydn-la-creat
 END:VEVENT
 BEGIN:VEVENT
 UID:26ddc40a2c39@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270204T120000
 DTEND;TZID=Europe/Paris:20270204T140000
 SUMMARY:Spectacle de Stand-Up 04/02/2027
@@ -375,7 +348,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/spectacle-de-stand-04
 END:VEVENT
 BEGIN:VEVENT
 UID:9137b22233be@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270205T120000
 DTEND;TZID=Europe/Paris:20270205T140000
 SUMMARY:ARRC électrique !
@@ -387,7 +360,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/arrc-electrique
 END:VEVENT
 BEGIN:VEVENT
 UID:e887d4e65d43@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270223T120000
 DTEND;TZID=Europe/Paris:20270223T140000
 SUMMARY:Concert-sandwich 23/02/27
@@ -399,7 +372,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/concert-sandwich-23/0
 END:VEVENT
 BEGIN:VEVENT
 UID:ea5a2aed247c@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270223T120000
 DTEND;TZID=Europe/Paris:20270223T140000
 SUMMARY:Café des LaboS Soutenables - CLASS
@@ -411,7 +384,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/cafe-des-labos-souten
 END:VEVENT
 BEGIN:VEVENT
 UID:de326a050e69@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270225T103000
 DTEND;TZID=Europe/Paris:20270225T123000
 SUMMARY:Réinventer demain dès aujourd'hui 2027
@@ -423,7 +396,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/reinventer-demain-des
 END:VEVENT
 BEGIN:VEVENT
 UID:2b21223d26da@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270302T120000
 DTEND;TZID=Europe/Paris:20270302T140000
 SUMMARY:Concert-sandwich 02/03/27
@@ -435,7 +408,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/concert-sandwich-02/0
 END:VEVENT
 BEGIN:VEVENT
 UID:19bdfc7eddbd@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270304T120000
 DTEND;TZID=Europe/Paris:20270304T140000
 SUMMARY:Relation shit
@@ -446,7 +419,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/relation-shit
 END:VEVENT
 BEGIN:VEVENT
 UID:fd2d0fb5e68f@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270309T120000
 DTEND;TZID=Europe/Paris:20270309T140000
 SUMMARY:Festin du mardi midi : Celles qui cherchent (extrait)
@@ -459,7 +432,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/festin-du-mardi-midi-
 END:VEVENT
 BEGIN:VEVENT
 UID:efa04bfc9907@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270309T200000
 DTEND;TZID=Europe/Paris:20270309T220000
 SUMMARY:Celles qui cherchent
@@ -471,7 +444,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/celles-qui-cherchent
 END:VEVENT
 BEGIN:VEVENT
 UID:4c334657eff2@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270316T120000
 DTEND;TZID=Europe/Paris:20270316T140000
 SUMMARY:Concert-sandwich 16/03/27
@@ -483,7 +456,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/concert-sandwich-16/0
 END:VEVENT
 BEGIN:VEVENT
 UID:2d924e09e851@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270316T120000
 DTEND;TZID=Europe/Paris:20270316T140000
 SUMMARY:La Vie de Recherche 2
@@ -495,7 +468,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/la-vie-de-recherche-2
 END:VEVENT
 BEGIN:VEVENT
 UID:b2816699157a@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270320T120000
 DTEND;TZID=Europe/Paris:20270320T140000
 SUMMARY:Dans ma paume
@@ -506,7 +479,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/dans-ma-paume
 END:VEVENT
 BEGIN:VEVENT
 UID:62e3072c2739@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270326T120000
 DTEND;TZID=Europe/Paris:20270326T140000
 SUMMARY:Turboccidance
@@ -517,7 +490,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/turboccidance
 END:VEVENT
 BEGIN:VEVENT
 UID:83e8fc582534@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270330T120000
 DTEND;TZID=Europe/Paris:20270330T140000
 SUMMARY:Péritopie 3
@@ -528,7 +501,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/peritopie-3
 END:VEVENT
 BEGIN:VEVENT
 UID:c0264a51cc03@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270420T120000
 DTEND;TZID=Europe/Paris:20270420T140000
 SUMMARY:Concert-sandwich 20/04/27
@@ -540,7 +513,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/concert-sandwich-20/0
 END:VEVENT
 BEGIN:VEVENT
 UID:8d75f7264ff0@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270420T120000
 DTEND;TZID=Europe/Paris:20270420T140000
 SUMMARY:Café des LaboS Soutenables - CLASS
@@ -552,7 +525,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/cafe-des-labos-souten
 END:VEVENT
 BEGIN:VEVENT
 UID:85d77b4245ee@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270420T120000
 DTEND;TZID=Europe/Paris:20270420T140000
 SUMMARY:La Vie de Recherche 3
@@ -564,7 +537,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/la-vie-de-recherche-3
 END:VEVENT
 BEGIN:VEVENT
 UID:5daf2ff2deba@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270423T210000
 DTEND;TZID=Europe/Paris:20270423T230000
 SUMMARY:Tous les Français
@@ -576,7 +549,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/tous-les-francais
 END:VEVENT
 BEGIN:VEVENT
 UID:2389c6a91c56@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270511T120000
 DTEND;TZID=Europe/Paris:20270511T140000
 SUMMARY:ExTRAS 3
@@ -587,7 +560,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/extras-3
 END:VEVENT
 BEGIN:VEVENT
 UID:551704bd932d@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270513T120000
 DTEND;TZID=Europe/Paris:20270513T140000
 SUMMARY:1 + 1 = INFINI
@@ -598,7 +571,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/1-1-infini
 END:VEVENT
 BEGIN:VEVENT
 UID:c465ec63dad4@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270522T120000
 DTEND;TZID=Europe/Paris:20270522T140000
 SUMMARY:Hommage à Beethoven
@@ -610,7 +583,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/hommage-beethoven
 END:VEVENT
 BEGIN:VEVENT
 UID:ff50816128e1@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270601T120000
 DTEND;TZID=Europe/Paris:20270601T140000
 SUMMARY:Péritopie 4
@@ -621,7 +594,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/peritopie-4
 END:VEVENT
 BEGIN:VEVENT
 UID:57e305d57eb2@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270608T120000
 DTEND;TZID=Europe/Paris:20270608T140000
 SUMMARY:Festin du mardi midi : Touch me I'm MIDI (extrait)
@@ -634,7 +607,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/festin-du-mardi-midi-
 END:VEVENT
 BEGIN:VEVENT
 UID:0a514d409b31@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270612T120000
 DTEND;TZID=Europe/Paris:20270612T140000
 SUMMARY:Touch me I'm MIDI
@@ -646,7 +619,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/touch-me-im-midi
 END:VEVENT
 BEGIN:VEVENT
 UID:46d0745a17ac@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270614T110000
 DTEND;TZID=Europe/Paris:20270614T130000
 SUMMARY:Junior Space Academy #4 - école d'été
@@ -659,7 +632,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/junior-space-academy-
 END:VEVENT
 BEGIN:VEVENT
 UID:05adb6f8f187@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270922T120000
 DTEND;TZID=Europe/Paris:20270922T140000
 SUMMARY:Nouvelle Troupe de l'Université Paris-Saclay

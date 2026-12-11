@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d5edb3d57245@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Un texte\, une aventure mathématique – « L’incomplétude de G
@@ -42,7 +42,7 @@ URL:https://moniledesciences.smartidf.services/agenda/9720/node%2F9720
 END:VEVENT
 BEGIN:VEVENT
 UID:d4fe77ca8f55@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Un texte\, une aventure mathématique – « Les transformations de
@@ -59,7 +59,7 @@ URL:https://moniledesciences.smartidf.services/agenda/9721/node%2F9721
 END:VEVENT
 BEGIN:VEVENT
 UID:7d988915b773@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Un texte\, une aventure mathématique – « Le problème des renco

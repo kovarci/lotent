@@ -24,22 +24,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:200ad1b5bf7d@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T180000
-DTEND;TZID=Europe/Paris:20261210T193000
-SUMMARY:Hippocrate à Constantinople : le Parisinus gr. 2144 et ses lecteur
- s à l'époque des Paléologues
-DESCRIPTION:Cycle de conférences EPHE – PSL / BnF.\nhttps://www.ephe.psl
- .eu/hippocrate-constantinople-le-parisinus-gr-2144-et-ses-lecteurs-lepoque
- -des-paleologues
+UID:55910df03d9f@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20261212T140000
+DTEND;TZID=Europe/Paris:20261212T160000
+SUMMARY:Avis de soutenance HDR - Guillaume BADY
+DESCRIPTION:Guillaume BADY présentera ses travaux en vue de l'obtention de
+  son habilitation à diriger des recherches (HDR).\nhttps://www.ephe.psl.e
+ u/avis-de-soutenance-hdr-guillaume-bady
 LOCATION:EPHE\, 4-14 rue Ferrus\, Paris 14e
-URL:https://www.ephe.psl.eu/hippocrate-constantinople-le-parisinus-gr-2144-
- et-ses-lecteurs-lepoque-des-paleologues
+URL:https://www.ephe.psl.eu/avis-de-soutenance-hdr-guillaume-bady
 END:VEVENT
 BEGIN:VEVENT
 UID:5b22d35de6d7@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261212T140000
 DTEND;TZID=Europe/Paris:20261212T160000
 SUMMARY:Avis de soutenance HDR - Emmanuelle VAGNON-CHUREAU
@@ -51,20 +49,8 @@ URL:https://www.ephe.psl.eu/avis-de-soutenance-hdr-emmanuelle-vagnon-churea
  u
 END:VEVENT
 BEGIN:VEVENT
-UID:55910df03d9f@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261212T140000
-DTEND;TZID=Europe/Paris:20261212T160000
-SUMMARY:Avis de soutenance HDR - Guillaume BADY
-DESCRIPTION:Guillaume BADY présentera ses travaux en vue de l'obtention de
-  son habilitation à diriger des recherches (HDR).\nhttps://www.ephe.psl.e
- u/avis-de-soutenance-hdr-guillaume-bady
-LOCATION:EPHE\, 4-14 rue Ferrus\, Paris 14e
-URL:https://www.ephe.psl.eu/avis-de-soutenance-hdr-guillaume-bady
-END:VEVENT
-BEGIN:VEVENT
 UID:5275315b8377@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261215T180000
 DTEND;TZID=Europe/Paris:20261215T200000
 SUMMARY:Medieval Jewish Magic: Models
@@ -75,7 +61,7 @@ URL:https://www.ephe.psl.eu/medieval-jewish-magic-models
 END:VEVENT
 BEGIN:VEVENT
 UID:17e703a4802d@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270129T100000
 DTEND;TZID=Europe/Paris:20270129T120000
 SUMMARY:Des montagnes à la ville. Formes et évolutions du paysage religie
@@ -89,7 +75,7 @@ URL:https://www.ephe.psl.eu/montagnes-ville-formes-evolutions-du-paysage-re
 END:VEVENT
 BEGIN:VEVENT
 UID:efa4460384ef@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270215T150000
 DTEND;TZID=Europe/Paris:20270215T170000
 SUMMARY:Le développement du capitalisme\, le mouvement de codification et 

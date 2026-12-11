@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:27d15dbbe8e7@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:PR[AI]RIE will be at NeurIPS Paris\, December 9-13
-DESCRIPTION:https://www.prairie-psai.fr/agenda/prairie-will-be-at-neurips-p
- aris-december-9-13/
-LOCATION:Palais des congrès – Paris
-URL:https://www.prairie-psai.fr/agenda/prairie-will-be-at-neurips-paris-dec
- ember-9-13/
-END:VEVENT
-BEGIN:VEVENT
 UID:d6c37327660e@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Recent Advances in Chemistry and AI
@@ -50,7 +38,7 @@ URL:https://www.prairie-psai.fr/agenda/recent-advances-in-chemistry-and-ai/
 END:VEVENT
 BEGIN:VEVENT
 UID:a5fac9fc983c@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261214T090000
 DTEND;TZID=Europe/Paris:20261214T183000
 SUMMARY:NeuroAIDialogues

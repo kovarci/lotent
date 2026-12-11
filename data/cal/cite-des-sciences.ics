@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:210330874c14@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:De la démonstration à la médiation des sciences
-DESCRIPTION:Colloque\nhttps://www.universcience.fr/fr/professionnels/remedi
- s/actualites/colloque-animation-scientifique
-LOCATION:Cité des sciences et de l'industrie\, 30 avenue Corentin-Cariou\,
-  Paris 19e
-URL:https://www.universcience.fr/fr/professionnels/remedis/actualites/collo
- que-animation-scientifique
-END:VEVENT
-BEGIN:VEVENT
 UID:00227a8acaa1@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261212T143000
 DTEND;TZID=Europe/Paris:20261212T163000
 SUMMARY:Les arcanes de la création
@@ -52,7 +39,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/animations-spectacles/conf
 END:VEVENT
 BEGIN:VEVENT
 UID:93ddb15311b1@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270109T143000
 DTEND;TZID=Europe/Paris:20270109T163000
 SUMMARY:Année 2026 en sciences : la rétrospective

@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8a1bb38da24d@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261209T120000
-DTEND;TZID=Europe/Paris:20261209T140000
-SUMMARY:Atelier-rencontre de l'IISMM "Changer d’alphabet. Turquie 1850-19
- 50"
-DESCRIPTION:Rencontre · Table ronde\nhttps://www.ehess.fr/jcms/302060_JEve
- nt/fr/atelier-rencontre-de-l-iismm-changer-d-alphabet-turquie-1850-1950
-LOCATION:EHESS\, 54 boulevard Raspail\, Paris 6e
-URL:https://www.ehess.fr/jcms/302060_JEvent/fr/atelier-rencontre-de-l-iismm
- -changer-d-alphabet-turquie-1850-1950
-END:VEVENT
-BEGIN:VEVENT
-UID:f41ef83512d7@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261209T183000
-DTEND;TZID=Europe/Paris:20261209T203000
-SUMMARY:Écologismes des guerres et des conflits au Moyen-Orient et en Méd
- iterranée
-DESCRIPTION:https://www.ehess.fr/jcms/319184_JEvent/fr/ecologismes-des-guer
- res-et-des-conflits-au-moyen-orient-et-en-mediterranee
-LOCATION:EHESS\, 54 boulevard Raspail\, Paris 6e
-URL:https://www.ehess.fr/jcms/319184_JEvent/fr/ecologismes-des-guerres-et-d
- es-conflits-au-moyen-orient-et-en-mediterranee
-END:VEVENT
-BEGIN:VEVENT
 UID:86b1986cf948@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261215T090000
 DTEND;TZID=Europe/Paris:20261215T110000
 SUMMARY:Les violences en milieux éducatifs : quelle histoire\, quelles act
@@ -62,5 +36,16 @@ DESCRIPTION:Journée d'études\nhttps://www.ehess.fr/jcms/268470_JEvent/fr/
 LOCATION:EHESS\, 54 boulevard Raspail\, Paris 6e
 URL:https://www.ehess.fr/jcms/268470_JEvent/fr/les-violences-en-milieux-edu
  catifs-quelle-histoire-quelles-actrices-et-acteurs-quels-enjeux
+END:VEVENT
+BEGIN:VEVENT
+UID:15803288af6c@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Exposition Bourdieu In Fieri
+DESCRIPTION:Exposition\nhttps://www.ehess.fr/jcms/332237_JEvent/fr/expositi
+ on-bourdieu-in-fieri
+LOCATION:EHESS\, 54 boulevard Raspail\, Paris 6e
+URL:https://www.ehess.fr/jcms/332237_JEvent/fr/exposition-bourdieu-in-fieri
 END:VEVENT
 END:VCALENDAR

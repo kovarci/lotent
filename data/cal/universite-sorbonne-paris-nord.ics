@@ -23,43 +23,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:d510e230022e@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:[Séance en visioconférence] Cours de bien-être – atelier respi
- ration
-DESCRIPTION:Le DAPS propose des séances de bien-être en visioconférence 
- pour favoriser la pratique d'une activité physique régulière et entrete
- nir une dynamique sportive au quotidien. Dans le cadre de ses séances de 
- bien-être\, le Département des activités physiques et sportives (DAPS) 
- propose un atelier respiration animé par Vincent Langard et Aurélien Mar
- chesi. Cette séance est accessible à distance via…\nhttps://www.univ-s
- pn.fr/events/seance-en-visioconference-cours-de-bien-etre-atelier-respirat
- ion-2/
-LOCATION:En visioconférence (Teams)\, Université Sorbonne Paris Nord\, 99
-  avenue Jean-Baptiste Clément\, Villetaneuse
-URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
- etre-atelier-respiration-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:8e321f3d92d6@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:[Séance en visioconférence] Cours de bien-être – abdos fessier
- s
-DESCRIPTION:Le DAPS propose des séances de bien-être en visioconférence 
- pour favoriser la pratique d'une activité physique régulière et entrete
- nir une dynamique sportive au quotidien. Dans le cadre de ses séances de 
- bien-être\, le Département des activités physiques et sportives (DAPS) 
- propose ce vendredi un cours d'abdos fessiers animé par Lobna Ben Niha. L
- e cours est accessible à distance via Microsoft…\nhttps://www.univ-spn.
- fr/events/seance-en-visioconference-cours-de-bien-etre-abdos-fessiers/
-LOCATION:En visioconférence (Teams)\, Université Sorbonne Paris Nord\, 99
-  avenue Jean-Baptiste Clément\, Villetaneuse
-URL:https://www.univ-spn.fr/events/seance-en-visioconference-cours-de-bien-
- etre-abdos-fessiers/
-END:VEVENT
 END:VCALENDAR

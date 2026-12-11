@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e9045aebdf04@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T142000
-DTEND;TZID=Europe/Paris:20261210T162000
-SUMMARY:Atelier - Concevoir son bénévolat
-DESCRIPTION:Organisé par Les Canaux — Appréhender la notion de Promesse
-  bénévole et ses avantages au regard de l’attractivité\, du bien-êtr
- e et de la fidélisation.Un atelier animé par Laure Bachelier de DEUX VIR
- GULE UN\nhttps://chiche.makesense.org/events/e/atelier-concevoir-son-benev
- olat-6ae1c3f8c579900008ad9d65
-LOCATION:6 Quai de la Seine\, 75019 Paris\, France
-URL:https://chiche.makesense.org/events/e/atelier-concevoir-son-benevolat-6
- ae1c3f8c579900008ad9d65
-END:VEVENT
-BEGIN:VEVENT
 UID:38836189993a@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261211T173000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Le Marché de Noël qui fait du bien des Canaux
@@ -56,7 +41,7 @@ URL:https://chiche.makesense.org/events/e/le-marche-de-noel-qui-fait-du-bie
 END:VEVENT
 BEGIN:VEVENT
 UID:a2248ad1814e@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261211T190000
 DTEND;TZID=Europe/Paris:20261211T210000
 SUMMARY:Soirée holiday party : Le MEETUP x maison de la Conversation
@@ -72,7 +57,7 @@ URL:https://chiche.makesense.org/events/e/soiree-holiday-party-le-meetup-x-
 END:VEVENT
 BEGIN:VEVENT
 UID:31234c1d9e30@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Culture & Language Exchange
@@ -84,7 +69,7 @@ URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:6f51f99080f5@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261214T164500
 DTEND;TZID=Europe/Paris:20261214T184500
 SUMMARY:[COMPLET] Le Pot du Nouveau Départ : engagez-vous pour une retrait
@@ -99,7 +84,7 @@ URL:https://chiche.makesense.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:f1f30096b6ac@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261214T174500
 DTEND;TZID=Europe/Paris:20261214T203000
 SUMMARY:Le Pot du Nouveau Départ : engagez-vous pour une retraite à taux 
@@ -116,7 +101,7 @@ URL:https://chiche.makesense.org/events/e/le-pot-du-nouveau-depart-engagez-
 END:VEVENT
 BEGIN:VEVENT
 UID:1db5edfc20e7@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Planet is the limit\, dans les coulisses des reportages WE DEMAIN
@@ -131,7 +116,7 @@ URL:https://chiche.makesense.org/events/e/planet-is-the-limit-dans-les-coul
 END:VEVENT
 BEGIN:VEVENT
 UID:06a34c136ae4@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261215T133000
 DTEND;TZID=Europe/Paris:20261215T143000
 SUMMARY:☕ Café Equilibra I Groupe de parole sur la parentalité : parent
@@ -148,7 +133,7 @@ URL:https://chiche.makesense.org/events/e/cafe-equilibra-i-groupe-de-parole
 END:VEVENT
 BEGIN:VEVENT
 UID:a495f3c2cf72@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261215T180000
 DTEND;TZID=Europe/Paris:20261215T200000
 SUMMARY:Laboratoire des conflictualités
@@ -163,7 +148,7 @@ URL:https://chiche.makesense.org/events/e/laboratoire-des-conflictualites-6
 END:VEVENT
 BEGIN:VEVENT
 UID:f21e0453b41b@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261215T190000
 DTEND;TZID=Europe/Paris:20261215T210000
 SUMMARY:Le pouvoir d'achat : baisse-t-il vraiment ?
@@ -179,7 +164,7 @@ URL:https://chiche.makesense.org/events/e/le-pouvoir-dachat-baisse-t-il-vra
 END:VEVENT
 BEGIN:VEVENT
 UID:897a6dc08499@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Formaliser et prendre confiance en son projet entrepreneurial 📍P
@@ -195,7 +180,7 @@ URL:https://chiche.makesense.org/events/e/formaliser-et-prendre-confiance-e
 END:VEVENT
 BEGIN:VEVENT
 UID:ce499bbda6a4@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Partie du Jeu de l'Entraide (version sur table) à Paris
@@ -211,7 +196,7 @@ URL:https://chiche.makesense.org/events/e/partie-du-jeu-de-lentraide-versio
 END:VEVENT
 BEGIN:VEVENT
 UID:fac51d238ecf@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261216T190000
 DTEND;TZID=Europe/Paris:20261216T213000
 SUMMARY:Cercle Nayoki - cercle de parole en mixité
@@ -224,5 +209,68 @@ DESCRIPTION:Organisé par Maison de la Conversation — Un moment d’écha
 LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
 URL:https://chiche.makesense.org/events/e/cercle-nayoki-cercle-de-parole-en
  -mixite-6b1697aef2b8b10007382853
+END:VEVENT
+BEGIN:VEVENT
+UID:fe02cc0e81b2@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20261216T200000
+DTEND;TZID=Europe/Paris:20261216T220000
+SUMMARY:Mouvement Organique
+DESCRIPTION:Organisé par Maison de la Conversation — Une exploration du 
+ corps\, de l’espace et de l’autre à travers des mouvements fluides et
+  intuitifs afin d’éveiller sa sensibilité corporelle.Au quotidien\, no
+ us utilisons notre corps de façon mécanique\, sans penser à son état\n
+ https://chiche.makesense.org/events/e/mouvement-organique-6b169ca2f2b8b100
+ 07385089
+LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
+URL:https://chiche.makesense.org/events/e/mouvement-organique-6b169ca2f2b8b
+ 10007385089
+END:VEVENT
+BEGIN:VEVENT
+UID:bef654672ef3@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Boulot\, recherche d'emploi… et le bien-être dans tout ça ?
+DESCRIPTION:Organisé par Facettes — ✍🏻 Raphaël Gagnu\, psychologue
+  spécialisé en santé au travail\, nous accompagne pour explorer la plac
+ e du travail\, des études et de la recherche d’emploi dans nos vies\, e
+ t ce que ces expériences nous font vivre.🧰 Pas besoin de se raconter\n
+ https://chiche.makesense.org/events/e/boulot-recherche-demploi-et-le-bien-
+ etre-dans-tout-ca-6b1a7cafa3d05e0007750b18
+LOCATION:6 Av. Jean Jaurès\, 92240 Malakoff\, France
+URL:https://chiche.makesense.org/events/e/boulot-recherche-demploi-et-le-bi
+ en-etre-dans-tout-ca-6b1a7cafa3d05e0007750b18
+END:VEVENT
+BEGIN:VEVENT
+UID:d5aa4f3cfd5f@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Enfants de Don Quichotte (acte 1) - projection anniversaire
+DESCRIPTION:Organisé par Olivier Launay — Le 26 octobre 2006\, Augustin 
+ Legrand et Pascal Oumaklouf\, simples citoyens\, décident de vivre dans l
+ a rue\, au plus proche des sans-abris\, afin de les fédérer et de les am
+ ener à exiger le respect de leurs droits fondamentaux. Le Canal Saint-Mar
+ tin\nhttps://chiche.makesense.org/events/e/enfants-de-don-quichotte-acte-1
+ -projection-anniversaire-6b16c1cbf2b8b10007397148
+LOCATION:83 Bd Ornano\, 75018 Paris\, France
+URL:https://chiche.makesense.org/events/e/enfants-de-don-quichotte-acte-1-p
+ rojection-anniversaire-6b16c1cbf2b8b10007397148
+END:VEVENT
+BEGIN:VEVENT
+UID:b5bfeb22ad02@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20261219T143000
+DTEND;TZID=Europe/Paris:20261219T163000
+SUMMARY:Lettres en Soi – atelier d’écriture créative
+DESCRIPTION:Organisé par Maison de la Conversation — ATELIER D'ÉCRITURE
+  CRÉATIVE POUR EXPLORER VOTRE IMAGINATION ET EXPRIMER VOS ÉMOTIONS. EN P
+ ETIT GROUPE BIENVEILLANT\, AUTOUR DE THÉMATIQUES. Et si la conversation s
+ e faisait aussi par l'écrit ?\nhttps://chiche.makesense.org/events/e/lett
+ res-en-soi-atelier-decriture-creative-6b16b59af2b8b10007390812
+LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
+URL:https://chiche.makesense.org/events/e/lettres-en-soi-atelier-decriture-
+ creative-6b16b59af2b8b10007390812
 END:VEVENT
 END:VCALENDAR

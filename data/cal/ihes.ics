@@ -24,56 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:81d34b604e72@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T100000
-DTEND;TZID=Europe/Paris:20261210T120000
-SUMMARY:Two Applications of the Arithmetic Margulis Lemma
-DESCRIPTION:This course has two parts. In the first we will define a genera
- l notion of integer point in a higher Teichmüller space and two invariant
- s thereof\, the arithmetic dimension and the arithmetic height. The aim is
-  to show finiteness\, modulo the mapping class group action\, of the numbe
- r of integer points for which both invariants are bounded. In the second p
- art we will give the main steps leading to…\nhttps://indico.math.cnrs.fr
- /event/17634/
-LOCATION:IHES
-URL:https://indico.math.cnrs.fr/event/17634/
-END:VEVENT
-BEGIN:VEVENT
-UID:c520063dfea7@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T144500
-DTEND;TZID=Europe/Paris:20261210T160000
-SUMMARY:Constructing Symmetric Boundaries
-DESCRIPTION:Take a collection of 2d free fermions\, and pick an anomaly-fre
- e symmetry G. Does there exist a boundary preserving G? And what happens w
- hen we bounce fermions off it? These questions are important for defining 
- 't Hooft lines in 4d gauge theories\, and for describing the low-energy ph
- ysics of fermions scattering off a magnetic monopole. In this talk I'll gi
- ve a general construction of many such…\nhttps://indico.math.cnrs.fr/eve
- nt/17912/
-LOCATION:IHES
-URL:https://indico.math.cnrs.fr/event/17912/
-END:VEVENT
-BEGIN:VEVENT
-UID:85d96d0b4cd5@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T190000
-DTEND;TZID=Europe/Paris:20261210T230000
-SUMMARY:Fête de fin d'année - End-of-Year Party
-DESCRIPTION:Vos conjoints sont les bienvenus ! Toutefois\, le CCMJS ne pouv
- ant accueillir que 80 personnes et afin de permettre au plus grand nombre 
- de collègues de participer\, nous vous remercions de ne venir accompagné
- (e) que si cela vous tient particulièrement à cœur. Merci pour votre co
- mpréhension. Your partners are welcome! However\, as the CCMJS can only h
- old 80 people\, and to allow as many colleagues…\nhttps://indico.math.cn
- rs.fr/event/17794/
-LOCATION:IHES
-URL:https://indico.math.cnrs.fr/event/17794/
-END:VEVENT
-BEGIN:VEVENT
 UID:f89e39438b36@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261214T140000
 DTEND;TZID=Europe/Paris:20261214T151500
 SUMMARY:Bowditch Representations in Hyperbolic Spaces
@@ -89,7 +41,7 @@ URL:https://indico.math.cnrs.fr/event/17919/
 END:VEVENT
 BEGIN:VEVENT
 UID:743924798449@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261214T160000
 DTEND;TZID=Europe/Paris:20261214T171500
 SUMMARY:Around a Conjecture of Michel Duflo
@@ -104,8 +56,24 @@ LOCATION:IHES
 URL:https://indico.math.cnrs.fr/event/17920/
 END:VEVENT
 BEGIN:VEVENT
+UID:4f85049be1c8@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20261215T110000
+DTEND;TZID=Europe/Paris:20261215T123000
+SUMMARY:Perspectives on Stratified Homotopy Theory
+DESCRIPTION:Historically speaking\, one of the original aims of stratified 
+ homotopy theory was to develop a homotopy theory that retains the finer in
+ formation encoded by the strata and their interactions in classical geomet
+ ric examples of stratified spaces. More recently\, the emphasis has shifte
+ d towards the exodromical perspective: stratified homotopy theory should b
+ e to constructible higher sheaves what…\nhttps://indico.math.cnrs.fr/eve
+ nt/18045/
+LOCATION:IHES
+URL:https://indico.math.cnrs.fr/event/18045/
+END:VEVENT
+BEGIN:VEVENT
 UID:bd1701d69489@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261217T110000
 DTEND;TZID=Europe/Paris:20261217T123000
 SUMMARY:Algebraic Theory of Indefinite Theta Functions
@@ -121,7 +89,7 @@ URL:https://indico.math.cnrs.fr/event/17585/
 END:VEVENT
 BEGIN:VEVENT
 UID:d6fe09266af5@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270119T111500
 DTEND;TZID=Europe/Paris:20270119T121500
 SUMMARY:Dynamiques en temps long pour l’équation de Benjamin-Ono
@@ -132,7 +100,7 @@ URL:https://indico.math.cnrs.fr/event/17989/
 END:VEVENT
 BEGIN:VEVENT
 UID:80927246fed2@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270119T133000
 DTEND;TZID=Europe/Paris:20270119T143000
 SUMMARY:Homogenization by Collision Geometry: Boltzmann Equation and Hard S
@@ -144,7 +112,7 @@ URL:https://indico.math.cnrs.fr/event/17990/
 END:VEVENT
 BEGIN:VEVENT
 UID:d30769788994@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270119T150000
 DTEND;TZID=Europe/Paris:20270119T160000
 SUMMARY:Rigidity Results in Multi-Bubble Dynamics for Energy-Critical Heat 
@@ -156,7 +124,7 @@ URL:https://indico.math.cnrs.fr/event/17991/
 END:VEVENT
 BEGIN:VEVENT
 UID:cbd8d0b9edde@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270531T093000
 DTEND;TZID=Europe/Paris:20270531T113000
 SUMMARY:French-Japanese Conference on Arithmetic Geometry in Honor of Takes
@@ -173,7 +141,7 @@ URL:https://indico.math.cnrs.fr/event/15993/
 END:VEVENT
 BEGIN:VEVENT
 UID:f84116d45349@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270705T083000
 DTEND;TZID=Europe/Paris:20270705T103000
 SUMMARY:2027 IHES Summer School - Local Systems in Algebraic Geometry

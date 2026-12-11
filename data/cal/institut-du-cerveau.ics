@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4a7106657c5b@paris-academique
-DTSTAMP:20261210T193940Z
-DTSTART;TZID=Europe/Paris:20261210T083000
-DTEND;TZID=Europe/Paris:20261210T180000
-SUMMARY:Journée d’histoire des neurosciences : La dégénérescence
-DESCRIPTION:Conférences Sciences\, art et culture\nhttps://institutducerve
- au.org/agenda/journee-dhistoire-neurosciences-degenerescence
-LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
-URL:https://institutducerveau.org/agenda/journee-dhistoire-neurosciences-de
- generescence
-END:VEVENT
-BEGIN:VEVENT
 UID:431f89179e8b@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20261214T110000
 DTEND;TZID=Europe/Paris:20261214T120000
 SUMMARY:Conférences scientifiques : Danijela GREGUREC (en anglais)
@@ -48,8 +36,32 @@ URL:https://institutducerveau.org/agenda/conferences-scientifiques-danijela
  -gregurec-en-anglais
 END:VEVENT
 BEGIN:VEVENT
+UID:2ea39af86894@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270111T110000
+DTEND;TZID=Europe/Paris:20270111T120000
+SUMMARY:Conférences scientifiques : Antoine ADAMANTADIS (en anglais)
+DESCRIPTION:Événements scientifiques\nhttps://institutducerveau.org/agend
+ a/conferences-scientifiques-antoine-adamantadis-en-anglais
+LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
+URL:https://institutducerveau.org/agenda/conferences-scientifiques-antoine-
+ adamantadis-en-anglais
+END:VEVENT
+BEGIN:VEVENT
+UID:4c8ea5347ade@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270118T110000
+DTEND;TZID=Europe/Paris:20270118T120000
+SUMMARY:Conférences scientifiques : Malik GHALLAB (en anglais)
+DESCRIPTION:Événements scientifiques\nhttps://institutducerveau.org/agend
+ a/conferences-scientifiques-malik-ghallab-en-anglais
+LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
+URL:https://institutducerveau.org/agenda/conferences-scientifiques-malik-gh
+ allab-en-anglais
+END:VEVENT
+BEGIN:VEVENT
 UID:bf480719d384@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270121T180000
 DTEND;TZID=Europe/Paris:20270121T190000
 SUMMARY:L'Illusion
@@ -59,8 +71,56 @@ LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
 URL:https://institutducerveau.org/agenda/lillusion
 END:VEVENT
 BEGIN:VEVENT
+UID:45e6dc338b4e@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270125T110000
+DTEND;TZID=Europe/Paris:20270125T120000
+SUMMARY:Conférences scientifiques : Anna LASORELLA (en anglais)
+DESCRIPTION:Événements scientifiques\nhttps://institutducerveau.org/agend
+ a/conferences-scientifiques-anna-lasorella-en-anglais
+LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
+URL:https://institutducerveau.org/agenda/conferences-scientifiques-anna-las
+ orella-en-anglais
+END:VEVENT
+BEGIN:VEVENT
+UID:23af9895744a@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270201T110000
+DTEND;TZID=Europe/Paris:20270201T120000
+SUMMARY:Conférences scientifiques : Anna WILLIAMS (en anglais)
+DESCRIPTION:Événements scientifiques\nhttps://institutducerveau.org/agend
+ a/conferences-scientifiques-anna-williams-en-anglais
+LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
+URL:https://institutducerveau.org/agenda/conferences-scientifiques-anna-wil
+ liams-en-anglais
+END:VEVENT
+BEGIN:VEVENT
+UID:0075484c945c@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270301T110000
+DTEND;TZID=Europe/Paris:20270301T120000
+SUMMARY:Conférences scientifiques : Laura SILVEIRA MORIYAMA (en anglais)
+DESCRIPTION:Événements scientifiques\nhttps://institutducerveau.org/agend
+ a/conferences-scientifiques-laura-silveira-moriyama-en-anglais
+LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
+URL:https://institutducerveau.org/agenda/conferences-scientifiques-laura-si
+ lveira-moriyama-en-anglais
+END:VEVENT
+BEGIN:VEVENT
+UID:e9059054dd63@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270308T110000
+DTEND;TZID=Europe/Paris:20270308T120000
+SUMMARY:Conférences scientifiques : Peter SCHEIFFELE (en anglais)
+DESCRIPTION:Événements scientifiques\nhttps://institutducerveau.org/agend
+ a/conferences-scientifiques-peter-scheiffele-en-anglais
+LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
+URL:https://institutducerveau.org/agenda/conferences-scientifiques-peter-sc
+ heiffele-en-anglais
+END:VEVENT
+BEGIN:VEVENT
 UID:809d766e84d6@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270318T180000
 DTEND;TZID=Europe/Paris:20270318T190000
 SUMMARY:La dépression
@@ -70,8 +130,20 @@ LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
 URL:https://institutducerveau.org/agenda/depression
 END:VEVENT
 BEGIN:VEVENT
+UID:c8258bf4d7fb@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270420T094500
+DTEND;TZID=Europe/Paris:20270420T120000
+SUMMARY:Conférence Les matinales de l'Institut du Cerveau : la dépression
+DESCRIPTION:Matinales de l'Institut du Cerveau\nhttps://institutducerveau.o
+ rg/agenda/conference-matinales-linstitut-cerveau-depression
+LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
+URL:https://institutducerveau.org/agenda/conference-matinales-linstitut-cer
+ veau-depression
+END:VEVENT
+BEGIN:VEVENT
 UID:f63e4a8ea877@paris-academique
-DTSTAMP:20261210T193940Z
+DTSTAMP:20261211T204818Z
 DTSTART;TZID=Europe/Paris:20270520T180000
 DTEND;TZID=Europe/Paris:20270520T190000
 SUMMARY:La mémoire dans tous ses états
@@ -79,5 +151,45 @@ DESCRIPTION:Conférences Sciences\, art et culture\nhttps://institutducerve
  au.org/agenda/memoire-dans-tous-ses-etats
 LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
 URL:https://institutducerveau.org/agenda/memoire-dans-tous-ses-etats
+END:VEVENT
+BEGIN:VEVENT
+UID:ab02a8936822@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20270624T094500
+DTEND;TZID=Europe/Paris:20270624T120000
+SUMMARY:Conférence Les matinales de l'Institut du Cerveau : les tumeurs c
+ érébrales malignes
+DESCRIPTION:Matinales de l'Institut du Cerveau\nhttps://institutducerveau.o
+ rg/agenda/conference-matinales-linstitut-cerveau-tumeurs-cerebrales-malign
+ es
+LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
+URL:https://institutducerveau.org/agenda/conference-matinales-linstitut-cer
+ veau-tumeurs-cerebrales-malignes
+END:VEVENT
+BEGIN:VEVENT
+UID:89f91d2e164c@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20271005T094500
+DTEND;TZID=Europe/Paris:20271005T120000
+SUMMARY:Conférence Les matinales de l'Institut du Cerveau : le sommeil\, r
+ évélateur de maladies neurodégénératives
+DESCRIPTION:Matinales de l'Institut du Cerveau\nhttps://institutducerveau.o
+ rg/agenda/conference-matinales-linstitut-cerveau-sommeil-revelateur-maladi
+ es-neurodegeneratives
+LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
+URL:https://institutducerveau.org/agenda/conference-matinales-linstitut-cer
+ veau-sommeil-revelateur-maladies-neurodegeneratives
+END:VEVENT
+BEGIN:VEVENT
+UID:d54c550acb78@paris-academique
+DTSTAMP:20261211T204818Z
+DTSTART;TZID=Europe/Paris:20271130T094500
+DTEND;TZID=Europe/Paris:20271130T120000
+SUMMARY:Conférence Les matinales de l'Institut du Cerveau
+DESCRIPTION:Matinales de l'Institut du Cerveau\nhttps://institutducerveau.o
+ rg/agenda/conference-matinales-linstitut-cerveau
+LOCATION:Institut du Cerveau\, 47 boulevard de l'Hôpital\, Paris 13e
+URL:https://institutducerveau.org/agenda/conference-matinales-linstitut-cer
+ veau
 END:VEVENT
 END:VCALENDAR
