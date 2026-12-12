@@ -24,38 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2dc5cb3bd409@paris-academique
-DTSTAMP:20261212T092228Z
-DTSTART;TZID=Europe/Paris:20261211T083000
-DTEND;TZID=Europe/Paris:20261211T163000
-SUMMARY:Hydrogène décarboné : quel marché ? Quelle régulation ?
-DESCRIPTION:Colloque le 11 décembre à Dauphine sur le marché et la régu
- lation de l’hydrogène décarboné\, avec l’AFDEN et les acteurs de la
-  filière.\nhttps://dauphine.psl.eu/dauphine/media-et-communication/articl
- e/hydrogene-decarbone-quel-marche-quelle-regulation
-LOCATION:Université Paris Dauphine\, Place du Maréchal de Lattre de Tassi
- gny\, Paris 16e
-URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/hydroge
- ne-decarbone-quel-marche-quelle-regulation
-END:VEVENT
-BEGIN:VEVENT
-UID:ad9556a8a658@paris-academique
-DTSTAMP:20261212T092228Z
-DTSTART;TZID=Europe/Paris:20261211T171500
-DTEND;TZID=Europe/Paris:20261211T193000
-SUMMARY:Table ronde « La liberté de création en danger ? »
-DESCRIPTION:Organisée par le Master Management des organisations culturell
- es (Formation initiale et Formation Continue)\nhttps://dauphine.psl.eu/dau
- phine/media-et-communication/article/table-ronde-la-liberte-de-creation-en
- -danger
-LOCATION:Université Paris Dauphine\, Place du Maréchal de Lattre de Tassi
- gny\, Paris 16e
-URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/table-r
- onde-la-liberte-de-creation-en-danger
-END:VEVENT
-BEGIN:VEVENT
 UID:87042c06dfea@paris-academique
-DTSTAMP:20261212T092228Z
+DTSTAMP:20261212T193819Z
 DTSTART;TZID=Europe/Paris:20261215T174500
 DTEND;TZID=Europe/Paris:20261215T201500
 SUMMARY:Projection - documentaire : Éclaireurs
@@ -70,7 +40,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/project
 END:VEVENT
 BEGIN:VEVENT
 UID:8a6e5d933de8@paris-academique
-DTSTAMP:20261212T092228Z
+DTSTAMP:20261212T193819Z
 DTSTART;TZID=Europe/Paris:20261216T180000
 DTEND;TZID=Europe/Paris:20261216T200000
 SUMMARY:L’intelligence artificielle au travail : une transformation ingou
@@ -86,7 +56,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/lintell
 END:VEVENT
 BEGIN:VEVENT
 UID:1c97f17d0159@paris-academique
-DTSTAMP:20261212T092228Z
+DTSTAMP:20261212T193819Z
 DTSTART;TZID=Europe/Paris:20270123T090000
 DTEND;TZID=Europe/Paris:20270123T170000
 SUMMARY:Samedi des lycéennes et lycéens
@@ -99,7 +69,7 @@ URL:https://dauphine.psl.eu/samedi-des-lyceens
 END:VEVENT
 BEGIN:VEVENT
 UID:1fe8d2e157ff@paris-academique
-DTSTAMP:20261212T092228Z
+DTSTAMP:20261212T193819Z
 DTSTART;TZID=Europe/Paris:20270130T160000
 DTEND;TZID=Europe/Paris:20270130T200000
 SUMMARY:Découvrez le Master 2 Ingénierie juridique et fiscale du dirigean
@@ -115,7 +85,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/decouvr
 END:VEVENT
 BEGIN:VEVENT
 UID:c1efb09de2a4@paris-academique
-DTSTAMP:20261212T092228Z
+DTSTAMP:20261212T193819Z
 DTSTART;TZID=Europe/Paris:20270201T173000
 DTEND;TZID=Europe/Paris:20270201T193000
 SUMMARY:Les Journées des Masters
@@ -128,7 +98,7 @@ URL:https://dauphine.psl.eu/journee-des-masters
 END:VEVENT
 BEGIN:VEVENT
 UID:c7640486a003@paris-academique
-DTSTAMP:20261212T092228Z
+DTSTAMP:20261212T193819Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:Appel à communications: 3e conférence "Propriété\, contrôle et
