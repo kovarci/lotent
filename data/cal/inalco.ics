@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3196ca3d38c6@paris-academique
-DTSTAMP:20261211T204818Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Langue\, norme et société : le Cercle linguistique de Prague (192
- 6-2026) face aux enjeux contemporains
-DESCRIPTION:https://www.inalco.fr/evenements/langue-norme-et-societe-le-cer
- cle-linguistique-de-prague-1926-2026-face-aux-enjeux
-LOCATION:Inalco - Maison de la Recherche (2\, rue de Lille - Paris 7e)
-URL:https://www.inalco.fr/evenements/langue-norme-et-societe-le-cercle-ling
- uistique-de-prague-1926-2026-face-aux-enjeux
-END:VEVENT
-BEGIN:VEVENT
-UID:9f5c13069525@paris-academique
-DTSTAMP:20261211T204818Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:La littérature japonaise en migration 移動する日本文学
-DESCRIPTION:https://www.inalco.fr/evenements/la-litterature-japonaise-en-mi
- gration-yidongsururibenwenxue
-LOCATION:Maison de la culture du Japon à Paris\, 101 bis\, quai Jacques Ch
- irac 75015 Paris
-URL:https://www.inalco.fr/evenements/la-litterature-japonaise-en-migration-
- yidongsururibenwenxue
-END:VEVENT
-BEGIN:VEVENT
 UID:b9d0e5d6e196@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261211T140000
 DTEND;TZID=Europe/Paris:20261211T160000
 SUMMARY:Soutenance de thèse de Raphaël DA SILVA
@@ -63,7 +37,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-de-raphael-da-silv
 END:VEVENT
 BEGIN:VEVENT
 UID:c5788f9446a6@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261212T140000
 DTEND;TZID=Europe/Paris:20261212T160000
 SUMMARY:Soutenance de thèse d'Olcay KARABAG
@@ -74,7 +48,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-dolcay-karabag
 END:VEVENT
 BEGIN:VEVENT
 UID:a2569ea6ce12@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261215T140000
 DTEND;TZID=Europe/Paris:20261215T160000
 SUMMARY:Soutenance de thèse d'Issa MAIGA
@@ -86,7 +60,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-dissa-maiga
 END:VEVENT
 BEGIN:VEVENT
 UID:5ecb267256f1@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261216T143000
 DTEND;TZID=Europe/Paris:20261216T163000
 SUMMARY:Soutenance de thèse de Théophile MOYO MALANDA
@@ -98,7 +72,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-de-theophile-moyo-
 END:VEVENT
 BEGIN:VEVENT
 UID:a605798b1bd9@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261217T083000
 DTEND;TZID=Europe/Paris:20261217T103000
 SUMMARY:Soutenance de thèse de Zhijian XU
@@ -109,7 +83,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-de-zhijian-xu
 END:VEVENT
 BEGIN:VEVENT
 UID:68760825f187@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261217T093000
 DTEND;TZID=Europe/Paris:20261217T170000
 SUMMARY:Politiques migratoires en Asie de l’Est : discours\, acteurs et m
@@ -122,7 +96,7 @@ URL:https://www.inalco.fr/evenements/politiques-migratoires-en-asie-de-lest
 END:VEVENT
 BEGIN:VEVENT
 UID:bb5b6562a484@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261217T150000
 DTEND;TZID=Europe/Paris:20261217T170000
 SUMMARY:Retraités et révolutionnaires ? Usages politiques d’un nouvelle
@@ -135,7 +109,7 @@ URL:https://www.inalco.fr/evenements/retraites-et-revolutionnaires-usages-p
 END:VEVENT
 BEGIN:VEVENT
 UID:a94dc9acc48e@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261222T140000
 DTEND;TZID=Europe/Paris:20261222T160000
 SUMMARY:Soutenance de thèse de Chika Kennedy AJEDE
@@ -147,7 +121,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-de-chika-kennedy-a
 END:VEVENT
 BEGIN:VEVENT
 UID:7feeb36fc508@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270125T170000
 DTEND;TZID=Europe/Paris:20270125T183000
 SUMMARY:Traduire le monde malais : médiations linguistiques et culturelles
@@ -160,7 +134,7 @@ URL:https://www.inalco.fr/evenements/traduire-le-monde-malais-mediations-li
 END:VEVENT
 BEGIN:VEVENT
 UID:600f6114a50e@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270130T091500
 DTEND;TZID=Europe/Paris:20270130T170000
 SUMMARY:Journée des Portes Ouvertes et de l'Orientation 2027
@@ -173,7 +147,7 @@ URL:https://www.inalco.fr/evenements/journee-des-portes-ouvertes-et-de-lori
 END:VEVENT
 BEGIN:VEVENT
 UID:9224e8e46737@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270130T091500
 DTEND;TZID=Europe/Paris:20270130T170000
 SUMMARY:Journée portes ouvertes 2027
@@ -184,7 +158,7 @@ URL:https://www.inalco.fr/evenements/journee-portes-ouvertes-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:3060761e249e@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270205T093000
 DTEND;TZID=Europe/Paris:20270205T123000
 SUMMARY:Regards sur le système éducatif japonais (1) : perspectives histo
@@ -197,7 +171,7 @@ URL:https://www.inalco.fr/evenements/regards-sur-le-systeme-educatif-japona
 END:VEVENT
 BEGIN:VEVENT
 UID:9f25d9a66824@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270226T130000
 DTEND;TZID=Europe/Paris:20270226T160000
 SUMMARY:L’enfance et l’enseignement en Chine : récits de vie
@@ -209,7 +183,7 @@ URL:https://www.inalco.fr/evenements/lenfance-et-lenseignement-en-chine-rec
 END:VEVENT
 BEGIN:VEVENT
 UID:9dc7d6c6b5dc@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270303T170000
 DTEND;TZID=Europe/Paris:20270303T190000
 SUMMARY:1968 à Tokyo
@@ -219,7 +193,7 @@ URL:https://www.inalco.fr/evenements/1968-tokyo
 END:VEVENT
 BEGIN:VEVENT
 UID:0af46cf02317@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270312T093000
 DTEND;TZID=Europe/Paris:20270312T123000
 SUMMARY:L’école en question(s) : missions\, pratiques et controverses au
@@ -232,7 +206,7 @@ URL:https://www.inalco.fr/evenements/lecole-en-questions-missions-pratiques
 END:VEVENT
 BEGIN:VEVENT
 UID:d4057a385e6d@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270326T093000
 DTEND;TZID=Europe/Paris:20270326T123000
 SUMMARY:Regards sur le système éducatif japonais (2) : acteurs et structu
@@ -245,7 +219,7 @@ URL:https://www.inalco.fr/evenements/regards-sur-le-systeme-educatif-japona
 END:VEVENT
 BEGIN:VEVENT
 UID:19d6c98268d7@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:En hommage à János Kornai (1928–2021)

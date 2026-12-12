@@ -24,52 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7aae37ce3d64@paris-academique
-DTSTAMP:20261211T204818Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Conversing with the Dead / Converser avec les morts
-DESCRIPTION:https://www.sorbonne-nouvelle.fr/conversing-with-the-dead-conve
- rser-avec-les-morts-925778.kjsp?RH=1236178100008
-LOCATION:Université Sorbonne Nouvelle\, 8 avenue de Saint-Mandé\, Paris 1
- 2e
-URL:https://www.sorbonne-nouvelle.fr/conversing-with-the-dead-converser-ave
- c-les-morts-925778.kjsp?RH=1236178100008
-END:VEVENT
-BEGIN:VEVENT
-UID:9497033e8a67@paris-academique
-DTSTAMP:20261211T204818Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Troisième Rencontre pluridisciplinaire des Colombianistes en Franc
- e : interconnexions\, réseaux et flux
-DESCRIPTION:https://www.sorbonne-nouvelle.fr/troisieme-rencontre-pluridisci
- plinaire-des-colombianistes-en-france-interconnexions-reseaux-et-flux-9276
- 78.kjsp?RH=1236178100008
-LOCATION:Université Sorbonne Nouvelle\, 8 avenue de Saint-Mandé\, Paris 1
- 2e
-URL:https://www.sorbonne-nouvelle.fr/troisieme-rencontre-pluridisciplinaire
- -des-colombianistes-en-france-interconnexions-reseaux-et-flux-927678.kjsp?
- RH=1236178100008
-END:VEVENT
-BEGIN:VEVENT
-UID:0f45a3530357@paris-academique
-DTSTAMP:20261211T204818Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:IUF REDRAW Seminar : Book Presentation : Eastern Europe and the War
- : A New Kidnapping?
-DESCRIPTION:https://www.sorbonne-nouvelle.fr/iuf-redraw-seminar-book-presen
- tation-eastern-europe-and-the-war-a-new-kidnapping--950047.kjsp?RH=1236178
- 100008
-LOCATION:Université Sorbonne Nouvelle\, 8 avenue de Saint-Mandé\, Paris 1
- 2e
-URL:https://www.sorbonne-nouvelle.fr/iuf-redraw-seminar-book-presentation-e
- astern-europe-and-the-war-a-new-kidnapping--950047.kjsp?RH=1236178100008
-END:VEVENT
-BEGIN:VEVENT
 UID:eaee5427d04e@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Journées internationales PLURIMATHS L’activité langagière dans

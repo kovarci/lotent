@@ -1577,7 +1577,10 @@
   2.391561
  ],
  "foyer de jeunes travailleurs pour femmes (fjt) du service social breton, 28 rue du cotentin, 75015 paris, france": null,
- "speechless, 45 rue de montreuil, 75011 paris, france": null,
+ "speechless, 45 rue de montreuil, 75011 paris, france": [
+  48.850494,
+  2.388285
+ ],
  "17 rue commines, 75003 paris, france": [
   48.862205,
   2.366179
@@ -6684,5 +6687,33 @@
  "institut de physique du globe de paris, amphithéâtre, 1 rue jussieu, 75005 paris. (france)": [
   48.844776,
   2.356133
+ ],
+ "19 rue albert, 75013 paris, france": [
+  48.824431,
+  2.372859
+ ],
+ "reform island, 3 rue de steinkerque, 75018 paris, france": [
+  48.883184,
+  2.343695
+ ],
+ "gaston & marlo, 4 boulevard st denis, 75010 paris, france": [
+  48.869464,
+  2.353651
+ ],
+ "librairie le divan, 203 rue de la convention, 75015 paris, france": [
+  48.836656,
+  2.298744
+ ],
+ "l'olympia, 28 bd des capucines, 75009 paris, france": [
+  48.870144,
+  2.328372
+ ],
+ "axa climate, 14 bd poissonnière, 75009 paris, france": [
+  48.871095,
+  2.346471
+ ],
+ "centrale supélec — académie des sciences, 23 quai de conti, paris 6e": [
+  48.857271,
+  2.337359
  ]
 }

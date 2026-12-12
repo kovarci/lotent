@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d0a88ea1104c@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261214T100000
 DTEND;TZID=Europe/Paris:20261214T120000
 SUMMARY:Les Conférences de Noël de l’Institut Pasteur – La science d
@@ -40,7 +40,7 @@ URL:https://research.pasteur.fr/en/event/les-conferences-de-noel-de-linstit
 END:VEVENT
 BEGIN:VEVENT
 UID:6d9346a8857e@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261214T160000
 DTEND;TZID=Europe/Paris:20261214T180000
 SUMMARY:DSCB Dpt – Christmas Seminar “The Biodiversity Crisis : Facts\,
@@ -55,7 +55,7 @@ URL:https://research.pasteur.fr/en/event/dscb-dpt-christmas-seminar-the-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:ecf326471f86@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261215T123000
 DTEND;TZID=Europe/Paris:20261215T143000
 SUMMARY:The Ring as Accelerator: Ebola Vaccines and the Remaking of Researc
@@ -69,7 +69,7 @@ URL:https://research.pasteur.fr/en/event/the-ring-as-accelerator-ebola-vacc
 END:VEVENT
 BEGIN:VEVENT
 UID:42ce10d4aba0@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261215T140000
 DTEND;TZID=Europe/Paris:20261215T160000
 SUMMARY:Education Webinar – Towards a vaccine against Malaria with Chetan
@@ -82,7 +82,7 @@ URL:https://research.pasteur.fr/en/event/education-webinar-towards-a-vaccin
 END:VEVENT
 BEGIN:VEVENT
 UID:748972e43798@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261217T130000
 DTEND;TZID=Europe/Paris:20261217T150000
 SUMMARY:DL meeting #19: “How does modern AI actually work?” – Johann 
@@ -96,7 +96,7 @@ URL:https://research.pasteur.fr/en/event/dl-meeting-19-how-does-modern-ai-a
 END:VEVENT
 BEGIN:VEVENT
 UID:af943c6c0935@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261217T180000
 DTEND;TZID=Europe/Paris:20261217T200000
 SUMMARY:Conférence Scientifique Grand Public & Performance Artistique – 
@@ -113,7 +113,7 @@ URL:https://research.pasteur.fr/en/event/conference-scientifique-grand-publ
 END:VEVENT
 BEGIN:VEVENT
 UID:2abd7bf1191b@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261218T110000
 DTEND;TZID=Europe/Paris:20261218T130000
 SUMMARY:December 2027 n.ICE Seminar: “Instruct-ERIC: Funded Access to Tec
@@ -124,7 +124,7 @@ URL:https://research.pasteur.fr/en/event/n-ice-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:d38b93578563@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270107T110000
 DTEND;TZID=Europe/Paris:20270107T130000
 SUMMARY:Genomes and genetics department and Microbiology deparment joint se
@@ -141,7 +141,7 @@ URL:https://research.pasteur.fr/en/event/genomes-and-genetics-department-an
 END:VEVENT
 BEGIN:VEVENT
 UID:8b9045a8995d@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270126T080000
 DTEND;TZID=Europe/Paris:20270126T100000
 SUMMARY:Annual meeting of the AC41 ANRS Emerging Infectious Diseases – Ja
@@ -156,7 +156,7 @@ URL:https://research.pasteur.fr/en/event/annual-meeting-of-the-ac41-anrs-em
 END:VEVENT
 BEGIN:VEVENT
 UID:0200cb08a92b@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270602T090000
 DTEND;TZID=Europe/Paris:20270602T110000
 SUMMARY:Symposium – Philippe Bousso\, A guiding light for immunology

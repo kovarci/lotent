@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b808dca58cf6@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261211T153000
 DTEND;TZID=Europe/Paris:20261211T173000
 SUMMARY:À propos du catalogue illustré des livres rares chinois du fonds 
@@ -39,7 +39,7 @@ URL:https://aibl.fr/seances/vendredi-11-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:93e731f17b0a@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261211T153000
 DTEND;TZID=Europe/Paris:20261211T173000
 SUMMARY:Un demi-siècle de recherche et de coopération en Libye : la Missi
@@ -54,7 +54,7 @@ URL:https://aibl.fr/seances/vendredi-11-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:47e2a1561c0a@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261218T153000
 DTEND;TZID=Europe/Paris:20261218T173000
 SUMMARY:Inscriptions byzantines de Carie : documents inédits appartenant a
@@ -68,7 +68,7 @@ URL:https://aibl.fr/seances/vendredi-18-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:ab81b06b8674@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261218T153000
 DTEND;TZID=Europe/Paris:20261218T173000
 SUMMARY:Retour sur le lieu de la mort d’Alcibiade et le pèlerinage de l

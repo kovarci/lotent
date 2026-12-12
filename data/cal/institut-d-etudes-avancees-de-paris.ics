@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:55ee1a296ea2@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261211T090000
 DTEND;TZID=Europe/Paris:20261211T180000
 SUMMARY:Négocier les mémoires et écrire l’histoire dans les arts funé
@@ -38,7 +38,7 @@ URL:https://www.paris-iea.fr/fr/evenements/negocier-les-memoires-et-ecrire-
 END:VEVENT
 BEGIN:VEVENT
 UID:5b42c2936c5d@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261215T093000
 DTEND;TZID=Europe/Paris:20261215T123000
 SUMMARY:Un monde en pleine tourmente. La remise en cause de l'autorité à 
@@ -52,7 +52,7 @@ URL:https://www.paris-iea.fr/fr/evenements/projet-de-recherche-un-monde-en-
 END:VEVENT
 BEGIN:VEVENT
 UID:1b8de2642d75@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261223T180000
 DTEND;TZID=Europe/Paris:20261223T200000
 SUMMARY:Fermeture hivernale
@@ -62,7 +62,7 @@ URL:https://www.paris-iea.fr/fr/evenements/fermeture-hivernale
 END:VEVENT
 BEGIN:VEVENT
 UID:008435d47bae@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270108T140000
 DTEND;TZID=Europe/Paris:20270108T160000
 SUMMARY:What is Artifactual Epistemology?
@@ -73,7 +73,7 @@ URL:https://www.paris-iea.fr/fr/evenements/what-is-artifactual-epistemology
 END:VEVENT
 BEGIN:VEVENT
 UID:4e57d00579eb@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270112T093000
 DTEND;TZID=Europe/Paris:20270112T123000
 SUMMARY:Transplantations géopolitiques : États\, entreprises et nouvelle 
@@ -86,7 +86,7 @@ URL:https://www.paris-iea.fr/fr/evenements/transplantations-geopolitiques-e
 END:VEVENT
 BEGIN:VEVENT
 UID:7df0d779b684@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270114T140000
 DTEND;TZID=Europe/Paris:20270114T163000
 SUMMARY:Rencontre de la promotion 2026 des doctorantes et doctorants Cifre 
@@ -99,7 +99,7 @@ URL:https://www.paris-iea.fr/fr/evenements/rencontre-de-la-promotion-2026-d
 END:VEVENT
 BEGIN:VEVENT
 UID:989eda094ecf@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270121T090000
 DTEND;TZID=Europe/Paris:20270121T180000
 SUMMARY:Création de richesse et conscience morale. Injonctions paradoxales

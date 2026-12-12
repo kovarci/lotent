@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:76135cfa9805@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261215T183000
 DTEND;TZID=Europe/Paris:20261215T200000
 SUMMARY:De la philosophie aux mathématiques : de l'intelligence pas si art
@@ -39,7 +39,7 @@ URL:https://www.bnf.fr/fr/agenda/de-la-philosophie-aux-mathematiques-de-lin
 END:VEVENT
 BEGIN:VEVENT
 UID:5bdd6f0768ec@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261216T123000
 DTEND;TZID=Europe/Paris:20261216T140000
 SUMMARY:L’enfance dans la photographie japonaise après 1945
@@ -52,7 +52,7 @@ URL:https://www.bnf.fr/fr/agenda/lenfance-dans-la-photographie-japonaise-ap
 END:VEVENT
 BEGIN:VEVENT
 UID:3522ef2d6b80@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261216T183000
 DTEND;TZID=Europe/Paris:20261216T200000
 SUMMARY:Douze à la douzaine
@@ -63,7 +63,7 @@ URL:https://www.bnf.fr/fr/agenda/douze-la-douzaine
 END:VEVENT
 BEGIN:VEVENT
 UID:96169a7645af@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270112T181500
 DTEND;TZID=Europe/Paris:20270112T193000
 SUMMARY:« L’Œil’s de Moscou »
@@ -74,7 +74,7 @@ URL:https://www.bnf.fr/fr/agenda/loeils-de-moscou
 END:VEVENT
 BEGIN:VEVENT
 UID:914d23e941a3@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270125T170000
 DTEND;TZID=Europe/Paris:20270125T183000
 SUMMARY:L’ordre (et le désordre) de la Table Ronde. Genèse\, transforma
@@ -88,7 +88,7 @@ URL:https://www.bnf.fr/fr/agenda/lordre-et-le-desordre-de-la-table-ronde-ge
 END:VEVENT
 BEGIN:VEVENT
 UID:150dfd35e86d@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270126T183000
 DTEND;TZID=Europe/Paris:20270126T200000
 SUMMARY:Voir ou ne pas voir la guerre. Reporters et reportages sur les gran
@@ -102,7 +102,7 @@ URL:https://www.bnf.fr/fr/agenda/voir-ou-ne-pas-voir-la-guerre-reporters-et
 END:VEVENT
 BEGIN:VEVENT
 UID:77ae843dd1ee@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270202T181500
 DTEND;TZID=Europe/Paris:20270202T193000
 SUMMARY:Les « Épîtres » de saint Cyprien : un manifeste de l’humanism
@@ -115,7 +115,7 @@ URL:https://www.bnf.fr/fr/agenda/les-epitres-de-saint-cyprien-un-manifeste-
 END:VEVENT
 BEGIN:VEVENT
 UID:456d58e45bdc@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270223T181500
 DTEND;TZID=Europe/Paris:20270223T193000
 SUMMARY:Splendeur de l'enluminure gothique : l'exemple d'une Bible moralis
@@ -128,7 +128,7 @@ URL:https://www.bnf.fr/fr/agenda/splendeur-de-lenluminure-gothique-lexemple
 END:VEVENT
 BEGIN:VEVENT
 UID:7ebdcc0813bb@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20270316T181500
 DTEND;TZID=Europe/Paris:20270316T193000
 SUMMARY:Naissance du petit écran : trois « écrans panoramas » des frèr

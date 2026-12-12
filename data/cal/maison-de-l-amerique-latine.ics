@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3c5d92f16a43@paris-academique
-DTSTAMP:20261211T204818Z
-DTSTART;TZID=Europe/Paris:20261211T190000
-DTEND;TZID=Europe/Paris:20261211T210000
-SUMMARY:Glicéria Tupinambá et Benilda Vergilio : — voix autochtones con
- temporaines
-DESCRIPTION:Rencontre\nhttps://www.mal217.org/fr/agenda/gliceria-tupinamba-
- et-trudrua-dorrico
-LOCATION:Maison de l'Amérique latine\, 217 boulevard Saint-Germain\, Paris
-  7e
-URL:https://www.mal217.org/fr/agenda/gliceria-tupinamba-et-trudrua-dorrico
-END:VEVENT
-BEGIN:VEVENT
 UID:9a286c4b45f6@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261214T190000
 DTEND;TZID=Europe/Paris:20261214T210000
 SUMMARY:Acte II. IA et Littérature — À quoi ressemble une voix humaine 
@@ -51,7 +38,7 @@ URL:https://www.mal217.org/fr/agenda/acte-ii-d-ia-et-litterature
 END:VEVENT
 BEGIN:VEVENT
 UID:90e7966ec4c0@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261215T190000
 DTEND;TZID=Europe/Paris:20261215T210000
 SUMMARY:Séminaire dialogues philosophiques — Dialogues entre l’Amériq
@@ -65,7 +52,7 @@ URL:https://www.mal217.org/fr/agenda/seminaire-dialogues-philosophiques-c3d
 END:VEVENT
 BEGIN:VEVENT
 UID:f7c441e41838@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261215T210000
 DTEND;TZID=Europe/Paris:20261215T230000
 SUMMARY:Signature du réel. Écriture. Symptôme. Patronyme — Écritures 
@@ -79,7 +66,7 @@ URL:https://www.mal217.org/fr/agenda/signature-du-reel-ecriture-symptome-pa
 END:VEVENT
 BEGIN:VEVENT
 UID:c67316e2cc03@paris-academique
-DTSTAMP:20261211T204818Z
+DTSTAMP:20261212T092228Z
 DTSTART;TZID=Europe/Paris:20261217T190000
 DTEND;TZID=Europe/Paris:20261217T210000
 SUMMARY:Tribune de l'actualité latino-américaine et caribéenne — L’e
