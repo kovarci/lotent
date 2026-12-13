@@ -23,16 +23,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:be35b448775a@paris-academique
-DTSTAMP:20261212T193819Z
-DTSTART;TZID=Europe/Paris:20261212T090000
-DTEND;TZID=Europe/Paris:20261212T110000
-SUMMARY:Acturunners social run #17
-DESCRIPTION:https://www.institutdesactuaires.com/agenda/acturunners-social-
- run-17-8307
-LOCATION:Paris — lieu précisé sur la page de l'événement
-URL:https://www.institutdesactuaires.com/agenda/acturunners-social-run-17-8
- 307
-END:VEVENT
 END:VCALENDAR

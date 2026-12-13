@@ -24,37 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b808dca58cf6@paris-academique
-DTSTAMP:20261212T193819Z
-DTSTART;TZID=Europe/Paris:20261211T153000
-DTEND;TZID=Europe/Paris:20261211T173000
-SUMMARY:À propos du catalogue illustré des livres rares chinois du fonds 
- Chavannes de la Société asiatique
-DESCRIPTION:Note d’information de M. Alain THOTE\, membre de l’Académi
- e : « À propos du catalogue illustré des livres rares chinois du fonds 
- Chavannes de la Société asiatique ».\nhttps://aibl.fr/seances/vendredi-
- 11-decembre-2026/
-LOCATION:Institut de France\, 23 quai de Conti\, Paris 6e
-URL:https://aibl.fr/seances/vendredi-11-decembre-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:93e731f17b0a@paris-academique
-DTSTAMP:20261212T193819Z
-DTSTART;TZID=Europe/Paris:20261211T153000
-DTEND;TZID=Europe/Paris:20261211T173000
-SUMMARY:Un demi-siècle de recherche et de coopération en Libye : la Missi
- on archéologique française (1976-2026)
-DESCRIPTION:Communication de M. Vincent Michel\, sous le patronage du Secr
- étaire perpétuel Nicolas GRIMAL et de M. Jean-Michel MOUTON : « Un demi
- -siècle de recherche et de coopération en Libye : la Mission archéologi
- que française (1976-2026) ».\nhttps://aibl.fr/seances/vendredi-11-decemb
- re-2026/
-LOCATION:Institut de France\, 23 quai de Conti\, Paris 6e
-URL:https://aibl.fr/seances/vendredi-11-decembre-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:47e2a1561c0a@paris-academique
-DTSTAMP:20261212T193819Z
+DTSTAMP:20261213T191043Z
 DTSTART;TZID=Europe/Paris:20261218T153000
 DTEND;TZID=Europe/Paris:20261218T173000
 SUMMARY:Inscriptions byzantines de Carie : documents inédits appartenant a
@@ -68,7 +39,7 @@ URL:https://aibl.fr/seances/vendredi-18-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:ab81b06b8674@paris-academique
-DTSTAMP:20261212T193819Z
+DTSTAMP:20261213T191043Z
 DTSTART;TZID=Europe/Paris:20261218T153000
 DTEND;TZID=Europe/Paris:20261218T173000
 SUMMARY:Retour sur le lieu de la mort d’Alcibiade et le pèlerinage de l

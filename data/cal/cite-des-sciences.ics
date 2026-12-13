@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:00227a8acaa1@paris-academique
-DTSTAMP:20261212T193819Z
-DTSTART;TZID=Europe/Paris:20261212T143000
-DTEND;TZID=Europe/Paris:20261212T163000
-SUMMARY:Les arcanes de la création
-DESCRIPTION:Forum sciences et philo\nhttps://www.cite-sciences.fr/fr/au-pro
- gramme/animations-spectacles/conferences/seances-speciales-prepas-2-1#item
- -grid-195340
-LOCATION:Cité des sciences et de l'industrie\, 30 avenue Corentin-Cariou\,
-  Paris 19e
-URL:https://www.cite-sciences.fr/fr/au-programme/animations-spectacles/conf
- erences/seances-speciales-prepas-2-1#item-grid-195340
-END:VEVENT
-BEGIN:VEVENT
 UID:93ddb15311b1@paris-academique
-DTSTAMP:20261212T193819Z
+DTSTAMP:20261213T191043Z
 DTSTART;TZID=Europe/Paris:20270109T143000
 DTEND;TZID=Europe/Paris:20270109T163000
 SUMMARY:Année 2026 en sciences : la rétrospective
