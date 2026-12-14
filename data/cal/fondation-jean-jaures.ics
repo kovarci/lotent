@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:87bc3b495930@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261217T140000
 DTEND;TZID=Europe/Paris:20261217T180000
 SUMMARY:La coopération franco-africaine : approche historique et perspecti
@@ -38,7 +38,7 @@ URL:https://www.jean-jaures.org/agenda/la-cooperation-franco-africaine-appr
 END:VEVENT
 BEGIN:VEVENT
 UID:d7e1b5592b88@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20270211T190000
 DTEND;TZID=Europe/Paris:20270211T210000
 SUMMARY:La politique sans politiciens

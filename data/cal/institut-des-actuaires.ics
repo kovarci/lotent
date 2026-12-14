@@ -23,4 +23,42 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:354cb439c80c@paris-academique
+DTSTAMP:20261214T204655Z
+DTSTART;TZID=Europe/Paris:20261215T120000
+DTEND;TZID=Europe/Paris:20261215T140000
+SUMMARY:GT Impact du changement climatique sur la santé
+DESCRIPTION:Réunion réservée aux membres du groupe\nhttps://www.institut
+ desactuaires.com/agenda/gt-impact-du-changement-climatique-sur-la-sante-82
+ 88
+LOCATION:Paris — lieu précisé sur la page de l'événement
+URL:https://www.institutdesactuaires.com/agenda/gt-impact-du-changement-cli
+ matique-sur-la-sante-8288
+END:VEVENT
+BEGIN:VEVENT
+UID:8836600f9339@paris-academique
+DTSTAMP:20261214T204655Z
+DTSTART;TZID=Europe/Paris:20261215T180000
+DTEND;TZID=Europe/Paris:20261215T200000
+SUMMARY:Conseil d'administration
+DESCRIPTION:Réunion réservée aux membres du groupe\nhttps://www.institut
+ desactuaires.com/agenda/conseil-d-administration-7756
+LOCATION:Paris — lieu précisé sur la page de l'événement
+URL:https://www.institutdesactuaires.com/agenda/conseil-d-administration-77
+ 56
+END:VEVENT
+BEGIN:VEVENT
+UID:d140de09bf92@paris-academique
+DTSTAMP:20261214T204655Z
+DTSTART;TZID=Europe/Paris:20261215T183000
+DTEND;TZID=Europe/Paris:20261215T203000
+SUMMARY:Conférence annuelle CHAIRE PARI : Faut-il créer une sécurité so
+ ciale climatique...
+DESCRIPTION:https://www.institutdesactuaires.com/agenda/conference-annuelle
+ -chaire-pari-faut-il-creer-une-securite-sociale-climatique-8261
+LOCATION:Paris — lieu précisé sur la page de l'événement
+URL:https://www.institutdesactuaires.com/agenda/conference-annuelle-chaire-
+ pari-faut-il-creer-une-securite-sociale-climatique-8261
+END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c7e931eec17b@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261214T170000
 DTEND;TZID=Europe/Paris:20261214T190000
 SUMMARY:Israeli Diaspora in a Time of Change – Identity\, Mobilization an
@@ -40,7 +40,7 @@ URL:https://www.sciencespo.fr/fr/evenements/israeli-diaspora-in-a-time-of-c
 END:VEVENT
 BEGIN:VEVENT
 UID:2a83b2e63323@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261214T180000
 DTEND;TZID=Europe/Paris:20261214T200000
 SUMMARY:Régimes politiques en transition au Moyen-Orient : perspectives co
@@ -58,7 +58,7 @@ URL:https://www.sciencespo.fr/fr/evenements/regimes-politiques-en-transitio
 END:VEVENT
 BEGIN:VEVENT
 UID:3fd63dbd1bb4@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261214T191500
 DTEND;TZID=Europe/Paris:20261214T204500
 SUMMARY:[Les Lundis du CEVIPOF] "Ce qui rassemble et ce qui divise les Fran
@@ -76,7 +76,7 @@ URL:https://www.sciencespo.fr/fr/evenements/les-lundis-du-cevipof-ce-qui-ra
 END:VEVENT
 BEGIN:VEVENT
 UID:f9ed614b3633@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261215T120000
 DTEND;TZID=Europe/Paris:20261215T133000
 SUMMARY:Constructing Legitimacy from Below
@@ -88,7 +88,7 @@ URL:https://www.sciencespo.fr/fr/evenements/constructing-legitimacy-from-be
 END:VEVENT
 BEGIN:VEVENT
 UID:c907134d667d@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261215T140000
 DTEND;TZID=Europe/Paris:20261215T151500
 SUMMARY:The EU Electricity Market: Can Greater Integration Bring Down Energ
@@ -102,7 +102,7 @@ URL:https://www.sciencespo.fr/fr/evenements/the-eu-electricity-market-can-g
 END:VEVENT
 BEGIN:VEVENT
 UID:ff61b9f67899@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261216T170000
 DTEND;TZID=Europe/Paris:20261216T180000
 SUMMARY:A Beleaguered Trump Faces a Democratic Congress : Implications for 
@@ -116,7 +116,7 @@ URL:https://www.sciencespo.fr/fr/evenements/a-beleaguered-trump-faces-a-dem
 END:VEVENT
 BEGIN:VEVENT
 UID:1ef29f6aa60e@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261217T090000
 DTEND;TZID=Europe/Paris:20261217T110000
 SUMMARY:The Rule of Law in South Asia
@@ -127,7 +127,7 @@ URL:https://www.sciencespo.fr/fr/evenements/the-rule-of-law-in-south-asia/
 END:VEVENT
 BEGIN:VEVENT
 UID:01c9c9c57e75@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261217T094500
 DTEND;TZID=Europe/Paris:20261217T114500
 SUMMARY:[Doctoral Research Day] Connecting Citizens and Politics: Mediation
@@ -139,7 +139,7 @@ URL:https://www.sciencespo.fr/fr/evenements/doctoral-research-days-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2dd3e450a411@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261217T160000
 DTEND;TZID=Europe/Paris:20261217T180000
 SUMMARY:Book discussion "Lebanon: Anatomy of a Collapse"
@@ -152,7 +152,7 @@ URL:https://www.sciencespo.fr/fr/evenements/book-discussion-lebanon-anatomy
 END:VEVENT
 BEGIN:VEVENT
 UID:715bc25f5dc2@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20270108T160000
 DTEND;TZID=Europe/Paris:20270108T180000
 SUMMARY:Lancement de l'axe méthodes d'évaluations d’impacts du LIEPP: e
@@ -168,7 +168,7 @@ URL:https://www.sciencespo.fr/fr/evenements/lancement-de-l-axe-methodes-d-e
 END:VEVENT
 BEGIN:VEVENT
 UID:c3f91d5812f6@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20270111T093000
 DTEND;TZID=Europe/Paris:20270111T113000
 SUMMARY:Democratic Commons: AI for Democracy
@@ -181,7 +181,7 @@ URL:https://www.sciencespo.fr/fr/evenements/democratic-commons-ai-for-democ
 END:VEVENT
 BEGIN:VEVENT
 UID:4fd46b387d57@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20270112T190000
 DTEND;TZID=Europe/Paris:20270112T210000
 SUMMARY:CERI-Cinéclub : Vesna de Rostislav Kirpičenko
@@ -198,7 +198,7 @@ URL:https://www.sciencespo.fr/fr/evenements/ceri-cineclub-vesna-de-rostisla
 END:VEVENT
 BEGIN:VEVENT
 UID:435e50c4950f@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20270122T083000
 DTEND;TZID=Europe/Paris:20270122T183000
 SUMMARY:Hackathon Démocratie et Environnement

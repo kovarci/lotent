@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bdac9e5bbc39@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261214T113000
 DTEND;TZID=Europe/Paris:20261214T133000
 SUMMARY:Webinaire RBLive – Capitalisation : l’avenir de nos retraites ?
@@ -38,7 +38,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/webinair
 END:VEVENT
 BEGIN:VEVENT
 UID:708b7767bffb@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261214T170000
 DTEND;TZID=Europe/Paris:20261214T190000
 SUMMARY:Réindustrialisation verte\, quels enjeux pour le secteur financier
@@ -53,7 +53,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/reindust
 END:VEVENT
 BEGIN:VEVENT
 UID:eb1615b7e18f@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261214T180000
 DTEND;TZID=Europe/Paris:20261214T200000
 SUMMARY:Prévision et gestion des risques financiers par l'IA
@@ -68,7 +68,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/previsio
 END:VEVENT
 BEGIN:VEVENT
 UID:be370caadc40@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261215T183000
 DTEND;TZID=Europe/Paris:20261215T203000
 SUMMARY:Conférence annuelle de la Chaire PARI
@@ -81,7 +81,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/conferen
 END:VEVENT
 BEGIN:VEVENT
 UID:fd37ed4f0751@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261218T123000
 DTEND;TZID=Europe/Paris:20261218T143000
 SUMMARY:Friday Lecture Meeting : Guillaume Pitron
@@ -94,7 +94,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/friday-l
 END:VEVENT
 BEGIN:VEVENT
 UID:d51540d49c23@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20270112T140000
 DTEND;TZID=Europe/Paris:20270112T160000
 SUMMARY:Risques climatiques et assurance\, ce que la recherche apporte aux 
@@ -109,7 +109,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/risques-
 END:VEVENT
 BEGIN:VEVENT
 UID:6776d017f9ff@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20270120T170000
 DTEND;TZID=Europe/Paris:20270120T190000
 SUMMARY:Webinaire : IA agentique et gestion d’actifs : entre opportunité
@@ -124,7 +124,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/webinair
 END:VEVENT
 BEGIN:VEVENT
 UID:c5f581b80e49@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20270121T090000
 DTEND;TZID=Europe/Paris:20270121T110000
 SUMMARY:Workshop sur l’intelligence artificielle\, la société et la gou
@@ -138,7 +138,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/intellig
 END:VEVENT
 BEGIN:VEVENT
 UID:535a607d7a46@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20270202T180000
 DTEND;TZID=Europe/Paris:20270202T200000
 SUMMARY:La Grande Transformation du commerce. Face aux tensions\, penser le
@@ -154,7 +154,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/la-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:898b27b7db64@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20270325T130000
 DTEND;TZID=Europe/Paris:20270325T150000
 SUMMARY:20th Financial Risks International Forum

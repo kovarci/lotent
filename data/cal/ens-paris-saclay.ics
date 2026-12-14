@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2b34f13ffff2@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261214T120000
 DTEND;TZID=Europe/Paris:20261214T140000
 SUMMARY:Christmas meal for international students 2026
@@ -37,7 +37,7 @@ URL:https://www.ens-paris-saclay.fr/agenda/christmas-meal-international-stu
 END:VEVENT
 BEGIN:VEVENT
 UID:35ec80ebf09e@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261215T183000
 DTEND;TZID=Europe/Paris:20261215T200000
 SUMMARY:Conférence du diplôme : Analyser le capitalisme par son métaboli
@@ -50,7 +50,7 @@ URL:https://www.ens-paris-saclay.fr/agenda/conference-du-diplome-analyser-l
 END:VEVENT
 BEGIN:VEVENT
 UID:e5dc4d1cc661@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20261221T090000
 DTEND;TZID=Europe/Paris:20261221T170000
 SUMMARY:Workshop IA
@@ -60,7 +60,7 @@ URL:https://www.ens-paris-saclay.fr/agenda/workshop-ia
 END:VEVENT
 BEGIN:VEVENT
 UID:7c452be96618@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20270112T190000
 DTEND;TZID=Europe/Paris:20270112T203000
 SUMMARY:Arts & Sciences : Péritopie 2
@@ -70,8 +70,20 @@ LOCATION:ENS Paris-Saclay\, 4 avenue des Sciences\, Gif-sur-Yvette
 URL:https://www.ens-paris-saclay.fr/agenda/arts-sciences-peritopie-2
 END:VEVENT
 BEGIN:VEVENT
+UID:7ad4f6646741@paris-academique
+DTSTAMP:20261214T204655Z
+DTSTART;TZID=Europe/Paris:20270204T183000
+DTEND;TZID=Europe/Paris:20270204T200000
+SUMMARY:Conférence du diplôme avec Didier Fassin
+DESCRIPTION:Conférence du diplôme\nhttps://www.ens-paris-saclay.fr/agenda
+ /conference-du-diplome-avec-didier-fassin
+LOCATION:ENS Paris-Saclay\, 4 avenue des Sciences\, Gif-sur-Yvette
+URL:https://www.ens-paris-saclay.fr/agenda/conference-du-diplome-avec-didie
+ r-fassin
+END:VEVENT
+BEGIN:VEVENT
 UID:682b55afb229@paris-academique
-DTSTAMP:20261214T113151Z
+DTSTAMP:20261214T204655Z
 DTSTART;TZID=Europe/Paris:20270705T090000
 DTEND;TZID=Europe/Paris:20270705T180000
 SUMMARY:École d’été d’économie 2027
