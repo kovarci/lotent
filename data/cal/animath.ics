@@ -24,25 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:207a19b5da34@paris-academique
-DTSTAMP:20261213T191043Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Rendez-vous des Jeunes Mathématiciennes et Informaticiennes - ENS 
- Paris
-DESCRIPTION:Le Rendez-vous des Jeunes Mathématiciennes et Informaticiennes
-  organisé à l’ ENS Paris aura lieu les 12 et 13 décembre 2026 ! Pour 
- participer chaque élève doit remplir le formulaire d'inscription disponi
- ble sur notre site. Pour plus d'informations sur l'événement rendez-vous
-  ICI ! Il est destiné aux jeunes filles scolarisées en classe de Premiè
- re et Terminale motivées et intéressées par les…\nhttps://moniledesci
- ences.smartidf.services/agenda/6559/node%2F6559
-LOCATION:45 rue d’Ulm\, Paris
-URL:https://moniledesciences.smartidf.services/agenda/6559/node%2F6559
-END:VEVENT
-BEGIN:VEVENT
 UID:258e0fbcf035@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Rendez-vous des Jeunes Mathématiciennes et Informaticiennes - ENST

@@ -24,25 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:207a19b5da34@paris-academique
-DTSTAMP:20261213T191043Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Rendez-vous des Jeunes Mathématiciennes et Informaticiennes - ENS 
- Paris
-DESCRIPTION:Le Rendez-vous des Jeunes Mathématiciennes et Informaticiennes
-  organisé à l’ ENS Paris aura lieu les 12 et 13 décembre 2026 ! Pour 
- participer chaque élève doit remplir le formulaire d'inscription disponi
- ble sur notre site. Pour plus d'informations sur l'événement rendez-vous
-  ICI ! Il est destiné aux jeunes filles scolarisées en classe de Premiè
- re et Terminale motivées et intéressées par les…\nhttps://moniledesci
- ences.smartidf.services/agenda/6559/node%2F6559
-LOCATION:45 rue d’Ulm\, Paris
-URL:https://moniledesciences.smartidf.services/agenda/6559/node%2F6559
-END:VEVENT
-BEGIN:VEVENT
 UID:ac983897359a@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Workshop on stochastic analysis
@@ -53,7 +36,7 @@ URL:https://astral.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:ab4596835334@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20261214T090000
 DTEND;TZID=Europe/Paris:20261214T103000
 SUMMARY:Perspectives des petits réacteurs modulaires et derniers développ
@@ -67,7 +50,7 @@ URL:https://www.ifri.org/fr/perspectives-des-petits-reacteurs-modulaires-et
 END:VEVENT
 BEGIN:VEVENT
 UID:f89e39438b36@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20261214T140000
 DTEND;TZID=Europe/Paris:20261214T151500
 SUMMARY:Bowditch Representations in Hyperbolic Spaces
@@ -83,7 +66,7 @@ URL:https://indico.math.cnrs.fr/event/17919/
 END:VEVENT
 BEGIN:VEVENT
 UID:743924798449@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20261214T160000
 DTEND;TZID=Europe/Paris:20261214T171500
 SUMMARY:Around a Conjecture of Michel Duflo
@@ -99,7 +82,7 @@ URL:https://indico.math.cnrs.fr/event/17920/
 END:VEVENT
 BEGIN:VEVENT
 UID:eaee5427d04e@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Journées internationales PLURIMATHS L’activité langagière dans
@@ -115,7 +98,7 @@ URL:https://www.sorbonne-nouvelle.fr/journees-internationales-plurimaths-l-
 END:VEVENT
 BEGIN:VEVENT
 UID:4f85049be1c8@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20261215T110000
 DTEND;TZID=Europe/Paris:20261215T123000
 SUMMARY:Perspectives on Stratified Homotopy Theory
@@ -131,7 +114,7 @@ URL:https://indico.math.cnrs.fr/event/18045/
 END:VEVENT
 BEGIN:VEVENT
 UID:83d8822db736@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20261216T110000
 DTEND;TZID=Europe/Paris:20261216T120000
 SUMMARY:Federico Scavia\, raconte-moi le problème du relèvement des repr
@@ -150,7 +133,7 @@ URL:https://www.math.ens.psl.eu/evenement/federico-scavia-raconte-moi-le-pr
 END:VEVENT
 BEGIN:VEVENT
 UID:97f63984f864@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20261216T131500
 DTEND;TZID=Europe/Paris:20261216T141500
 SUMMARY:Gaëtan Chenevier – L’hypothèse de Riemann\, ou l’analyse de
@@ -169,7 +152,7 @@ URL:https://www.math.ens.psl.eu/evenement/gaetan-chenevier-lhypothese-de-ri
 END:VEVENT
 BEGIN:VEVENT
 UID:bd1701d69489@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20261217T110000
 DTEND;TZID=Europe/Paris:20261217T123000
 SUMMARY:Algebraic Theory of Indefinite Theta Functions
@@ -185,7 +168,7 @@ URL:https://indico.math.cnrs.fr/event/17585/
 END:VEVENT
 BEGIN:VEVENT
 UID:ae4e07a8e7e9@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20261217T140000
 DTEND;TZID=Europe/Paris:20261217T170000
 SUMMARY:Séance de décembre
@@ -195,7 +178,7 @@ URL:https://indico.math.cnrs.fr/event/17075/
 END:VEVENT
 BEGIN:VEVENT
 UID:cc0b3d579ed4@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20261218T110000
 DTEND;TZID=Europe/Paris:20261218T120000
 SUMMARY:Séminaire bimestriel
@@ -205,7 +188,7 @@ URL:https://indico.math.cnrs.fr/event/17614/
 END:VEVENT
 BEGIN:VEVENT
 UID:7461fa96b215@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20261218T110000
 DTEND;TZID=Europe/Paris:20261218T120000
 SUMMARY:Automath! François Charles – Three examples of AI-assisted resea
@@ -225,7 +208,7 @@ URL:https://www.math.ens.psl.eu/evenement/automath-francois-charles-three-e
 END:VEVENT
 BEGIN:VEVENT
 UID:3bf09b0220fd@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20261218T143000
 DTEND;TZID=Europe/Paris:20261218T153000
 SUMMARY:Séminaire FDD - FiME - MIRTE
@@ -235,7 +218,7 @@ URL:https://indico.math.cnrs.fr/event/16942/
 END:VEVENT
 BEGIN:VEVENT
 UID:b8495b47f600@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20261218T160000
 DTEND;TZID=Europe/Paris:20261218T170000
 SUMMARY:Lucien Boulet - Modelling the price of carbon allowances
@@ -251,22 +234,22 @@ URL:https://indico.math.cnrs.fr/event/16989/
 END:VEVENT
 BEGIN:VEVENT
 UID:bb06f6cfe686@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270106T100000
 DTEND;TZID=Europe/Paris:20270106T120000
-SUMMARY:Chaos et phénomènes universels en théorie spectrale (1)
+SUMMARY:À la recherche de lois universelles dans les spectres
 DESCRIPTION:Cours · Chaos et phénomènes universels en théorie spectrale
  \nhttps://www.college-de-france.fr/fr/agenda/cours/chaos-et-phenomenes-uni
- versels-en-theorie-spectrale/chaos-et-phenomenes-universels-en-theorie-spe
- ctrale-1
+ versels-en-theorie-spectrale/la-recherche-de-lois-universelles-dans-les-sp
+ ectres
 LOCATION:Amphithéâtre Mireille-Delmas-Marty\, Site Marcelin-Berthelot
 URL:https://www.college-de-france.fr/fr/agenda/cours/chaos-et-phenomenes-un
- iversels-en-theorie-spectrale/chaos-et-phenomenes-universels-en-theorie-sp
- ectrale-1
+ iversels-en-theorie-spectrale/la-recherche-de-lois-universelles-dans-les-s
+ pectres
 END:VEVENT
 BEGIN:VEVENT
 UID:e6cdfd86bda4@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270107T110000
 DTEND;TZID=Europe/Paris:20270107T120000
 SUMMARY:Sophie Mutzel\, "Certified spectral functions from Euclidean correl
@@ -283,7 +266,7 @@ URL:https://indico.ijclab.in2p3.fr/event/15069/
 END:VEVENT
 BEGIN:VEVENT
 UID:5e810aaeebe5@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270108T141500
 DTEND;TZID=Europe/Paris:20270108T163000
 SUMMARY:Séminaire 08/01/2027 - Mathurin Massias and Claire Boyer
@@ -293,7 +276,7 @@ URL:https://indico.math.cnrs.fr/event/16837/
 END:VEVENT
 BEGIN:VEVENT
 UID:a60cf8bb0d0a@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270109T100000
 DTEND;TZID=Europe/Paris:20270109T120000
 SUMMARY:Séminaire Wittgenstein 2026-2027
@@ -306,7 +289,7 @@ URL:https://philosophie.pantheonsorbonne.fr/evenements/seminaire-wittgenste
 END:VEVENT
 BEGIN:VEVENT
 UID:88377a74bba4@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270111T090000
 DTEND;TZID=Europe/Paris:20270111T170000
 SUMMARY:Journée de rentrée du 11 Janvier 2027 (IHP)
@@ -322,7 +305,7 @@ URL:https://indico.math.cnrs.fr/event/17325/
 END:VEVENT
 BEGIN:VEVENT
 UID:ef7433a64e15@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270111T140000
 DTEND;TZID=Europe/Paris:20270111T160000
 SUMMARY:Journée de rentrée du GT CalVa
@@ -332,7 +315,7 @@ URL:https://indico.math.cnrs.fr/event/17449/
 END:VEVENT
 BEGIN:VEVENT
 UID:f818090006df@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270112T140000
 DTEND;TZID=Europe/Paris:20270112T160000
 SUMMARY:Séminaire SPIKE
@@ -342,7 +325,7 @@ URL:https://indico.math.cnrs.fr/event/16855/
 END:VEVENT
 BEGIN:VEVENT
 UID:d5edb3d57245@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Un texte\, une aventure mathématique – « L’incomplétude de G
@@ -359,22 +342,20 @@ URL:https://moniledesciences.smartidf.services/agenda/9720/node%2F9720
 END:VEVENT
 BEGIN:VEVENT
 UID:0fdcc563c643@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270113T100000
 DTEND;TZID=Europe/Paris:20270113T120000
-SUMMARY:Chaos et phénomènes universels en théorie spectrale (2)
+SUMMARY:L'oscillateur harmonique caché
 DESCRIPTION:Cours · Chaos et phénomènes universels en théorie spectrale
  \nhttps://www.college-de-france.fr/fr/agenda/cours/chaos-et-phenomenes-uni
- versels-en-theorie-spectrale/chaos-et-phenomenes-universels-en-theorie-spe
- ctrale-2
+ versels-en-theorie-spectrale/oscillateur-harmonique-cache
 LOCATION:Amphithéâtre Mireille-Delmas-Marty\, Site Marcelin-Berthelot
 URL:https://www.college-de-france.fr/fr/agenda/cours/chaos-et-phenomenes-un
- iversels-en-theorie-spectrale/chaos-et-phenomenes-universels-en-theorie-sp
- ectrale-2
+ iversels-en-theorie-spectrale/oscillateur-harmonique-cache
 END:VEVENT
 BEGIN:VEVENT
 UID:e6da121567e6@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270113T133000
 DTEND;TZID=Europe/Paris:20270113T173000
 SUMMARY:Number theory and Physics
@@ -390,7 +371,7 @@ URL:https://indico.math.cnrs.fr/event/18029/
 END:VEVENT
 BEGIN:VEVENT
 UID:2938d489f950@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Young Statisticians and Probabilists Day
@@ -407,7 +388,7 @@ URL:https://ysp2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:33751d573958@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270115T113000
 DTEND;TZID=Europe/Paris:20270115T133000
 SUMMARY:Genetic Programs and Stochasticity in Brain Development: a Perspect
@@ -421,7 +402,7 @@ URL:https://curie.fr/evenements-scientifiques/genetic-programs-and-stochast
 END:VEVENT
 BEGIN:VEVENT
 UID:e9be8f32ed04@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270115T134500
 DTEND;TZID=Europe/Paris:20270115T173000
 SUMMARY:Derived Seminar
@@ -431,7 +412,7 @@ URL:https://indico.math.cnrs.fr/event/16977/
 END:VEVENT
 BEGIN:VEVENT
 UID:9f5383c2c9f9@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270115T143000
 DTEND;TZID=Europe/Paris:20270115T153000
 SUMMARY:Séminaire FDD - FiME - MIRTE
@@ -441,7 +422,7 @@ URL:https://indico.math.cnrs.fr/event/16943/
 END:VEVENT
 BEGIN:VEVENT
 UID:0ec6e013b628@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270115T160000
 DTEND;TZID=Europe/Paris:20270115T170000
 SUMMARY:Massyle Dendene
@@ -451,7 +432,7 @@ URL:https://indico.math.cnrs.fr/event/16990/
 END:VEVENT
 BEGIN:VEVENT
 UID:30123af2c2a2@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270116T150000
 DTEND;TZID=Europe/Paris:20270116T170000
 SUMMARY:Emile Borel et le tournant probabiliste d’un cantorien inquiet
@@ -467,7 +448,7 @@ URL:https://indico.math.cnrs.fr/event/17363/
 END:VEVENT
 BEGIN:VEVENT
 UID:8bc7294cc5f7@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270116T163000
 DTEND;TZID=Europe/Paris:20270116T203000
 SUMMARY:Sade : Une Conférence Musicale pour démystifier une légende
@@ -484,7 +465,7 @@ URL:https://www.paris.fr/evenements/sade-une-conference-musicale-pour-demys
 END:VEVENT
 BEGIN:VEVENT
 UID:fd75aa2b1a7b@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270119T093000
 DTEND;TZID=Europe/Paris:20270119T123000
 SUMMARY:Helmut Abels – Diffuse Interface Models and their Sharp Interface
@@ -502,7 +483,7 @@ URL:https://www.math.ens.psl.eu/evenement/helmut-abels-universitat-regensbu
 END:VEVENT
 BEGIN:VEVENT
 UID:d6fe09266af5@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270119T111500
 DTEND;TZID=Europe/Paris:20270119T121500
 SUMMARY:Dynamiques en temps long pour l’équation de Benjamin-Ono
@@ -513,7 +494,7 @@ URL:https://indico.math.cnrs.fr/event/17989/
 END:VEVENT
 BEGIN:VEVENT
 UID:80927246fed2@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270119T133000
 DTEND;TZID=Europe/Paris:20270119T143000
 SUMMARY:Homogenization by Collision Geometry: Boltzmann Equation and Hard S
@@ -525,7 +506,7 @@ URL:https://indico.math.cnrs.fr/event/17990/
 END:VEVENT
 BEGIN:VEVENT
 UID:d30769788994@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270119T150000
 DTEND;TZID=Europe/Paris:20270119T160000
 SUMMARY:Rigidity Results in Multi-Bubble Dynamics for Energy-Critical Heat 
@@ -537,22 +518,20 @@ URL:https://indico.math.cnrs.fr/event/17991/
 END:VEVENT
 BEGIN:VEVENT
 UID:e3a2955a6918@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270120T100000
 DTEND;TZID=Europe/Paris:20270120T120000
-SUMMARY:Chaos et phénomènes universels en théorie spectrale (3)
+SUMMARY:Fluctuations autour de la loi du demi-cercle
 DESCRIPTION:Cours · Chaos et phénomènes universels en théorie spectrale
  \nhttps://www.college-de-france.fr/fr/agenda/cours/chaos-et-phenomenes-uni
- versels-en-theorie-spectrale/chaos-et-phenomenes-universels-en-theorie-spe
- ctrale-3
+ versels-en-theorie-spectrale/fluctuations-autour-de-la-loi-du-demi-cercle
 LOCATION:Amphithéâtre Mireille-Delmas-Marty\, Site Marcelin-Berthelot
 URL:https://www.college-de-france.fr/fr/agenda/cours/chaos-et-phenomenes-un
- iversels-en-theorie-spectrale/chaos-et-phenomenes-universels-en-theorie-sp
- ectrale-3
+ iversels-en-theorie-spectrale/fluctuations-autour-de-la-loi-du-demi-cercle
 END:VEVENT
 BEGIN:VEVENT
 UID:70018d53adc2@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Journée de Statistique Mathématique 2026-2027 : Voyage vers la st
@@ -569,7 +548,7 @@ URL:https://statmath2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:4f680e77ca0a@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270121T090000
 DTEND;TZID=Europe/Paris:20270121T110000
 SUMMARY:Calculus of Variations\, Optimization and Image Processing - on the
@@ -586,7 +565,7 @@ URL:https://indico.math.cnrs.fr/event/15144/
 END:VEVENT
 BEGIN:VEVENT
 UID:98c52bfa4cba@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270121T140000
 DTEND;TZID=Europe/Paris:20270121T170000
 SUMMARY:Ball's conjecture on Santalo type inequality d'après Böröczky\, 
@@ -597,7 +576,7 @@ URL:https://indico.math.cnrs.fr/event/17076/
 END:VEVENT
 BEGIN:VEVENT
 UID:e968e80b05be@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Chimiométrie 2027
@@ -609,22 +588,20 @@ URL:https://chemom2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:2a7fa756174e@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270127T100000
 DTEND;TZID=Europe/Paris:20270127T120000
-SUMMARY:Chaos et phénomènes universels en théorie spectrale (4)
+SUMMARY:Statistiques au bord du spectre
 DESCRIPTION:Cours · Chaos et phénomènes universels en théorie spectrale
  \nhttps://www.college-de-france.fr/fr/agenda/cours/chaos-et-phenomenes-uni
- versels-en-theorie-spectrale/chaos-et-phenomenes-universels-en-theorie-spe
- ctrale-4
+ versels-en-theorie-spectrale/statistiques-au-bord-du-spectre
 LOCATION:Amphithéâtre Mireille-Delmas-Marty\, Site Marcelin-Berthelot
 URL:https://www.college-de-france.fr/fr/agenda/cours/chaos-et-phenomenes-un
- iversels-en-theorie-spectrale/chaos-et-phenomenes-universels-en-theorie-sp
- ectrale-4
+ iversels-en-theorie-spectrale/statistiques-au-bord-du-spectre
 END:VEVENT
 BEGIN:VEVENT
 UID:be26c878964a@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270129T140000
 DTEND;TZID=Europe/Paris:20270129T180000
 SUMMARY:Séminaire Bourbaki du vendredi 29 janvier 2027
@@ -640,7 +617,7 @@ URL:https://indico.math.cnrs.fr/event/17852/
 END:VEVENT
 BEGIN:VEVENT
 UID:e8acedb47f6b@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270129T143000
 DTEND;TZID=Europe/Paris:20270129T153000
 SUMMARY:Séminaire FDD - FiME - MIRTE
@@ -650,7 +627,7 @@ URL:https://indico.math.cnrs.fr/event/16944/
 END:VEVENT
 BEGIN:VEVENT
 UID:f6c83270f0a9@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270129T160000
 DTEND;TZID=Europe/Paris:20270129T170000
 SUMMARY:Annulé / Cancelled
@@ -660,7 +637,7 @@ URL:https://indico.math.cnrs.fr/event/16991/
 END:VEVENT
 BEGIN:VEVENT
 UID:f55371a4de43@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270130T100000
 DTEND;TZID=Europe/Paris:20270130T170000
 SUMMARY:Séminaire N. Bourbaki du samedi 30 janvier 2027
@@ -676,7 +653,7 @@ URL:https://indico.math.cnrs.fr/event/17851/
 END:VEVENT
 BEGIN:VEVENT
 UID:912ade796253@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270201T100000
 DTEND;TZID=Europe/Paris:20270201T120000
 SUMMARY:Séance du 1 Février Luca Barbato et ?
@@ -686,7 +663,7 @@ URL:https://indico.math.cnrs.fr/event/17326/
 END:VEVENT
 BEGIN:VEVENT
 UID:18d74e187473@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270202T093000
 DTEND;TZID=Europe/Paris:20270202T123000
 SUMMARY:Séminaire Analyse non linéaire et EDP : Alexander Kiselev (Duke U
@@ -700,7 +677,7 @@ URL:https://www.math.ens.psl.eu/evenement/alexander-kiselev-duke-university
 END:VEVENT
 BEGIN:VEVENT
 UID:6b61efdb190e@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270202T140000
 DTEND;TZID=Europe/Paris:20270202T160000
 SUMMARY:Séminaire SPIKE
@@ -710,7 +687,7 @@ URL:https://indico.math.cnrs.fr/event/16856/
 END:VEVENT
 BEGIN:VEVENT
 UID:d4fe77ca8f55@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Un texte\, une aventure mathématique – « Les transformations de
@@ -727,37 +704,33 @@ URL:https://moniledesciences.smartidf.services/agenda/9721/node%2F9721
 END:VEVENT
 BEGIN:VEVENT
 UID:c7c2a3d1a739@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270203T100000
 DTEND;TZID=Europe/Paris:20270203T120000
-SUMMARY:Chaos et phénomènes universels en théorie spectrale (5)
+SUMMARY:Statistiques au cœur du spectre
 DESCRIPTION:Cours · Chaos et phénomènes universels en théorie spectrale
  \nhttps://www.college-de-france.fr/fr/agenda/cours/chaos-et-phenomenes-uni
- versels-en-theorie-spectrale/chaos-et-phenomenes-universels-en-theorie-spe
- ctrale-5
+ versels-en-theorie-spectrale/statistiques-au-coeur-du-spectre
 LOCATION:Amphithéâtre Mireille-Delmas-Marty\, Site Marcelin-Berthelot
 URL:https://www.college-de-france.fr/fr/agenda/cours/chaos-et-phenomenes-un
- iversels-en-theorie-spectrale/chaos-et-phenomenes-universels-en-theorie-sp
- ectrale-5
+ iversels-en-theorie-spectrale/statistiques-au-coeur-du-spectre
 END:VEVENT
 BEGIN:VEVENT
 UID:f2c0f39741d0@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270210T100000
 DTEND;TZID=Europe/Paris:20270210T120000
-SUMMARY:Chaos et phénomènes universels en théorie spectrale (6)
+SUMMARY:Statistiques spectrales en physique
 DESCRIPTION:Cours · Chaos et phénomènes universels en théorie spectrale
  \nhttps://www.college-de-france.fr/fr/agenda/cours/chaos-et-phenomenes-uni
- versels-en-theorie-spectrale/chaos-et-phenomenes-universels-en-theorie-spe
- ctrale-6
+ versels-en-theorie-spectrale/statistiques-spectrales-en-physique
 LOCATION:Amphithéâtre Mireille-Delmas-Marty\, Site Marcelin-Berthelot
 URL:https://www.college-de-france.fr/fr/agenda/cours/chaos-et-phenomenes-un
- iversels-en-theorie-spectrale/chaos-et-phenomenes-universels-en-theorie-sp
- ectrale-6
+ iversels-en-theorie-spectrale/statistiques-spectrales-en-physique
 END:VEVENT
 BEGIN:VEVENT
 UID:0e1d109b79d1@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270219T134500
 DTEND;TZID=Europe/Paris:20270219T173000
 SUMMARY:Derived Seminar
@@ -767,7 +740,7 @@ URL:https://indico.math.cnrs.fr/event/16978/
 END:VEVENT
 BEGIN:VEVENT
 UID:978d43394fad@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270222T090000
 DTEND;TZID=Europe/Paris:20270222T110000
 SUMMARY:IHP School: Artificial Intelligence for Mathematicians and Theoreti
@@ -784,7 +757,7 @@ URL:https://indico.math.cnrs.fr/event/17079/
 END:VEVENT
 BEGIN:VEVENT
 UID:fa5e1c45f69f@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270225T140000
 DTEND;TZID=Europe/Paris:20270225T170000
 SUMMARY:Séance de février
@@ -794,7 +767,7 @@ URL:https://indico.math.cnrs.fr/event/17077/
 END:VEVENT
 BEGIN:VEVENT
 UID:9b65d6b3ae72@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270226T110000
 DTEND;TZID=Europe/Paris:20270226T120000
 SUMMARY:Séminaire bimestriel
@@ -804,7 +777,7 @@ URL:https://indico.math.cnrs.fr/event/17615/
 END:VEVENT
 BEGIN:VEVENT
 UID:41fe6eaaa108@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270226T143000
 DTEND;TZID=Europe/Paris:20270226T153000
 SUMMARY:Séminaire FDD - FiME - MIRTE
@@ -814,7 +787,7 @@ URL:https://indico.math.cnrs.fr/event/16945/
 END:VEVENT
 BEGIN:VEVENT
 UID:258e0fbcf035@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Rendez-vous des Jeunes Mathématiciennes et Informaticiennes - ENST
@@ -831,7 +804,7 @@ URL:https://moniledesciences.smartidf.services/agenda/6896/node%2F6896
 END:VEVENT
 BEGIN:VEVENT
 UID:b4ec9ba0a98f@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270227T150000
 DTEND;TZID=Europe/Paris:20270227T170000
 SUMMARY:Sylvie Benzoni-Gavage (Titre à venir)
@@ -843,7 +816,7 @@ URL:https://indico.math.cnrs.fr/event/17364/
 END:VEVENT
 BEGIN:VEVENT
 UID:ef2ec3cfef49@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270308T100000
 DTEND;TZID=Europe/Paris:20270308T120000
 SUMMARY:Séance du 8 Mars
@@ -853,7 +826,7 @@ URL:https://indico.math.cnrs.fr/event/17327/
 END:VEVENT
 BEGIN:VEVENT
 UID:a2fcedeafa72@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270309T140000
 DTEND;TZID=Europe/Paris:20270309T160000
 SUMMARY:Séminaire SPIKE
@@ -863,7 +836,7 @@ URL:https://indico.math.cnrs.fr/event/16857/
 END:VEVENT
 BEGIN:VEVENT
 UID:5744df6639b1@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270312T143000
 DTEND;TZID=Europe/Paris:20270312T153000
 SUMMARY:Séminaire FDD - FiME - MIRTE
@@ -873,7 +846,7 @@ URL:https://indico.math.cnrs.fr/event/16946/
 END:VEVENT
 BEGIN:VEVENT
 UID:ca2d9349158f@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270316T093000
 DTEND;TZID=Europe/Paris:20270316T123000
 SUMMARY:Séminaire Analyse non linéaire et EDP : Pin Yu (Tsinghua Universi
@@ -886,7 +859,7 @@ URL:https://www.math.ens.psl.eu/evenement/pin-yu-tsinghua-university/
 END:VEVENT
 BEGIN:VEVENT
 UID:7d988915b773@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Un texte\, une aventure mathématique – « Le problème des renco
@@ -903,7 +876,7 @@ URL:https://moniledesciences.smartidf.services/agenda/9722/node%2F9722
 END:VEVENT
 BEGIN:VEVENT
 UID:294153622e24@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270319T134500
 DTEND;TZID=Europe/Paris:20270319T173000
 SUMMARY:Derived Seminar
@@ -913,7 +886,7 @@ URL:https://indico.math.cnrs.fr/event/16979/
 END:VEVENT
 BEGIN:VEVENT
 UID:018f6d694e7a@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270320T150000
 DTEND;TZID=Europe/Paris:20270320T170000
 SUMMARY:Kevin Destagnol (Titre à venir)
@@ -925,7 +898,7 @@ URL:https://indico.math.cnrs.fr/event/17365/
 END:VEVENT
 BEGIN:VEVENT
 UID:cd181c288e18@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270325T140000
 DTEND;TZID=Europe/Paris:20270325T170000
 SUMMARY:Séance de mars
@@ -935,7 +908,7 @@ URL:https://indico.math.cnrs.fr/event/17078/
 END:VEVENT
 BEGIN:VEVENT
 UID:01262b16c4f7@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270326T100000
 DTEND;TZID=Europe/Paris:20270326T231500
 SUMMARY:Sixième rencontre de probabilités intégrables
@@ -948,7 +921,7 @@ URL:https://indico.math.cnrs.fr/event/17002/
 END:VEVENT
 BEGIN:VEVENT
 UID:3ee80dfcdfd9@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270326T143000
 DTEND;TZID=Europe/Paris:20270326T153000
 SUMMARY:Séminaire FDD - FiME - MIRTE
@@ -958,7 +931,7 @@ URL:https://indico.math.cnrs.fr/event/16947/
 END:VEVENT
 BEGIN:VEVENT
 UID:72d1f9aa5589@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270409T110000
 DTEND;TZID=Europe/Paris:20270409T120000
 SUMMARY:Séminaire bimestriel
@@ -968,7 +941,7 @@ URL:https://indico.math.cnrs.fr/event/17616/
 END:VEVENT
 BEGIN:VEVENT
 UID:559df22cf3f2@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270416T134500
 DTEND;TZID=Europe/Paris:20270416T173000
 SUMMARY:Derived Seminar
@@ -978,7 +951,7 @@ URL:https://indico.math.cnrs.fr/event/16980/
 END:VEVENT
 BEGIN:VEVENT
 UID:12aa42b8176a@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270419T083000
 DTEND;TZID=Europe/Paris:20270419T103000
 SUMMARY:High Dimensional Probability and Analysis\, Continuous and Discrete
@@ -994,7 +967,7 @@ URL:https://indico.math.cnrs.fr/event/16291/
 END:VEVENT
 BEGIN:VEVENT
 UID:e95bc09f8370@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270420T093000
 DTEND;TZID=Europe/Paris:20270420T123000
 SUMMARY:Séminaire Analyse non linéaire et EDP : Michael Goldman (École P
@@ -1008,7 +981,7 @@ URL:https://www.math.ens.psl.eu/evenement/michael-goldman-ecole-polytechniq
 END:VEVENT
 BEGIN:VEVENT
 UID:00c8e891f599@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270420T140000
 DTEND;TZID=Europe/Paris:20270420T160000
 SUMMARY:Séminaire SPIKE
@@ -1018,7 +991,7 @@ URL:https://indico.math.cnrs.fr/event/16858/
 END:VEVENT
 BEGIN:VEVENT
 UID:e976e6064780@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270422T180000
 DTEND;TZID=Europe/Paris:20270422T200000
 SUMMARY:Quelques problèmes mathématiques issus de l’océanographie
@@ -1032,7 +1005,7 @@ URL:https://www.college-de-france.fr/fr/agenda/lecon-inaugurale/quelques-pr
 END:VEVENT
 BEGIN:VEVENT
 UID:631b6031414d@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270423T143000
 DTEND;TZID=Europe/Paris:20270423T153000
 SUMMARY:Séminaire FDD - FiME - MIRTE
@@ -1042,7 +1015,7 @@ URL:https://indico.math.cnrs.fr/event/16948/
 END:VEVENT
 BEGIN:VEVENT
 UID:37435c23f057@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270428T140000
 DTEND;TZID=Europe/Paris:20270428T160000
 SUMMARY:Opérateurs d’ondes et analyse de Fourier
@@ -1055,7 +1028,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ondes-dans-les-fluides
 END:VEVENT
 BEGIN:VEVENT
 UID:ae79b412d532@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270503T100000
 DTEND;TZID=Europe/Paris:20270503T120000
 SUMMARY:Séance du 3 Mai
@@ -1065,7 +1038,7 @@ URL:https://indico.math.cnrs.fr/event/17328/
 END:VEVENT
 BEGIN:VEVENT
 UID:e7c60ab38634@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270505T140000
 DTEND;TZID=Europe/Paris:20270505T160000
 SUMMARY:Opérateurs d’ondes à coefficients lentement variables
@@ -1078,7 +1051,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ondes-dans-les-fluides
 END:VEVENT
 BEGIN:VEVENT
 UID:3f8c053b21b9@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270510T083000
 DTEND;TZID=Europe/Paris:20270510T103000
 SUMMARY:Workshop 1: Convexity and Information Theory
@@ -1094,7 +1067,7 @@ URL:https://indico.math.cnrs.fr/event/16296/
 END:VEVENT
 BEGIN:VEVENT
 UID:636f460acfff@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270511T140000
 DTEND;TZID=Europe/Paris:20270511T160000
 SUMMARY:Séminaire SPIKE
@@ -1104,7 +1077,7 @@ URL:https://indico.math.cnrs.fr/event/16859/
 END:VEVENT
 BEGIN:VEVENT
 UID:a96032e67605@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270512T140000
 DTEND;TZID=Europe/Paris:20270512T160000
 SUMMARY:Opérateurs d’ondes et géométrie
@@ -1117,7 +1090,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ondes-dans-les-fluides
 END:VEVENT
 BEGIN:VEVENT
 UID:05c1e0bc172e@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270514T143000
 DTEND;TZID=Europe/Paris:20270514T153000
 SUMMARY:Séminaire FDD - FiME - MIRTE
@@ -1127,7 +1100,7 @@ URL:https://indico.math.cnrs.fr/event/16949/
 END:VEVENT
 BEGIN:VEVENT
 UID:375848466b03@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270518T084500
 DTEND;TZID=Europe/Paris:20270518T104500
 SUMMARY:Anti-classification results in dynamical systems
@@ -1143,7 +1116,7 @@ URL:https://indico.math.cnrs.fr/event/13808/
 END:VEVENT
 BEGIN:VEVENT
 UID:4706b2fc7b0c@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270518T093000
 DTEND;TZID=Europe/Paris:20270518T123000
 SUMMARY:Séminaire Analyse non linéaire et EDP : Louise Gassot (Universit
@@ -1157,7 +1130,7 @@ URL:https://www.math.ens.psl.eu/evenement/louise-gassot-universite-de-renne
 END:VEVENT
 BEGIN:VEVENT
 UID:ea3fb22ea677@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270519T090000
 DTEND;TZID=Europe/Paris:20270519T110000
 SUMMARY:SciML in Paris
@@ -1167,7 +1140,7 @@ URL:https://indico.math.cnrs.fr/event/17855/
 END:VEVENT
 BEGIN:VEVENT
 UID:416d06337876@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270519T140000
 DTEND;TZID=Europe/Paris:20270519T160000
 SUMMARY:Ondes faiblement non linéaires – résonances
@@ -1180,7 +1153,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ondes-dans-les-fluides
 END:VEVENT
 BEGIN:VEVENT
 UID:e67e859bb2b1@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270520T103000
 DTEND;TZID=Europe/Paris:20270520T123000
 SUMMARY:Contributions récentes à l’étude des ondes océaniques (1)
@@ -1195,7 +1168,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/contributions-rece
 END:VEVENT
 BEGIN:VEVENT
 UID:834e8431704d@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270521T134500
 DTEND;TZID=Europe/Paris:20270521T173000
 SUMMARY:Derived Seminar
@@ -1205,7 +1178,7 @@ URL:https://indico.math.cnrs.fr/event/16981/
 END:VEVENT
 BEGIN:VEVENT
 UID:841f5cf87fd9@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270524T090000
 DTEND;TZID=Europe/Paris:20270524T110000
 SUMMARY:Number Theory\, Combinatorics and Related Topics
@@ -1221,7 +1194,7 @@ URL:https://indico.math.cnrs.fr/event/17316/
 END:VEVENT
 BEGIN:VEVENT
 UID:a58dacfadbd9@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270526T140000
 DTEND;TZID=Europe/Paris:20270526T160000
 SUMMARY:Ondes faiblement non linéaires – quasi-résonances
@@ -1234,7 +1207,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ondes-dans-les-fluides
 END:VEVENT
 BEGIN:VEVENT
 UID:d68ea34cf769@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270528T143000
 DTEND;TZID=Europe/Paris:20270528T153000
 SUMMARY:Séminaire FDD - FiME - MIRTE
@@ -1244,7 +1217,7 @@ URL:https://indico.math.cnrs.fr/event/16950/
 END:VEVENT
 BEGIN:VEVENT
 UID:cbd8d0b9edde@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270531T093000
 DTEND;TZID=Europe/Paris:20270531T113000
 SUMMARY:French-Japanese Conference on Arithmetic Geometry in Honor of Takes
@@ -1261,7 +1234,7 @@ URL:https://indico.math.cnrs.fr/event/15993/
 END:VEVENT
 BEGIN:VEVENT
 UID:50ad2b156f5d@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270601T093000
 DTEND;TZID=Europe/Paris:20270601T123000
 SUMMARY:Séminaire Analyse non linéaire et EDP : Leonid Berlyand (Penn Sta
@@ -1273,7 +1246,7 @@ URL:https://www.math.ens.psl.eu/evenement/leonid-berlyand/
 END:VEVENT
 BEGIN:VEVENT
 UID:cb2c482b3cee@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270602T140000
 DTEND;TZID=Europe/Paris:20270602T160000
 SUMMARY:Ondes fortement non linéaires
@@ -1286,7 +1259,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ondes-dans-les-fluides
 END:VEVENT
 BEGIN:VEVENT
 UID:4e38a7b82794@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270607T090000
 DTEND;TZID=Europe/Paris:20270607T110000
 SUMMARY:Géométrie Algébrique\, Formes Automorphes et Théorie géométri
@@ -1304,7 +1277,7 @@ URL:https://indico.math.cnrs.fr/event/17038/
 END:VEVENT
 BEGIN:VEVENT
 UID:c693911a8f41@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270607T090000
 DTEND;TZID=Europe/Paris:20270607T110000
 SUMMARY:Black Hole Bridges: Connecting Chaos\, Topology and Number Theory (
@@ -1315,7 +1288,7 @@ URL:https://indico.ijclab.in2p3.fr/event/15161/
 END:VEVENT
 BEGIN:VEVENT
 UID:690c2931a87b@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270607T100000
 DTEND;TZID=Europe/Paris:20270607T120000
 SUMMARY:Séance du 7 Juin
@@ -1325,7 +1298,7 @@ URL:https://indico.math.cnrs.fr/event/17329/
 END:VEVENT
 BEGIN:VEVENT
 UID:8ca330c719ba@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270609T103000
 DTEND;TZID=Europe/Paris:20270609T123000
 SUMMARY:Contributions récentes à l’étude des ondes océaniques (2)
@@ -1340,7 +1313,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/contributions-rece
 END:VEVENT
 BEGIN:VEVENT
 UID:8475372a4b2b@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270611T143000
 DTEND;TZID=Europe/Paris:20270611T153000
 SUMMARY:Séminaire FDD - FiME - MIRTE
@@ -1350,7 +1323,7 @@ URL:https://indico.math.cnrs.fr/event/16951/
 END:VEVENT
 BEGIN:VEVENT
 UID:fd25db4eb645@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270614T080000
 DTEND;TZID=Europe/Paris:20270614T100000
 SUMMARY:School: Asymptotic geometric analysis and functional inequalities
@@ -1366,7 +1339,7 @@ URL:https://indico.math.cnrs.fr/event/16297/
 END:VEVENT
 BEGIN:VEVENT
 UID:d4bb08330f95@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270618T134500
 DTEND;TZID=Europe/Paris:20270618T173000
 SUMMARY:Derived Seminar
@@ -1376,7 +1349,7 @@ URL:https://indico.math.cnrs.fr/event/16982/
 END:VEVENT
 BEGIN:VEVENT
 UID:002bc0e4e2cc@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270622T093000
 DTEND;TZID=Europe/Paris:20270622T123000
 SUMMARY:Séminaire Analyse non linéaire et EDP : Mihaela Ifrim (University
@@ -1390,7 +1363,7 @@ URL:https://www.math.ens.psl.eu/evenement/mihaela-ifrim-university-of-wisco
 END:VEVENT
 BEGIN:VEVENT
 UID:7154aa3b41af@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:Rendez-vous for Young Women in applied mathematics: probabilities a
@@ -1401,7 +1374,7 @@ URL:https://yngwomeninmaths.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:6413949a52dd@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270625T143000
 DTEND;TZID=Europe/Paris:20270625T153000
 SUMMARY:Séminaire FDD - FiME - MIRTE
@@ -1411,7 +1384,7 @@ URL:https://indico.math.cnrs.fr/event/16952/
 END:VEVENT
 BEGIN:VEVENT
 UID:71f620850c59@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270705T080000
 DTEND;TZID=Europe/Paris:20270705T100000
 SUMMARY:Workshop 2: Asymptotic geometric analysis and functional inequaliti
@@ -1428,7 +1401,7 @@ URL:https://indico.math.cnrs.fr/event/16298/
 END:VEVENT
 BEGIN:VEVENT
 UID:f84116d45349@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20270705T083000
 DTEND;TZID=Europe/Paris:20270705T103000
 SUMMARY:2027 IHES Summer School - Local Systems in Algebraic Geometry

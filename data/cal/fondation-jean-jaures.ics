@@ -24,19 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:24eaf4bae71a@paris-academique
-DTSTAMP:20261213T191043Z
-DTSTART;TZID=Europe/Paris:20261212T143000
-DTEND;TZID=Europe/Paris:20261212T190000
-SUMMARY:Qui raconte la France ?
-DESCRIPTION:Démocratie\nhttps://www.jean-jaures.org/agenda/qui-raconte-la-
- france/
-LOCATION:Théâtre de la Concorde\, Avenue Gabriel\, Paris\, France
-URL:https://www.jean-jaures.org/agenda/qui-raconte-la-france/
-END:VEVENT
-BEGIN:VEVENT
 UID:87bc3b495930@paris-academique
-DTSTAMP:20261213T191043Z
+DTSTAMP:20261214T113151Z
 DTSTART;TZID=Europe/Paris:20261217T140000
 DTEND;TZID=Europe/Paris:20261217T180000
 SUMMARY:La coopération franco-africaine : approche historique et perspecti
@@ -46,5 +35,16 @@ DESCRIPTION:International\nhttps://www.jean-jaures.org/agenda/la-cooperatio
 LOCATION:Fondation Jean-Jaurès\, Cité Malesherbes\, Paris\, France
 URL:https://www.jean-jaures.org/agenda/la-cooperation-franco-africaine-appr
  oche-historique-et-perspectives-de-gauche/
+END:VEVENT
+BEGIN:VEVENT
+UID:d7e1b5592b88@paris-academique
+DTSTAMP:20261214T113151Z
+DTSTART;TZID=Europe/Paris:20270211T190000
+DTEND;TZID=Europe/Paris:20270211T210000
+SUMMARY:La politique sans politiciens
+DESCRIPTION:Démocratie\nhttps://www.jean-jaures.org/agenda/la-politique-sa
+ ns-politiciens/
+LOCATION:Théâtre de la Concorde\, Avenue Gabriel\, Paris\, France
+URL:https://www.jean-jaures.org/agenda/la-politique-sans-politiciens/
 END:VEVENT
 END:VCALENDAR
