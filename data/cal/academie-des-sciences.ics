@@ -24,8 +24,36 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:b998c2fde3b0@paris-academique
+DTSTAMP:20261216T193214Z
+DTSTART;TZID=Europe/Paris:20270123T093000
+DTEND;TZID=Europe/Paris:20270123T113000
+SUMMARY:Quel cap pour notre École ? Un débat autour de cinq choix structu
+ rels pour le système éducatif
+DESCRIPTION:Colloques\nhttps://www.academie-sciences.fr/quel-cap-pour-notre
+ -ecole-un-debat-autour-de-cinq-choix-structurels-pour-le-systeme-educatif
+LOCATION:Auditorium André et Liliane Bettencourt - Institut de France - 3 
+ rue Mazarine - 75006 Paris
+URL:https://www.academie-sciences.fr/quel-cap-pour-notre-ecole-un-debat-aut
+ our-de-cinq-choix-structurels-pour-le-systeme-educatif
+END:VEVENT
+BEGIN:VEVENT
+UID:d5428678c0e5@paris-academique
+DTSTAMP:20261216T193214Z
+DTSTART;TZID=Europe/Paris:20270202T123000
+DTEND;TZID=Europe/Paris:20270202T143000
+SUMMARY:Les preuves matérielles de l’histoire du vivant depuis 4 milliar
+ ds d’années jusqu’à l’aube de l’explosion cambrienne
+DESCRIPTION:Conférences\nhttps://www.academie-sciences.fr/les-preuves-mate
+ rielles-de-lhistoire-du-vivant-depuis-4-milliards-dannees-jusqua-laube-de
+LOCATION:Coupole de l'Institut de France — Académie des sciences\, 23 qu
+ ai de Conti\, Paris 6e
+URL:https://www.academie-sciences.fr/les-preuves-materielles-de-lhistoire-d
+ u-vivant-depuis-4-milliards-dannees-jusqua-laube-de
+END:VEVENT
+BEGIN:VEVENT
 UID:12d9661d2e51@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270203T100000
 DTEND;TZID=Europe/Paris:20270203T120000
 SUMMARY:Paris Saclay Summit - 2027

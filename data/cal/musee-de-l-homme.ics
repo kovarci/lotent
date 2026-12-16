@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:317b8fdd1217@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20261216T150000
 DTEND;TZID=Europe/Paris:20261216T170000
 SUMMARY:Les mystères du nomadisme dans les steppes d'Asie centrale durant 
@@ -38,7 +38,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/les-mysteres-du-nomadisme-dan
 END:VEVENT
 BEGIN:VEVENT
 UID:92b93893c51c@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270106T150000
 DTEND;TZID=Europe/Paris:20270106T170000
 SUMMARY:Cultiver la coexistence entre humains\, éléphants et chimpanzés 
@@ -52,7 +52,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/cultiver-la-coexistence-entre
 END:VEVENT
 BEGIN:VEVENT
 UID:250172d8ae30@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270111T190000
 DTEND;TZID=Europe/Paris:20270111T210000
 SUMMARY:Comment (vraiment) réenchanter la vie démocratique ?
@@ -64,7 +64,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/comment-vraiment-reenchanter-
 END:VEVENT
 BEGIN:VEVENT
 UID:942515aacfa5@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270113T150000
 DTEND;TZID=Europe/Paris:20270113T170000
 SUMMARY:L’histoire génétique des couleurs de peau
@@ -76,7 +76,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/l-histoire-genetique-des-coul
 END:VEVENT
 BEGIN:VEVENT
 UID:ad91c2f1007e@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270116T113000
 DTEND;TZID=Europe/Paris:20270116T183000
 SUMMARY:Colloque - Faire corps avec la Terre
@@ -88,7 +88,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/colloque-faire-corps-avec-la-
 END:VEVENT
 BEGIN:VEVENT
 UID:1b04e5fd49c2@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270120T150000
 DTEND;TZID=Europe/Paris:20270120T170000
 SUMMARY:Des humains et des animaux : quelles relations au cours de la Préh
@@ -101,7 +101,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/des-humains-et-des-animaux-qu
 END:VEVENT
 BEGIN:VEVENT
 UID:43e0b8579e09@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270125T180000
 DTEND;TZID=Europe/Paris:20270125T200000
 SUMMARY:Histoire des psychotropes en Occident
@@ -113,7 +113,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/histoire-des-psychotropes-en-
 END:VEVENT
 BEGIN:VEVENT
 UID:9006d46f804e@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270127T150000
 DTEND;TZID=Europe/Paris:20270127T170000
 SUMMARY:Dans la tête de nos ancêtres
@@ -124,7 +124,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/dans-la-tete-de-nos-ancetres
 END:VEVENT
 BEGIN:VEVENT
 UID:6f16417a2611@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270203T150000
 DTEND;TZID=Europe/Paris:20270203T170000
 SUMMARY:La recherche de provenance en anthropologie biologique
@@ -136,7 +136,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/la-recherche-de-provenance-en
 END:VEVENT
 BEGIN:VEVENT
 UID:b64461abffb8@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270303T150000
 DTEND;TZID=Europe/Paris:20270303T170000
 SUMMARY:Les amulettes du car rapide sénégalais du Musée de l’Homme
@@ -148,7 +148,7 @@ URL:https://www.museedelhomme.fr/fr/les-amulettes-du-car-rapide-senegalais-
 END:VEVENT
 BEGIN:VEVENT
 UID:f6dd36adc33d@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270310T150000
 DTEND;TZID=Europe/Paris:20270310T170000
 SUMMARY:Inhumés ensemble\, génétiquement apparentés ?
@@ -160,7 +160,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/inhumes-ensemble-genetiquemen
 END:VEVENT
 BEGIN:VEVENT
 UID:16fc0fe34af0@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270315T180000
 DTEND;TZID=Europe/Paris:20270315T200000
 SUMMARY:Chimpanzés : guides et sentinelles pour notre santé
@@ -172,7 +172,7 @@ URL:https://www.museedelhomme.fr/fr/conference/chimpanzes-guides-et-sentine
 END:VEVENT
 BEGIN:VEVENT
 UID:472b8e10bb2c@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270317T150000
 DTEND;TZID=Europe/Paris:20270317T170000
 SUMMARY:Paléoanthropologie virtuelle : applications à l'étude du crâne 
@@ -185,7 +185,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/paleoanthropologie-virtuelle-
 END:VEVENT
 BEGIN:VEVENT
 UID:1849897407eb@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270324T150000
 DTEND;TZID=Europe/Paris:20270324T170000
 SUMMARY:Du cerveau à l’IA : comment les langues catégorisent le monde
@@ -197,7 +197,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/du-cerveau-a-l-ia-comment-les
 END:VEVENT
 BEGIN:VEVENT
 UID:02e0cd0662fb@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270331T150000
 DTEND;TZID=Europe/Paris:20270331T170000
 SUMMARY:Comment la ville transforme nos corps ?

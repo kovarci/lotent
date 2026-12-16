@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:eaee5427d04e@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Journées internationales PLURIMATHS L’activité langagière dans
@@ -41,7 +41,7 @@ URL:https://www.sorbonne-nouvelle.fr/journees-internationales-plurimaths-l-
 END:VEVENT
 BEGIN:VEVENT
 UID:762614e379d2@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Entrée en Stendhalie (Armance\, Le Rouge et le Noir\, La Chartreus
@@ -55,7 +55,7 @@ URL:https://www.sorbonne-nouvelle.fr/entree-en-stendhalie-armance-le-rouge-
 END:VEVENT
 BEGIN:VEVENT
 UID:4e14a9f72ac0@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Les tentations artistiques dans les écrits du XIXe siècle : poés
@@ -69,7 +69,7 @@ URL:https://www.sorbonne-nouvelle.fr/les-tentations-artistiques-dans-les-ec
 END:VEVENT
 BEGIN:VEVENT
 UID:9ce8b681743a@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Les schémas de regroupements syntaxiques à deux unités
@@ -82,7 +82,7 @@ URL:https://www.sorbonne-nouvelle.fr/les-schemas-de-regroupements-syntaxiqu
 END:VEVENT
 BEGIN:VEVENT
 UID:76cf96c28dfe@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Authority and Values in the English Speaking World
@@ -95,7 +95,7 @@ URL:https://www.sorbonne-nouvelle.fr/authority-and-values-in-the-english-sp
 END:VEVENT
 BEGIN:VEVENT
 UID:c0cc6b35d30f@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:Douglas Stuart: Gender\, Class and Culture in Contemporary Scotland
@@ -108,7 +108,7 @@ URL:https://www.sorbonne-nouvelle.fr/douglas-stuart-gender-class-and-cultur
 END:VEVENT
 BEGIN:VEVENT
 UID:5db69150611b@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
 SUMMARY:Traduire Hermann Schmitz

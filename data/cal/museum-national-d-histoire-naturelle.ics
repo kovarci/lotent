@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:304c02b699a7@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20261217T180000
 DTEND;TZID=Europe/Paris:20261217T200000
 SUMMARY:La fabrique de la bande dessinée : l’histoire naturelle en bulle
@@ -39,7 +39,7 @@ URL:https://www.mnhn.fr/fr/rencontre/la-fabrique-de-la-bande-dessinee-l-his
 END:VEVENT
 BEGIN:VEVENT
 UID:f9494b18536e@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270111T190000
 DTEND;TZID=Europe/Paris:20270111T200000
 SUMMARY:Poétisation du vivant
@@ -51,7 +51,7 @@ URL:https://www.mnhn.fr/fr/rencontre/poetisation-du-vivant
 END:VEVENT
 BEGIN:VEVENT
 UID:776a000a79d6@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270121T190000
 DTEND;TZID=Europe/Paris:20270121T210000
 SUMMARY:La fabrique du vivant : l'art de la taxidermie - Cycle « Un état 
@@ -64,8 +64,20 @@ URL:https://www.mnhn.fr/fr/conference/la-fabrique-du-vivant-l-art-de-la-tax
  idermie
 END:VEVENT
 BEGIN:VEVENT
+UID:30ff44a80aeb@paris-academique
+DTSTAMP:20261216T193214Z
+DTSTART;TZID=Europe/Paris:20270131T140000
+DTEND;TZID=Europe/Paris:20270131T150000
+SUMMARY:Effervescience : Histoires de couleurs
+DESCRIPTION:Rencontre\nhttps://www.mnhn.fr/fr/rencontre/effervescience-hist
+ oires-de-couleurs
+LOCATION:Grande Galerie de l'Évolution — Muséum national d'Histoire nat
+ urelle\, 57 rue Cuvier\, Paris 5e
+URL:https://www.mnhn.fr/fr/rencontre/effervescience-histoires-de-couleurs
+END:VEVENT
+BEGIN:VEVENT
 UID:1e975ec46190@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270205T090000
 DTEND;TZID=Europe/Paris:20270205T170000
 SUMMARY:D'après nature : les artistes et leurs modèles
@@ -77,8 +89,22 @@ URL:https://www.mnhn.fr/fr/conference/d-apres-nature-les-artistes-et-leurs-
  modeles
 END:VEVENT
 BEGIN:VEVENT
+UID:c8d60a2c9858@paris-academique
+DTSTAMP:20261216T193214Z
+DTSTART;TZID=Europe/Paris:20270306T150000
+DTEND;TZID=Europe/Paris:20270306T170000
+SUMMARY:Cycle Natures sonores : « La symphonie cachée des forêts marine 
+ »
+DESCRIPTION:Conférence\nhttps://www.mnhn.fr/fr/conference/cycle-natures-so
+ nores-la-symphonie-cachee-des-forets-marine
+LOCATION:Grande Galerie de l'Évolution — Muséum national d'Histoire nat
+ urelle\, 57 rue Cuvier\, Paris 5e
+URL:https://www.mnhn.fr/fr/conference/cycle-natures-sonores-la-symphonie-ca
+ chee-des-forets-marine
+END:VEVENT
+BEGIN:VEVENT
 UID:bb194f0fca5b@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Sciences et Recherches Participatives : les Journées nationales 20

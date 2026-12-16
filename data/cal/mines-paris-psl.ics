@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ea261fc27487@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20261216T140000
 DTEND;TZID=Europe/Paris:20261216T171500
 SUMMARY:[Colloque] L’électrification : le chemin vers la décarbonation
@@ -39,7 +39,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/colloque-conseil-scientif
 END:VEVENT
 BEGIN:VEVENT
 UID:c4012016e898@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[SECRE 2027] Colloque Situations Extrêmes\, Crise et Résilience
@@ -53,7 +53,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/secre-2027-colloque-situa
 END:VEVENT
 BEGIN:VEVENT
 UID:85077394c972@paris-academique
-DTSTAMP:20261216T152413Z
+DTSTAMP:20261216T193214Z
 DTSTART;TZID=Europe/Paris:20270114T180000
 DTEND;TZID=Europe/Paris:20270114T200000
 SUMMARY:Rencontre autour du livre Informations toxiques – Sauvons le déb
