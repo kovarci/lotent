@@ -24,8 +24,28 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:33735b360164@paris-academique
+DTSTAMP:20261216T001652Z
+DTSTART;TZID=Europe/Paris:20270112T083000
+DTEND;TZID=Europe/Paris:20270112T121500
+SUMMARY:AI and Health: A Multidisciplinary Approach from Robotics to Neuros
+ cience
+DESCRIPTION:On Tuesday\, January 12\, 2027\, DIM C-BRAINS and DIM AI4IDF (a
+ long with their communities) are co-organizing a scientific morning event 
+ exploring artificial intelligence in healthcare\, bridging robotics and ne
+ uroscience\, at PariSanté Campus . (Please note: this event will be held 
+ in French). Practical Information: Date: Tuesday\, January 12\, 2027 Time:
+  8:30 AM – 12:15 PM (followed by a networking…\nhttps://hi-paris.fr/ev
+ ent/ai-and-health-a-multidisciplinary-approach-from-robotics-to-neuroscien
+ ce/
+LOCATION:PariSanté Campus (Paris)\, 2–10 rue d'Oradour-sur-Glane\, 75015
+ \, Paris
+URL:https://hi-paris.fr/event/ai-and-health-a-multidisciplinary-approach-fr
+ om-robotics-to-neuroscience/
+END:VEVENT
+BEGIN:VEVENT
 UID:b32301b0b466@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20270414T110000
 DTEND;TZID=Europe/Paris:20270414T120000
 SUMMARY:AI Seminar Cycle: Nuria Oliver (ELLIS Alicante)

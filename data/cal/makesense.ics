@@ -24,103 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6f51f99080f5@paris-academique
-DTSTAMP:20261214T204655Z
-DTSTART;TZID=Europe/Paris:20261214T164500
-DTEND;TZID=Europe/Paris:20261214T184500
-SUMMARY:[COMPLET] Le Pot du Nouveau Départ : engagez-vous pour une retrait
- e à taux plein de sens
-DESCRIPTION:Organisé par Clémence Picard — [COMPLET]🥂 Et si votre re
- traite commençait par une fête utile ?Vous approchez de la fin de votre 
- carrière ou avez récemment franchi le cap ? Vous avez accumulé des ann
- ées d’expérience\, de compétences et d’énergie\, e\nhttps://chiche
- .makesense.org/events
-LOCATION:6 Quai de la Seine\, 75019 Paris\, France
-URL:https://chiche.makesense.org/events
-END:VEVENT
-BEGIN:VEVENT
-UID:f1f30096b6ac@paris-academique
-DTSTAMP:20261214T204655Z
-DTSTART;TZID=Europe/Paris:20261214T174500
-DTEND;TZID=Europe/Paris:20261214T203000
-SUMMARY:Le Pot du Nouveau Départ : engagez-vous pour une retraite à taux 
- plein de sens
-DESCRIPTION:Organisé par Clémence Picard — 🥂 Et si votre retraite co
- mmençait par une fête utile ?Vous approchez de la fin de votre carrière
-  ou avez récemment franchi le cap ? Vous avez accumulé des années d’e
- xpérience\, de compétences et d’énergie\, et vous vous dema\nhttps://
- chiche.makesense.org/events/e/le-pot-du-nouveau-depart-engagez-vous-pour-u
- ne-retraite-a-taux-plein-de-sens-6afd8666040f5c0007cba02b
-LOCATION:6 Quai de la Seine\, 75019 Paris\, France
-URL:https://chiche.makesense.org/events/e/le-pot-du-nouveau-depart-engagez-
- vous-pour-une-retraite-a-taux-plein-de-sens-6afd8666040f5c0007cba02b
-END:VEVENT
-BEGIN:VEVENT
-UID:1db5edfc20e7@paris-academique
-DTSTAMP:20261214T204655Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Planet is the limit\, dans les coulisses des reportages WE DEMAIN
-DESCRIPTION:Organisé par Hélène Binet — Le 15 décembre\, WE DEMAIN et
-  makesense vous invitent à une soirée immersive où les journalistes sur
-  scène pour raconter les coulisses de leurs enquêtes.Depuis plu\nhttps:/
- /chiche.makesense.org/events/e/planet-is-the-limit-dans-les-coulisses-des-
- reportages-we-demain-6af1d779c252ca000762afe2
-LOCATION:3bis Rue Papin\, 75003 Paris\, France
-URL:https://chiche.makesense.org/events/e/planet-is-the-limit-dans-les-coul
- isses-des-reportages-we-demain-6af1d779c252ca000762afe2
-END:VEVENT
-BEGIN:VEVENT
-UID:06a34c136ae4@paris-academique
-DTSTAMP:20261214T204655Z
-DTSTART;TZID=Europe/Paris:20261215T133000
-DTEND;TZID=Europe/Paris:20261215T143000
-SUMMARY:☕ Café Equilibra I Groupe de parole sur la parentalité : parent
- s égaux\, parents heureux ?
-DESCRIPTION:Organisé par Boost Balance — A l'échelle individuelle et co
- llective\, dans la sphère privée et publique\, est-ce que le «pessimism
- e parental» serait une spécialité française en raison de l'égalité q
- ui s'arrête aux portes de la maison et/ou du travail ?Et si on pr\nhttps:
- //chiche.makesense.org/events/e/cafe-equilibra-i-groupe-de-parole-sur-la-p
- arentalite-parents-egaux-parents-heureux-6b106df21091e300078ecb08
-LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
-URL:https://chiche.makesense.org/events/e/cafe-equilibra-i-groupe-de-parole
- -sur-la-parentalite-parents-egaux-parents-heureux-6b106df21091e300078ecb08
-END:VEVENT
-BEGIN:VEVENT
-UID:a495f3c2cf72@paris-academique
-DTSTAMP:20261214T204655Z
-DTSTART;TZID=Europe/Paris:20261215T180000
-DTEND;TZID=Europe/Paris:20261215T200000
-SUMMARY:Laboratoire des conflictualités
-DESCRIPTION:Organisé par Maison de la Conversation — Quelles places ont 
- les conflictualités dans nos vies ? Comment mieux vivre avec ? Comment le
- s concevoir\, non plus comme pathologies\, mais comme des épreuves ayant 
- un pouvoir de transformation ?Lena Karson\, art\nhttps://chiche.makesense.
- org/events/e/laboratoire-des-conflictualites-6b1692074211fe0008b0c320
-LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
-URL:https://chiche.makesense.org/events/e/laboratoire-des-conflictualites-6
- b1692074211fe0008b0c320
-END:VEVENT
-BEGIN:VEVENT
-UID:f21e0453b41b@paris-academique
-DTSTAMP:20261214T204655Z
-DTSTART;TZID=Europe/Paris:20261215T190000
-DTEND;TZID=Europe/Paris:20261215T210000
-SUMMARY:Le pouvoir d'achat : baisse-t-il vraiment ?
-DESCRIPTION:Organisé par Maison de la Conversation — Un cycle d'ateliers
-  mêlant théâtre\, improvisation et débat pour préparer la présidenti
- elle 2027\, en partenariat avec l'Academie citoyenne.Déconstruire pour mi
- eux construire ensemble ! 🎭L’Académie citoyenne et la maison de\nhtt
- ps://chiche.makesense.org/events/e/le-pouvoir-dachat-baisse-t-il-vraiment-
- 6ac3b608cc49190007c3f47f
-LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
-URL:https://chiche.makesense.org/events/e/le-pouvoir-dachat-baisse-t-il-vra
- iment-6ac3b608cc49190007c3f47f
-END:VEVENT
-BEGIN:VEVENT
 UID:897a6dc08499@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Formaliser et prendre confiance en son projet entrepreneurial 📍P
@@ -136,7 +41,7 @@ URL:https://chiche.makesense.org/events/e/formaliser-et-prendre-confiance-e
 END:VEVENT
 BEGIN:VEVENT
 UID:ce499bbda6a4@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Partie du Jeu de l'Entraide (version sur table) à Paris
@@ -152,7 +57,7 @@ URL:https://chiche.makesense.org/events/e/partie-du-jeu-de-lentraide-versio
 END:VEVENT
 BEGIN:VEVENT
 UID:fac51d238ecf@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20261216T190000
 DTEND;TZID=Europe/Paris:20261216T213000
 SUMMARY:Cercle Nayoki - cercle de parole en mixité
@@ -168,7 +73,7 @@ URL:https://chiche.makesense.org/events/e/cercle-nayoki-cercle-de-parole-en
 END:VEVENT
 BEGIN:VEVENT
 UID:fe02cc0e81b2@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20261216T200000
 DTEND;TZID=Europe/Paris:20261216T220000
 SUMMARY:Mouvement Organique
@@ -184,7 +89,7 @@ URL:https://chiche.makesense.org/events/e/mouvement-organique-6b169ca2f2b8b
 END:VEVENT
 BEGIN:VEVENT
 UID:bef654672ef3@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Boulot\, recherche d'emploi… et le bien-être dans tout ça ?
@@ -200,7 +105,7 @@ URL:https://chiche.makesense.org/events/e/boulot-recherche-demploi-et-le-bi
 END:VEVENT
 BEGIN:VEVENT
 UID:d5aa4f3cfd5f@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Enfants de Don Quichotte (acte 1) - projection anniversaire
@@ -216,7 +121,7 @@ URL:https://chiche.makesense.org/events/e/enfants-de-don-quichotte-acte-1-p
 END:VEVENT
 BEGIN:VEVENT
 UID:c7a0663b543d@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Balance ton flip... des fêtes !
@@ -232,7 +137,7 @@ URL:https://chiche.makesense.org/events/e/balance-ton-flip-des-fetes-6b16e7
 END:VEVENT
 BEGIN:VEVENT
 UID:b5bfeb22ad02@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20261219T143000
 DTEND;TZID=Europe/Paris:20261219T163000
 SUMMARY:Lettres en Soi – atelier d’écriture créative
@@ -247,7 +152,7 @@ URL:https://chiche.makesense.org/events/e/lettres-en-soi-atelier-decriture-
 END:VEVENT
 BEGIN:VEVENT
 UID:88eae62cf770@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Me préparer à l'entretien d'embauche📍Paris 13
@@ -262,7 +167,7 @@ URL:https://chiche.makesense.org/events/e/me-preparer-a-lentretien-dembauch
 END:VEVENT
 BEGIN:VEVENT
 UID:bf099383c0e0@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Atelier - Construire un modèle économique pérenne dans l'ESS
@@ -276,8 +181,21 @@ URL:https://chiche.makesense.org/events/e/atelier-construire-un-modele-econ
  omique-perenne-dans-less-6b0eb4271091e30007811a4d
 END:VEVENT
 BEGIN:VEVENT
+UID:076b22e2c879@paris-academique
+DTSTAMP:20261216T001652Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Spiritualité et politique : ça non plus\, on n’a jamais essayé
+DESCRIPTION:Organisé par Vianney Louvet — Une soirée organisée par mak
+ esense et le magazine\nhttps://chiche.makesense.org/events/e/spiritualite-
+ et-politique-ca-non-plus-on-na-jamais-essaye-6b070ebca756b60008f19465
+LOCATION:3bis Rue Papin\, 75003 Paris\, France
+URL:https://chiche.makesense.org/events/e/spiritualite-et-politique-ca-non-
+ plus-on-na-jamais-essaye-6b070ebca756b60008f19465
+END:VEVENT
+BEGIN:VEVENT
 UID:8bc77de086d3@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20270112T095000
 DTEND;TZID=Europe/Paris:20270112T115000
 SUMMARY:Atelier - Négocier sans se renier : oser défendre son projet\, se
@@ -290,5 +208,22 @@ DESCRIPTION:Organisé par Les Canaux — Cet atelier montre qu’on peut n
 LOCATION:6 Quai de la Seine\, 75019 Paris\, France
 URL:https://chiche.makesense.org/events/e/atelier-negocier-sans-se-renier-o
  ser-defendre-son-projet-ses-prix-et-ses-valeurs-6b06f82ba756b60008f0d557
+END:VEVENT
+BEGIN:VEVENT
+UID:79dfdc903c61@paris-academique
+DTSTAMP:20261216T001652Z
+DTSTART;TZID=Europe/Paris:20270113T090000
+DTEND;TZID=Europe/Paris:20270113T173000
+SUMMARY:Journée Oasis par Ticket for Change\, à City’zen Paris
+DESCRIPTION:Organisé par Marine Pineau — Une journée pour retrouver de 
+ l'énergie et la détermination de continuer à diriger sa structure à im
+ pact dans de bonnes conditions.OASIS - 1 journée pour retrouver du souffl
+ eQuand on dirige une structure à impact\, entre\nhttps://chiche.makesense
+ .org/events/e/journee-oasis-par-ticket-for-change-a-cityzen-paris-6b042a03
+ acfa4b0007f06980
+LOCATION:Maison du Jardin Botanique\, Rte de l'Artillerie\, 75012 Paris\, F
+ rance
+URL:https://chiche.makesense.org/events/e/journee-oasis-par-ticket-for-chan
+ ge-a-cityzen-paris-6b042a03acfa4b0007f06980
 END:VEVENT
 END:VCALENDAR

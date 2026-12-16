@@ -24,10 +24,10 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:86b1986cf948@paris-academique
-DTSTAMP:20261214T204655Z
-DTSTART;TZID=Europe/Paris:20261215T090000
-DTEND;TZID=Europe/Paris:20261215T110000
+UID:1a1430cf5988@paris-academique
+DTSTAMP:20261216T001652Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 SUMMARY:Les violences en milieux éducatifs : quelle histoire\, quelles act
  rices et acteurs\, quels enjeux ?
 DESCRIPTION:Journée d'études\nhttps://www.ehess.fr/jcms/268470_JEvent/fr/
@@ -39,7 +39,7 @@ URL:https://www.ehess.fr/jcms/268470_JEvent/fr/les-violences-en-milieux-edu
 END:VEVENT
 BEGIN:VEVENT
 UID:15803288af6c@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Exposition Bourdieu In Fieri

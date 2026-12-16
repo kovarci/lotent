@@ -24,85 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c7e931eec17b@paris-academique
-DTSTAMP:20261214T204655Z
-DTSTART;TZID=Europe/Paris:20261214T170000
-DTEND;TZID=Europe/Paris:20261214T190000
-SUMMARY:Israeli Diaspora in a Time of Change – Identity\, Mobilization an
- d Anti-Semitism
-DESCRIPTION:This hybrid seminar presents an on-going research on the Israel
- i diaspora in Europe\, with a particular focus on Germany and Sweden.\nhtt
- ps://www.sciencespo.fr/fr/evenements/israeli-diaspora-in-a-time-of-change-
- identity-mobilization-and-anti-semitism/
-LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
-URL:https://www.sciencespo.fr/fr/evenements/israeli-diaspora-in-a-time-of-c
- hange-identity-mobilization-and-anti-semitism/
-END:VEVENT
-BEGIN:VEVENT
-UID:2a83b2e63323@paris-academique
-DTSTAMP:20261214T204655Z
-DTSTART;TZID=Europe/Paris:20261214T180000
-DTEND;TZID=Europe/Paris:20261214T200000
-SUMMARY:Régimes politiques en transition au Moyen-Orient : perspectives co
- mparées / Comparative Perspectives on Political Transitions in the Middle
-  East
-DESCRIPTION:Journées de conférences en présentiel du programme MENA / In
- -person conference days for the MENA programme\nhttps://www.sciencespo.fr/
- fr/evenements/regimes-politiques-en-transition-au-moyen-orient-perspective
- s-comparees-comparative-perspectives-on-political-transitions-in-the-middl
- e-east/
-LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
-URL:https://www.sciencespo.fr/fr/evenements/regimes-politiques-en-transitio
- n-au-moyen-orient-perspectives-comparees-comparative-perspectives-on-polit
- ical-transitions-in-the-middle-east/
-END:VEVENT
-BEGIN:VEVENT
-UID:3fd63dbd1bb4@paris-academique
-DTSTAMP:20261214T204655Z
-DTSTART;TZID=Europe/Paris:20261214T191500
-DTEND;TZID=Europe/Paris:20261214T204500
-SUMMARY:[Les Lundis du CEVIPOF] "Ce qui rassemble et ce qui divise les Fran
- çais à cinq mois de l'élection présidentielle"
-DESCRIPTION:Cette troisième séance du cycle "Election présidentielle" se
- ra consacrée à l'analyse des résultats de la dernière vague de l'enqu
- ête annuelle "Fractures Françaises". Avec Pascal Perrineau\, Pascal Rich
- é et Anne Muxel.\nhttps://www.sciencespo.fr/fr/evenements/les-lundis-du-c
- evipof-ce-qui-rassemble-et-ce-qui-divise-les-francais-a-cinq-mois-de-l-ele
- ction-presidentielle/
-LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
-URL:https://www.sciencespo.fr/fr/evenements/les-lundis-du-cevipof-ce-qui-ra
- ssemble-et-ce-qui-divise-les-francais-a-cinq-mois-de-l-election-presidenti
- elle/
-END:VEVENT
-BEGIN:VEVENT
-UID:f9ed614b3633@paris-academique
-DTSTAMP:20261214T204655Z
-DTSTART;TZID=Europe/Paris:20261215T120000
-DTEND;TZID=Europe/Paris:20261215T133000
-SUMMARY:Constructing Legitimacy from Below
-DESCRIPTION:In-person event\nhttps://www.sciencespo.fr/fr/evenements/constr
- ucting-legitimacy-from-below/
-LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
-URL:https://www.sciencespo.fr/fr/evenements/constructing-legitimacy-from-be
- low/
-END:VEVENT
-BEGIN:VEVENT
-UID:c907134d667d@paris-academique
-DTSTAMP:20261214T204655Z
-DTSTART;TZID=Europe/Paris:20261215T140000
-DTEND;TZID=Europe/Paris:20261215T151500
-SUMMARY:The EU Electricity Market: Can Greater Integration Bring Down Energ
- y Costs?
-DESCRIPTION:Event by The French Institute of Economics - IFE\nhttps://www.s
- ciencespo.fr/fr/evenements/the-eu-electricity-market-can-greater-integrati
- on-bring-down-energy-costs/
-LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
-URL:https://www.sciencespo.fr/fr/evenements/the-eu-electricity-market-can-g
- reater-integration-bring-down-energy-costs/
-END:VEVENT
-BEGIN:VEVENT
 UID:ff61b9f67899@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20261216T170000
 DTEND;TZID=Europe/Paris:20261216T180000
 SUMMARY:A Beleaguered Trump Faces a Democratic Congress : Implications for 
@@ -116,7 +39,7 @@ URL:https://www.sciencespo.fr/fr/evenements/a-beleaguered-trump-faces-a-dem
 END:VEVENT
 BEGIN:VEVENT
 UID:1ef29f6aa60e@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20261217T090000
 DTEND;TZID=Europe/Paris:20261217T110000
 SUMMARY:The Rule of Law in South Asia
@@ -127,7 +50,7 @@ URL:https://www.sciencespo.fr/fr/evenements/the-rule-of-law-in-south-asia/
 END:VEVENT
 BEGIN:VEVENT
 UID:01c9c9c57e75@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20261217T094500
 DTEND;TZID=Europe/Paris:20261217T114500
 SUMMARY:[Doctoral Research Day] Connecting Citizens and Politics: Mediation
@@ -139,7 +62,7 @@ URL:https://www.sciencespo.fr/fr/evenements/doctoral-research-days-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2dd3e450a411@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20261217T160000
 DTEND;TZID=Europe/Paris:20261217T180000
 SUMMARY:Book discussion "Lebanon: Anatomy of a Collapse"
@@ -152,7 +75,7 @@ URL:https://www.sciencespo.fr/fr/evenements/book-discussion-lebanon-anatomy
 END:VEVENT
 BEGIN:VEVENT
 UID:715bc25f5dc2@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20270108T160000
 DTEND;TZID=Europe/Paris:20270108T180000
 SUMMARY:Lancement de l'axe méthodes d'évaluations d’impacts du LIEPP: e
@@ -168,7 +91,7 @@ URL:https://www.sciencespo.fr/fr/evenements/lancement-de-l-axe-methodes-d-e
 END:VEVENT
 BEGIN:VEVENT
 UID:c3f91d5812f6@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20270111T093000
 DTEND;TZID=Europe/Paris:20270111T113000
 SUMMARY:Democratic Commons: AI for Democracy
@@ -180,8 +103,24 @@ URL:https://www.sciencespo.fr/fr/evenements/democratic-commons-ai-for-democ
  racy/
 END:VEVENT
 BEGIN:VEVENT
+UID:6ed6ea154f2e@paris-academique
+DTSTAMP:20261216T001652Z
+DTSTART;TZID=Europe/Paris:20270112T093000
+DTEND;TZID=Europe/Paris:20270112T113000
+SUMMARY:AI x Finance Sciences Po Paris Hackathon
+DESCRIPTION:Rebrand\, Reposition & Refinance with AI. On 12-13 January 2027
+  in Paris\, join 150 students from Sciences Po\, HEC\, ESCP and more for t
+ he Finance & Strategy Hackathon. Rebuild a brand's strategy\, marketing an
+ d finance in 2 days with AI as your co-pilot\, then face a jury featuring 
+ LVMH and BCG. No code required.\nhttps://www.sciencespo.fr/fr/evenements/a
+ i-x-finance-sciences-po-paris-hackathon/
+LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
+URL:https://www.sciencespo.fr/fr/evenements/ai-x-finance-sciences-po-paris-
+ hackathon/
+END:VEVENT
+BEGIN:VEVENT
 UID:4fd46b387d57@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20270112T190000
 DTEND;TZID=Europe/Paris:20270112T210000
 SUMMARY:CERI-Cinéclub : Vesna de Rostislav Kirpičenko
@@ -198,7 +137,7 @@ URL:https://www.sciencespo.fr/fr/evenements/ceri-cineclub-vesna-de-rostisla
 END:VEVENT
 BEGIN:VEVENT
 UID:435e50c4950f@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20270122T083000
 DTEND;TZID=Europe/Paris:20270122T183000
 SUMMARY:Hackathon Démocratie et Environnement
@@ -208,5 +147,19 @@ DESCRIPTION:En partenariat avec le Haut-Commissariat à la Stratégie et au
 LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
 URL:https://www.sciencespo.fr/fr/evenements/hackathon-democratie-et-environ
  nement/
+END:VEVENT
+BEGIN:VEVENT
+UID:ee04588ef2bd@paris-academique
+DTSTAMP:20261216T001652Z
+DTSTART;TZID=Europe/Paris:20270202T123000
+DTEND;TZID=Europe/Paris:20270202T134500
+SUMMARY:« Matière Première » avec le metteur en scène Julien Gosselin
+DESCRIPTION:Un rendez-vous pour découvrir dix œuvres (littéraires\, cin
+ ématographiques\, musicales\, plastiques...) qui l'ont accompagné dans s
+ on parcours.\nhttps://www.sciencespo.fr/fr/evenements/matiere-premiere-ave
+ c-le-metteur-en-scene-julien-gosselin/
+LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
+URL:https://www.sciencespo.fr/fr/evenements/matiere-premiere-avec-le-metteu
+ r-en-scene-julien-gosselin/
 END:VEVENT
 END:VCALENDAR

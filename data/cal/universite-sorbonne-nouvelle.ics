@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:eaee5427d04e@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Journées internationales PLURIMATHS L’activité langagière dans
@@ -38,5 +38,18 @@ LOCATION:Université Sorbonne Nouvelle\, 8 avenue de Saint-Mandé\, Paris 1
 URL:https://www.sorbonne-nouvelle.fr/journees-internationales-plurimaths-l-
  activite-langagiere-dans-l-enseignement-et-l-apprentissage-de-la-geometrie
  -926025.kjsp?RH=1236178100008
+END:VEVENT
+BEGIN:VEVENT
+UID:76cf96c28dfe@paris-academique
+DTSTAMP:20261216T001652Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Authority and Values in the English Speaking World
+DESCRIPTION:https://www.sorbonne-nouvelle.fr/authority-and-values-in-the-en
+ glish-speaking-world--936428.kjsp?RH=1236178100008
+LOCATION:Université Sorbonne Nouvelle\, 8 avenue de Saint-Mandé\, Paris 1
+ 2e
+URL:https://www.sorbonne-nouvelle.fr/authority-and-values-in-the-english-sp
+ eaking-world--936428.kjsp?RH=1236178100008
 END:VEVENT
 END:VCALENDAR

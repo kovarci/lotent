@@ -24,19 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2a8d6d857af7@paris-academique
-DTSTAMP:20261214T204655Z
-DTSTART;TZID=Europe/Paris:20261214T190000
-DTEND;TZID=Europe/Paris:20261214T210000
-SUMMARY:Nanorumeurs
-DESCRIPTION:https://www.academie-sciences.fr/nanorumeurs
-LOCATION:Théâtre de la Ville - Sarah Bernhardt Studio — Académie des s
- ciences\, 23 quai de Conti\, Paris 6e
-URL:https://www.academie-sciences.fr/nanorumeurs
-END:VEVENT
-BEGIN:VEVENT
 UID:12d9661d2e51@paris-academique
-DTSTAMP:20261214T204655Z
+DTSTAMP:20261216T001652Z
 DTSTART;TZID=Europe/Paris:20270203T100000
 DTEND;TZID=Europe/Paris:20270203T120000
 SUMMARY:Paris Saclay Summit - 2027
