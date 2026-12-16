@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c67316e2cc03@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20261217T190000
 DTEND;TZID=Europe/Paris:20261217T210000
 SUMMARY:Tribune de l'actualité latino-américaine et caribéenne — L’e
@@ -39,7 +39,7 @@ URL:https://www.mal217.org/fr/agenda/tribune-de-l-actualite-latino-americai
 END:VEVENT
 BEGIN:VEVENT
 UID:29848eec0304@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270106T210000
 DTEND;TZID=Europe/Paris:20270106T230000
 SUMMARY:Cartel franco-brésilien de psychanalyse — Peut-on parler d’une
@@ -53,7 +53,7 @@ URL:https://www.mal217.org/fr/agenda/cartel-franco-bresilien-de-psychanalys
 END:VEVENT
 BEGIN:VEVENT
 UID:3c5bce653381@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270113T210000
 DTEND;TZID=Europe/Paris:20270113T230000
 SUMMARY:Psychanalyse et transferts culturels — Traduction en psychanalyse

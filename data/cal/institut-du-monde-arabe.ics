@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:25b3f5a28a55@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270105T190000
 DTEND;TZID=Europe/Paris:20270105T210000
 SUMMARY:Dialectique et théologie du kalām chez Avicenne : une mise au poi
@@ -38,8 +38,34 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/dialectique-et-t
  heologie-du-kalam-chez-avicenne-mise-au-point
 END:VEVENT
 BEGIN:VEVENT
+UID:23c7dafe2348@paris-academique
+DTSTAMP:20261216T152413Z
+DTSTART;TZID=Europe/Paris:20270109T163000
+DTEND;TZID=Europe/Paris:20270109T180000
+SUMMARY:Conférence | L’héritage antique des arts du monde arabe
+DESCRIPTION:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conferen
+ ce-heritage-antique-arts-du-monde-arabe
+LOCATION:Institut du monde arabe\, 1 rue des Fossés-Saint-Bernard\, Paris 
+ 5e
+URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-herit
+ age-antique-arts-du-monde-arabe
+END:VEVENT
+BEGIN:VEVENT
+UID:4d5f190f27bc@paris-academique
+DTSTAMP:20261216T152413Z
+DTSTART;TZID=Europe/Paris:20270116T163000
+DTEND;TZID=Europe/Paris:20270116T180000
+SUMMARY:Conférence | Les arts au temps des califes (VIIe-XIIIe siècles)
+DESCRIPTION:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conferen
+ ce-les-arts-au-temps-califes-viie-xiiie-siecles
+LOCATION:Institut du monde arabe\, 1 rue des Fossés-Saint-Bernard\, Paris 
+ 5e
+URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-les-a
+ rts-au-temps-califes-viie-xiiie-siecles
+END:VEVENT
+BEGIN:VEVENT
 UID:bfc4d8b71f33@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270121T183000
 DTEND;TZID=Europe/Paris:20270121T203000
 SUMMARY:Célibat\, mariage tardif et émancipation dans le monde arabe
@@ -52,7 +78,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/celibat-mariage-
 END:VEVENT
 BEGIN:VEVENT
 UID:1b5a15b4f849@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270121T200000
 DTEND;TZID=Europe/Paris:20270121T220000
 SUMMARY:Contrat de mariage et droits des femmes : du Moyen Age à nos jours
@@ -64,8 +90,21 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/contrat-mariage-
  et-droits-femmes-du-moyen-age-nos-jours
 END:VEVENT
 BEGIN:VEVENT
+UID:3e019e52e026@paris-academique
+DTSTAMP:20261216T152413Z
+DTSTART;TZID=Europe/Paris:20270123T163000
+DTEND;TZID=Europe/Paris:20270123T180000
+SUMMARY:Conférence | Les arts au temps des Mongols (XIIIe-XVIe siècles)
+DESCRIPTION:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conferen
+ ce-les-arts-au-temps-mongols-xiiie-xvie-siecles
+LOCATION:Institut du monde arabe\, 1 rue des Fossés-Saint-Bernard\, Paris 
+ 5e
+URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-les-a
+ rts-au-temps-mongols-xiiie-xvie-siecles
+END:VEVENT
+BEGIN:VEVENT
 UID:6f8f5558b967@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270126T190000
 DTEND;TZID=Europe/Paris:20270126T210000
 SUMMARY:Rencontre avec Silvia Naef | “À la recherche d’une modernité 
@@ -78,8 +117,21 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/rencontre-avec-s
  ilvia-naef-recherche-modernite-arabe
 END:VEVENT
 BEGIN:VEVENT
+UID:05ac8f60ad54@paris-academique
+DTSTAMP:20261216T152413Z
+DTSTART;TZID=Europe/Paris:20270130T163000
+DTEND;TZID=Europe/Paris:20270130T180000
+SUMMARY:Conférence | Les arts au temps des Ottomans (XVIe-XIXe siècles)
+DESCRIPTION:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conferen
+ ce-les-arts-au-temps-ottomans-xvie-xixe-siecles
+LOCATION:Institut du monde arabe\, 1 rue des Fossés-Saint-Bernard\, Paris 
+ 5e
+URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-les-a
+ rts-au-temps-ottomans-xvie-xixe-siecles
+END:VEVENT
+BEGIN:VEVENT
 UID:555d56442946@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270202T190000
 DTEND;TZID=Europe/Paris:20270202T210000
 SUMMARY:L'autre guérison : Avicenne et le Canon de la médecine
@@ -91,8 +143,35 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/autre-guerison-a
  vicenne-et-canon-medecine
 END:VEVENT
 BEGIN:VEVENT
+UID:45b4baea8397@paris-academique
+DTSTAMP:20261216T152413Z
+DTSTART;TZID=Europe/Paris:20270206T163000
+DTEND;TZID=Europe/Paris:20270206T180000
+SUMMARY:Conférence | Modernités arabes (de 1830 aux années 1970)
+DESCRIPTION:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conferen
+ ce-modernites-arabes-1830-aux-annees-1970
+LOCATION:Institut du monde arabe\, 1 rue des Fossés-Saint-Bernard\, Paris 
+ 5e
+URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-moder
+ nites-arabes-1830-aux-annees-1970
+END:VEVENT
+BEGIN:VEVENT
+UID:52c5971c0587@paris-academique
+DTSTAMP:20261216T152413Z
+DTSTART;TZID=Europe/Paris:20270227T163000
+DTEND;TZID=Europe/Paris:20270227T180000
+SUMMARY:Conférence | Les artistes “arabes” à l’heure de la mondiali
+ sation
+DESCRIPTION:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conferen
+ ce-les-artistes-arabes-heure-mondialisation
+LOCATION:Institut du monde arabe\, 1 rue des Fossés-Saint-Bernard\, Paris 
+ 5e
+URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-les-a
+ rtistes-arabes-heure-mondialisation
+END:VEVENT
+BEGIN:VEVENT
 UID:f90ae3a91b2c@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270302T190000
 DTEND;TZID=Europe/Paris:20270302T210000
 SUMMARY:L’instinct historique du philosophe : Avicenne sur l’épicurism

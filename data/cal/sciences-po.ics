@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ff61b9f67899@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20261216T170000
 DTEND;TZID=Europe/Paris:20261216T180000
 SUMMARY:A Beleaguered Trump Faces a Democratic Congress : Implications for 
@@ -39,7 +39,7 @@ URL:https://www.sciencespo.fr/fr/evenements/a-beleaguered-trump-faces-a-dem
 END:VEVENT
 BEGIN:VEVENT
 UID:1ef29f6aa60e@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20261217T090000
 DTEND;TZID=Europe/Paris:20261217T110000
 SUMMARY:The Rule of Law in South Asia
@@ -50,7 +50,7 @@ URL:https://www.sciencespo.fr/fr/evenements/the-rule-of-law-in-south-asia/
 END:VEVENT
 BEGIN:VEVENT
 UID:01c9c9c57e75@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20261217T094500
 DTEND;TZID=Europe/Paris:20261217T114500
 SUMMARY:[Doctoral Research Day] Connecting Citizens and Politics: Mediation
@@ -62,7 +62,7 @@ URL:https://www.sciencespo.fr/fr/evenements/doctoral-research-days-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2dd3e450a411@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20261217T160000
 DTEND;TZID=Europe/Paris:20261217T180000
 SUMMARY:Book discussion "Lebanon: Anatomy of a Collapse"
@@ -75,7 +75,7 @@ URL:https://www.sciencespo.fr/fr/evenements/book-discussion-lebanon-anatomy
 END:VEVENT
 BEGIN:VEVENT
 UID:715bc25f5dc2@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270108T160000
 DTEND;TZID=Europe/Paris:20270108T180000
 SUMMARY:Lancement de l'axe méthodes d'évaluations d’impacts du LIEPP: e
@@ -91,7 +91,7 @@ URL:https://www.sciencespo.fr/fr/evenements/lancement-de-l-axe-methodes-d-e
 END:VEVENT
 BEGIN:VEVENT
 UID:c3f91d5812f6@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270111T093000
 DTEND;TZID=Europe/Paris:20270111T113000
 SUMMARY:Democratic Commons: AI for Democracy
@@ -104,7 +104,7 @@ URL:https://www.sciencespo.fr/fr/evenements/democratic-commons-ai-for-democ
 END:VEVENT
 BEGIN:VEVENT
 UID:6ed6ea154f2e@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270112T093000
 DTEND;TZID=Europe/Paris:20270112T113000
 SUMMARY:AI x Finance Sciences Po Paris Hackathon
@@ -120,7 +120,7 @@ URL:https://www.sciencespo.fr/fr/evenements/ai-x-finance-sciences-po-paris-
 END:VEVENT
 BEGIN:VEVENT
 UID:4fd46b387d57@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270112T190000
 DTEND;TZID=Europe/Paris:20270112T210000
 SUMMARY:CERI-Cinéclub : Vesna de Rostislav Kirpičenko
@@ -137,7 +137,7 @@ URL:https://www.sciencespo.fr/fr/evenements/ceri-cineclub-vesna-de-rostisla
 END:VEVENT
 BEGIN:VEVENT
 UID:435e50c4950f@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270122T083000
 DTEND;TZID=Europe/Paris:20270122T183000
 SUMMARY:Hackathon Démocratie et Environnement
@@ -149,8 +149,34 @@ URL:https://www.sciencespo.fr/fr/evenements/hackathon-democratie-et-environ
  nement/
 END:VEVENT
 BEGIN:VEVENT
+UID:1b27f5f49bc0@paris-academique
+DTSTAMP:20261216T152413Z
+DTSTART;TZID=Europe/Paris:20270127T170000
+DTEND;TZID=Europe/Paris:20270127T190000
+SUMMARY:De Guéret à Saint-Denis : l'accès aux services publics\, nouvell
+ e ligne de fractures territoriales ?
+DESCRIPTION:Deuxième rencontre du cycle "Eclairages"\nhttps://www.sciences
+ po.fr/fr/evenements/de-gueret-a-saint-denis-l-acces-aux-services-publics-n
+ ouvelle-ligne-de-fractures-territoriales/
+LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
+URL:https://www.sciencespo.fr/fr/evenements/de-gueret-a-saint-denis-l-acces
+ -aux-services-publics-nouvelle-ligne-de-fractures-territoriales/
+END:VEVENT
+BEGIN:VEVENT
+UID:6e78fb408370@paris-academique
+DTSTAMP:20261216T152413Z
+DTSTART;TZID=Europe/Paris:20270127T173000
+DTEND;TZID=Europe/Paris:20270127T193000
+SUMMARY:Youth & Leaders Summit 2027
+DESCRIPTION:Join us for the 12th edition of the YLS on 27-28 January on the
+  theme of "System Error 404: Diplomacy Not Found".\nhttps://www.sciencespo
+ .fr/fr/evenements/youth-and-leaders-summit-2027/
+LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
+URL:https://www.sciencespo.fr/fr/evenements/youth-and-leaders-summit-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:ee04588ef2bd@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270202T123000
 DTEND;TZID=Europe/Paris:20270202T134500
 SUMMARY:« Matière Première » avec le metteur en scène Julien Gosselin

@@ -24,24 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:324b203b7f58@paris-academique
-DTSTAMP:20261216T001652Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:[Conférence] L’histoire de la bibliothèque de l’École des mi
- nes\, de 1794 à nos jours
-DESCRIPTION:Dans le cadre du cycle « 100 ans de la salle de lecture » (19
- 26-2026) et à l’occasion du centenaire de sa salle de lecture et\, la b
- ibliothèque Mines P...\nhttps://www.minesparis.psl.eu/blog/evenements/con
- ference-lhistoire-de-la-bibliotheque-de-lecole-des-mines-de-1794-a-nos-jou
- rs/
-LOCATION:Mines Paris – PSL\, 60 boulevard Saint-Michel\, Paris 6e
-URL:https://www.minesparis.psl.eu/blog/evenements/conference-lhistoire-de-l
- a-bibliotheque-de-lecole-des-mines-de-1794-a-nos-jours/
-END:VEVENT
-BEGIN:VEVENT
 UID:ea261fc27487@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20261216T140000
 DTEND;TZID=Europe/Paris:20261216T171500
 SUMMARY:[Colloque] L’électrification : le chemin vers la décarbonation
@@ -55,7 +39,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/colloque-conseil-scientif
 END:VEVENT
 BEGIN:VEVENT
 UID:c4012016e898@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[SECRE 2027] Colloque Situations Extrêmes\, Crise et Résilience
@@ -69,7 +53,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/secre-2027-colloque-situa
 END:VEVENT
 BEGIN:VEVENT
 UID:85077394c972@paris-academique
-DTSTAMP:20261216T001652Z
+DTSTAMP:20261216T152413Z
 DTSTART;TZID=Europe/Paris:20270114T180000
 DTEND;TZID=Europe/Paris:20270114T200000
 SUMMARY:Rencontre autour du livre Informations toxiques – Sauvons le déb
