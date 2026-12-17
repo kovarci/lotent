@@ -24,14 +24,15 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7340705940c7@paris-academique
-DTSTAMP:20261218T103644Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:Chantier GRAPPE (Généalogie des écritures performatives) - Volet
-  #2
-DESCRIPTION:https://www.sorbonne-nouvelle.fr/chantier-grappe-genealogie-des
- -ecritures-performatives-volet-2-951060.kjsp?RH=1236178100008
+UID:eaee5427d04e@paris-academique
+DTSTAMP:20261217T202039Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Journées internationales PLURIMATHS L’activité langagière dans
+  l’enseignement et l’apprentissage de la géométrie
+DESCRIPTION:https://www.sorbonne-nouvelle.fr/journees-internationales-pluri
+ maths-l-activite-langagiere-dans-l-enseignement-et-l-apprentissage-de-la-g
+ eometrie-926025.kjsp?RH=1236178100008
 LOCATION:Université Sorbonne Nouvelle\, 8 avenue de Saint-Mandé\, Paris 1
  2e
 URL:https://www.sorbonne-nouvelle.fr/chantier-grappe-genealogie-des-ecritur
@@ -39,7 +40,7 @@ URL:https://www.sorbonne-nouvelle.fr/chantier-grappe-genealogie-des-ecritur
 END:VEVENT
 BEGIN:VEVENT
 UID:762614e379d2@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261217T202039Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Entrée en Stendhalie (Armance\, Le Rouge et le Noir\, La Chartreus
@@ -98,7 +99,7 @@ URL:https://www.sorbonne-nouvelle.fr/congres-annuel-de-la-societe-francaise
 END:VEVENT
 BEGIN:VEVENT
 UID:4e14a9f72ac0@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261217T202039Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Les tentations artistiques dans les écrits du XIXe siècle : poés
@@ -128,7 +129,7 @@ URL:https://www.sorbonne-nouvelle.fr/cadres-recadrages-et-hybridations-est-
 END:VEVENT
 BEGIN:VEVENT
 UID:9ce8b681743a@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261217T202039Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Les schémas de regroupements syntaxiques à deux unités
@@ -141,7 +142,7 @@ URL:https://www.sorbonne-nouvelle.fr/les-schemas-de-regroupements-syntaxiqu
 END:VEVENT
 BEGIN:VEVENT
 UID:76cf96c28dfe@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261217T202039Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Authority and Values in the English Speaking World
@@ -171,7 +172,7 @@ URL:https://www.sorbonne-nouvelle.fr/alter-bossuet-lectures-de-l-autre-coll
 END:VEVENT
 BEGIN:VEVENT
 UID:c0cc6b35d30f@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261217T202039Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:Douglas Stuart: Gender\, Class and Culture in Contemporary Scotland
@@ -197,7 +198,7 @@ URL:https://www.sorbonne-nouvelle.fr/traduire-et-guerir-950998.kjsp?RH=1236
 END:VEVENT
 BEGIN:VEVENT
 UID:5db69150611b@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261217T202039Z
 DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
 SUMMARY:Traduire Hermann Schmitz

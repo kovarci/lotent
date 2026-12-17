@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:47e2a1561c0a@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261217T202039Z
 DTSTART;TZID=Europe/Paris:20261218T153000
 DTEND;TZID=Europe/Paris:20261218T173000
 SUMMARY:Inscriptions byzantines de Carie : documents inédits appartenant a
@@ -39,7 +39,7 @@ URL:https://aibl.fr/seances/vendredi-18-decembre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:ab81b06b8674@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261217T202039Z
 DTSTART;TZID=Europe/Paris:20261218T153000
 DTEND;TZID=Europe/Paris:20261218T173000
 SUMMARY:Retour sur le lieu de la mort d’Alcibiade et le pèlerinage de l

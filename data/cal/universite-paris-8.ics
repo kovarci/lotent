@@ -24,8 +24,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:af3e85bb72ae@paris-academique
+DTSTAMP:20261217T202039Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Ciné-club - Le jour et la nuit - Saison 2026-2027
+DESCRIPTION:https://www.univ-paris8.fr/Cine-club-Le-jour-et-la-nuit-Saison-
+ 2026-2027
+LOCATION:Université Paris 8\, 2 rue de la Liberté\, Saint-Denis
+URL:https://www.univ-paris8.fr/Cine-club-Le-jour-et-la-nuit-Saison-2026-202
+ 7
+END:VEVENT
+BEGIN:VEVENT
 UID:bc98f734bbe8@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261217T202039Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Data sur le pouce
@@ -36,7 +48,7 @@ URL:https://www.univ-paris8.fr/Les-rendez-vous-de-la-BU-Data-sur-le-pouce
 END:VEVENT
 BEGIN:VEVENT
 UID:8f7ca3591f23@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261217T202039Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Permanences RePOD
@@ -47,7 +59,7 @@ URL:https://www.univ-paris8.fr/La-BU-vous-accueille-aux-permanences-RePOD
 END:VEVENT
 BEGIN:VEVENT
 UID:1e323efe93c9@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261217T202039Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271009
 SUMMARY:Lancement de l’appel à projets Fonds vert 2027

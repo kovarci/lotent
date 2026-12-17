@@ -6807,6 +6807,22 @@
   48.876948,
   2.338292
  ],
+ "le cirque, 141 rue saint-martin, paris": [
+  48.861461,
+  2.351451
+ ],
+ "cabaret gaîté (à l'intérieur du centre commercial au niveau -1), 80 avenue du maine, paris": [
+  48.838622,
+  2.321593
+ ],
+ "hotel mama shelter, 109 rue de bagnolet, paris": [
+  48.859966,
+  2.402557
+ ],
+ "amaluna restaurant, 12 esplanade nathalie sarraute, paris": [
+  48.888065,
+  2.362522
+ ],
  "40 rue violet, 75015 paris, france": [
   48.84744,
   2.292813
@@ -6815,10 +6831,6 @@
   48.839615,
   2.395752
  ],
- "amphithéâtre binet — université paris cité, 85 boulevard saint-germain, paris 6e": [
-  48.851906,
-  2.340088
- ],
  "auditorium andré et liliane bettencourt - institut de france - 3 rue mazarine - 75006 paris": [
   48.849167,
   2.332929
@@ -6826,22 +6838,5 @@
  "21 rue auber, 75009 paris, france": [
   48.873349,
   2.327506
- ],
- "paris - centre panthéon salle des conseils 12 place du panthéon 75005 paris dakar - centre de formation judiciaire boulevard dial diop dakar": [],
- "observatoire de paris, 61 avenue de l'observatoire, paris 14e": [
-  48.836999,
-  2.336659
- ],
- "à la résidence métropolitaine, 2 avenue de la porte de clichy 75017 paris": [
-  48.896572,
-  2.310205
- ],
- "centre assas le patio 92 rue d'assas 75006 paris": [
-  48.849167,
-  2.332929
- ],
- "centre inria de saclay - bâtiment alan turing 1 rue honoré d'estienne d'orves, 91120 palaiseau - palaiseau (france)": [
-  48.714793,
-  2.228659
  ]
 }
