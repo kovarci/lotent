@@ -24,25 +24,11 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1a1430cf5988@paris-academique
-DTSTAMP:20261216T193214Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Les violences en milieux éducatifs : quelle histoire\, quelles act
- rices et acteurs\, quels enjeux ?
-DESCRIPTION:Journée d'études\nhttps://www.ehess.fr/jcms/268470_JEvent/fr/
- les-violences-en-milieux-educatifs-quelle-histoire-quelles-actrices-et-act
- eurs-quels-enjeux
-LOCATION:EHESS\, 54 boulevard Raspail\, Paris 6e
-URL:https://www.ehess.fr/jcms/268470_JEvent/fr/les-violences-en-milieux-edu
- catifs-quelle-histoire-quelles-actrices-et-acteurs-quels-enjeux
-END:VEVENT
-BEGIN:VEVENT
 UID:15803288af6c@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:Exposition Bourdieu In Fieri
+SUMMARY:Exposition Bourdieu\, In Fieri
 DESCRIPTION:Exposition\nhttps://www.ehess.fr/jcms/332237_JEvent/fr/expositi
  on-bourdieu-in-fieri
 LOCATION:EHESS\, 54 boulevard Raspail\, Paris 6e

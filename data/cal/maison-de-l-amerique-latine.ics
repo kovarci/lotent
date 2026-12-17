@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c67316e2cc03@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20261217T190000
 DTEND;TZID=Europe/Paris:20261217T210000
 SUMMARY:Tribune de l'actualité latino-américaine et caribéenne — L’e
@@ -38,8 +38,21 @@ URL:https://www.mal217.org/fr/agenda/tribune-de-l-actualite-latino-americai
  ne-et-caribeenne-copie-db1f2a2d
 END:VEVENT
 BEGIN:VEVENT
+UID:74273a785f33@paris-academique
+DTSTAMP:20261217T110324Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Fermeture de fin d'année — Bonnes fêtes ! ¡Felices fiestas! Bo
+ as festas!
+DESCRIPTION:Actualité\nhttps://www.mal217.org/fr/agenda/fermeture-de-fin-d
+ -annee
+LOCATION:Maison de l'Amérique latine\, 217 boulevard Saint-Germain\, Paris
+  7e
+URL:https://www.mal217.org/fr/agenda/fermeture-de-fin-d-annee
+END:VEVENT
+BEGIN:VEVENT
 UID:29848eec0304@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270106T210000
 DTEND;TZID=Europe/Paris:20270106T230000
 SUMMARY:Cartel franco-brésilien de psychanalyse — Peut-on parler d’une
@@ -53,7 +66,7 @@ URL:https://www.mal217.org/fr/agenda/cartel-franco-bresilien-de-psychanalys
 END:VEVENT
 BEGIN:VEVENT
 UID:93508dac5995@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270113T190000
 DTEND;TZID=Europe/Paris:20270113T210000
 SUMMARY:La Tribune des livres
@@ -65,7 +78,7 @@ URL:https://www.mal217.org/fr/agenda/la-tribune-des-livres-copie-73946700
 END:VEVENT
 BEGIN:VEVENT
 UID:3c5bce653381@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270113T210000
 DTEND;TZID=Europe/Paris:20270113T230000
 SUMMARY:Psychanalyse et transferts culturels — Traduction en psychanalyse

@@ -24,61 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8c9124703b21@paris-academique
-DTSTAMP:20261216T193214Z
-DTSTART;TZID=Europe/Paris:20261215T123000
-DTEND;TZID=Europe/Paris:20261215T133000
-SUMMARY:Midis Europa Experience #8 – Justice internationale et droits fon
- damentaux : quels engagements européens ?
-DESCRIPTION:En présentiel\nhttps://institutdelors.eu/evenements/midis-euro
- pa-experience-8-justice-internationale-et-droits-fondamentaux-quels-engage
- ments-europeens/
-LOCATION:Paris — lieu précisé sur la page de l'événement
-URL:https://institutdelors.eu/evenements/midis-europa-experience-8-justice-
- internationale-et-droits-fondamentaux-quels-engagements-europeens/
-END:VEVENT
-BEGIN:VEVENT
-UID:027e1933ad17@paris-academique
-DTSTAMP:20261216T193214Z
-DTSTART;TZID=Europe/Paris:20261216T090000
-DTEND;TZID=Europe/Paris:20261216T103000
-SUMMARY:Ireland’s Presidency of the Council of the European Union
-DESCRIPTION:https://www.iris-france.org/event/irelands-presidency-of-the-co
- uncil-of-the-european-union/
-LOCATION:IRIS\, 2 bis rue Mercœur\, Paris 11e
-URL:https://www.iris-france.org/event/irelands-presidency-of-the-council-of
- -the-european-union/
-END:VEVENT
-BEGIN:VEVENT
-UID:90a262e4febf@paris-academique
-DTSTAMP:20261216T193214Z
-DTSTART;TZID=Europe/Paris:20261216T140000
-DTEND;TZID=Europe/Paris:20261216T160000
-SUMMARY:Initiation au droit des images : utiliser des reproductions d’oeu
- vres d’art dans ses travaux et publications
-DESCRIPTION:Formation\nhttps://www.inha.fr/agenda/formation-droit-des-image
- s-decembre-2026/
-LOCATION:INHA\, galerie Colbert\, salle André Chastel — INHA\, 2 rue Viv
- ienne\, Paris 2e
-URL:https://www.inha.fr/agenda/formation-droit-des-images-decembre-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:ff61b9f67899@paris-academique
-DTSTAMP:20261216T193214Z
-DTSTART;TZID=Europe/Paris:20261216T170000
-DTEND;TZID=Europe/Paris:20261216T180000
-SUMMARY:A Beleaguered Trump Faces a Democratic Congress : Implications for 
- the Indo-Pacific
-DESCRIPTION:Online event organised as part of the Indo-Pacific Project.\nht
- tps://www.sciencespo.fr/fr/evenements/a-beleaguered-trump-faces-a-democrat
- ic-congress-implications-for-the-indo-pacific/
-LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
-URL:https://www.sciencespo.fr/fr/evenements/a-beleaguered-trump-faces-a-dem
- ocratic-congress-implications-for-the-indo-pacific/
-END:VEVENT
-BEGIN:VEVENT
 UID:cb2ed45876a3@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Time\, Uncertainties & Strategies XII (TUS XII)
@@ -91,7 +38,7 @@ URL:https://www.assas-universite.fr/fr/evenements/time-uncertainties-strate
 END:VEVENT
 BEGIN:VEVENT
 UID:4333c956690d@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20261217T090000
 DTEND;TZID=Europe/Paris:20261217T110000
 SUMMARY:Santé mentale et bien être - Centre Assas
@@ -103,7 +50,7 @@ URL:https://www.assas-universite.fr/fr/evenements/sante-mentale-bien-etre-c
 END:VEVENT
 BEGIN:VEVENT
 UID:1ef29f6aa60e@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20261217T090000
 DTEND;TZID=Europe/Paris:20261217T110000
 SUMMARY:The Rule of Law in South Asia
@@ -114,7 +61,7 @@ URL:https://www.sciencespo.fr/fr/evenements/the-rule-of-law-in-south-asia/
 END:VEVENT
 BEGIN:VEVENT
 UID:01c9c9c57e75@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20261217T094500
 DTEND;TZID=Europe/Paris:20261217T114500
 SUMMARY:[Doctoral Research Day] Connecting Citizens and Politics: Mediation
@@ -126,7 +73,7 @@ URL:https://www.sciencespo.fr/fr/evenements/doctoral-research-days-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:4693f7cb66c1@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20261217T133000
 DTEND;TZID=Europe/Paris:20261217T153000
 SUMMARY:47ème Rendez-Vous BioAnalyse Paris Saclay: Souveraineté numériqu
@@ -141,7 +88,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/47eme-rendez-vous-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:87bc3b495930@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20261217T140000
 DTEND;TZID=Europe/Paris:20261217T180000
 SUMMARY:La coopération franco-africaine : approche historique et perspecti
@@ -154,7 +101,7 @@ URL:https://www.jean-jaures.org/agenda/la-cooperation-franco-africaine-appr
 END:VEVENT
 BEGIN:VEVENT
 UID:a295bfc01870@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20261217T160000
 DTEND;TZID=Europe/Paris:20261217T180000
 SUMMARY:Le divorce extra-judiciaire 10 ans après la loi n° 2016-1547 du 1
@@ -170,7 +117,7 @@ URL:https://www.assas-universite.fr/fr/evenements/divorce-extra-judiciaire-
 END:VEVENT
 BEGIN:VEVENT
 UID:2dd3e450a411@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20261217T160000
 DTEND;TZID=Europe/Paris:20261217T180000
 SUMMARY:Book discussion "Lebanon: Anatomy of a Collapse"
@@ -183,7 +130,7 @@ URL:https://www.sciencespo.fr/fr/evenements/book-discussion-lebanon-anatomy
 END:VEVENT
 BEGIN:VEVENT
 UID:fe7045c22f75@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20261217T170000
 DTEND;TZID=Europe/Paris:20261217T190000
 SUMMARY:Séminaire autour de l’ouvrage de Pierre ROSANVALLON\, « La tyra
@@ -196,7 +143,7 @@ URL:https://www.assas-universite.fr/fr/evenements/seminaire-autour-louvrage
 END:VEVENT
 BEGIN:VEVENT
 UID:026933943bdb@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20261217T183000
 DTEND;TZID=Europe/Paris:20261217T203000
 SUMMARY:L'affaire Lola : paroles d'acteurs\, regards sur la justice crimine
@@ -210,7 +157,7 @@ URL:https://www.assas-universite.fr/fr/evenements/laffaire-lola-paroles-dac
 END:VEVENT
 BEGIN:VEVENT
 UID:d5aa4f3cfd5f@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Enfants de Don Quichotte (acte 1) - projection anniversaire
@@ -226,7 +173,7 @@ URL:https://chiche.makesense.org/events/e/enfants-de-don-quichotte-acte-1-p
 END:VEVENT
 BEGIN:VEVENT
 UID:0fbf527bfd3a@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20261218T140000
 DTEND;TZID=Europe/Paris:20261218T160000
 SUMMARY:À la fin de la Présidence française\, où en est le G7 ?
@@ -239,7 +186,7 @@ URL:https://www.assas-universite.fr/fr/evenements/fin-presidence-francaise-
 END:VEVENT
 BEGIN:VEVENT
 UID:ed4ed0d30526@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270105T110000
 DTEND;TZID=Europe/Paris:20270105T130000
 SUMMARY:Reproducibility and Robustness of Nature Human Behaviour Papers in 
@@ -252,7 +199,7 @@ URL:https://www.assas-universite.fr/fr/evenements/reproducibility-robustnes
 END:VEVENT
 BEGIN:VEVENT
 UID:919c87252b77@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270105T110000
 DTEND;TZID=Europe/Paris:20270105T130000
 SUMMARY:Clone of Clone of Clone of Reproducibility and Robustness of Nature
@@ -263,7 +210,7 @@ URL:https://www.assas-universite.fr/fr/node/45435
 END:VEVENT
 BEGIN:VEVENT
 UID:c3f91d5812f6@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270111T093000
 DTEND;TZID=Europe/Paris:20270111T113000
 SUMMARY:Democratic Commons: AI for Democracy
@@ -276,7 +223,7 @@ URL:https://www.sciencespo.fr/fr/evenements/democratic-commons-ai-for-democ
 END:VEVENT
 BEGIN:VEVENT
 UID:46deb8f7c37a@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270112T140000
 DTEND;TZID=Europe/Paris:20270112T160000
 SUMMARY:René Cassin\, Professeur de droit
@@ -289,7 +236,7 @@ URL:https://www.assas-universite.fr/fr/evenements/rene-cassin-professeur-dr
 END:VEVENT
 BEGIN:VEVENT
 UID:ddc1560ae5e1@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270112T183000
 DTEND;TZID=Europe/Paris:20270112T200000
 SUMMARY:Israël – Palestine : « Demain c’est hier »
@@ -300,7 +247,7 @@ URL:https://www.iris-france.org/event/israel-palestine-demain-cest-hier/
 END:VEVENT
 BEGIN:VEVENT
 UID:36e21f9c2f95@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270114T100000
 DTEND;TZID=Europe/Paris:20270114T120000
 SUMMARY:La protection constitutionnelle de la démocratie en Italie
@@ -313,7 +260,7 @@ URL:https://www.assas-universite.fr/fr/evenements/protection-constitutionne
 END:VEVENT
 BEGIN:VEVENT
 UID:90075459a7b6@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270114T123000
 DTEND;TZID=Europe/Paris:20270114T140000
 SUMMARY:Télécommunications spatiales : les défis de l’autonomie strat
@@ -326,8 +273,20 @@ URL:https://www.ifri.org/fr/telecommunications-spatiales-les-defis-de-lauto
  nomie-strategique-europeenne
 END:VEVENT
 BEGIN:VEVENT
+UID:8f9144ff377f@paris-academique
+DTSTAMP:20261217T110324Z
+DTSTART;TZID=Europe/Paris:20270114T183000
+DTEND;TZID=Europe/Paris:20270114T200000
+SUMMARY:(Dés)ordre mondial : rupture ou transition ?
+DESCRIPTION:https://www.iris-france.org/event/desordre-mondial-rupture-ou-t
+ ransition/
+LOCATION:IRIS\, 2 bis rue Mercœur\, Paris 11e
+URL:https://www.iris-france.org/event/desordre-mondial-rupture-ou-transitio
+ n/
+END:VEVENT
+BEGIN:VEVENT
 UID:598af42fd212@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270114T183000
 DTEND;TZID=Europe/Paris:20270114T200000
 SUMMARY:Peut-on encore défendre l’État dans une campagne présidentiell
@@ -340,7 +299,7 @@ URL:https://www.jean-jaures.org/agenda/peut-on-encore-defendre-letat-dans-u
 END:VEVENT
 BEGIN:VEVENT
 UID:169e7eb2dd2f@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270115T090000
 DTEND;TZID=Europe/Paris:20270115T110000
 SUMMARY:La surprise stratégique : Anticiper\, comprendre et répondre aux 
@@ -355,7 +314,7 @@ URL:https://www.assas-universite.fr/fr/evenements/surprise-strategique-anti
 END:VEVENT
 BEGIN:VEVENT
 UID:a994a9974b6d@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270119T180000
 DTEND;TZID=Europe/Paris:20270119T183000
 SUMMARY:L’importance des systèmes de paiements sur la question de la sou
@@ -368,7 +327,7 @@ URL:https://www.iris-france.org/event/limportance-des-systemes-de-paiements
 END:VEVENT
 BEGIN:VEVENT
 UID:7816a63a1c09@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270120T180000
 DTEND;TZID=Europe/Paris:20270120T200000
 SUMMARY:L'actualité du droit des libertés. Les conférences de l'ISJPS et
@@ -383,7 +342,7 @@ URL:https://isjps.pantheonsorbonne.fr/evenements/lactualite-du-droit-libert
 END:VEVENT
 BEGIN:VEVENT
 UID:f3739d551ffa@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Conférences - Démocratie : mode d’emploi
@@ -401,21 +360,8 @@ URL:https://www.paris.fr/evenements/conferences-democratie-mode-d-emploi-12
  9727
 END:VEVENT
 BEGIN:VEVENT
-UID:10574848cdb0@paris-academique
-DTSTAMP:20261216T193214Z
-DTSTART;TZID=Europe/Paris:20270121T130000
-DTEND;TZID=Europe/Paris:20270121T150000
-SUMMARY:Product liability in the age of artificial intellidence
-DESCRIPTION:Conférence\nhttps://idc.assas-universite.fr/fr/evenements/prod
- uct-liability-age-artificial-intellidence
-LOCATION:Institut de droit comparé Amphithéâtre 28\, rue Saint-Guillaume
-  75007 PARIS
-URL:https://idc.assas-universite.fr/fr/evenements/product-liability-age-art
- ificial-intellidence
-END:VEVENT
-BEGIN:VEVENT
 UID:1b5a15b4f849@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270121T200000
 DTEND;TZID=Europe/Paris:20270121T220000
 SUMMARY:Contrat de mariage et droits des femmes : du Moyen Age à nos jours
@@ -428,7 +374,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/contrat-mariage-
 END:VEVENT
 BEGIN:VEVENT
 UID:0a0f27ac920f@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270123T133000
 DTEND;TZID=Europe/Paris:20270123T153000
 SUMMARY:Journée portes ouvertes - campus de Melun
@@ -440,7 +386,7 @@ URL:https://www.assas-universite.fr/fr/evenements/journee-portes-ouvertes-c
 END:VEVENT
 BEGIN:VEVENT
 UID:87082f9c2c66@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270125T173000
 DTEND;TZID=Europe/Paris:20270125T193000
 SUMMARY:Webinaire Pitcher son parcours en 3 minutes
@@ -453,7 +399,7 @@ URL:https://www.assas-universite.fr/fr/evenements/webinaire-pitcher-parcour
 END:VEVENT
 BEGIN:VEVENT
 UID:1c4bed942b5a@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270126T100000
 DTEND;TZID=Europe/Paris:20270126T120000
 SUMMARY:Job Fair d'Assas - Rencontrez votre futur employeur
@@ -465,7 +411,7 @@ URL:https://www.assas-universite.fr/fr/evenements/job-fair-dassas-rencontre
 END:VEVENT
 BEGIN:VEVENT
 UID:5df7d93425d1@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270126T190000
 DTEND;TZID=Europe/Paris:20270126T203000
 SUMMARY:Menaces sur l’État de droit ! - Cycle de rencontres avec Salomé
@@ -481,7 +427,7 @@ URL:https://www.paris.fr/evenements/menaces-sur-l-etat-de-droit-cycle-de-re
 END:VEVENT
 BEGIN:VEVENT
 UID:1b27f5f49bc0@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270127T170000
 DTEND;TZID=Europe/Paris:20270127T190000
 SUMMARY:De Guéret à Saint-Denis : l'accès aux services publics\, nouvell
@@ -495,7 +441,7 @@ URL:https://www.sciencespo.fr/fr/evenements/de-gueret-a-saint-denis-l-acces
 END:VEVENT
 BEGIN:VEVENT
 UID:6e78fb408370@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270127T173000
 DTEND;TZID=Europe/Paris:20270127T193000
 SUMMARY:Youth & Leaders Summit 2027
@@ -507,21 +453,21 @@ URL:https://www.sciencespo.fr/fr/evenements/youth-and-leaders-summit-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:6c2bb5dd5df6@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:12es journées de la justice pénale internationale
 DESCRIPTION:Colloque\nhttps://www.assas-universite.fr/fr/evenements/12es-jo
  urnees-justice-penale-internationale
-LOCATION:Paris Centre Panthéon Salle des conseils 12 place du Panthéon 75
- 005 Paris Dakar Centre de formation Judiciaire Boulevard Dial Diop Dakar\,
-  Sénégal
+LOCATION:Paris - Centre Panthéon Salle des conseils 12 place du Panthéon 
+ 75005 Paris Dakar - Centre de formation Judiciaire Boulevard Dial Diop Dak
+ ar\, Sénégal
 URL:https://www.assas-universite.fr/fr/evenements/12es-journees-justice-pen
  ale-internationale
 END:VEVENT
 BEGIN:VEVENT
 UID:76bf3d8d5cfe@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Cavaliers législatifs : Pour qu’une définition surgisse hors de
@@ -538,7 +484,7 @@ URL:https://cavaliers-2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:213abb642f65@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270129T190000
 DTEND;TZID=Europe/Paris:20270129T210000
 SUMMARY:Les conférences du Collège de droit : présentation de l'ouvrage 
@@ -552,7 +498,7 @@ URL:https://www.assas-universite.fr/fr/evenements/conferences-college-droit
 END:VEVENT
 BEGIN:VEVENT
 UID:29fdaba9e125@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270129T190000
 DTEND;TZID=Europe/Paris:20270129T203000
 SUMMARY:Conférence dessinée - Le droit à la fraîcheur : un enjeu collec
@@ -568,7 +514,7 @@ URL:https://www.paris.fr/evenements/conference-dessinee-le-droit-a-la-fraic
 END:VEVENT
 BEGIN:VEVENT
 UID:2f86050e992f@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270202T103000
 DTEND;TZID=Europe/Paris:20270202T123000
 SUMMARY:Le constitutionnalisme démocratique\, perspectives latino-américa
@@ -583,7 +529,7 @@ URL:https://isjps.pantheonsorbonne.fr/evenements/le-constitutionnalisme-dem
 END:VEVENT
 BEGIN:VEVENT
 UID:47bc8c2327e1@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270203T180000
 DTEND;TZID=Europe/Paris:20270203T200000
 SUMMARY:Géopolitique du musée. Pouvoir\, persuasion\, prédation
@@ -596,7 +542,7 @@ URL:https://www.louvre.fr/agenda/geopolitique-du-musee-pouvoir-persuasion-p
 END:VEVENT
 BEGIN:VEVENT
 UID:e3885f0b7926@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270205T173000
 DTEND;TZID=Europe/Paris:20270205T193000
 SUMMARY:Structure et technique juridique de la fondation en droit romain
@@ -609,7 +555,7 @@ URL:https://www.assas-universite.fr/fr/evenements/structure-technique-jurid
 END:VEVENT
 BEGIN:VEVENT
 UID:250f1250b260@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270208T143000
 DTEND;TZID=Europe/Paris:20270208T163000
 SUMMARY:Conférence navale de Paris 2027 | Systèmes habités et dronisés 
@@ -622,7 +568,7 @@ URL:https://www.ifri.org/fr/conference-navale-de-paris-2027-systemes-habite
 END:VEVENT
 BEGIN:VEVENT
 UID:6f1933a555cf@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270209T193000
 DTEND;TZID=Europe/Paris:20270209T210000
 SUMMARY:Université populaire de la rationalité et de l'esprit critique
@@ -636,7 +582,7 @@ URL:https://www.paris.fr/evenements/universite-populaire-de-la-rationalite-
 END:VEVENT
 BEGIN:VEVENT
 UID:d7e1b5592b88@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270211T190000
 DTEND;TZID=Europe/Paris:20270211T210000
 SUMMARY:La politique sans politiciens
@@ -647,7 +593,7 @@ URL:https://www.jean-jaures.org/agenda/la-politique-sans-politiciens/
 END:VEVENT
 BEGIN:VEVENT
 UID:67312ac40e80@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270217T100000
 DTEND;TZID=Europe/Paris:20270217T120000
 SUMMARY:Forum des formations 2027 - deux jours pour découvrir les masters 
@@ -660,7 +606,7 @@ URL:https://www.assas-universite.fr/fr/evenements/forum-formations-2027-deu
 END:VEVENT
 BEGIN:VEVENT
 UID:c80c4b032a2c@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270218T180000
 DTEND;TZID=Europe/Paris:20270218T200000
 SUMMARY:Agriculture : l’archipel européen
@@ -671,7 +617,7 @@ URL:https://www.iris-france.org/event/agriculture-larchipel-europeen/
 END:VEVENT
 BEGIN:VEVENT
 UID:162df418b3d8@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270225T083000
 DTEND;TZID=Europe/Paris:20270225T103000
 SUMMARY:Data AI Sovereignty Summit
@@ -681,7 +627,7 @@ URL:https://lu.ma/DAISS_Billetterie2027
 END:VEVENT
 BEGIN:VEVENT
 UID:d8f03952a8d6@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270226T190000
 DTEND;TZID=Europe/Paris:20270226T210000
 SUMMARY:Table ronde : Afroféminisme
@@ -695,7 +641,7 @@ URL:https://www.paris.fr/evenements/table-ronde-afrofeminisme-127533
 END:VEVENT
 BEGIN:VEVENT
 UID:aca296681426@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270227T090000
 DTEND;TZID=Europe/Paris:20270227T110000
 SUMMARY:Journée portes ouvertes - centre Assas
@@ -707,7 +653,7 @@ URL:https://www.assas-universite.fr/fr/evenements/journee-portes-ouvertes-c
 END:VEVENT
 BEGIN:VEVENT
 UID:3956d94dc22c@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270313T100000
 DTEND;TZID=Europe/Paris:20270313T113000
 SUMMARY:Conférence : Les enjeux de la souveraineté industrielle
@@ -719,7 +665,7 @@ URL:https://www.paris.fr/evenements/les-enjeux-de-la-souverainete-industrie
 END:VEVENT
 BEGIN:VEVENT
 UID:cb868de7ebd4@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270401T090000
 DTEND;TZID=Europe/Paris:20270401T180000
 SUMMARY:Machiavel\, 500 ans après sa mort : entre républicanisme et démo
@@ -732,7 +678,7 @@ URL:https://www.ens.psl.eu/agenda/machiavel-500-ans-apres-sa-mort-entre-rep
 END:VEVENT
 BEGIN:VEVENT
 UID:ca7bb26725bd@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270402T173000
 DTEND;TZID=Europe/Paris:20270402T193000
 SUMMARY:La justice royale à l’époque néo-assyrienne (911-612 av. J.-C.
@@ -746,7 +692,7 @@ URL:https://www.assas-universite.fr/fr/evenements/justice-royale-lepoque-ne
 END:VEVENT
 BEGIN:VEVENT
 UID:e89ad055f093@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270413T083000
 DTEND;TZID=Europe/Paris:20270413T103000
 SUMMARY:Addictions - Centre Vaugirard et campus de Melun
@@ -759,7 +705,7 @@ URL:https://www.assas-universite.fr/fr/evenements/addictions-centre-vaugira
 END:VEVENT
 BEGIN:VEVENT
 UID:460e91d9c4c4@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270425T090000
 DTEND;TZID=Europe/Paris:20270425T110000
 SUMMARY:6e édition du tournoi Assas Green Volley
@@ -772,7 +718,7 @@ URL:https://www.assas-universite.fr/fr/evenements/6e-edition-tournoi-assas-
 END:VEVENT
 BEGIN:VEVENT
 UID:402ca2a2fe29@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270607T090000
 DTEND;TZID=Europe/Paris:20270607T110000
 SUMMARY:Paris Game Theory Festival 2027
@@ -784,7 +730,7 @@ URL:https://www.assas-universite.fr/fr/evenements/paris-game-theory-festiva
 END:VEVENT
 BEGIN:VEVENT
 UID:3ffd7940cfed@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270608T110000
 DTEND;TZID=Europe/Paris:20270608T130000
 SUMMARY:Clone of Clone of Clone of Clone of Clone of Clone of Reproducibili
@@ -795,7 +741,7 @@ URL:https://www.assas-universite.fr/fr/node/45438
 END:VEVENT
 BEGIN:VEVENT
 UID:ee9918d417a0@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Association Française d'Economie Experimentale (ASFEE 2027)

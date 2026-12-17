@@ -1264,7 +1264,10 @@
   48.857917,
   2.345019
  ],
- "algolia, 55 rue d'amsterdam, 75008 paris, france": null,
+ "algolia, 55 rue d'amsterdam, 75008 paris, france": [
+  48.880384,
+  2.326964
+ ],
  "patronnerie coworking / location de salle / lieu événementiel féministe, 51 rue de la fontaine au roi, 75011 paris, france": [
   48.868192,
   2.373533
@@ -1554,7 +1557,10 @@
   48.900419,
   2.322098
  ],
- "le laptop, 7 rue geoffroy l'angevin, 75004 paris, france": null,
+ "le laptop, 7 rue geoffroy l'angevin, 75004 paris, france": [
+  48.860626,
+  2.354185
+ ],
  "14 rue martel, 75010 paris, france": [
   48.874472,
   2.353363
@@ -6789,5 +6795,37 @@
   48.867988,
   2.343991
  ],
- "bistro romain batignolles, 181 quater av. de clichy, 75017 paris, france": null
+ "bistro romain batignolles, 181 quater av. de clichy, 75017 paris, france": [
+  48.893528,
+  2.3147
+ ],
+ "le lullaby bar, 18 rue des panoyaux, 75020 paris, france": [
+  48.866381,
+  2.385926
+ ],
+ "domenico’s, 8 rue saint-lazare, 75009 paris, france": [
+  48.876948,
+  2.338292
+ ],
+ "40 rue violet, 75015 paris, france": [
+  48.84744,
+  2.292813
+ ],
+ "12e arrondissement, 75012 paris, france": [
+  48.839615,
+  2.395752
+ ],
+ "amphithéâtre binet — université paris cité, 85 boulevard saint-germain, paris 6e": [
+  48.851906,
+  2.340088
+ ],
+ "auditorium andré et liliane bettencourt - institut de france - 3 rue mazarine - 75006 paris": [
+  48.849167,
+  2.332929
+ ],
+ "21 rue auber, 75009 paris, france": [
+  48.873349,
+  2.327506
+ ],
+ "paris - centre panthéon salle des conseils 12 place du panthéon 75005 paris dakar - centre de formation judiciaire boulevard dial diop dakar": []
 }

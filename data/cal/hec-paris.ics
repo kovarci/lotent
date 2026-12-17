@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:90611a25e459@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20261218T111500
 DTEND;TZID=Europe/Paris:20261218T131500
 SUMMARY:Online Selection via Linear Programming
@@ -36,5 +36,22 @@ DESCRIPTION:Faculté et Recherche · Information Systems and Operations Man
 LOCATION:HEC Paris\, 1 rue de la Libération\, Jouy-en-Josas
 URL:https://www.hec.edu/fr/faculte-et-recherche/evenements/online-selection
  -linear-programming
+END:VEVENT
+BEGIN:VEVENT
+UID:997b598d7aa3@paris-academique
+DTSTAMP:20261217T110324Z
+DTSTART;TZID=Europe/Paris:20261221T103000
+DTEND;TZID=Europe/Paris:20261221T123000
+SUMMARY:From Model Explanation to Data Interpretation: A Cautionary Analysi
+ s of Post Hoc Explainers in Business Research
+DESCRIPTION:Faculté et Recherche · Information Systems and Operations Man
+ agement Speaker: Yu Jeffrey Hu (Purdue University’s Daniels School of Bu
+ siness) Room Bernard Ramanantsoa\nhttps://www.hec.edu/fr/faculte-et-recher
+ che/evenements/model-explanation-data-interpretation-cautionary-analysis-p
+ ost-hoc-explainers-business-research
+LOCATION:HEC Paris\, 1 rue de la Libération\, Jouy-en-Josas
+URL:https://www.hec.edu/fr/faculte-et-recherche/evenements/model-explanatio
+ n-data-interpretation-cautionary-analysis-post-hoc-explainers-business-res
+ earch
 END:VEVENT
 END:VCALENDAR

@@ -24,72 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:897a6dc08499@paris-academique
-DTSTAMP:20261216T193214Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Formaliser et prendre confiance en son projet entrepreneurial 📍P
- aris 12
-DESCRIPTION:Organisé par Raphaëlle Afota — L’Activ’Déclic\, c’es
- t l’atelier du parcours Activ’Entrepreneurs pour clarifier et formalis
- er son projet entrepreneurial !3h15\nhttps://chiche.makesense.org/events/e
- /formaliser-et-prendre-confiance-en-son-projet-entrepreneurial-paris-12-6a
- aaa9e519fd1c000884bcd0
-LOCATION:40 Av. des Terroirs de France\, 75012 Paris\, France
-URL:https://chiche.makesense.org/events/e/formaliser-et-prendre-confiance-e
- n-son-projet-entrepreneurial-paris-12-6aaaa9e519fd1c000884bcd0
-END:VEVENT
-BEGIN:VEVENT
-UID:ce499bbda6a4@paris-academique
-DTSTAMP:20261216T193214Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Partie du Jeu de l'Entraide (version sur table) à Paris
-DESCRIPTION:Organisé par Olivier Ménicot — Le Jeu de l’Entraide est u
- n jeu sérieux\, effrayant et drôle\, pour explorer\, dans le partage\, n
- os réactions face à une crise. Vos maitres du jeu pour cette session ser
- ont Julien Lecaille et Olivier Ménico\nhttps://chiche.makesense.org/event
- s/e/partie-du-jeu-de-lentraide-version-sur-table-a-paris-6b0eaea2c9004d000
- 84023f9
-LOCATION:Paris\, France
-URL:https://chiche.makesense.org/events/e/partie-du-jeu-de-lentraide-versio
- n-sur-table-a-paris-6b0eaea2c9004d00084023f9
-END:VEVENT
-BEGIN:VEVENT
-UID:fac51d238ecf@paris-academique
-DTSTAMP:20261216T193214Z
-DTSTART;TZID=Europe/Paris:20261216T190000
-DTEND;TZID=Europe/Paris:20261216T213000
-SUMMARY:Cercle Nayoki - cercle de parole en mixité
-DESCRIPTION:Organisé par Maison de la Conversation — Un moment d’écha
- nge et de partage pour croiser nos regards sur les sujets qui façonnent n
- os vies et nous éprouvent différemment : culture\, éducation\, travail\
- , relations\, spiritualité…Une opportunité pour :Explorer\nhttps://chi
- che.makesense.org/events/e/cercle-nayoki-cercle-de-parole-en-mixite-6b1697
- aef2b8b10007382853
-LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
-URL:https://chiche.makesense.org/events/e/cercle-nayoki-cercle-de-parole-en
- -mixite-6b1697aef2b8b10007382853
-END:VEVENT
-BEGIN:VEVENT
-UID:fe02cc0e81b2@paris-academique
-DTSTAMP:20261216T193214Z
-DTSTART;TZID=Europe/Paris:20261216T200000
-DTEND;TZID=Europe/Paris:20261216T220000
-SUMMARY:Mouvement Organique
-DESCRIPTION:Organisé par Maison de la Conversation — Une exploration du 
- corps\, de l’espace et de l’autre à travers des mouvements fluides et
-  intuitifs afin d’éveiller sa sensibilité corporelle.Au quotidien\, no
- us utilisons notre corps de façon mécanique\, sans penser à son état\n
- https://chiche.makesense.org/events/e/mouvement-organique-6b169ca2f2b8b100
- 07385089
-LOCATION:12 Rue Maurice Grimaud\, 75018 Paris\, France
-URL:https://chiche.makesense.org/events/e/mouvement-organique-6b169ca2f2b8b
- 10007385089
-END:VEVENT
-BEGIN:VEVENT
 UID:bef654672ef3@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Boulot\, recherche d'emploi… et le bien-être dans tout ça ?
@@ -105,7 +41,7 @@ URL:https://chiche.makesense.org/events/e/boulot-recherche-demploi-et-le-bi
 END:VEVENT
 BEGIN:VEVENT
 UID:d5aa4f3cfd5f@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Enfants de Don Quichotte (acte 1) - projection anniversaire
@@ -121,7 +57,7 @@ URL:https://chiche.makesense.org/events/e/enfants-de-don-quichotte-acte-1-p
 END:VEVENT
 BEGIN:VEVENT
 UID:c7a0663b543d@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Balance ton flip... des fêtes !
@@ -137,7 +73,7 @@ URL:https://chiche.makesense.org/events/e/balance-ton-flip-des-fetes-6b16e7
 END:VEVENT
 BEGIN:VEVENT
 UID:b5bfeb22ad02@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20261219T143000
 DTEND;TZID=Europe/Paris:20261219T163000
 SUMMARY:Lettres en Soi – atelier d’écriture créative
@@ -152,7 +88,7 @@ URL:https://chiche.makesense.org/events/e/lettres-en-soi-atelier-decriture-
 END:VEVENT
 BEGIN:VEVENT
 UID:88eae62cf770@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Me préparer à l'entretien d'embauche📍Paris 13
@@ -167,7 +103,7 @@ URL:https://chiche.makesense.org/events/e/me-preparer-a-lentretien-dembauch
 END:VEVENT
 BEGIN:VEVENT
 UID:bf099383c0e0@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Atelier - Construire un modèle économique pérenne dans l'ESS
@@ -182,7 +118,7 @@ URL:https://chiche.makesense.org/events/e/atelier-construire-un-modele-econ
 END:VEVENT
 BEGIN:VEVENT
 UID:076b22e2c879@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Spiritualité et politique : ça non plus\, on n’a jamais essayé
@@ -195,7 +131,7 @@ URL:https://chiche.makesense.org/events/e/spiritualite-et-politique-ca-non-
 END:VEVENT
 BEGIN:VEVENT
 UID:8bc77de086d3@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270112T095000
 DTEND;TZID=Europe/Paris:20270112T115000
 SUMMARY:Atelier - Négocier sans se renier : oser défendre son projet\, se
@@ -211,7 +147,7 @@ URL:https://chiche.makesense.org/events/e/atelier-negocier-sans-se-renier-o
 END:VEVENT
 BEGIN:VEVENT
 UID:79dfdc903c61@paris-academique
-DTSTAMP:20261216T193214Z
+DTSTAMP:20261217T110324Z
 DTSTART;TZID=Europe/Paris:20270113T090000
 DTEND;TZID=Europe/Paris:20270113T173000
 SUMMARY:Journée Oasis par Ticket for Change\, à City’zen Paris
