@@ -49,7 +49,7 @@ const TR = {
   view_list: ["Liste", "List"], view_week: ["Semaine", "Week"], view_map: ["Carte", "Map"],
   near_locate: ["Localisation…", "Locating…"], near_sorted: ["Tri par distance", "Sorted by distance"], near_label: ["Près de moi", "Near me"],
   noun_event: ["événement{s}", "event{s}"],
-  src_institution: ["Universités & instituts", "Universities & institutes"], src_luma: ["Luma", "Luma"], src_association: ["Associations", "Associations"], src_ville: ["Que faire à Paris", "Que faire à Paris (City of Paris)"], src_entreprise: ["Entreprise", "Company"],
+  src_institution: ["Universités & instituts", "Universities & institutes"], src_luma: ["Luma", "Luma"], src_association: ["Associations", "Associations"], src_ville: ["Que faire à Paris", "Que faire à Paris (City of Paris)"], src_amio: ["Amio Club", "Amio Club"], src_entreprise: ["Entreprise", "Company"],
 
   badge_new: ["Nouveau", "New"], badge_free: ["Gratuit", "Free"], online_prefix: ["En ligne · ", "Online · "],
   time_tbd: ["Horaire à confirmer", "Time TBC"],

@@ -409,7 +409,7 @@ function App() {
   // carrousel, bento) : l'ancre mesurée avant le rendu est donc périmée de ~1000px.
   // On note où aller et on scrolle une fois la nouvelle mise en page posée.
   const pendingScroll = useRef(null);
-  const SRC_LABEL_T = { institution: t("src_institution"), luma: t("src_luma"), association: t("src_association"), ville: t("src_ville") };
+  const SRC_LABEL_T = { institution: t("src_institution"), luma: t("src_luma"), association: t("src_association"), ville: t("src_ville"), amio: t("src_amio") };
 
   /* données — l'agenda arrive mois par mois (data/m/AAAA-MM.json, écrits par le
      scraper) : d'abord le(s) mois des 7 prochains jours, affichés tout de suite,

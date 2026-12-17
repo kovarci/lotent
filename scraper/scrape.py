@@ -4306,6 +4306,53 @@ def scrape_mon_ile_de_sciences():
     return events
 
 
+# ── Amio Club (soirées-conférences payantes dans des bars) ─────────────────────
+
+AMIO_URL = "https://amioclub.com/upcoming-sessions"
+
+
+def scrape_amio():
+    """Amio Club : soirées-conférences grand public (urbex, criminologie,
+    géopolitique…) dans des bars et restaurants parisiens. La page publie
+    ses séances en JSON-LD ; chaque séance a sa page /soiree/<slug>, slug
+    qu'on retrouve dans le nom de son image (« urbex-timothy-hannem-ClZvH3o1.jpg »,
+    suffixe de hachage Vite de 8 caractères). Source à part (source_type
+    « amio ») : filtrable seule, comme Luma."""
+    print("→ Amio Club...")
+    soup = _soup(AMIO_URL)
+    events, seen = [], set()
+    for x in extract_jsonld_events(soup):
+        title = clean_text(html_unescape(x.get("name", "")))
+        d0, tm0 = _ld_when(x.get("startDate", ""))
+        if not title or not d0 or not in_window(d0) or (title.lower(), d0) in seen:
+            continue
+        seen.add((title.lower(), d0))
+        desc = clean_text(html_unescape(x.get("description", "")))
+        m = re.match(r"avec\s+([^,]+)", desc, re.I)
+        speaker = m.group(1).strip() if m else ""
+        loc = x.get("location") if isinstance(x.get("location"), dict) else {}
+        addr = loc.get("address") if isinstance(loc.get("address"), dict) else {}
+        place = clean_text(html_unescape(loc.get("name", "")))
+        street = clean_text(addr.get("streetAddress", ""))
+        city = clean_text(addr.get("addressLocality", "")) or "Paris"
+        where = ", ".join(p for p in (place, street, city) if p)
+        img = x.get("image") or ""
+        img = img[0] if isinstance(img, list) and img else img if isinstance(img, str) else ""
+        url = AMIO_URL
+        sm = re.search(r"/assets/([a-z0-9-]+)-[A-Za-z0-9_-]{8}\.(?:jpe?g|png|webp)$", img)
+        if sm:
+            url = f"https://amioclub.com/soiree/{sm.group(1)}"
+        ev = new_event("Amio Club", title, d0, time_str=tm0, location=where, desc=desc,
+                       url=url, speaker=speaker, source_type="amio", image=img)
+        offers = x.get("offers") if isinstance(x.get("offers"), dict) else {}
+        price = offers.get("price")
+        if price not in (None, ""):
+            ev["price"] = "Gratuit" if str(price) in ("0", "0.0") else f"{price} €"
+        events.append(ev)
+    print(f"   ✓ Total Amio Club: {len(events)} events")
+    return events
+
+
 # Noms d'institution des sources ci-dessus (carry-forward, hubs i/*.html).
 # Doit rester aligné sur MAIN_INST dans web/src/lib.js.
 NEW_INSTITUTIONS = [
@@ -4343,6 +4390,7 @@ STATIC_SOURCES = [
     scrape_lamsade, scrape_cmap, scrape_actuaires, scrape_institut_engagement, scrape_crous,
     scrape_ipgp, scrape_amerique_latine, scrape_institut_italien, scrape_mcjp,
     scrape_academie_medecine, scrape_aibl, scrape_mines, scrape_musee_homme, scrape_ined,
+    scrape_amio,
     # En dernier : ses doublons de Paris-Saclay passent après la source directe
     scrape_mon_ile_de_sciences,
 ]
@@ -8450,7 +8498,7 @@ def main():
     }
     carried = carry_forward(all_events, prev_events, lambda e: (
         e.get("institution") in KNOWN_SOURCES or e.get("via")
-        or e.get("source_type") in ("luma", "association", "ville", "entreprise")))
+        or e.get("source_type") in ("luma", "association", "ville", "entreprise", "amio")))
     all_events.extend(carried)
     if carried:
         print(f"⚠ Carried forward {len(carried)} upcoming events from the previous run")
