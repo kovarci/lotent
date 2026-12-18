@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0e629089df13@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Le village d'hiver solidaire - édition 2026
@@ -36,8 +36,74 @@ LOCATION:Université Paris Nanterre\, 200 avenue de la République\, Nanter
 URL:https://www.parisnanterre.fr/agenda/le-village-dhiver-edition-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:d2583979c494@paris-academique
+DTSTAMP:20261218T103644Z
+DTSTART;TZID=Europe/Paris:20270130T110000
+DTEND;TZID=Europe/Paris:20270130T130000
+SUMMARY:Journée Portes Ouvertes IUT 2027 - Ville-d'Avray
+DESCRIPTION:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-iut
+ -2027-ville-davray
+LOCATION:Université Paris Nanterre\, 200 avenue de la République\, Nanter
+ re
+URL:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-iut-2027-vi
+ lle-davray
+END:VEVENT
+BEGIN:VEVENT
+UID:f455daa83590@paris-academique
+DTSTAMP:20261218T103644Z
+DTSTART;TZID=Europe/Paris:20270130T110000
+DTEND;TZID=Europe/Paris:20270130T130000
+SUMMARY:Journée Portes Ouvertes IUT 2027 - Nanterre
+DESCRIPTION:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-iut
+ -2027-nanterre
+LOCATION:Université Paris Nanterre\, 200 avenue de la République\, Nanter
+ re
+URL:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-iut-2027-na
+ nterre
+END:VEVENT
+BEGIN:VEVENT
+UID:647f144c16cc@paris-academique
+DTSTAMP:20261218T103644Z
+DTSTART;TZID=Europe/Paris:20270130T143000
+DTEND;TZID=Europe/Paris:20270130T163000
+SUMMARY:Journée Portes Ouvertes IUT 2027 - Saint-Cloud
+DESCRIPTION:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-iut
+ -2027-saint-cloud
+LOCATION:Université Paris Nanterre\, 200 avenue de la République\, Nanter
+ re
+URL:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-iut-2027-sa
+ int-cloud
+END:VEVENT
+BEGIN:VEVENT
+UID:a0dcfaef2cd4@paris-academique
+DTSTAMP:20261218T103644Z
+DTSTART;TZID=Europe/Paris:20270203T130000
+DTEND;TZID=Europe/Paris:20270203T150000
+SUMMARY:Journée Portes Ouvertes (JPO) - Campus de Nanterre - Mercredi 03 F
+ évrier 2027
+DESCRIPTION:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-jpo
+ -campus-de-nanterre-mercredi-03-fevrier-2027
+LOCATION:Université Paris Nanterre\, 200 avenue de la République\, Nanter
+ re
+URL:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-jpo-campus-
+ de-nanterre-mercredi-03-fevrier-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:3bbd8a05a2ec@paris-academique
+DTSTAMP:20261218T103644Z
+DTSTART;TZID=Europe/Paris:20270203T130000
+DTEND;TZID=Europe/Paris:20270203T150000
+SUMMARY:Journée Portes Ouvertes IUT 2027 - Nanterre
+DESCRIPTION:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-iut
+ -2027-nanterre
+LOCATION:Université Paris Nanterre\, 200 avenue de la République\, Nanter
+ re
+URL:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-iut-2027-na
+ nterre
+END:VEVENT
+BEGIN:VEVENT
 UID:260a87edc829@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270206T100000
 DTEND;TZID=Europe/Paris:20270206T120000
 SUMMARY:Journée Portes Ouvertes (JPO) - STAPS - Campus de Nanterre - Samed

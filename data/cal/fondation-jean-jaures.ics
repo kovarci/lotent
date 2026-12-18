@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:87bc3b495930@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20261217T140000
 DTEND;TZID=Europe/Paris:20261217T180000
 SUMMARY:La coopération franco-africaine : approche historique et perspecti
@@ -38,7 +38,7 @@ URL:https://www.jean-jaures.org/agenda/la-cooperation-franco-africaine-appr
 END:VEVENT
 BEGIN:VEVENT
 UID:598af42fd212@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270114T183000
 DTEND;TZID=Europe/Paris:20270114T200000
 SUMMARY:Peut-on encore défendre l’État dans une campagne présidentiell
@@ -51,7 +51,7 @@ URL:https://www.jean-jaures.org/agenda/peut-on-encore-defendre-letat-dans-u
 END:VEVENT
 BEGIN:VEVENT
 UID:c4d173310bec@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270208T183000
 DTEND;TZID=Europe/Paris:20270208T200000
 SUMMARY:Les métamorphoses du socialisme
@@ -62,7 +62,7 @@ URL:https://www.jean-jaures.org/agenda/les-metamorphoses-du-socialisme/
 END:VEVENT
 BEGIN:VEVENT
 UID:d7e1b5592b88@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270211T190000
 DTEND;TZID=Europe/Paris:20270211T210000
 SUMMARY:La politique sans politiciens

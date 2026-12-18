@@ -24,67 +24,10 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5dee1efd054b@paris-academique
-DTSTAMP:20261217T110324Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Journée d'accélération du projet EUPRAXIE (PEPR ICCARE) : La cul
- ture pour garder le monde habitable
-DESCRIPTION:Rencontre\nhttps://demoseries.pantheonsorbonne.fr/evenements/jo
- urnee-dacceleration-du-projet-eupraxie-pepr-iccare-la-culture-garder-le-mo
- nde
-LOCATION:Université Paris 1 Panthéon-Sorbonne\, 12 place du Panthéon\, P
- aris 5e
-URL:https://demoseries.pantheonsorbonne.fr/evenements/journee-dacceleration
- -du-projet-eupraxie-pepr-iccare-la-culture-garder-le-monde
-END:VEVENT
-BEGIN:VEVENT
-UID:148f3ba6e1d8@paris-academique
-DTSTAMP:20261217T110324Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:New Light on Assyrian Capitals. History and Heritage in Northern Ir
- aq Reshaped by Archaeology
-DESCRIPTION:Conférence\nhttps://www.pantheonsorbonne.fr/evenements/new-lig
- ht-assyrian-capitals.-history-and-heritage-northern-iraq-reshaped-archaeol
- ogy
-LOCATION:Université Paris 1 Panthéon-Sorbonne\, 12 place du Panthéon\, P
- aris 5e
-URL:https://www.pantheonsorbonne.fr/evenements/new-light-assyrian-capitals.
- -history-and-heritage-northern-iraq-reshaped-archaeology
-END:VEVENT
-BEGIN:VEVENT
-UID:f6ac7a83d78b@paris-academique
-DTSTAMP:20261217T110324Z
-DTSTART;TZID=Europe/Paris:20261217T100000
-DTEND;TZID=Europe/Paris:20261217T120000
-SUMMARY:Existence\, phénomène et soupçon. Autour des travaux de Kate Kir
- kpatrick
-DESCRIPTION:Journée d'étude\nhttps://philosophie.pantheonsorbonne.fr/even
- ements/existence-phenomene-et-soupcon.-autour-travaux-de-kate-kirkpatrick
-LOCATION:Université Paris 1 Panthéon-Sorbonne\, 12 place du Panthéon\, P
- aris 5e
-URL:https://philosophie.pantheonsorbonne.fr/evenements/existence-phenomene-
- et-soupcon.-autour-travaux-de-kate-kirkpatrick
-END:VEVENT
-BEGIN:VEVENT
-UID:92fd7031ba9c@paris-academique
-DTSTAMP:20261217T110324Z
-DTSTART;TZID=Europe/Paris:20261217T100000
-DTEND;TZID=Europe/Paris:20261217T120000
-SUMMARY:Les Arts Plastiques à Paris 1
-DESCRIPTION:Colloque\nhttps://institut-acte.pantheonsorbonne.fr/evenements/
- arts-plastiques-paris-1
-LOCATION:Université Paris 1 Panthéon-Sorbonne\, 12 place du Panthéon\, P
- aris 5e
-URL:https://institut-acte.pantheonsorbonne.fr/evenements/arts-plastiques-pa
- ris-1
-END:VEVENT
-BEGIN:VEVENT
 UID:7efdfca73f9c@paris-academique
-DTSTAMP:20261217T110324Z
-DTSTART;TZID=Europe/Paris:20261217T103000
-DTEND;TZID=Europe/Paris:20261217T180000
+DTSTAMP:20261218T103644Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
 SUMMARY:Bourse aux livres - Bibliothèque Ernest-Lavisse
 DESCRIPTION:Action solidaire\nhttps://bibliotheques.pantheonsorbonne.fr/eve
  nements/bourse-aux-livres-bibliotheque-ernest-lavisse-0
@@ -94,61 +37,8 @@ URL:https://bibliotheques.pantheonsorbonne.fr/evenements/bourse-aux-livres-
  bibliotheque-ernest-lavisse-0
 END:VEVENT
 BEGIN:VEVENT
-UID:b68bd4983412@paris-academique
-DTSTAMP:20261217T110324Z
-DTSTART;TZID=Europe/Paris:20261217T170000
-DTEND;TZID=Europe/Paris:20261217T190000
-SUMMARY:Données et infrastructures numériques. Séminaire interdisciplina
- ire 2026-2027
-DESCRIPTION:Séminaire\nhttps://isjps.pantheonsorbonne.fr/evenements/donnee
- s-et-infrastructures-numeriques.-seminaire-interdisciplinaire-2026-2027
-LOCATION:Université Paris 1 Panthéon-Sorbonne\, 12 place du Panthéon\, P
- aris 5e
-URL:https://isjps.pantheonsorbonne.fr/evenements/donnees-et-infrastructures
- -numeriques.-seminaire-interdisciplinaire-2026-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:a751fcac3d74@paris-academique
-DTSTAMP:20261217T110324Z
-DTSTART;TZID=Europe/Paris:20261217T170000
-DTEND;TZID=Europe/Paris:20261217T190000
-SUMMARY:La BIS présente... Spéciale bicentenaire de la photographie
-DESCRIPTION:Rencontre\nhttps://www.pantheonsorbonne.fr/evenements/la-bis-pr
- esente...-speciale-bicentenaire-de-la-photographie
-LOCATION:Université Paris 1 Panthéon-Sorbonne\, 12 place du Panthéon\, P
- aris 5e
-URL:https://www.pantheonsorbonne.fr/evenements/la-bis-presente...-speciale-
- bicentenaire-de-la-photographie
-END:VEVENT
-BEGIN:VEVENT
-UID:36602f2bec53@paris-academique
-DTSTAMP:20261217T110324Z
-DTSTART;TZID=Europe/Paris:20261217T173000
-DTEND;TZID=Europe/Paris:20261217T193000
-SUMMARY:Salon Philo - Philippe Huneman
-DESCRIPTION:Rencontre\nhttps://philosophie.pantheonsorbonne.fr/evenements/s
- alon-philo-philippe-huneman
-LOCATION:Université Paris 1 Panthéon-Sorbonne\, 12 place du Panthéon\, P
- aris 5e
-URL:https://philosophie.pantheonsorbonne.fr/evenements/salon-philo-philippe
- -huneman
-END:VEVENT
-BEGIN:VEVENT
-UID:02b7f5bbe2bb@paris-academique
-DTSTAMP:20261217T110324Z
-DTSTART;TZID=Europe/Paris:20261217T183000
-DTEND;TZID=Europe/Paris:20261217T203000
-SUMMARY:Spinoza\, à travers la correspondance
-DESCRIPTION:Séminaire\nhttps://philosophie.pantheonsorbonne.fr/evenements/
- spinoza-travers-la-correspondance-0
-LOCATION:Université Paris 1 Panthéon-Sorbonne\, 12 place du Panthéon\, P
- aris 5e
-URL:https://philosophie.pantheonsorbonne.fr/evenements/spinoza-travers-la-c
- orrespondance-0
-END:VEVENT
-BEGIN:VEVENT
 UID:d4deaf00b032@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20261218T180000
 DTEND;TZID=Europe/Paris:20261218T200000
 SUMMARY:L'Odyssée de la révolution. La théorie critique dans l'Anthropoc
@@ -162,7 +52,7 @@ URL:https://isjps.pantheonsorbonne.fr/evenements/lodyssee-de-la-revolution.
 END:VEVENT
 BEGIN:VEVENT
 UID:1721b515c7c5@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20261219T103000
 DTEND;TZID=Europe/Paris:20261219T123000
 SUMMARY:Séminaire de phénoménologie 2026-2027
@@ -174,8 +64,21 @@ URL:https://philosophie.pantheonsorbonne.fr/evenements/seminaire-de-phenome
  nologie-2026-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:26541f4f6eaf@paris-academique
+DTSTAMP:20261218T103644Z
+DTSTART;TZID=Europe/Paris:20270109T100000
+DTEND;TZID=Europe/Paris:20270109T120000
+SUMMARY:Foucault en mots 2026-2027
+DESCRIPTION:Séminaire\nhttps://philosophie.pantheonsorbonne.fr/evenements/
+ foucault-en-mots-2026-2027
+LOCATION:Université Paris 1 Panthéon-Sorbonne\, 12 place du Panthéon\, P
+ aris 5e
+URL:https://philosophie.pantheonsorbonne.fr/evenements/foucault-en-mots-202
+ 6-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:a60cf8bb0d0a@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270109T100000
 DTEND;TZID=Europe/Paris:20270109T120000
 SUMMARY:Séminaire Wittgenstein 2026-2027
@@ -188,7 +91,7 @@ URL:https://philosophie.pantheonsorbonne.fr/evenements/seminaire-wittgenste
 END:VEVENT
 BEGIN:VEVENT
 UID:2b9f109ca57e@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270111T150000
 DTEND;TZID=Europe/Paris:20270111T170000
 SUMMARY:Séminaire EUPRAXIE : Cultures populaires et vie démocratique
@@ -201,7 +104,7 @@ URL:https://demoseries.pantheonsorbonne.fr/evenements/seminaire-eupraxie-cu
 END:VEVENT
 BEGIN:VEVENT
 UID:fa45a083b28c@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270116T090000
 DTEND;TZID=Europe/Paris:20270116T110000
 SUMMARY:Les religions et le temps à l’époque contemporaine (XIXe-XXIe s
@@ -216,7 +119,7 @@ URL:https://centrehistoire19esiecle.pantheonsorbonne.fr/evenements/religion
 END:VEVENT
 BEGIN:VEVENT
 UID:7816a63a1c09@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270120T180000
 DTEND;TZID=Europe/Paris:20270120T200000
 SUMMARY:L'actualité du droit des libertés. Les conférences de l'ISJPS et
@@ -231,7 +134,7 @@ URL:https://isjps.pantheonsorbonne.fr/evenements/lactualite-du-droit-libert
 END:VEVENT
 BEGIN:VEVENT
 UID:485c420385dc@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270121T170000
 DTEND;TZID=Europe/Paris:20270121T190000
 SUMMARY:Séminaire de l’IREDIES – Biennale de l’IREDIES
@@ -244,7 +147,7 @@ URL:https://iredies.pantheonsorbonne.fr/evenements/seminaire-de-liredies-bi
 END:VEVENT
 BEGIN:VEVENT
 UID:eab804771fde@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270121T183000
 DTEND;TZID=Europe/Paris:20270121T203000
 SUMMARY:Théories des arts
@@ -256,7 +159,7 @@ URL:https://philosophie.pantheonsorbonne.fr/evenements/theories-arts
 END:VEVENT
 BEGIN:VEVENT
 UID:b5bf44cb979c@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270123T090000
 DTEND;TZID=Europe/Paris:20270123T110000
 SUMMARY:Journées portes ouvertes 2027
@@ -268,8 +171,22 @@ URL:https://www.pantheonsorbonne.fr/evenements/journees-portes-ouvertes-202
  7
 END:VEVENT
 BEGIN:VEVENT
+UID:979e5a15567c@paris-academique
+DTSTAMP:20261218T103644Z
+DTSTART;TZID=Europe/Paris:20270126T170000
+DTEND;TZID=Europe/Paris:20270126T190000
+SUMMARY:Données et infrastructures numériques. Séminaire interdisciplina
+ ire 2026-2027
+DESCRIPTION:Séminaire\nhttps://isjps.pantheonsorbonne.fr/evenements/donnee
+ s-et-infrastructures-numeriques.-seminaire-interdisciplinaire-2026-2027
+LOCATION:Université Paris 1 Panthéon-Sorbonne\, 12 place du Panthéon\, P
+ aris 5e
+URL:https://isjps.pantheonsorbonne.fr/evenements/donnees-et-infrastructures
+ -numeriques.-seminaire-interdisciplinaire-2026-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:39202f178488@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270126T183000
 DTEND;TZID=Europe/Paris:20270126T203000
 SUMMARY:Le moment cartésien 2026-2027
@@ -281,8 +198,21 @@ URL:https://philosophie.pantheonsorbonne.fr/evenements/le-moment-cartesien-
  2026-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:0011e75440b3@paris-academique
+DTSTAMP:20261218T103644Z
+DTSTART;TZID=Europe/Paris:20270128T160000
+DTEND;TZID=Europe/Paris:20270128T180000
+SUMMARY:Séminaire de traduction des Topiques d’Aristote II
+DESCRIPTION:Séminaire\nhttps://philosophie.pantheonsorbonne.fr/evenements/
+ seminaire-de-traduction-topiques-daristote-ii
+LOCATION:Université Paris 1 Panthéon-Sorbonne\, 12 place du Panthéon\, P
+ aris 5e
+URL:https://philosophie.pantheonsorbonne.fr/evenements/seminaire-de-traduct
+ ion-topiques-daristote-ii
+END:VEVENT
+BEGIN:VEVENT
 UID:57c942729a33@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270129T110000
 DTEND;TZID=Europe/Paris:20270129T130000
 SUMMARY:Actualité éditoriale sur le genre
@@ -295,7 +225,7 @@ URL:https://isjps.pantheonsorbonne.fr/evenements/actualite-editoriale-le-ge
 END:VEVENT
 BEGIN:VEVENT
 UID:b85a874e79c9@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270130T103000
 DTEND;TZID=Europe/Paris:20270130T123000
 SUMMARY:Faire avec ou sans monde
@@ -307,7 +237,7 @@ URL:https://philosophie.pantheonsorbonne.fr/evenements/faire-ou-sans-monde
 END:VEVENT
 BEGIN:VEVENT
 UID:9ea66ad7db02@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270202T090000
 DTEND;TZID=Europe/Paris:20270202T110000
 SUMMARY:Les violences au travail
@@ -319,7 +249,7 @@ URL:https://cridup.pantheonsorbonne.fr/evenements/violences-travail
 END:VEVENT
 BEGIN:VEVENT
 UID:2f86050e992f@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270202T103000
 DTEND;TZID=Europe/Paris:20270202T123000
 SUMMARY:Le constitutionnalisme démocratique\, perspectives latino-américa
@@ -334,7 +264,7 @@ URL:https://isjps.pantheonsorbonne.fr/evenements/le-constitutionnalisme-dem
 END:VEVENT
 BEGIN:VEVENT
 UID:9c03dba929cc@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270202T183000
 DTEND;TZID=Europe/Paris:20270202T203000
 SUMMARY:Hobbes@Paris 2026-2027
@@ -347,7 +277,7 @@ URL:https://philosophie.pantheonsorbonne.fr/evenements/hobbes%40paris-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:a9dd007a3844@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270205T150000
 DTEND;TZID=Europe/Paris:20270205T170000
 SUMMARY:Présentation de l'ouvrage "Géographie du rap: Villes et scènes e
@@ -362,7 +292,7 @@ URL:https://institut-acte.pantheonsorbonne.fr/evenements/presentation-de-lo
 END:VEVENT
 BEGIN:VEVENT
 UID:e0a326cdace8@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270208T110000
 DTEND;TZID=Europe/Paris:20270208T130000
 SUMMARY:Séminaire PANALM
@@ -374,7 +304,7 @@ URL:https://ihpst.pantheonsorbonne.fr/evenements/seminaire-panalm-0
 END:VEVENT
 BEGIN:VEVENT
 UID:b71a21c3ca2f@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270209T183000
 DTEND;TZID=Europe/Paris:20270209T203000
 SUMMARY:Philosophies allemandes 2026-2027
@@ -387,7 +317,7 @@ URL:https://philosophie.pantheonsorbonne.fr/evenements/philosophies-alleman
 END:VEVENT
 BEGIN:VEVENT
 UID:0e859740f676@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270211T180000
 DTEND;TZID=Europe/Paris:20270211T200000
 SUMMARY:Disparitions en étoilement : un exil constellé
@@ -400,7 +330,7 @@ URL:https://institut-acte.pantheonsorbonne.fr/evenements/disparitions-en-et
 END:VEVENT
 BEGIN:VEVENT
 UID:75b47d8b50be@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270227T100000
 DTEND;TZID=Europe/Paris:20270227T120000
 SUMMARY:Hegel Lacan L’éthique
@@ -412,7 +342,7 @@ URL:https://philosophie.pantheonsorbonne.fr/evenements/hegel-lacan-lethique
 END:VEVENT
 BEGIN:VEVENT
 UID:3a13bc55679b@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270323T083000
 DTEND;TZID=Europe/Paris:20270323T103000
 SUMMARY:La conciliation entre protection des personnes et libre circulation
@@ -427,7 +357,7 @@ URL:https://isjps.pantheonsorbonne.fr/evenements/la-conciliation-entre-prot
 END:VEVENT
 BEGIN:VEVENT
 UID:8b62bbcaa98c@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270402T150000
 DTEND;TZID=Europe/Paris:20270402T170000
 SUMMARY:Présentation de l'ouvrage "Reflexivity in French Rap: More than a 
@@ -441,7 +371,7 @@ URL:https://institut-acte.pantheonsorbonne.fr/evenements/presentation-de-lo
 END:VEVENT
 BEGIN:VEVENT
 UID:1afba985ca74@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270423T180000
 DTEND;TZID=Europe/Paris:20270423T200000
 SUMMARY:ὄψις καὶ ὀπτική
@@ -453,7 +383,7 @@ URL:https://philosophie.pantheonsorbonne.fr/evenements/opsis-kai-optiki
 END:VEVENT
 BEGIN:VEVENT
 UID:afcbe224b548@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270510T170000
 DTEND;TZID=Europe/Paris:20270510T190000
 SUMMARY:Séminaire PhilMath
@@ -465,7 +395,7 @@ URL:https://ihpst.pantheonsorbonne.fr/evenements/seminaire-philmath-37
 END:VEVENT
 BEGIN:VEVENT
 UID:e4b3f99b47ba@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270513T173000
 DTEND;TZID=Europe/Paris:20270513T193000
 SUMMARY:Conférence d'Alexandre Francq : que mesure-t-on quand on mesure la
@@ -479,7 +409,7 @@ URL:https://ihpst.pantheonsorbonne.fr/evenements/conference-dalexandre-fran
 END:VEVENT
 BEGIN:VEVENT
 UID:b01eea182db3@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270529T090000
 DTEND;TZID=Europe/Paris:20270529T110000
 SUMMARY:Borges et la métaphysique
@@ -492,7 +422,7 @@ URL:https://philosophie.pantheonsorbonne.fr/evenements/borges-et-la-metaphy
 END:VEVENT
 BEGIN:VEVENT
 UID:41d003422092@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270601T091500
 DTEND;TZID=Europe/Paris:20270601T111500
 SUMMARY:Lire Hannah Arendt aujourd’hui
@@ -505,7 +435,7 @@ URL:https://philosophie.pantheonsorbonne.fr/evenements/lire-hannah-arendt-a
 END:VEVENT
 BEGIN:VEVENT
 UID:4cb79b33e3b1@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270611T150000
 DTEND;TZID=Europe/Paris:20270611T170000
 SUMMARY:Présentation du dossier de la revue French Cultural Studies "Race 

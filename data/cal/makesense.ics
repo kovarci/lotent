@@ -24,24 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bef654672ef3@paris-academique
-DTSTAMP:20261217T110324Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Boulot\, recherche d'emploi… et le bien-être dans tout ça ?
-DESCRIPTION:Organisé par Facettes — ✍🏻 Raphaël Gagnu\, psychologue
-  spécialisé en santé au travail\, nous accompagne pour explorer la plac
- e du travail\, des études et de la recherche d’emploi dans nos vies\, e
- t ce que ces expériences nous font vivre.🧰 Pas besoin de se raconter\n
- https://chiche.makesense.org/events/e/boulot-recherche-demploi-et-le-bien-
- etre-dans-tout-ca-6b1a7cafa3d05e0007750b18
-LOCATION:6 Av. Jean Jaurès\, 92240 Malakoff\, France
-URL:https://chiche.makesense.org/events/e/boulot-recherche-demploi-et-le-bi
- en-etre-dans-tout-ca-6b1a7cafa3d05e0007750b18
-END:VEVENT
-BEGIN:VEVENT
 UID:d5aa4f3cfd5f@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Enfants de Don Quichotte (acte 1) - projection anniversaire
@@ -57,7 +41,7 @@ URL:https://chiche.makesense.org/events/e/enfants-de-don-quichotte-acte-1-p
 END:VEVENT
 BEGIN:VEVENT
 UID:c7a0663b543d@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Balance ton flip... des fêtes !
@@ -73,7 +57,7 @@ URL:https://chiche.makesense.org/events/e/balance-ton-flip-des-fetes-6b16e7
 END:VEVENT
 BEGIN:VEVENT
 UID:b5bfeb22ad02@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20261219T143000
 DTEND;TZID=Europe/Paris:20261219T163000
 SUMMARY:Lettres en Soi – atelier d’écriture créative
@@ -88,7 +72,7 @@ URL:https://chiche.makesense.org/events/e/lettres-en-soi-atelier-decriture-
 END:VEVENT
 BEGIN:VEVENT
 UID:88eae62cf770@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Me préparer à l'entretien d'embauche📍Paris 13
@@ -103,7 +87,7 @@ URL:https://chiche.makesense.org/events/e/me-preparer-a-lentretien-dembauch
 END:VEVENT
 BEGIN:VEVENT
 UID:bf099383c0e0@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Atelier - Construire un modèle économique pérenne dans l'ESS
@@ -118,7 +102,7 @@ URL:https://chiche.makesense.org/events/e/atelier-construire-un-modele-econ
 END:VEVENT
 BEGIN:VEVENT
 UID:076b22e2c879@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Spiritualité et politique : ça non plus\, on n’a jamais essayé
@@ -131,7 +115,7 @@ URL:https://chiche.makesense.org/events/e/spiritualite-et-politique-ca-non-
 END:VEVENT
 BEGIN:VEVENT
 UID:8bc77de086d3@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270112T095000
 DTEND;TZID=Europe/Paris:20270112T115000
 SUMMARY:Atelier - Négocier sans se renier : oser défendre son projet\, se
@@ -147,7 +131,7 @@ URL:https://chiche.makesense.org/events/e/atelier-negocier-sans-se-renier-o
 END:VEVENT
 BEGIN:VEVENT
 UID:79dfdc903c61@paris-academique
-DTSTAMP:20261217T110324Z
+DTSTAMP:20261218T103644Z
 DTSTART;TZID=Europe/Paris:20270113T090000
 DTEND;TZID=Europe/Paris:20270113T173000
 SUMMARY:Journée Oasis par Ticket for Change\, à City’zen Paris
@@ -161,5 +145,46 @@ LOCATION:Maison du Jardin Botanique\, Rte de l'Artillerie\, 75012 Paris\, F
  rance
 URL:https://chiche.makesense.org/events/e/journee-oasis-par-ticket-for-chan
  ge-a-cityzen-paris-6b042a03acfa4b0007f06980
+END:VEVENT
+BEGIN:VEVENT
+UID:4be40c3f2aff@paris-academique
+DTSTAMP:20261218T103644Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:La grande tambouille #2\, soirée gourmande et intergé
+DESCRIPTION:Organisé par Hélène Binet — Comment faire se rencontrer le
+ s générations\, créer du lien et du liant et passer une soirée dont on
+  se souviendra encore longtemps ?\nhttps://chiche.makesense.org/events/e/l
+ a-grande-tambouille-2-soiree-gourmande-et-interge-6b1bc5fda3d05e00077ebf8c
+LOCATION:11 Rue Biscornet\, 75012 Paris\, France
+URL:https://chiche.makesense.org/events/e/la-grande-tambouille-2-soiree-gou
+ rmande-et-interge-6b1bc5fda3d05e00077ebf8c
+END:VEVENT
+BEGIN:VEVENT
+UID:3a5cf1adf5aa@paris-academique
+DTSTAMP:20261218T103644Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Prenons le contrôle
+DESCRIPTION:Organisé par Chut! Magazine — Venez assister à Prenons le c
+ ontrôle\nhttps://chiche.makesense.org/events/e/prenons-le-controle-6b22bc
+ cdea3641000953ae7e
+LOCATION:3bis Rue Papin\, 75003 Paris\, France
+URL:https://chiche.makesense.org/events/e/prenons-le-controle-6b22bccdea364
+ 1000953ae7e
+END:VEVENT
+BEGIN:VEVENT
+UID:9a812d6d6756@paris-academique
+DTSTAMP:20261218T103644Z
+DTSTART;TZID=Europe/Paris:20270114T142000
+DTEND;TZID=Europe/Paris:20270114T162000
+SUMMARY:Atelier - Réussir le lancement de sa communication
+DESCRIPTION:Organisé par Les Canaux — Construire sa stratégie de commun
+ ication et son budget pour un lancement réussi !Un atelier animé par Cor
+ alie Diebold de Yes for Comm\nhttps://chiche.makesense.org/events/e/atelie
+ r-reussir-le-lancement-de-sa-communication-6b0700b6a756b60008f12207
+LOCATION:6 Quai de la Seine\, 75019 Paris\, France
+URL:https://chiche.makesense.org/events/e/atelier-reussir-le-lancement-de-s
+ a-communication-6b0700b6a756b60008f12207
 END:VEVENT
 END:VCALENDAR
