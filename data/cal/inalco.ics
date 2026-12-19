@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a94dc9acc48e@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20261222T140000
 DTEND;TZID=Europe/Paris:20261222T160000
 SUMMARY:Soutenance de thèse de Chika Kennedy AJEDE
@@ -37,7 +37,7 @@ URL:https://www.inalco.fr/evenements/soutenance-de-these-de-chika-kennedy-a
 END:VEVENT
 BEGIN:VEVENT
 UID:5a4346cd5f03@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270106T100000
 DTEND;TZID=Europe/Paris:20270106T140000
 SUMMARY:The Anthropization of Space in the Religious Worlds of East Asia
@@ -49,7 +49,7 @@ URL:https://www.inalco.fr/evenements/anthropization-space-religious-worlds-
 END:VEVENT
 BEGIN:VEVENT
 UID:9d962378caa4@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Représentation de la justice dans la poésie indienne
@@ -61,7 +61,7 @@ URL:https://www.inalco.fr/evenements/representation-de-la-justice-dans-la-p
 END:VEVENT
 BEGIN:VEVENT
 UID:2ea23a96cf58@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270119T170000
 DTEND;TZID=Europe/Paris:20270119T181500
 SUMMARY:Un essai d’histoire mondiale : L’Asie orientale\, le Japon et l
@@ -74,7 +74,7 @@ URL:https://www.inalco.fr/evenements/un-essai-dhistoire-mondiale-lasie-orie
 END:VEVENT
 BEGIN:VEVENT
 UID:4c80e5c7f0e6@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270120T100000
 DTEND;TZID=Europe/Paris:20270120T120000
 SUMMARY:The Anthropization of Space in the Religious Worlds of East Asia
@@ -86,7 +86,7 @@ URL:https://www.inalco.fr/evenements/anthropization-space-religious-worlds-
 END:VEVENT
 BEGIN:VEVENT
 UID:0b11ec43a28e@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270121T100000
 DTEND;TZID=Europe/Paris:20270121T120000
 SUMMARY:Cartographie de l'industrie de la désinformation en Russie : une m
@@ -99,7 +99,7 @@ URL:https://www.inalco.fr/evenements/cartographie-de-lindustrie-de-la-desin
 END:VEVENT
 BEGIN:VEVENT
 UID:7feeb36fc508@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270125T170000
 DTEND;TZID=Europe/Paris:20270125T183000
 SUMMARY:Traduire le monde malais : médiations linguistiques et culturelles
@@ -112,7 +112,7 @@ URL:https://www.inalco.fr/evenements/traduire-le-monde-malais-mediations-li
 END:VEVENT
 BEGIN:VEVENT
 UID:600f6114a50e@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270130T091500
 DTEND;TZID=Europe/Paris:20270130T170000
 SUMMARY:Journée des Portes Ouvertes et de l'Orientation 2027
@@ -124,7 +124,7 @@ URL:https://www.inalco.fr/evenements/journee-des-portes-ouvertes-et-de-lori
 END:VEVENT
 BEGIN:VEVENT
 UID:9224e8e46737@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270130T091500
 DTEND;TZID=Europe/Paris:20270130T170000
 SUMMARY:Journée portes ouvertes 2027
@@ -135,7 +135,7 @@ URL:https://www.inalco.fr/evenements/journee-portes-ouvertes-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:7a28bf9623b1@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270202T170000
 DTEND;TZID=Europe/Paris:20270202T181500
 SUMMARY:Traduire l’anthropologie en bande dessinée. Réflexions sur les 
@@ -149,7 +149,7 @@ URL:https://www.inalco.fr/evenements/traduire-lanthropologie-en-bande-dessi
 END:VEVENT
 BEGIN:VEVENT
 UID:3060761e249e@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270205T093000
 DTEND;TZID=Europe/Paris:20270205T123000
 SUMMARY:Regards sur le système éducatif japonais (1) : perspectives histo
@@ -162,7 +162,7 @@ URL:https://www.inalco.fr/evenements/regards-sur-le-systeme-educatif-japona
 END:VEVENT
 BEGIN:VEVENT
 UID:9f25d9a66824@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270226T130000
 DTEND;TZID=Europe/Paris:20270226T160000
 SUMMARY:L’enfance et l’enseignement en Chine : récits de vie
@@ -174,7 +174,7 @@ URL:https://www.inalco.fr/evenements/lenfance-et-lenseignement-en-chine-rec
 END:VEVENT
 BEGIN:VEVENT
 UID:9dc7d6c6b5dc@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270303T170000
 DTEND;TZID=Europe/Paris:20270303T190000
 SUMMARY:1968 à Tokyo
@@ -184,7 +184,7 @@ URL:https://www.inalco.fr/evenements/1968-tokyo
 END:VEVENT
 BEGIN:VEVENT
 UID:760d68992e90@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270311T090000
 DTEND;TZID=Europe/Paris:20270311T180000
 SUMMARY:Encore & compagnie (2)
@@ -194,7 +194,7 @@ URL:https://www.inalco.fr/evenements/encore-compagnie-2
 END:VEVENT
 BEGIN:VEVENT
 UID:0af46cf02317@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270312T093000
 DTEND;TZID=Europe/Paris:20270312T123000
 SUMMARY:L’école en question(s) : missions\, pratiques et controverses au
@@ -207,7 +207,7 @@ URL:https://www.inalco.fr/evenements/lecole-en-questions-missions-pratiques
 END:VEVENT
 BEGIN:VEVENT
 UID:9421ed7923ee@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270312T100000
 DTEND;TZID=Europe/Paris:20270312T140000
 SUMMARY:The Anthropization of Space in the Religious Worlds of East Asia
@@ -219,7 +219,7 @@ URL:https://www.inalco.fr/evenements/anthropization-space-religious-worlds-
 END:VEVENT
 BEGIN:VEVENT
 UID:a013b3b4e7c5@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270324T090000
 DTEND;TZID=Europe/Paris:20270324T110000
 SUMMARY:The Anthropization of Space in the Religious Worlds of East Asia
@@ -231,7 +231,7 @@ URL:https://www.inalco.fr/evenements/anthropization-space-religious-worlds-
 END:VEVENT
 BEGIN:VEVENT
 UID:d4057a385e6d@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;TZID=Europe/Paris:20270326T093000
 DTEND;TZID=Europe/Paris:20270326T123000
 SUMMARY:Regards sur le système éducatif japonais (2) : acteurs et structu
@@ -244,7 +244,7 @@ URL:https://www.inalco.fr/evenements/regards-sur-le-systeme-educatif-japona
 END:VEVENT
 BEGIN:VEVENT
 UID:19d6c98268d7@paris-academique
-DTSTAMP:20261219T100526Z
+DTSTAMP:20261219T153024Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:En hommage à János Kornai (1928–2021)
