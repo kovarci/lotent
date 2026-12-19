@@ -24,22 +24,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1a1430cf5988@paris-academique
-DTSTAMP:20261217T202039Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Les violences en milieux éducatifs : quelle histoire\, quelles act
- rices et acteurs\, quels enjeux ?
-DESCRIPTION:Journée d'études\nhttps://www.ehess.fr/jcms/268470_JEvent/fr/
- les-violences-en-milieux-educatifs-quelle-histoire-quelles-actrices-et-act
- eurs-quels-enjeux
-LOCATION:EHESS\, 54 boulevard Raspail\, Paris 6e
-URL:https://www.ehess.fr/jcms/268470_JEvent/fr/les-violences-en-milieux-edu
- catifs-quelle-histoire-quelles-actrices-et-acteurs-quels-enjeux
+UID:51f11dd7338d@paris-academique
+DTSTAMP:20261219T091138Z
+DTSTART;TZID=Europe/Paris:20270119T173000
+DTEND;TZID=Europe/Paris:20270119T193000
+SUMMARY:"La sociologie aux risques de l’Afrique épistémique"\, de Rémy
+  Bazenguissa Ganga
+DESCRIPTION:Conférence\nhttps://www.ehess.fr/jcms/336162_JEvent/fr/-la-soc
+ iologie-aux-risques-de-l-afrique-epistemique-de-remy-bazenguissa-ganga
+LOCATION:EHESS\, Campus Condorcet\, 2 cours des Humanités\, Aubervilliers
+URL:https://www.ehess.fr/jcms/336162_JEvent/fr/-la-sociologie-aux-risques-d
+ e-l-afrique-epistemique-de-remy-bazenguissa-ganga
 END:VEVENT
 BEGIN:VEVENT
 UID:15803288af6c@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Exposition Bourdieu\, In Fieri

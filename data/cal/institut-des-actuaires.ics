@@ -23,27 +23,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:48c13857ffba@paris-academique
-DTSTAMP:20261217T202039Z
-DTSTART;TZID=Europe/Paris:20261216T100000
-DTEND;TZID=Europe/Paris:20261216T120000
-SUMMARY:SGT PSC Fonction publique
-DESCRIPTION:Réunion réservée aux membres du groupe\nhttps://www.institut
- desactuaires.com/agenda/sgt-psc-fonction-publique-8263
-LOCATION:Paris — lieu précisé sur la page de l'événement
-URL:https://www.institutdesactuaires.com/agenda/sgt-psc-fonction-publique-8
- 263
-END:VEVENT
-BEGIN:VEVENT
-UID:b389ec69ccc8@paris-academique
-DTSTAMP:20261217T202039Z
-DTSTART;TZID=Europe/Paris:20261216T140000
-DTEND;TZID=Europe/Paris:20261216T160000
-SUMMARY:Commission IARD
-DESCRIPTION:Réunion réservée aux membres du groupe\nhttps://www.institut
- desactuaires.com/agenda/commission-iard-8284
-LOCATION:Paris — lieu précisé sur la page de l'événement
-URL:https://www.institutdesactuaires.com/agenda/commission-iard-8284
-END:VEVENT
 END:VCALENDAR

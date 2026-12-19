@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:be370caadc40@paris-academique
-DTSTAMP:20261217T202039Z
-DTSTART;TZID=Europe/Paris:20261215T183000
-DTEND;TZID=Europe/Paris:20261215T203000
-SUMMARY:Conférence annuelle de la Chaire PARI
-DESCRIPTION:Conférences\nhttps://www.institutlouisbachelier.org/au-program
- me/evenements/conference-annuelle-de-la-chaire-pari
-LOCATION:Auditorium BPCE\, Paris 13e — Institut Louis Bachelier\, 28 plac
- e de la Bourse\, Paris 2e
-URL:https://www.institutlouisbachelier.org/au-programme/evenements/conferen
- ce-annuelle-de-la-chaire-pari
-END:VEVENT
-BEGIN:VEVENT
 UID:fd37ed4f0751@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20261218T123000
 DTEND;TZID=Europe/Paris:20261218T143000
 SUMMARY:Friday Lecture Meeting : Guillaume Pitron
@@ -51,7 +38,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/friday-l
 END:VEVENT
 BEGIN:VEVENT
 UID:d51540d49c23@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270112T140000
 DTEND;TZID=Europe/Paris:20270112T160000
 SUMMARY:L'assurance face au défi du changement climatique : ce que la rech
@@ -66,7 +53,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/risques-
 END:VEVENT
 BEGIN:VEVENT
 UID:6776d017f9ff@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270120T170000
 DTEND;TZID=Europe/Paris:20270120T190000
 SUMMARY:Webinaire : IA agentique et gestion d'actifs : promesses\, biais et
@@ -81,7 +68,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/webinair
 END:VEVENT
 BEGIN:VEVENT
 UID:c5f581b80e49@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270121T090000
 DTEND;TZID=Europe/Paris:20270121T110000
 SUMMARY:Workshop sur l’IA et société : interactions et gouvernance
@@ -94,7 +81,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/intellig
 END:VEVENT
 BEGIN:VEVENT
 UID:e5c6964b5faa@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270126T133000
 DTEND;TZID=Europe/Paris:20270126T153000
 SUMMARY:Régénérer la ville : quelle équation économique pour quelle va
@@ -110,7 +97,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/regenere
 END:VEVENT
 BEGIN:VEVENT
 UID:535a607d7a46@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270202T180000
 DTEND;TZID=Europe/Paris:20270202T200000
 SUMMARY:La Grande Transformation du commerce. Face aux tensions\, penser le
@@ -126,7 +113,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/la-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:898b27b7db64@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270325T130000
 DTEND;TZID=Europe/Paris:20270325T150000
 SUMMARY:20th Financial Risks International Forum

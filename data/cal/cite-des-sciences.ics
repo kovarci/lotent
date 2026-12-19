@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:93ddb15311b1@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270109T143000
 DTEND;TZID=Europe/Paris:20270109T163000
 SUMMARY:Année 2026 en sciences : la rétrospective
@@ -38,7 +38,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:5f59c922b8fc@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270202T190000
 DTEND;TZID=Europe/Paris:20270202T210000
 SUMMARY:Femmes et sciences : regards croisés de géographes
@@ -51,7 +51,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:7053982b1e54@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270206T103000
 DTEND;TZID=Europe/Paris:20270206T123000
 SUMMARY:Journée mondiale des intelligences animales
@@ -66,7 +66,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:65f6ba187217@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270223T143000
 DTEND;TZID=Europe/Paris:20270223T163000
 SUMMARY:Fleurs artificielles\, belles et toxiques
@@ -79,7 +79,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:c9cea1aa1627@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270227T170000
 DTEND;TZID=Europe/Paris:20270227T190000
 SUMMARY:Voyage sur les vagues de l’espace-temps
@@ -92,7 +92,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:0b2a299c645d@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270309T190000
 DTEND;TZID=Europe/Paris:20270309T210000
 SUMMARY:Réaliser l’impossible : entre physique et illusions
@@ -105,7 +105,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:34aca878fa2c@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270316T190000
 DTEND;TZID=Europe/Paris:20270316T210000
 SUMMARY:Magie\, pourquoi notre cerveau se laisse bluffer ?
@@ -118,7 +118,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:be1a3de67124@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270323T190000
 DTEND;TZID=Europe/Paris:20270323T210000
 SUMMARY:La magie du cerveau
@@ -131,7 +131,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:bd8b9bc0bc4a@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270601T143000
 DTEND;TZID=Europe/Paris:20270601T163000
 SUMMARY:Notre histoire avec les animaux touche-t-elle à sa fin ?
@@ -145,7 +145,7 @@ URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:3f0aaeff3648@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261219T091138Z
 DTSTART;TZID=Europe/Paris:20270605T150000
 DTEND;TZID=Europe/Paris:20270605T170000
 SUMMARY:Dans la peau d’un phoque

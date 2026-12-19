@@ -24,86 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20cbb1e42514@paris-academique
-DTSTAMP:20261217T202039Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:La linguistique fonctionnelle : bilan et perspectives
-DESCRIPTION:Colloque\nhttps://silf2026.sciencesconf.org/
-LOCATION:Paris (France)
-URL:https://silf2026.sciencesconf.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:fe7479e103ca@paris-academique
-DTSTAMP:20261217T202039Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:« Anthropocène ». Deuxièmes rencontres du Comité National Fran
- çais de Géographie
-DESCRIPTION:Les Rencontres du Comité National Français de Géographie (CN
- FG) ont l'ambition de proposer un lieu et un temps de rencontre communs à
-  l'ensemble des géographes\, en les réunissant\, régulièrement\, autou
- r de thématiques fortes et transversales. Le thème choisi est celui de d
- e l'Anthropocène. Les Rencontres souhaitent privilégier des échanges au
- tour des effets de son introduction dans les pratiques…\nhttps://geoanth
- ropocene.sciencesconf.org
-LOCATION:Centre des colloques du campus Condorcet. - Aubervilliers (France)
-URL:https://geoanthropocene.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
-UID:72e55cec8a74@paris-academique
-DTSTAMP:20261217T202039Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:RAIN: Radio Acquisition and Instrumentation to Next-generation data
-DESCRIPTION:The RAIN (Radio Acquisition and Instrumentation to Next-generat
- ion data) workshop is a multi-day event that will be hosted at the Paris O
- bservatory in fall 2026. Organized in the context of the upcoming SKAO Sci
- ence Verification phase\, the workshop aims to prepare the French astronom
- ical community for the scientific and technical challenges of next-generat
- ion radio astronomy. Building on…\nhttps://rain.sciencesconf.org
-LOCATION:TBD - Paris (France)
-URL:https://rain.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
-UID:496919dc3bef@paris-academique
-DTSTAMP:20261217T202039Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Rencontres LEGO 2026
-DESCRIPTION:Machine learning pour la génomique\nhttps://lego-fall-2026.sci
- encesconf.org
-LOCATION:- Paris (France)
-URL:https://lego-fall-2026.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
-UID:630349aec2db@paris-academique
-DTSTAMP:20261217T202039Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Symposium du GDR SuNSeT 2026
-DESCRIPTION:Premier symposium du GDR Substances Naturelles : Isolement\, Ca
- ractérisation et Synthèse Totale. Le symposium comportera des conférenc
- es plénières et invitées\, ainsi que des communications orales et des p
- osters. Il vise à rassembler la communauté des chercheurs étudiants les
-  substances naturelles sous divers aspects.\nhttps://sunset-2026.sciencesc
- onf.org
-LOCATION:Museum National d'Histoire Naturelle - Paris (France)
-URL:https://sunset-2026.sciencesconf.org
-END:VEVENT
-BEGIN:VEVENT
-UID:695d044d6dcf@paris-academique
-DTSTAMP:20261217T202039Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:GT LEGO Machine Learning for genomics - 2026 Meeting
-DESCRIPTION:Colloque\nhttps://lego-fall-2026.sciencesconf.org/
-LOCATION:Paris (France)
-URL:https://lego-fall-2026.sciencesconf.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:92acd8deb6f7@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:bioinfomnhn2026 : Rencontres Bioinformatiques du MNHN - 18 décembr
@@ -121,7 +43,7 @@ URL:https://bioinfomnhn2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:193eaa91bd00@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:La Sécurité sociale\, 80 ans après : dimensions et horizons de l
@@ -137,7 +59,7 @@ URL:https://secu80universel.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:69d6d2eedc74@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Mathematics and Biology Across Scales: From Mechanisms to Emergent 
@@ -155,7 +77,7 @@ URL:https://energence.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:4d57771691bf@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Les données en sciences du patrimoine
@@ -168,7 +90,7 @@ URL:https://dopamine8.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:ebaadf9a2117@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Colloque Situation Extrême\, Crise et Résilience SECRE
@@ -185,7 +107,7 @@ URL:https://secre2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:a2b990fce1bc@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Colloque "Engagement patrimonial"
@@ -199,7 +121,7 @@ URL:https://patrimengage.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:43b1022beac1@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Alphy 2027
@@ -213,7 +135,7 @@ URL:https://alphy2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:2938d489f950@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Young Statisticians and Probabilists Day
@@ -230,7 +152,7 @@ URL:https://ysp2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:e0b5a361d18f@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Les forces en jeu aux différentes échelles du vivant
@@ -248,7 +170,7 @@ URL:https://forcesoflife.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:a3dfc764d85b@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:International Meeting on Curation of Samples returned by Space Miss
@@ -265,7 +187,7 @@ URL:https://cres2027mnhn.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:6827d5960615@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Les radicalités à l'épreuve de l'action publique et des réseaux
@@ -283,7 +205,7 @@ URL:https://radicalites2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:8ff2b2e2ef0c@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:JED 397: Les Journées de l'Ecole Doctorale 397
@@ -300,7 +222,7 @@ URL:https://jed397.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:08888a5461ad@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:ColDoc 2026
@@ -316,7 +238,7 @@ URL:https://coldoc2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:70018d53adc2@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Journée de Statistique Mathématique 2026-2027 : Voyage vers la st
@@ -333,7 +255,7 @@ URL:https://statmath2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:7563dd791173@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Exploring The Spleen - Paris Edition
@@ -345,7 +267,7 @@ URL:https://ets.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:a9c770c26cf0@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Journée UFR de Chimie / UFR de Physique - 4ème édition
@@ -358,7 +280,7 @@ URL:https://su-chim-phys.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:e4b5a0f2acfc@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Données et documents administratifs : quels usages et implications
@@ -372,7 +294,7 @@ URL:https://donnees-admin.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:1066f1e5030b@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Label de Chimie Théorique 2027\, Nord-Ile de France
@@ -389,7 +311,7 @@ URL:https://label-nordidf26.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:843aedffdb7b@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Rencontres CONCERN2027 du PEPR Numérique Écoresponsable
@@ -400,7 +322,7 @@ URL:https://numeco.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:e968e80b05be@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Chimiométrie 2027
@@ -412,7 +334,7 @@ URL:https://chemom2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:bf38f4201ae3@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:4th colloquium of the GdR TeQ "Quantum Technologies"
@@ -428,7 +350,7 @@ URL:https://gdrteq2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:df25a05877ea@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Journée thématique sur les Interférences Électromagnétiques In
@@ -446,7 +368,7 @@ URL:https://iemi27.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:be56528c81a8@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Paris Circular Operations Workshop
@@ -459,7 +381,7 @@ URL:https://pcircularops.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:024b57c4b8fb@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Les personnes trans et les activités physiques\, sportives et arti
@@ -471,7 +393,7 @@ URL:https://trans-apsa.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:76bf3d8d5cfe@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Cavaliers législatifs : Pour qu’une définition surgisse hors de
@@ -488,7 +410,7 @@ URL:https://cavaliers-2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:00891536f8db@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:10th Tutorial on Design Theory
@@ -504,7 +426,7 @@ URL:https://tutorialondt.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:33abd715a151@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:20th SIG Workshop on Design Theory
@@ -521,7 +443,7 @@ URL:https://designtheory.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:5341cf09c3fc@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:D’après nature : les artistes et leurs modèles
@@ -537,7 +459,7 @@ URL:https://modele-nature.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:bc2cee3866ef@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:MolQIF – Molecular spin qubits for Quantum Information – 2027
@@ -554,7 +476,7 @@ URL:https://molqif2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:b3a16f8eaa24@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Nouvelles Mémoires des Gestes & des Savoir-Faire
@@ -571,7 +493,7 @@ URL:https://momade.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:9e30b8d2f088@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Congrès cliopsy 2027
@@ -582,7 +504,7 @@ URL:https://cliopsy2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:37537c34ae4f@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Dev2A 2027: Life in a changing environment
@@ -598,25 +520,21 @@ LOCATION:Sorbonne Université Campus des Cordeliers Amphitéâtre Bilsky-Pa
 URL:https://dev2a2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
-UID:b8b7b53aaa79@paris-academique
-DTSTAMP:20261217T202039Z
-DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270311
-SUMMARY:Journée Science Ouverte CNRS 2027
-DESCRIPTION:La Direction des données ouvertes de la recherche (DDOR) du CN
- RS organise la Journée pour la science ouverte au CNRS le mercredi 10 mar
- s 2027. Cette journée de travail du CNRS sur invitation s'adresse en prio
- rité aux instituts : directeurs et directrices\, directeurs et directrice
- s adjoint(e)s scientifiques et aux membres des conseils scientifiques. Une
-  opportunité de réfléchir collectivement aux…\nhttps://jso-cnrs-2027.
- sciencesconf.org
-LOCATION:Délégation CNRS Paris-Normandie\, 3 rue Michel-Ange 75016 Paris 
- (France)
-URL:https://jso-cnrs-2027.sciencesconf.org
+UID:98ae293cce52@paris-academique
+DTSTAMP:20261219T091138Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Élaboration de pièces de grande précision géométrique
+DESCRIPTION:Avancées dans le domaine des procédés (Binder jetting\, LPBF
+ \, DED\, PIM...)\, modélisation du retrait et de la déformation\, apport
+  de l'IA\, métrologie\, usinage et traitements de finition...\nhttps://el
+ aboprecision.sciencesconf.org
+LOCATION:ONERA - Châtillon (France)
+URL:https://elaboprecision.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:a69b98d89c6e@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:EDEN/André Picard Days
@@ -634,7 +552,7 @@ URL:https://jap2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:b8b7b53aaa79@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Journée Science Ouverte CNRS 2027
@@ -651,7 +569,7 @@ URL:https://jso-cnrs-2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:c957449e2ab6@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Action Nationale de Formation - Transfert de la recherche mathémat
@@ -668,7 +586,7 @@ URL:https://anfinnovation.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:dc07c110f969@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:GERAS 2027 – 48th International Conference on English for Specifi
@@ -685,7 +603,7 @@ URL:https://geras2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:7f800deee447@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Advances in deep Earth geophysics
@@ -702,7 +620,7 @@ URL:https://fourdearth.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:a0a20966a801@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:PhD GERAS 2027 : Rencontres Doctorales Monique Mémet 2027
@@ -718,7 +636,7 @@ URL:https://phd-geras-2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:c0d8b55e9ea8@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Colloque I3M 2027
@@ -730,7 +648,7 @@ URL:https://i3m2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:0379951dbe47@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Dark patterns : actualité du concept – définir\, réguler\, con
@@ -748,7 +666,7 @@ URL:https://darkpatterns.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:27efd5d8219c@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Journées "Théorie\, Modélisation et Simulation"
@@ -764,7 +682,7 @@ URL:https://jtms2026.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:13f71ea51baa@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:1ʳᵉ édition des Rencontres de la Résilience Nationale : organi
@@ -782,7 +700,7 @@ URL:https://resilnat.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:fcf178444bfa@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Invisible mais partout : géographie\, religieux et sacré\, quel(s
@@ -800,7 +718,7 @@ URL:https://agfreligieux.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:6604ebdcbbe1@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Minotaures et Fil d’Ariane : quel accompagnement d’étudiants e
@@ -817,7 +735,7 @@ URL:https://fil-d-ariane.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:eee2b3573c47@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:BSAM Workshop on Nonlocal Problems: PDEs\, Analysis and Application
@@ -830,18 +748,8 @@ LOCATION:Room 309\, 15-16 Laboratoire Jacques-Louis Lions Campus Jussieu 4
 URL:https://bsamworkshop.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
-UID:1f59f74a7425@paris-academique
-DTSTAMP:20261217T202039Z
-DTSTART;VALUE=DATE:20270323
-DTEND;VALUE=DATE:20270324
-SUMMARY:30ème Rencontre du Non-Linéaire
-DESCRIPTION:Colloque\nhttps://rnl2027.sciencesconf.org/
-LOCATION:Paris (France)
-URL:https://rnl2027.sciencesconf.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:993d70f00c2d@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:PEPR-H2 DAY 2027
@@ -857,7 +765,7 @@ URL:https://peprh2day2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:6c53e6ceb900@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Workshop on Superconducting Spintronics
@@ -874,7 +782,7 @@ URL:https://superspin.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:bbd62ef0a49d@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Symposium on Quantum Computations
@@ -891,7 +799,7 @@ URL:https://sqc2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:1f59f74a7425@paris-academique
-DTSTAMP:20261218T103644Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:30ème Rencontre du Non-Linéaire
@@ -909,7 +817,7 @@ URL:https://rnl2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:49ed542312b0@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Superspin'27 : Workshop sur la spintronique supraconductrice
@@ -919,7 +827,7 @@ URL:https://superspin.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:d88bd4778afa@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Race\, écologie et justice : les racismes environnementaux depuis 
@@ -930,7 +838,7 @@ URL:https://rej-ejje.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:46762ada64be@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:PéDiPol\, Pédagogie\, Didactique et Politique / Inter-AREF 2027
@@ -940,7 +848,7 @@ URL:https://inter-aref2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:16a0de963fc8@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:D-Pop-2027 : Journées Populations Synthétiques 2027
@@ -950,7 +858,7 @@ URL:https://d-pop-2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:02ff6c451d7a@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:3ème Journée de Recherche en sciences de gestion sur les Changeme
@@ -961,7 +869,7 @@ URL:https://jrcc3.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:3e17ff364d13@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Colloque Energie 2027
@@ -971,7 +879,7 @@ URL:https://energie2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:6dcce078f908@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:Oxydes: propriétés émergentes et nouvelles fonctionnalités
@@ -982,7 +890,7 @@ URL:https://maqphee-oxpro27.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:dcd7c50dfc5d@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Turbulence in the upper troposphere-lower stratosphere: observation
@@ -993,7 +901,7 @@ URL:https://fisaps-turtls.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:841e9fa392e5@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:GFA 2027 : 24ème colloque annuel du Groupe Français des Argiles
@@ -1003,7 +911,7 @@ URL:https://gfa2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:be04df94b9e1@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:SPSG 2027 : PHILOSOPHIE(S) DU MANAGEMENT
@@ -1013,7 +921,7 @@ URL:https://spsg2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:0f0d551d9f50@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:Solar system Small bodies Exploration
@@ -1023,7 +931,7 @@ URL:https://smallbodies.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:33e8bb7f80e3@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:CISELA 2027
@@ -1033,7 +941,7 @@ URL:https://afla2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:db92559dfdc2@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:RIUESS27 : XXVIe Rencontres du RIUESS - Ecologie populaire et ESS :
@@ -1044,7 +952,7 @@ URL:https://riuess27.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:5409999dd06b@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:Journées Graphab « Les continuités écologiques : cartographier\
@@ -1055,7 +963,7 @@ URL:https://graphab2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:61a2f78fd1cc@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:SIFED 2027 : Symposium International Francophone sur l'Écrit et le
@@ -1066,7 +974,7 @@ URL:https://sifed2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ba614a757960@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Rencontres Jeunes Chercheurs de l'ED661 2027
@@ -1076,7 +984,7 @@ URL:https://rjc2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:64967b13ec49@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:JORRESCAM 2027
@@ -1086,7 +994,7 @@ URL:https://jorrescam2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:59d39fe5d8c0@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Colloque Jeunes Chercheuses Jeunes Chercheurs 2027
@@ -1096,7 +1004,7 @@ URL:https://jcjc2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:7658c8e28a5c@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:Performance sportive et Sciences
@@ -1106,7 +1014,7 @@ URL:https://sportperf.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:7154aa3b41af@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:Rendez-vous for Young Women in applied mathematics: probabilities a
@@ -1117,7 +1025,7 @@ URL:https://yngwomeninmaths.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:c28a2b5edd4e@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Sixth European Convention on Turkic\, Ottoman and Turkish Studies (
@@ -1128,7 +1036,7 @@ URL:https://turkologentag27.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:f17ea6c0dd66@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:NHEJ2027 : NHEJ in Health and Diseases - 2027
@@ -1138,7 +1046,7 @@ URL:https://nhej2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:3729c214a48b@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271015
 SUMMARY:#MeToo 10 ans après\, que célèbre-t-on ?
@@ -1148,7 +1056,7 @@ URL:https://metoo10ansapres.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:8e55be6927b2@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271015
 SUMMARY:JAAN2027 : Journées Acoustique et Applications Navales
@@ -1158,7 +1066,7 @@ URL:https://jaan2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:f5f4e5a10f66@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271026
 SUMMARY:6th European Chemokine and Cell Migration Conference (ECMC 2027)
@@ -1168,7 +1076,7 @@ URL:https://ecmc2027.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:e10a91db01c9@paris-academique
-DTSTAMP:20261217T202039Z
+DTSTAMP:20261219T091138Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:12ème Conférence Plénière du GDR Ondes
