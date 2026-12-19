@@ -24,8 +24,40 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:0beefb586e6f@paris-academique
+DTSTAMP:20261219T100526Z
+DTSTART;TZID=Europe/Paris:20270111T140000
+DTEND;TZID=Europe/Paris:20270111T151500
+SUMMARY:Rigidity of GHMC Anti-de Sitter Spacetimes
+DESCRIPTION:The classical Bers double parametrization theorem states that q
+ uasi-Fuchsian hyperbolic 3-manifolds are uniquely determined by their conf
+ ormal structures at infinity. Since its discovery\, various variants have 
+ been developed\, yielding diverse unique characterizations of quasi-Fuchsi
+ an hyperbolic 3-manifolds by pairs of "Teichmüller data". Most recently\,
+  Dular-Schlenker obtained such a unique…\nhttps://indico.math.cnrs.fr/ev
+ ent/18088/
+LOCATION:IHES
+URL:https://indico.math.cnrs.fr/event/18088/
+END:VEVENT
+BEGIN:VEVENT
+UID:239a3d3c5998@paris-academique
+DTSTAMP:20261219T100526Z
+DTSTART;TZID=Europe/Paris:20270111T160000
+DTEND;TZID=Europe/Paris:20270111T171500
+SUMMARY:Invariant Random Subgroups in SL(2\,R) x SL(2\,R)
+DESCRIPTION:Given a probability-preserving action of a group G\, stabiliser
+ s are among the first things one can look at. Their distribution is an inv
+ ariant random subgroup. For a connected simple Lie group G with finite cen
+ tre and real rank at least two\, Stuck and Zimmer proved a striking rigidi
+ ty phenomenon: for faithful ergodic actions\, stabilisers are almost surel
+ y trivial or lattices (discrete subgroups…\nhttps://indico.math.cnrs.fr/
+ event/18089/
+LOCATION:IHES
+URL:https://indico.math.cnrs.fr/event/18089/
+END:VEVENT
+BEGIN:VEVENT
 UID:040916c8fc38@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270114T110000
 DTEND;TZID=Europe/Paris:20270114T123000
 SUMMARY:Finite Quantum Dilogarithms and Real Quadratic Fields
@@ -41,7 +73,7 @@ URL:https://indico.math.cnrs.fr/event/18086/
 END:VEVENT
 BEGIN:VEVENT
 UID:d6fe09266af5@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270119T111500
 DTEND;TZID=Europe/Paris:20270119T121500
 SUMMARY:Dynamiques en temps long pour l’équation de Benjamin-Ono
@@ -52,7 +84,7 @@ URL:https://indico.math.cnrs.fr/event/17989/
 END:VEVENT
 BEGIN:VEVENT
 UID:80927246fed2@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270119T133000
 DTEND;TZID=Europe/Paris:20270119T143000
 SUMMARY:Homogenization by Collision Geometry: Boltzmann Equation and Hard S
@@ -64,7 +96,7 @@ URL:https://indico.math.cnrs.fr/event/17990/
 END:VEVENT
 BEGIN:VEVENT
 UID:d30769788994@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270119T150000
 DTEND;TZID=Europe/Paris:20270119T160000
 SUMMARY:Rigidity Results in Multi-Bubble Dynamics for Energy-Critical Heat 
@@ -76,7 +108,7 @@ URL:https://indico.math.cnrs.fr/event/17991/
 END:VEVENT
 BEGIN:VEVENT
 UID:cbd8d0b9edde@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270531T093000
 DTEND;TZID=Europe/Paris:20270531T113000
 SUMMARY:French-Japanese Conference on Arithmetic Geometry in Honor of Takes
@@ -93,7 +125,7 @@ URL:https://indico.math.cnrs.fr/event/15993/
 END:VEVENT
 BEGIN:VEVENT
 UID:f84116d45349@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270705T083000
 DTEND;TZID=Europe/Paris:20270705T103000
 SUMMARY:2027 IHES Summer School - Local Systems in Algebraic Geometry

@@ -24,19 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2abd7bf1191b@paris-academique
-DTSTAMP:20261219T091138Z
-DTSTART;TZID=Europe/Paris:20261218T110000
-DTEND;TZID=Europe/Paris:20261218T130000
-SUMMARY:December 2027 n.ICE Seminar: “Instruct-ERIC: Funded Access to Tec
- hnologies for Structural Biology” – John Dolan
-DESCRIPTION:seminar\nhttps://research.pasteur.fr/en/event/n-ice-seminar/
-LOCATION:Institut Pasteur\, 25-28 rue du Docteur Roux\, Paris 15e
-URL:https://research.pasteur.fr/en/event/n-ice-seminar/
-END:VEVENT
-BEGIN:VEVENT
 UID:d38b93578563@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270107T110000
 DTEND;TZID=Europe/Paris:20270107T130000
 SUMMARY:Genomes and genetics department and Microbiology deparment joint se
@@ -53,7 +42,7 @@ URL:https://research.pasteur.fr/en/event/genomes-and-genetics-department-an
 END:VEVENT
 BEGIN:VEVENT
 UID:17c011799c4c@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270119T123000
 DTEND;TZID=Europe/Paris:20270119T143000
 SUMMARY:The Ring as Accelerator: Ebola Vaccines and the Remaking of Researc
@@ -67,7 +56,7 @@ URL:https://research.pasteur.fr/en/event/the-ring-as-accelerator-ebola-vacc
 END:VEVENT
 BEGIN:VEVENT
 UID:8b9045a8995d@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270126T080000
 DTEND;TZID=Europe/Paris:20270126T100000
 SUMMARY:Annual meeting of the AC41 ANRS Emerging Infectious Diseases – Ja
@@ -82,7 +71,7 @@ URL:https://research.pasteur.fr/en/event/annual-meeting-of-the-ac41-anrs-em
 END:VEVENT
 BEGIN:VEVENT
 UID:fa9a957a1c79@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270302T093000
 DTEND;TZID=Europe/Paris:20270302T113000
 SUMMARY:Myths and Realities: Women’s Health\, Women in Health
@@ -95,7 +84,7 @@ URL:https://research.pasteur.fr/en/event/myths-and-realities-womens-health-
 END:VEVENT
 BEGIN:VEVENT
 UID:0200cb08a92b@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270602T090000
 DTEND;TZID=Europe/Paris:20270602T110000
 SUMMARY:Symposium – Philippe Bousso\, A guiding light for immunology

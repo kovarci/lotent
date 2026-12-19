@@ -23,4 +23,15 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:e85113b23d1f@paris-academique
+DTSTAMP:20261219T100526Z
+DTSTART;TZID=Europe/Paris:20270105T120000
+DTEND;TZID=Europe/Paris:20270105T140000
+SUMMARY:Commission Vie - Epargne
+DESCRIPTION:Réunion réservée aux membres du groupe\nhttps://www.institut
+ desactuaires.com/agenda/commission-vie-epargne-8297
+LOCATION:Paris — lieu précisé sur la page de l'événement
+URL:https://www.institutdesactuaires.com/agenda/commission-vie-epargne-8297
+END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:715bc25f5dc2@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270108T160000
 DTEND;TZID=Europe/Paris:20270108T180000
 SUMMARY:Lancement de l'axe méthodes d'évaluations d’impacts du LIEPP: e
@@ -41,7 +41,7 @@ URL:https://www.sciencespo.fr/fr/evenements/lancement-de-l-axe-methodes-d-e
 END:VEVENT
 BEGIN:VEVENT
 UID:c3f91d5812f6@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270111T093000
 DTEND;TZID=Europe/Paris:20270111T113000
 SUMMARY:Democratic Commons: AI for Democracy
@@ -54,7 +54,7 @@ URL:https://www.sciencespo.fr/fr/evenements/democratic-commons-ai-for-democ
 END:VEVENT
 BEGIN:VEVENT
 UID:6ed6ea154f2e@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270112T093000
 DTEND;TZID=Europe/Paris:20270112T113000
 SUMMARY:AI x Finance Sciences Po Paris Hackathon
@@ -70,7 +70,7 @@ URL:https://www.sciencespo.fr/fr/evenements/ai-x-finance-sciences-po-paris-
 END:VEVENT
 BEGIN:VEVENT
 UID:4fd46b387d57@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270112T190000
 DTEND;TZID=Europe/Paris:20270112T210000
 SUMMARY:CERI-Cinéclub : Vesna de Rostislav Kirpičenko
@@ -87,7 +87,7 @@ URL:https://www.sciencespo.fr/fr/evenements/ceri-cineclub-vesna-de-rostisla
 END:VEVENT
 BEGIN:VEVENT
 UID:410bc9fa4586@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270113T191500
 DTEND;TZID=Europe/Paris:20270113T210000
 SUMMARY:Grande Conférence: László Krasznahorkai\, Prix Nobel de littéra
@@ -102,8 +102,23 @@ URL:https://www.sciencespo.fr/fr/evenements/grande-conference-laszlo-kraszn
  ahorkai-prix-nobel-de-litterature-2025/
 END:VEVENT
 BEGIN:VEVENT
+UID:6d0828f8aba8@paris-academique
+DTSTAMP:20261219T100526Z
+DTSTART;TZID=Europe/Paris:20270121T143000
+DTEND;TZID=Europe/Paris:20270121T173000
+SUMMARY:The Diversity Fresco (student workshop)
+DESCRIPTION:Come and discover the Diversity Fresco\, an innovative way to l
+ earn about diversity and inclusion allowing the participants to experiment
+  with the cognitive mechanisms at work when it comes to discrimination.\nh
+ ttps://www.sciencespo.fr/fr/evenements/the-diversity-fresco-student-worksh
+ op/
+LOCATION:Sciences Po\, 27 rue Saint-Guillaume\, Paris 7e
+URL:https://www.sciencespo.fr/fr/evenements/the-diversity-fresco-student-wo
+ rkshop/
+END:VEVENT
+BEGIN:VEVENT
 UID:435e50c4950f@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270122T083000
 DTEND;TZID=Europe/Paris:20270122T183000
 SUMMARY:Hackathon Démocratie et Environnement
@@ -116,7 +131,7 @@ URL:https://www.sciencespo.fr/fr/evenements/hackathon-democratie-et-environ
 END:VEVENT
 BEGIN:VEVENT
 UID:1b27f5f49bc0@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270127T170000
 DTEND;TZID=Europe/Paris:20270127T190000
 SUMMARY:De Guéret à Saint-Denis : l'accès aux services publics\, nouvell
@@ -130,7 +145,7 @@ URL:https://www.sciencespo.fr/fr/evenements/de-gueret-a-saint-denis-l-acces
 END:VEVENT
 BEGIN:VEVENT
 UID:6e78fb408370@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270127T173000
 DTEND;TZID=Europe/Paris:20270127T193000
 SUMMARY:Youth & Leaders Summit 2027
@@ -142,7 +157,7 @@ URL:https://www.sciencespo.fr/fr/evenements/youth-and-leaders-summit-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ee04588ef2bd@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270202T123000
 DTEND;TZID=Europe/Paris:20270202T134500
 SUMMARY:« Matière Première » avec le metteur en scène Julien Gosselin
@@ -156,7 +171,7 @@ URL:https://www.sciencespo.fr/fr/evenements/matiere-premiere-avec-le-metteu
 END:VEVENT
 BEGIN:VEVENT
 UID:75a4253e8c9c@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270202T173000
 DTEND;TZID=Europe/Paris:20270202T184500
 SUMMARY:Passage de relais de Tanguy Viel à Lola Lafon

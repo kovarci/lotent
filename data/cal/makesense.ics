@@ -24,24 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d5aa4f3cfd5f@paris-academique
-DTSTAMP:20261219T091138Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Enfants de Don Quichotte (acte 1) - projection anniversaire
-DESCRIPTION:Organisé par Olivier Launay — Le 26 octobre 2006\, Augustin 
- Legrand et Pascal Oumaklouf\, simples citoyens\, décident de vivre dans l
- a rue\, au plus proche des sans-abris\, afin de les fédérer et de les am
- ener à exiger le respect de leurs droits fondamentaux. Le Canal Saint-Mar
- tin\nhttps://chiche.makesense.org/events/e/enfants-de-don-quichotte-acte-1
- -projection-anniversaire-6b16c1cbf2b8b10007397148
-LOCATION:83 Bd Ornano\, 75018 Paris\, France
-URL:https://chiche.makesense.org/events/e/enfants-de-don-quichotte-acte-1-p
- rojection-anniversaire-6b16c1cbf2b8b10007397148
-END:VEVENT
-BEGIN:VEVENT
 UID:c7a0663b543d@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Balance ton flip... des fêtes !
@@ -57,7 +41,7 @@ URL:https://chiche.makesense.org/events/e/balance-ton-flip-des-fetes-6b16e7
 END:VEVENT
 BEGIN:VEVENT
 UID:b5bfeb22ad02@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20261219T143000
 DTEND;TZID=Europe/Paris:20261219T163000
 SUMMARY:Lettres en Soi – atelier d’écriture créative
@@ -72,7 +56,7 @@ URL:https://chiche.makesense.org/events/e/lettres-en-soi-atelier-decriture-
 END:VEVENT
 BEGIN:VEVENT
 UID:88eae62cf770@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Me préparer à l'entretien d'embauche📍Paris 13
@@ -87,7 +71,7 @@ URL:https://chiche.makesense.org/events/e/me-preparer-a-lentretien-dembauch
 END:VEVENT
 BEGIN:VEVENT
 UID:bf099383c0e0@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Atelier - Construire un modèle économique pérenne dans l'ESS
@@ -102,7 +86,7 @@ URL:https://chiche.makesense.org/events/e/atelier-construire-un-modele-econ
 END:VEVENT
 BEGIN:VEVENT
 UID:076b22e2c879@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Spiritualité et politique : ça non plus\, on n’a jamais essayé
@@ -115,7 +99,7 @@ URL:https://chiche.makesense.org/events/e/spiritualite-et-politique-ca-non-
 END:VEVENT
 BEGIN:VEVENT
 UID:8bc77de086d3@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270112T095000
 DTEND;TZID=Europe/Paris:20270112T115000
 SUMMARY:Atelier - Négocier sans se renier : oser défendre son projet\, se
@@ -131,7 +115,7 @@ URL:https://chiche.makesense.org/events/e/atelier-negocier-sans-se-renier-o
 END:VEVENT
 BEGIN:VEVENT
 UID:79dfdc903c61@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270113T090000
 DTEND;TZID=Europe/Paris:20270113T173000
 SUMMARY:Journée Oasis par Ticket for Change\, à City’zen Paris
@@ -148,7 +132,7 @@ URL:https://chiche.makesense.org/events/e/journee-oasis-par-ticket-for-chan
 END:VEVENT
 BEGIN:VEVENT
 UID:4be40c3f2aff@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:La grande tambouille #2\, soirée gourmande et intergé
@@ -162,7 +146,7 @@ URL:https://chiche.makesense.org/events/e/la-grande-tambouille-2-soiree-gou
 END:VEVENT
 BEGIN:VEVENT
 UID:3a5cf1adf5aa@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Prenons le contrôle
@@ -175,7 +159,7 @@ URL:https://chiche.makesense.org/events/e/prenons-le-controle-6b22bccdea364
 END:VEVENT
 BEGIN:VEVENT
 UID:9a812d6d6756@paris-academique
-DTSTAMP:20261219T091138Z
+DTSTAMP:20261219T100526Z
 DTSTART;TZID=Europe/Paris:20270114T142000
 DTEND;TZID=Europe/Paris:20270114T162000
 SUMMARY:Atelier - Réussir le lancement de sa communication
