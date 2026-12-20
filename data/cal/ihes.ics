@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0beefb586e6f@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270111T140000
 DTEND;TZID=Europe/Paris:20270111T151500
 SUMMARY:Rigidity of GHMC Anti-de Sitter Spacetimes
@@ -41,7 +41,7 @@ URL:https://indico.math.cnrs.fr/event/18088/
 END:VEVENT
 BEGIN:VEVENT
 UID:239a3d3c5998@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270111T160000
 DTEND;TZID=Europe/Paris:20270111T171500
 SUMMARY:Invariant Random Subgroups in SL(2\,R) x SL(2\,R)
@@ -57,7 +57,7 @@ URL:https://indico.math.cnrs.fr/event/18089/
 END:VEVENT
 BEGIN:VEVENT
 UID:040916c8fc38@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270114T110000
 DTEND;TZID=Europe/Paris:20270114T123000
 SUMMARY:Finite Quantum Dilogarithms and Real Quadratic Fields
@@ -73,7 +73,7 @@ URL:https://indico.math.cnrs.fr/event/18086/
 END:VEVENT
 BEGIN:VEVENT
 UID:d6fe09266af5@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270119T111500
 DTEND;TZID=Europe/Paris:20270119T121500
 SUMMARY:Dynamiques en temps long pour l’équation de Benjamin-Ono
@@ -84,7 +84,7 @@ URL:https://indico.math.cnrs.fr/event/17989/
 END:VEVENT
 BEGIN:VEVENT
 UID:80927246fed2@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270119T133000
 DTEND;TZID=Europe/Paris:20270119T143000
 SUMMARY:Homogenization by Collision Geometry: Boltzmann Equation and Hard S
@@ -96,7 +96,7 @@ URL:https://indico.math.cnrs.fr/event/17990/
 END:VEVENT
 BEGIN:VEVENT
 UID:d30769788994@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270119T150000
 DTEND;TZID=Europe/Paris:20270119T160000
 SUMMARY:Rigidity Results in Multi-Bubble Dynamics for Energy-Critical Heat 
@@ -108,7 +108,7 @@ URL:https://indico.math.cnrs.fr/event/17991/
 END:VEVENT
 BEGIN:VEVENT
 UID:cbd8d0b9edde@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270531T093000
 DTEND;TZID=Europe/Paris:20270531T113000
 SUMMARY:French-Japanese Conference on Arithmetic Geometry in Honor of Takes
@@ -125,7 +125,7 @@ URL:https://indico.math.cnrs.fr/event/15993/
 END:VEVENT
 BEGIN:VEVENT
 UID:f84116d45349@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270705T083000
 DTEND;TZID=Europe/Paris:20270705T103000
 SUMMARY:2027 IHES Summer School - Local Systems in Algebraic Geometry

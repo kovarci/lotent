@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ed4ed0d30526@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270105T110000
 DTEND;TZID=Europe/Paris:20270105T130000
 SUMMARY:Reproducibility and Robustness of Nature Human Behaviour Papers in 
@@ -38,7 +38,7 @@ URL:https://www.assas-universite.fr/fr/evenements/reproducibility-robustnes
 END:VEVENT
 BEGIN:VEVENT
 UID:919c87252b77@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270105T110000
 DTEND;TZID=Europe/Paris:20270105T130000
 SUMMARY:Clone of Clone of Clone of Reproducibility and Robustness of Nature
@@ -49,7 +49,7 @@ URL:https://www.assas-universite.fr/fr/node/45435
 END:VEVENT
 BEGIN:VEVENT
 UID:46deb8f7c37a@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270112T140000
 DTEND;TZID=Europe/Paris:20270112T160000
 SUMMARY:René Cassin\, Professeur de droit
@@ -62,7 +62,7 @@ URL:https://www.assas-universite.fr/fr/evenements/rene-cassin-professeur-dr
 END:VEVENT
 BEGIN:VEVENT
 UID:70b92cf536f6@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270114T100000
 DTEND;TZID=Europe/Paris:20270114T120000
 SUMMARY:La protection constitutionnelle de la démocratie. Perspective comp
@@ -77,7 +77,7 @@ URL:https://www.assas-universite.fr/fr/evenements/protection-constitutionne
 END:VEVENT
 BEGIN:VEVENT
 UID:36e21f9c2f95@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270114T100000
 DTEND;TZID=Europe/Paris:20270114T120000
 SUMMARY:La protection constitutionnelle de la démocratie en Italie
@@ -90,7 +90,7 @@ URL:https://www.assas-universite.fr/fr/evenements/protection-constitutionne
 END:VEVENT
 BEGIN:VEVENT
 UID:169e7eb2dd2f@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270115T090000
 DTEND;TZID=Europe/Paris:20270115T110000
 SUMMARY:La surprise stratégique : Anticiper\, comprendre et répondre aux 
@@ -105,7 +105,7 @@ URL:https://www.assas-universite.fr/fr/evenements/surprise-strategique-anti
 END:VEVENT
 BEGIN:VEVENT
 UID:ee78e9bcd520@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270121T130000
 DTEND;TZID=Europe/Paris:20270121T150000
 SUMMARY:Product liability in the age of artificial intelligence
@@ -118,7 +118,7 @@ URL:https://www.assas-universite.fr/fr/evenements/product-liability-age-art
 END:VEVENT
 BEGIN:VEVENT
 UID:f34dfedd3aeb@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270122T173000
 DTEND;TZID=Europe/Paris:20270122T193000
 SUMMARY:Le droit romain comme système social : le prisme du furor
@@ -131,7 +131,7 @@ URL:https://www.assas-universite.fr/fr/evenements/droit-romain-systeme-soci
 END:VEVENT
 BEGIN:VEVENT
 UID:0a0f27ac920f@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270123T133000
 DTEND;TZID=Europe/Paris:20270123T153000
 SUMMARY:Journée portes ouvertes - campus de Melun
@@ -143,7 +143,7 @@ URL:https://www.assas-universite.fr/fr/evenements/journee-portes-ouvertes-c
 END:VEVENT
 BEGIN:VEVENT
 UID:87082f9c2c66@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270125T173000
 DTEND;TZID=Europe/Paris:20270125T193000
 SUMMARY:Webinaire Pitcher son parcours en 3 minutes
@@ -156,7 +156,7 @@ URL:https://www.assas-universite.fr/fr/evenements/webinaire-pitcher-parcour
 END:VEVENT
 BEGIN:VEVENT
 UID:1c4bed942b5a@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270126T100000
 DTEND;TZID=Europe/Paris:20270126T120000
 SUMMARY:Job Fair d'Assas - Rencontrez votre futur employeur
@@ -168,7 +168,7 @@ URL:https://www.assas-universite.fr/fr/evenements/job-fair-dassas-rencontre
 END:VEVENT
 BEGIN:VEVENT
 UID:6c2bb5dd5df6@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:12es journées de la justice pénale internationale
@@ -182,7 +182,7 @@ URL:https://www.assas-universite.fr/fr/evenements/12es-journees-justice-pen
 END:VEVENT
 BEGIN:VEVENT
 UID:86d8af1efcb4@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270129T173000
 DTEND;TZID=Europe/Paris:20270129T193000
 SUMMARY:Restitutions\, pouvoir et patrimoine. Le droit face à l'histoire
@@ -195,7 +195,7 @@ URL:https://www.assas-universite.fr/fr/evenements/restitutions-pouvoir-patr
 END:VEVENT
 BEGIN:VEVENT
 UID:213abb642f65@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270129T190000
 DTEND;TZID=Europe/Paris:20270129T210000
 SUMMARY:Les conférences du Collège de droit : présentation de l'ouvrage 
@@ -209,7 +209,7 @@ URL:https://www.assas-universite.fr/fr/evenements/conferences-college-droit
 END:VEVENT
 BEGIN:VEVENT
 UID:e3885f0b7926@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270205T173000
 DTEND;TZID=Europe/Paris:20270205T193000
 SUMMARY:Structure et technique juridique de la fondation en droit romain
@@ -222,7 +222,7 @@ URL:https://www.assas-universite.fr/fr/evenements/structure-technique-jurid
 END:VEVENT
 BEGIN:VEVENT
 UID:3d84a9930aa7@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270211T090000
 DTEND;TZID=Europe/Paris:20270211T110000
 SUMMARY:Déconnectés ? La Journée de l'Infocom fait son retour pour une 5
@@ -235,7 +235,7 @@ URL:https://www.assas-universite.fr/fr/evenements/deconnectes-journee-linfo
 END:VEVENT
 BEGIN:VEVENT
 UID:67312ac40e80@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270217T100000
 DTEND;TZID=Europe/Paris:20270217T120000
 SUMMARY:Forum des formations 2027 - deux jours pour découvrir les masters 
@@ -248,7 +248,7 @@ URL:https://www.assas-universite.fr/fr/evenements/forum-formations-2027-deu
 END:VEVENT
 BEGIN:VEVENT
 UID:70670ac67194@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270219T173000
 DTEND;TZID=Europe/Paris:20270219T193000
 SUMMARY:Tester en grec dans l’Empire romain : les documents de la pratiqu
@@ -262,7 +262,7 @@ URL:https://www.assas-universite.fr/fr/evenements/tester-en-grec-lempire-ro
 END:VEVENT
 BEGIN:VEVENT
 UID:00c16860fc9e@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270223T083000
 DTEND;TZID=Europe/Paris:20270223T103000
 SUMMARY:Prévention vaccinale\, infos voyageurs - Centre Vaugirard et campu
@@ -276,7 +276,7 @@ URL:https://www.assas-universite.fr/fr/evenements/prevention-vaccinale-info
 END:VEVENT
 BEGIN:VEVENT
 UID:19e1d5d53fa7@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270225T083000
 DTEND;TZID=Europe/Paris:20270225T103000
 SUMMARY:Prévention vaccinale\, infos voyageurs - Centre Assas
@@ -288,7 +288,7 @@ URL:https://www.assas-universite.fr/fr/evenements/prevention-vaccinale-info
 END:VEVENT
 BEGIN:VEVENT
 UID:aca296681426@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270227T090000
 DTEND;TZID=Europe/Paris:20270227T110000
 SUMMARY:Journée portes ouvertes - centre Assas
@@ -300,7 +300,7 @@ URL:https://www.assas-universite.fr/fr/evenements/journee-portes-ouvertes-c
 END:VEVENT
 BEGIN:VEVENT
 UID:ca7bb26725bd@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270402T173000
 DTEND;TZID=Europe/Paris:20270402T193000
 SUMMARY:La justice royale à l’époque néo-assyrienne (911-612 av. J.-C.
@@ -314,7 +314,7 @@ URL:https://www.assas-universite.fr/fr/evenements/justice-royale-lepoque-ne
 END:VEVENT
 BEGIN:VEVENT
 UID:e89ad055f093@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270413T083000
 DTEND;TZID=Europe/Paris:20270413T103000
 SUMMARY:Addictions - Centre Vaugirard et campus de Melun
@@ -327,7 +327,7 @@ URL:https://www.assas-universite.fr/fr/evenements/addictions-centre-vaugira
 END:VEVENT
 BEGIN:VEVENT
 UID:c542a202b6b6@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Paris-London Economic Theory Workshop
@@ -340,7 +340,7 @@ URL:https://www.assas-universite.fr/fr/evenements/paris-london-economic-the
 END:VEVENT
 BEGIN:VEVENT
 UID:460e91d9c4c4@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270425T090000
 DTEND;TZID=Europe/Paris:20270425T110000
 SUMMARY:6e édition du tournoi Assas Green Volley
@@ -353,7 +353,7 @@ URL:https://www.assas-universite.fr/fr/evenements/6e-edition-tournoi-assas-
 END:VEVENT
 BEGIN:VEVENT
 UID:402ca2a2fe29@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270607T090000
 DTEND;TZID=Europe/Paris:20270607T110000
 SUMMARY:Paris Game Theory Festival 2027
@@ -365,7 +365,7 @@ URL:https://www.assas-universite.fr/fr/evenements/paris-game-theory-festiva
 END:VEVENT
 BEGIN:VEVENT
 UID:3ffd7940cfed@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270608T110000
 DTEND;TZID=Europe/Paris:20270608T130000
 SUMMARY:Clone of Clone of Clone of Clone of Clone of Clone of Reproducibili
@@ -376,7 +376,7 @@ URL:https://www.assas-universite.fr/fr/node/45438
 END:VEVENT
 BEGIN:VEVENT
 UID:ee9918d417a0@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Association Française d'Economie Experimentale (ASFEE 2027)

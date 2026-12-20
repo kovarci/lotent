@@ -24,8 +24,96 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:769eb8bf5298@paris-academique
+DTSTAMP:20261220T101016Z
+DTSTART;TZID=Europe/Paris:20270114T190000
+DTEND;TZID=Europe/Paris:20270114T200000
+SUMMARY:Le pari de Peter Pan et Wendy
+DESCRIPTION:Rencontre\nhttps://www.centrepompidou.fr/fr/programme/agenda/ev
+ enement/2NEr8cX
+LOCATION:Ircam\, Paris
+URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/2NEr8cX
+END:VEVENT
+BEGIN:VEVENT
+UID:0fed667f6475@paris-academique
+DTSTAMP:20261220T101016Z
+DTSTART;TZID=Europe/Paris:20270120T190000
+DTEND;TZID=Europe/Paris:20270120T200000
+SUMMARY:Gais\, innocents et sans cœur
+DESCRIPTION:Rencontre · Entretien avec Philippe Forest et l…\nhttps://ww
+ w.centrepompidou.fr/fr/programme/agenda/evenement/b48DNkc
+LOCATION:Bpi\, Paris
+URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/b48DNkc
+END:VEVENT
+BEGIN:VEVENT
+UID:7ed40ceb9c2f@paris-academique
+DTSTAMP:20261220T101016Z
+DTSTART;TZID=Europe/Paris:20270121T170000
+DTEND;TZID=Europe/Paris:20270121T190000
+SUMMARY:Lectures du soir
+DESCRIPTION:Rencontre\nhttps://www.centrepompidou.fr/fr/programme/agenda/ev
+ enement/9gKRW0U
+LOCATION:Bpi\, Paris
+URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/9gKRW0U
+END:VEVENT
+BEGIN:VEVENT
+UID:af8fcde15169@paris-academique
+DTSTAMP:20261220T101016Z
+DTSTART;TZID=Europe/Paris:20270121T190000
+DTEND;TZID=Europe/Paris:20270121T200000
+SUMMARY:Qui a peur des enfants ? En finir avec la domination des adultes
+DESCRIPTION:Rencontre\nhttps://www.centrepompidou.fr/fr/programme/agenda/ev
+ enement/0GcT2it
+LOCATION:Bpi\, Paris
+URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/0GcT2it
+END:VEVENT
+BEGIN:VEVENT
+UID:13f8ac0ec5b6@paris-academique
+DTSTAMP:20261220T101016Z
+DTSTART;TZID=Europe/Paris:20270121T190000
+DTEND;TZID=Europe/Paris:20270121T203000
+SUMMARY:Happy Hour Pompidou #1
+DESCRIPTION:Rencontre · Avec Philippe Vasset et en présence…\nhttps://w
+ ww.centrepompidou.fr/fr/programme/agenda/evenement/PvE6llg
+LOCATION:Café Beaubourg\, Paris
+URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/PvE6llg
+END:VEVENT
+BEGIN:VEVENT
+UID:01e991729ad3@paris-academique
+DTSTAMP:20261220T101016Z
+DTSTART;TZID=Europe/Paris:20270123T160000
+DTEND;TZID=Europe/Paris:20270123T180000
+SUMMARY:La petite fille qui ne savait pas dessiner
+DESCRIPTION:Rencontre · Avec Emmanuel Guibert et Anne Gosci…\nhttps://ww
+ w.centrepompidou.fr/fr/programme/agenda/evenement/Xc2AQ8N
+LOCATION:Médiathèque Marguerite Yourcenar\, Paris
+URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/Xc2AQ8N
+END:VEVENT
+BEGIN:VEVENT
+UID:cb77ec72dbf2@paris-academique
+DTSTAMP:20261220T101016Z
+DTSTART;TZID=Europe/Paris:20270123T191500
+DTEND;TZID=Europe/Paris:20270123T201500
+SUMMARY:La Pépite
+DESCRIPTION:Rencontre · Avec Mathieu Simonet\nhttps://www.centrepompidou.f
+ r/fr/programme/agenda/evenement/AnXh1Qs
+LOCATION:Bpi\, Paris
+URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/AnXh1Qs
+END:VEVENT
+BEGIN:VEVENT
+UID:1f8b780f651e@paris-academique
+DTSTAMP:20261220T101016Z
+DTSTART;TZID=Europe/Paris:20270128T190000
+DTEND;TZID=Europe/Paris:20270128T200000
+SUMMARY:Poursuivre l’invisible
+DESCRIPTION:Rencontre · « De l’autre côté du lac » de Sylva…\nhttp
+ s://www.centrepompidou.fr/fr/programme/agenda/evenement/1DNxLRp
+LOCATION:Gaîté Lyrique\, Paris
+URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/1DNxLRp
+END:VEVENT
+BEGIN:VEVENT
 UID:79da64812f30@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270130T110000
 DTEND;TZID=Europe/Paris:20270130T120000
 SUMMARY:L’histoire sonore du Centre Pompidou
@@ -36,7 +124,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/Bkau90m
 END:VEVENT
 BEGIN:VEVENT
 UID:4d6d78673f43@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270130T143000
 DTEND;TZID=Europe/Paris:20270130T153000
 SUMMARY:L’ouverture du Centre Pompidou comme si on y était...
@@ -47,7 +135,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/CLzjf7u
 END:VEVENT
 BEGIN:VEVENT
 UID:6ed024dfb259@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270130T150000
 DTEND;TZID=Europe/Paris:20270130T170000
 SUMMARY:Poésie sonore\, et alors ?
@@ -58,7 +146,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/JxMmaZp
 END:VEVENT
 BEGIN:VEVENT
 UID:d7b2f99368b1@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270130T180000
 DTEND;TZID=Europe/Paris:20270130T190000
 SUMMARY:Masterclasse

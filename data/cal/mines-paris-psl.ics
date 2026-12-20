@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c4012016e898@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[SECRE 2027] Colloque Situations Extrêmes\, Crise et Résilience
@@ -39,7 +39,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/secre-2027-colloque-situa
 END:VEVENT
 BEGIN:VEVENT
 UID:85077394c972@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270114T180000
 DTEND;TZID=Europe/Paris:20270114T200000
 SUMMARY:Rencontre autour du livre Informations toxiques – Sauvons le déb
@@ -52,7 +52,7 @@ URL:https://www.minesparis.psl.eu/blog/evenements/rencontre-autour-du-livre
 END:VEVENT
 BEGIN:VEVENT
 UID:b85c90b50dbe@paris-academique
-DTSTAMP:20261220T091025Z
+DTSTAMP:20261220T101016Z
 DTSTART;TZID=Europe/Paris:20270129T100000
 DTEND;TZID=Europe/Paris:20270129T113000
 SUMMARY:[Webinaire] Les fondements de l’Earth Intelligence
