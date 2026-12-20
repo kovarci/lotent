@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2d74b766846f@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20261219T150000
 DTEND;TZID=Europe/Paris:20261219T170000
 SUMMARY:❄️ Après-midi d’hiver avec le Welcome Desk PSL ✨
@@ -37,7 +37,7 @@ URL:https://www.psl.eu/agenda-psl/%e2%9d%84%ef%b8%8f-apres-midi-dhiver-avec
 END:VEVENT
 BEGIN:VEVENT
 UID:ec6544853a18@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270106T183000
 DTEND;TZID=Europe/Paris:20270106T200000
 SUMMARY:Cours du soir - Les arts décoratifs au XIXe siècle
@@ -48,7 +48,7 @@ URL:https://psl.eu/agenda/cours-du-soir-les-arts-decoratifs-au-xixe-siecle
 END:VEVENT
 BEGIN:VEVENT
 UID:40923169f5c4@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270106T193000
 DTEND;TZID=Europe/Paris:20270106T213000
 SUMMARY:Cours du soir – Les arts décoratifs au XIXe siècle
@@ -60,7 +60,7 @@ URL:https://www.psl.eu/agenda-psl/cours-du-soir-les-arts-decoratifs-au-xixe
 END:VEVENT
 BEGIN:VEVENT
 UID:330a72a0d462@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270115T100000
 DTEND;TZID=Europe/Paris:20270115T120000
 SUMMARY:Atelier d’Art-Thérapie
@@ -70,7 +70,7 @@ URL:https://psl.eu/agenda/atelier-dart-therapie-1
 END:VEVENT
 BEGIN:VEVENT
 UID:66597f26c6be@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270115T110000
 DTEND;TZID=Europe/Paris:20270115T130000
 SUMMARY:Atelier Art-Thérapie
@@ -81,7 +81,7 @@ URL:https://www.psl.eu/agenda-psl/ateliers-dart-therapie-2-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:fd98f6c4801a@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270115T183000
 DTEND;TZID=Europe/Paris:20270115T230000
 SUMMARY:Game Night 🎲
@@ -91,7 +91,7 @@ URL:https://psl.eu/agenda/game-night-17
 END:VEVENT
 BEGIN:VEVENT
 UID:9dd071190d64@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270118T130000
 DTEND;TZID=Europe/Paris:20270118T180000
 SUMMARY:Agenda PSL
@@ -103,7 +103,7 @@ URL:https://www.psl.eu/agenda-psl/job-dating-techpourtoutes-rencontrez-les-
 END:VEVENT
 BEGIN:VEVENT
 UID:9d05b9ff01bb@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270118T140000
 DTEND;TZID=Europe/Paris:20270118T160000
 SUMMARY:Job Dating TechPourToutes : rencontrez les entreprises du numériqu
@@ -116,7 +116,7 @@ URL:https://www.psl.eu/agenda-psl/job-dating-techpourtoutes-rencontrez-les-
 END:VEVENT
 BEGIN:VEVENT
 UID:5232fe332e72@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270118T190000
 DTEND;TZID=Europe/Paris:20270118T210000
 SUMMARY:Bachelor I-BE³ : webinaire d’information le 18 janvier
@@ -128,7 +128,7 @@ URL:https://www.psl.eu/agenda-psl/bachelor-i-be%c2%b3-webinaire-dinformatio
 END:VEVENT
 BEGIN:VEVENT
 UID:07f2901fccc8@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270119T090000
 DTEND;TZID=Europe/Paris:20270119T180000
 SUMMARY:Hackathon CyberCog
@@ -138,7 +138,7 @@ URL:https://psl.eu/agenda/hackathon-cybercog
 END:VEVENT
 BEGIN:VEVENT
 UID:0ade2d3407c2@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270120T090000
 DTEND;TZID=Europe/Paris:20270120T170000
 SUMMARY:Agenda PSL
@@ -150,7 +150,7 @@ URL:https://www.psl.eu/agenda-psl/journees-portes-ouvertes-2027-licences-ps
 END:VEVENT
 BEGIN:VEVENT
 UID:3f46a32b7fbd@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270120T100000
 DTEND;TZID=Europe/Paris:20270120T120000
 SUMMARY:Journées portes ouvertes 2027 : Licences PSL
@@ -162,7 +162,7 @@ URL:https://www.psl.eu/agenda-psl/journees-portes-ouvertes-2027-licences-ps
 END:VEVENT
 BEGIN:VEVENT
 UID:4dcee22d2909@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270121T190000
 DTEND;TZID=Europe/Paris:20270121T210000
 SUMMARY:Les environnements face au numérique
@@ -173,7 +173,7 @@ URL:https://www.psl.eu/agenda-psl/les-environnements-face-au-numerique/
 END:VEVENT
 BEGIN:VEVENT
 UID:1083183958ad@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270122T190000
 DTEND;TZID=Europe/Paris:20270122T210000
 SUMMARY:L’École participe à la 11e édition des Nuits de la lecture
@@ -185,7 +185,7 @@ URL:https://www.psl.eu/agenda-psl/lecole-participe-a-la-11e-edition-des-nui
 END:VEVENT
 BEGIN:VEVENT
 UID:b408cf03ca15@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270123T100000
 DTEND;TZID=Europe/Paris:20270123T120000
 SUMMARY:Samedi des lycéennes et des lycéens
@@ -196,7 +196,7 @@ URL:https://www.psl.eu/agenda-psl/samedi-des-lyceennes-et-des-lyceens/
 END:VEVENT
 BEGIN:VEVENT
 UID:493331bbbe10@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270204T100000
 DTEND;TZID=Europe/Paris:20270204T120000
 SUMMARY:Groupe de parole pour les doctorants 🗣️
@@ -207,7 +207,7 @@ URL:https://www.psl.eu/agenda-psl/groupe-de-parole-pour-les-doctorants-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:676cfb102d96@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270206T180000
 DTEND;TZID=Europe/Paris:20270206T200000
 SUMMARY:Journées portes ouvertes 2027 : Licences PSL
@@ -219,7 +219,7 @@ URL:https://www.psl.eu/agenda-psl/journees-portes-ouvertes-2027-licences-ps
 END:VEVENT
 BEGIN:VEVENT
 UID:2aed2c182584@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270212T183000
 DTEND;TZID=Europe/Paris:20270212T230000
 SUMMARY:Game Night 🎲
@@ -229,7 +229,7 @@ URL:https://psl.eu/agenda/game-night-18
 END:VEVENT
 BEGIN:VEVENT
 UID:7f6acabe49f4@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270224T143000
 DTEND;TZID=Europe/Paris:20270224T163000
 SUMMARY:Les Rendez-vous Carrière Alumni PSL
@@ -240,7 +240,7 @@ URL:https://www.psl.eu/agenda-psl/les-rendez-vous-carriere-alumni-psl/
 END:VEVENT
 BEGIN:VEVENT
 UID:b0c9aaf54d76@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270226T100000
 DTEND;TZID=Europe/Paris:20270226T120000
 SUMMARY:Atelier d’Art-Thérapie
@@ -250,7 +250,7 @@ URL:https://psl.eu/agenda/atelier-dart-therapie-2
 END:VEVENT
 BEGIN:VEVENT
 UID:05977d12e951@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270226T180000
 DTEND;TZID=Europe/Paris:20270226T200000
 SUMMARY:Mines Magic 3D : de la stéréoscopie aux images 3D numériques
@@ -262,7 +262,7 @@ URL:https://psl.eu/agenda/mines-magic-3d-de-la-stereoscopie-aux-images-3d-n
 END:VEVENT
 BEGIN:VEVENT
 UID:431ee85f64c0@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270319T100000
 DTEND;TZID=Europe/Paris:20270319T120000
 SUMMARY:Atelier d’Art-Thérapie
@@ -272,7 +272,7 @@ URL:https://psl.eu/agenda/atelier-dart-therapie-3
 END:VEVENT
 BEGIN:VEVENT
 UID:c518091487c6@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270319T173000
 DTEND;TZID=Europe/Paris:20270319T230000
 SUMMARY:Game Night 🎲
@@ -282,7 +282,7 @@ URL:https://psl.eu/agenda/game-night-20
 END:VEVENT
 BEGIN:VEVENT
 UID:2b7224e91bdf@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270423T100000
 DTEND;TZID=Europe/Paris:20270423T120000
 SUMMARY:Atelier d’Art-Thérapie
@@ -292,7 +292,7 @@ URL:https://psl.eu/agenda/atelier-dart-therapie-4
 END:VEVENT
 BEGIN:VEVENT
 UID:858f5338d311@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270428T220000
 DTEND;TZID=Europe/Paris:20270428T230000
 SUMMARY:Cours du soir – Les arts décoratifs au XIXe siècle
@@ -304,7 +304,7 @@ URL:https://www.psl.eu/agenda-psl/cours-du-soir-les-arts-decoratifs-au-xixe
 END:VEVENT
 BEGIN:VEVENT
 UID:9394544eb0a3@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270430T173000
 DTEND;TZID=Europe/Paris:20270430T230000
 SUMMARY:Game Night 🎲
@@ -314,7 +314,7 @@ URL:https://psl.eu/agenda/game-night-21
 END:VEVENT
 BEGIN:VEVENT
 UID:82fbd9312f3c@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270521T100000
 DTEND;TZID=Europe/Paris:20270521T120000
 SUMMARY:Atelier d’Art-Thérapie
@@ -324,7 +324,7 @@ URL:https://psl.eu/agenda/atelier-dart-therapie-5
 END:VEVENT
 BEGIN:VEVENT
 UID:90de11188d59@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270528T173000
 DTEND;TZID=Europe/Paris:20270528T230000
 SUMMARY:Game Night 🎲
@@ -334,7 +334,7 @@ URL:https://psl.eu/agenda/game-night-22
 END:VEVENT
 BEGIN:VEVENT
 UID:bd49cec56388@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270611T100000
 DTEND;TZID=Europe/Paris:20270611T120000
 SUMMARY:Atelier d’Art-Thérapie
@@ -344,7 +344,7 @@ URL:https://psl.eu/agenda/atelier-dart-therapie-6
 END:VEVENT
 BEGIN:VEVENT
 UID:9ec4322d87b1@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270611T140000
 DTEND;TZID=Europe/Paris:20270611T160000
 SUMMARY:Ateliers d’Art-Thérapie
@@ -355,7 +355,7 @@ URL:https://www.psl.eu/agenda-psl/ateliers-dart-therapie-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:cbe1110fb3c7@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270618T173000
 DTEND;TZID=Europe/Paris:20270618T230000
 SUMMARY:Game Night 🎲
@@ -365,7 +365,7 @@ URL:https://psl.eu/agenda/game-night-23
 END:VEVENT
 BEGIN:VEVENT
 UID:79f3c38d19c8@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270709T173000
 DTEND;TZID=Europe/Paris:20270709T230000
 SUMMARY:Game Night 🎲

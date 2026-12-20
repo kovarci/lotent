@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ddc1560ae5e1@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270112T183000
 DTEND;TZID=Europe/Paris:20270112T200000
 SUMMARY:Israël – Palestine : « Demain c’est hier »
@@ -36,7 +36,7 @@ URL:https://www.iris-france.org/event/israel-palestine-demain-cest-hier/
 END:VEVENT
 BEGIN:VEVENT
 UID:8f9144ff377f@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270114T183000
 DTEND;TZID=Europe/Paris:20270114T200000
 SUMMARY:(Dés)ordre mondial : rupture ou transition ?
@@ -48,7 +48,7 @@ URL:https://www.iris-france.org/event/desordre-mondial-rupture-ou-transitio
 END:VEVENT
 BEGIN:VEVENT
 UID:a994a9974b6d@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270119T180000
 DTEND;TZID=Europe/Paris:20270119T183000
 SUMMARY:L’importance des systèmes de paiements sur la question de la sou
@@ -61,7 +61,7 @@ URL:https://www.iris-france.org/event/limportance-des-systemes-de-paiements
 END:VEVENT
 BEGIN:VEVENT
 UID:3a44929b421d@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270120T093000
 DTEND;TZID=Europe/Paris:20270120T180000
 SUMMARY:Évolutions climatiques : quelles répercussions géopolitiques ?
@@ -73,7 +73,7 @@ URL:https://www.iris-france.org/event/evolutions-climatiques-quelles-reperc
 END:VEVENT
 BEGIN:VEVENT
 UID:c80c4b032a2c@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20270218T180000
 DTEND;TZID=Europe/Paris:20270218T200000
 SUMMARY:Agriculture : l’archipel européen

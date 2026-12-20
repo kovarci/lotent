@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ea1716aed381@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20261219T100000
 DTEND;TZID=Europe/Paris:20261219T190000
 SUMMARY:Noël 2026 à la Cité de l'Économie
@@ -35,7 +35,7 @@ URL:https://www.citeco.fr/agenda/noel-2026-la-cite-de-leconomie
 END:VEVENT
 BEGIN:VEVENT
 UID:5ce144f7179e@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20261219T110000
 DTEND;TZID=Europe/Paris:20261219T114000
 SUMMARY:Des histoires au coin du sapin 2026
@@ -46,7 +46,7 @@ URL:https://www.citeco.fr/agenda/complet-des-histoires-au-pied-du-sapin
 END:VEVENT
 BEGIN:VEVENT
 UID:f1ed50cbabd2@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20261220T100000
 DTEND;TZID=Europe/Paris:20261220T180000
 SUMMARY:Noël 2026 à la Cité de l'Économie
@@ -56,7 +56,7 @@ URL:https://www.citeco.fr/agenda/noel-2026-la-cite-de-leconomie
 END:VEVENT
 BEGIN:VEVENT
 UID:2afe2b45b9fb@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20261220T150000
 DTEND;TZID=Europe/Paris:20261220T160000
 SUMMARY:Marcel le Père Noël et le Petit Livreur de pizzas
@@ -68,7 +68,7 @@ URL:https://www.citeco.fr/agenda/marcel-le-pere-noel-et-le-petit-livreur-de
 END:VEVENT
 BEGIN:VEVENT
 UID:51e1c933ed5c@paris-academique
-DTSTAMP:20261219T153024Z
+DTSTAMP:20261220T091025Z
 DTSTART;TZID=Europe/Paris:20261222T143000
 DTEND;TZID=Europe/Paris:20261222T153000
 SUMMARY:C'est quoi la monnaie ?

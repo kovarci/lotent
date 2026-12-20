@@ -1,6 +1,6 @@
 {
   "last_workflow_run": "2026-12-19T10:05:32Z",
-  "last_manual_run": "2026-12-19T15:30:37Z",
+  "last_manual_run": "2026-12-20T09:10:39Z",
   "fresh_counts": {
     "Institut Henri Poincar\u00e9": 63,
     "IHES": 8,
@@ -167,9 +167,9 @@
     "Article 1": 17
   },
   "stats": {
-    "total": 8911,
-    "upcoming": 1744,
-    "institutions": 1552,
+    "total": 8894,
+    "upcoming": 1722,
+    "institutions": 1545,
     "since": "2026-03-09"
   }
 }
