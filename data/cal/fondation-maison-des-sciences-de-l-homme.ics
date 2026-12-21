@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:63e3044f7ac1@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270111T150000
 DTEND;TZID=Europe/Paris:20270111T170000
 SUMMARY:Sujet et sciences de l’homme face à l’intelligence artificiell
@@ -38,7 +38,7 @@ URL:https://www.fmsh.fr/agenda/sujet-et-sciences-de-lhomme-face-lintelligen
 END:VEVENT
 BEGIN:VEVENT
 UID:4007157136b5@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270113T134500
 DTEND;TZID=Europe/Paris:20270113T154500
 SUMMARY:Les perspectives de l'idéologie
@@ -49,7 +49,7 @@ URL:https://www.fmsh.fr/agenda/les-perspectives-de-lideologie-2
 END:VEVENT
 BEGIN:VEVENT
 UID:75ec8f9fe706@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270119T190000
 DTEND;TZID=Europe/Paris:20270119T210000
 SUMMARY:#Restitutions. Les restes humains en question
@@ -60,7 +60,7 @@ URL:https://www.fmsh.fr/agenda/restitutions-les-restes-humains-en-question
 END:VEVENT
 BEGIN:VEVENT
 UID:88b875120f03@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270122T100000
 DTEND;TZID=Europe/Paris:20270122T120000
 SUMMARY:Mondes oniriques en Amérique latine
@@ -71,7 +71,7 @@ URL:https://www.fmsh.fr/agenda/mondes-oniriques-en-amerique-latine
 END:VEVENT
 BEGIN:VEVENT
 UID:00fd0db2404d@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270127T134500
 DTEND;TZID=Europe/Paris:20270127T154500
 SUMMARY:Les perspectives de l'idéologie
@@ -82,7 +82,7 @@ URL:https://www.fmsh.fr/agenda/les-perspectives-de-lideologie-3
 END:VEVENT
 BEGIN:VEVENT
 UID:0c8f0be86605@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270128T190000
 DTEND;TZID=Europe/Paris:20270128T210000
 SUMMARY:Plage à vendre
@@ -92,7 +92,7 @@ URL:https://www.fmsh.fr/agenda/plage-vendre
 END:VEVENT
 BEGIN:VEVENT
 UID:556860c98b77@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270204T183000
 DTEND;TZID=Europe/Paris:20270204T203000
 SUMMARY:Métropoles en miroir. Paris et Shanghai\, deux métropoles fluvial
@@ -105,7 +105,7 @@ URL:https://www.fmsh.fr/agenda/metropoles-en-miroir-paris-et-shanghai-deux-
 END:VEVENT
 BEGIN:VEVENT
 UID:53fcb2f2dfbd@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270208T150000
 DTEND;TZID=Europe/Paris:20270208T170000
 SUMMARY:Sujet et sciences de l’homme face à l’intelligence artificiell
@@ -118,7 +118,7 @@ URL:https://www.fmsh.fr/agenda/sujet-et-sciences-de-lhomme-face-lintelligen
 END:VEVENT
 BEGIN:VEVENT
 UID:f26acc2ca1e8@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270210T134500
 DTEND;TZID=Europe/Paris:20270210T154500
 SUMMARY:Les perspectives de l'idéologie
@@ -129,7 +129,7 @@ URL:https://www.fmsh.fr/agenda/les-perspectives-de-lideologie-4
 END:VEVENT
 BEGIN:VEVENT
 UID:8bde42c0e663@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270218T190000
 DTEND;TZID=Europe/Paris:20270218T210000
 SUMMARY:Les intellectuels et le pouvoir au Brésil (1920-1945)
@@ -141,7 +141,7 @@ URL:https://www.fmsh.fr/agenda/les-intellectuels-et-le-pouvoir-au-bresil-19
 END:VEVENT
 BEGIN:VEVENT
 UID:d68c3826a245@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270223T183000
 DTEND;TZID=Europe/Paris:20270223T203000
 SUMMARY:La Responsabilité des Producteurs (REP) et la gestion des plastiqu
@@ -154,7 +154,7 @@ URL:https://www.fmsh.fr/agenda/la-responsabilite-des-producteurs-rep-et-la-
 END:VEVENT
 BEGIN:VEVENT
 UID:ef6ae339d6ee@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270420T183000
 DTEND;TZID=Europe/Paris:20270420T203000
 SUMMARY:Les plastiques ont-ils inventé les déchets ?
@@ -165,7 +165,7 @@ URL:https://www.fmsh.fr/agenda/les-plastiques-ont-ils-invente-les-dechets
 END:VEVENT
 BEGIN:VEVENT
 UID:cd8aef7bcc3b@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270429T190000
 DTEND;TZID=Europe/Paris:20270429T210000
 SUMMARY:PMA pour toutes ?
@@ -175,7 +175,7 @@ URL:https://www.fmsh.fr/agenda/pma-pour-toutes
 END:VEVENT
 BEGIN:VEVENT
 UID:3a9490ca0c2b@paris-academique
-DTSTAMP:20261221T115302Z
+DTSTAMP:20261221T145333Z
 DTSTART;TZID=Europe/Paris:20270608T183000
 DTEND;TZID=Europe/Paris:20270608T203000
 SUMMARY:Les plastiques\, quels usages essentiels ?
