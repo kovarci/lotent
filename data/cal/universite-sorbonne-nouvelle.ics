@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7340705940c7@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Chantier GRAPPE (Généalogie des écritures performatives) - Volet
@@ -39,7 +39,7 @@ URL:https://www.sorbonne-nouvelle.fr/chantier-grappe-genealogie-des-ecritur
 END:VEVENT
 BEGIN:VEVENT
 UID:5b86e264a567@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Heldenplatz de Thomas Bernhard – Contexte\, esthétique\, récept
@@ -53,7 +53,7 @@ URL:https://www.sorbonne-nouvelle.fr/heldenplatz-de-thomas-bernhard-context
 END:VEVENT
 BEGIN:VEVENT
 UID:762614e379d2@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Entrée en Stendhalie (Armance\, Le Rouge et le Noir\, La Chartreus
@@ -67,7 +67,7 @@ URL:https://www.sorbonne-nouvelle.fr/entree-en-stendhalie-armance-le-rouge-
 END:VEVENT
 BEGIN:VEVENT
 UID:f20fedd89494@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:L’art des signes graphiques : le monde visuel de Jean Widmer
@@ -80,7 +80,7 @@ URL:https://www.sorbonne-nouvelle.fr/l-art-des-signes-graphiques-le-monde-v
 END:VEVENT
 BEGIN:VEVENT
 UID:02f4d8fa3b99@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:De la paranoïa critique de Salvador Dali à la paranoïa créative
@@ -96,7 +96,7 @@ URL:https://www.sorbonne-nouvelle.fr/de-la-paranoia-critique-de-salvador-da
 END:VEVENT
 BEGIN:VEVENT
 UID:fbc3c4637f9f@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Colloque DIFER - Dynamiques de l'Italien et du Français En Regard
@@ -109,7 +109,7 @@ URL:https://www.sorbonne-nouvelle.fr/colloque-difer-dynamiques-de-l-italien
 END:VEVENT
 BEGIN:VEVENT
 UID:34555dcb0690@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Congrès annuel de la Société Française Shakespeare\, "Shakespea
@@ -125,7 +125,7 @@ URL:https://www.sorbonne-nouvelle.fr/congres-annuel-de-la-societe-francaise
 END:VEVENT
 BEGIN:VEVENT
 UID:4e14a9f72ac0@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Les tentations artistiques dans les écrits du XIXe siècle : poés
@@ -139,7 +139,7 @@ URL:https://www.sorbonne-nouvelle.fr/les-tentations-artistiques-dans-les-ec
 END:VEVENT
 BEGIN:VEVENT
 UID:8e5a904da3f3@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:Cadres\, recadrages et hybridations Est/Ouest en Allemagne depuis l
@@ -155,7 +155,7 @@ URL:https://www.sorbonne-nouvelle.fr/cadres-recadrages-et-hybridations-est-
 END:VEVENT
 BEGIN:VEVENT
 UID:9ce8b681743a@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Les schémas de regroupements syntaxiques à deux unités
@@ -168,7 +168,7 @@ URL:https://www.sorbonne-nouvelle.fr/les-schemas-de-regroupements-syntaxiqu
 END:VEVENT
 BEGIN:VEVENT
 UID:76cf96c28dfe@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Authority and Values in the English Speaking World
@@ -181,7 +181,7 @@ URL:https://www.sorbonne-nouvelle.fr/authority-and-values-in-the-english-sp
 END:VEVENT
 BEGIN:VEVENT
 UID:41f9a1b761db@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:Alter Bossuet : lectures de l'autre. Colloque international et inte
@@ -198,7 +198,7 @@ URL:https://www.sorbonne-nouvelle.fr/alter-bossuet-lectures-de-l-autre-coll
 END:VEVENT
 BEGIN:VEVENT
 UID:c0cc6b35d30f@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:Douglas Stuart: Gender\, Class and Culture in Contemporary Scotland
@@ -211,7 +211,7 @@ URL:https://www.sorbonne-nouvelle.fr/douglas-stuart-gender-class-and-cultur
 END:VEVENT
 BEGIN:VEVENT
 UID:e4817d7cc191@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271015
 SUMMARY:Traduire et guérir
@@ -224,7 +224,7 @@ URL:https://www.sorbonne-nouvelle.fr/traduire-et-guerir-950998.kjsp?RH=1236
 END:VEVENT
 BEGIN:VEVENT
 UID:5db69150611b@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
 SUMMARY:Traduire Hermann Schmitz
@@ -237,7 +237,7 @@ URL:https://www.sorbonne-nouvelle.fr/traduire-hermann-schmitz-950761.kjsp?R
 END:VEVENT
 BEGIN:VEVENT
 UID:8c3549ed9e76@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
 SUMMARY:European Linguistic Anthropology Network Conference (ELAN 2027)
@@ -250,7 +250,7 @@ URL:https://www.sorbonne-nouvelle.fr/european-linguistic-anthropology-netwo
 END:VEVENT
 BEGIN:VEVENT
 UID:2969616120ef@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Colloque ""(Dés)Intégrations européennes aux XIXe-XXIe siècles.

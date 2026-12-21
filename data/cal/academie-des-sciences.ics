@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:690dbd1fb5ff@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;TZID=Europe/Paris:20270118T090000
 DTEND;TZID=Europe/Paris:20270118T110000
 SUMMARY:Hommage à Philippe Nozières - « From Superfluids to Interfaces: 
@@ -39,7 +39,7 @@ URL:https://www.academie-sciences.fr/hommage-philippe-nozieres-superfluids-
 END:VEVENT
 BEGIN:VEVENT
 UID:b998c2fde3b0@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;TZID=Europe/Paris:20270123T093000
 DTEND;TZID=Europe/Paris:20270123T113000
 SUMMARY:Quel cap pour notre École ? Un débat autour de cinq choix structu
@@ -53,7 +53,7 @@ URL:https://www.academie-sciences.fr/quel-cap-pour-notre-ecole-un-debat-aut
 END:VEVENT
 BEGIN:VEVENT
 UID:d5428678c0e5@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;TZID=Europe/Paris:20270202T123000
 DTEND;TZID=Europe/Paris:20270202T143000
 SUMMARY:Les preuves matérielles de l’histoire du vivant depuis 4 milliar
@@ -67,14 +67,14 @@ URL:https://www.academie-sciences.fr/les-preuves-materielles-de-lhistoire-d
 END:VEVENT
 BEGIN:VEVENT
 UID:12d9661d2e51@paris-academique
-DTSTAMP:20261221T145333Z
+DTSTAMP:20261221T193956Z
 DTSTART;TZID=Europe/Paris:20270203T100000
 DTEND;TZID=Europe/Paris:20270203T120000
 SUMMARY:Paris Saclay Summit - 2027
-DESCRIPTION:Colloques\nhttps://www.academie-sciences.fr/paris-saclay-summit
- -2027
+DESCRIPTION:Colloques\nhttps://www.academie-sciences.fr/index%2Ephp/paris-s
+ aclay-summit-2027
 LOCATION:Centrale Supélec — Académie des sciences\, 23 quai de Conti\, 
  Paris 6e
-URL:https://www.academie-sciences.fr/paris-saclay-summit-2027
+URL:https://www.academie-sciences.fr/index%2Ephp/paris-saclay-summit-2027
 END:VEVENT
 END:VCALENDAR
