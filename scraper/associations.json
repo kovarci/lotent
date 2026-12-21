@@ -331,31 +331,6 @@
   ],
   "evenements": [
     {
-      "association": "Diversidays",
-      "titre": "IA, emploi, talents : lancement de Propuls'IA et de l'Annuaire des talents 2026-2027",
-      "type": "Conférence",
-      "date": "2026-12-07",
-      "heure": "18:30",
-      "lieu": "Ministère de l'Économie et des Finances, 139 rue de Bercy, Paris 12e",
-      "url": "https://diversidays.com/2026/11/19/ia-emploi-talents-diversidays-vous-donne-rendez-vous-le-7-decembre-a-bercy/",
-      "intervenants": "Anne Le Hénanff (ministre déléguée à l'IA et au numérique, présence annoncée)",
-      "description": "Soirée de lancement du programme Propuls'IA et de l'Annuaire des talents 2026-2027. Gratuit, places limitées, inscription obligatoire, pièce d'identité exigée.",
-      "verifie_le": "2026-11-30"
-    },
-    {
-      "association": "A2S (Master Droit et stratégies de la sécurité)",
-      "titre": "Les enjeux de communication au sein des forces de sécurité intérieure",
-      "type": "Conférence",
-      "date": "2026-12-08",
-      "heure": "19:00",
-      "lieu": "Salle 214, centre Assas, 92 rue d'Assas, Paris 6e",
-      "url": "https://www.assas-universite.fr/fr/evenements/enjeux-communication-au-sein-forces-securite-interieure",
-      "intervenants": "Agathe Foucault (commissaire, Police nationale), Erwan Coiffard (lieutenant-colonel, Gendarmerie nationale)",
-      "description": "Conférence sur la communication dans la police et la gendarmerie. Inscription obligatoire, réservée aux étudiants de l'université Panthéon-Assas.",
-      "membres": true,
-      "verifie_le": "2026-11-30"
-    },
-    {
       "association": "Longdom",
       "titre": "4th International Summit on Hematology and Blood Disorders",
       "type": "Colloque",
