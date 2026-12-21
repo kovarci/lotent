@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2ea39af86894@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20270111T110000
 DTEND;TZID=Europe/Paris:20270111T120000
 SUMMARY:Conférences scientifiques : Antoine ADAMANTADIS (en anglais)
@@ -37,7 +37,7 @@ URL:https://institutducerveau.org/agenda/conferences-scientifiques-antoine-
 END:VEVENT
 BEGIN:VEVENT
 UID:4c8ea5347ade@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20270118T110000
 DTEND;TZID=Europe/Paris:20270118T120000
 SUMMARY:Conférences scientifiques : Malik GHALLAB (en anglais)
@@ -49,7 +49,7 @@ URL:https://institutducerveau.org/agenda/conferences-scientifiques-malik-gh
 END:VEVENT
 BEGIN:VEVENT
 UID:bf480719d384@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20270121T180000
 DTEND;TZID=Europe/Paris:20270121T190000
 SUMMARY:L'Illusion
@@ -60,7 +60,7 @@ URL:https://institutducerveau.org/agenda/lillusion
 END:VEVENT
 BEGIN:VEVENT
 UID:45e6dc338b4e@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20270125T110000
 DTEND;TZID=Europe/Paris:20270125T120000
 SUMMARY:Conférences scientifiques : Anna LASORELLA (en anglais)
@@ -72,7 +72,7 @@ URL:https://institutducerveau.org/agenda/conferences-scientifiques-anna-las
 END:VEVENT
 BEGIN:VEVENT
 UID:23af9895744a@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20270201T110000
 DTEND;TZID=Europe/Paris:20270201T120000
 SUMMARY:Conférences scientifiques : Anna WILLIAMS (en anglais)
@@ -84,7 +84,7 @@ URL:https://institutducerveau.org/agenda/conferences-scientifiques-anna-wil
 END:VEVENT
 BEGIN:VEVENT
 UID:0075484c945c@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20270301T110000
 DTEND;TZID=Europe/Paris:20270301T120000
 SUMMARY:Conférences scientifiques : Laura SILVEIRA MORIYAMA (en anglais)
@@ -96,7 +96,7 @@ URL:https://institutducerveau.org/agenda/conferences-scientifiques-laura-si
 END:VEVENT
 BEGIN:VEVENT
 UID:e9059054dd63@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20270308T110000
 DTEND;TZID=Europe/Paris:20270308T120000
 SUMMARY:Conférences scientifiques : Peter SCHEIFFELE (en anglais)
@@ -108,7 +108,7 @@ URL:https://institutducerveau.org/agenda/conferences-scientifiques-peter-sc
 END:VEVENT
 BEGIN:VEVENT
 UID:809d766e84d6@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20270318T180000
 DTEND;TZID=Europe/Paris:20270318T190000
 SUMMARY:La dépression
@@ -119,7 +119,7 @@ URL:https://institutducerveau.org/agenda/depression
 END:VEVENT
 BEGIN:VEVENT
 UID:c8258bf4d7fb@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20270420T094500
 DTEND;TZID=Europe/Paris:20270420T120000
 SUMMARY:Conférence Les matinales de l'Institut du Cerveau : la dépression
@@ -131,7 +131,7 @@ URL:https://institutducerveau.org/agenda/conference-matinales-linstitut-cer
 END:VEVENT
 BEGIN:VEVENT
 UID:f63e4a8ea877@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20270520T180000
 DTEND;TZID=Europe/Paris:20270520T190000
 SUMMARY:La mémoire dans tous ses états
@@ -142,7 +142,7 @@ URL:https://institutducerveau.org/agenda/memoire-dans-tous-ses-etats
 END:VEVENT
 BEGIN:VEVENT
 UID:ab02a8936822@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20270624T094500
 DTEND;TZID=Europe/Paris:20270624T120000
 SUMMARY:Conférence Les matinales de l'Institut du Cerveau : les tumeurs c
@@ -156,7 +156,7 @@ URL:https://institutducerveau.org/agenda/conference-matinales-linstitut-cer
 END:VEVENT
 BEGIN:VEVENT
 UID:89f91d2e164c@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20271005T094500
 DTEND;TZID=Europe/Paris:20271005T120000
 SUMMARY:Conférence Les matinales de l'Institut du Cerveau : le sommeil\, r
@@ -170,7 +170,7 @@ URL:https://institutducerveau.org/agenda/conference-matinales-linstitut-cer
 END:VEVENT
 BEGIN:VEVENT
 UID:d54c550acb78@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20271130T094500
 DTEND;TZID=Europe/Paris:20271130T120000
 SUMMARY:Conférence Les matinales de l'Institut du Cerveau

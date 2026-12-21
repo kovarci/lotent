@@ -24,8 +24,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:1c348bcaf640@paris-academique
+DTSTAMP:20261221T115302Z
+DTSTART;TZID=Europe/Paris:20270105T143000
+DTEND;TZID=Europe/Paris:20270105T163000
+SUMMARY:Regards sur le monde - Habiter un territoire abîmé
+DESCRIPTION:Débat · Séminaire\nhttps://www.ehess.fr/jcms/338488_JEvent/f
+ r/regards-sur-le-monde-habiter-un-territoire-abime
+LOCATION:EHESS\, Campus Condorcet\, 2 cours des Humanités\, Aubervilliers
+URL:https://www.ehess.fr/jcms/338488_JEvent/fr/regards-sur-le-monde-habiter
+ -un-territoire-abime
+END:VEVENT
+BEGIN:VEVENT
 UID:51f11dd7338d@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;TZID=Europe/Paris:20270119T173000
 DTEND;TZID=Europe/Paris:20270119T193000
 SUMMARY:"La sociologie aux risques de l’Afrique épistémique"\, de Rémy
@@ -38,7 +50,7 @@ URL:https://www.ehess.fr/jcms/336162_JEvent/fr/-la-sociologie-aux-risques-d
 END:VEVENT
 BEGIN:VEVENT
 UID:15803288af6c@paris-academique
-DTSTAMP:20261220T101016Z
+DTSTAMP:20261221T115302Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Exposition Bourdieu\, In Fieri
