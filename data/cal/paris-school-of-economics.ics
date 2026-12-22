@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5fb9a66c0ee5@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270105T123000
 DTEND;TZID=Europe/Paris:20270105T143000
 SUMMARY:Lunch séminaire d’économie appliquée
@@ -38,7 +38,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/lunch-seminaire-decono
 END:VEVENT
 BEGIN:VEVENT
 UID:efbdf8d83fe3@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270105T173000
 DTEND;TZID=Europe/Paris:20270105T193000
 SUMMARY:Petit Séminaire Informel de la Paris School of Economics
@@ -51,7 +51,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/petit-seminaire-inform
 END:VEVENT
 BEGIN:VEVENT
 UID:457346e346a1@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270106T083000
 DTEND;TZID=Europe/Paris:20270106T103000
 SUMMARY:20 ans de Paris School of Economics
@@ -64,7 +64,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/20-ans-de-paris-school
 END:VEVENT
 BEGIN:VEVENT
 UID:6aa3ce0b7d69@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270107T123000
 DTEND;TZID=Europe/Paris:20270107T143000
 SUMMARY:Travail et économie publique
@@ -77,7 +77,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/travail-et-economie-pu
 END:VEVENT
 BEGIN:VEVENT
 UID:d1667090fc00@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270108T134500
 DTEND;TZID=Europe/Paris:20270108T154500
 SUMMARY:Regional and Urban Economics Seminar (RUES)
@@ -89,8 +89,33 @@ URL:https://www.parisschoolofeconomics.eu/evenements/the-regional-and-urban
  -economics-seminar-rues/
 END:VEVENT
 BEGIN:VEVENT
+UID:5d6fce6a4d3f@paris-academique
+DTSTAMP:20261222T112029Z
+DTSTART;TZID=Europe/Paris:20270113T123000
+DTEND;TZID=Europe/Paris:20270113T143000
+SUMMARY:Histoire économique
+DESCRIPTION:Séminaire\nhttps://www.parisschoolofeconomics.eu/evenements/hi
+ stoire-economique/
+LOCATION:R1-09 — Paris School of Economics\, 48 boulevard Jourdan\, Paris
+  14e
+URL:https://www.parisschoolofeconomics.eu/evenements/histoire-economique/
+END:VEVENT
+BEGIN:VEVENT
+UID:7526851ade73@paris-academique
+DTSTAMP:20261222T112029Z
+DTSTART;TZID=Europe/Paris:20270113T160000
+DTEND;TZID=Europe/Paris:20270113T180000
+SUMMARY:Histoire des entreprises et de la finance
+DESCRIPTION:Séminaire\nhttps://www.parisschoolofeconomics.eu/evenements/dh
+ istoire-des-entreprises-et-de-la-finance/
+LOCATION:R1-13 — Paris School of Economics\, 48 boulevard Jourdan\, Paris
+  14e
+URL:https://www.parisschoolofeconomics.eu/evenements/dhistoire-des-entrepri
+ ses-et-de-la-finance/
+END:VEVENT
+BEGIN:VEVENT
 UID:087226904e3d@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270113T160000
 DTEND;TZID=Europe/Paris:20270113T180000
 SUMMARY:Bonnes pratiques en matière d'inclusion de genre au sein des organ
@@ -106,7 +131,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/bonnes-pratiques-en-ma
 END:VEVENT
 BEGIN:VEVENT
 UID:117d2d50b2d0@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270120T163000
 DTEND;TZID=Europe/Paris:20270120T183000
 SUMMARY:Économie du développement
@@ -118,8 +143,21 @@ URL:https://www.parisschoolofeconomics.eu/evenements/economie-du-developpem
  ent/
 END:VEVENT
 BEGIN:VEVENT
+UID:a6e969c5e605@paris-academique
+DTSTAMP:20261222T112029Z
+DTSTART;TZID=Europe/Paris:20270122T110000
+DTEND;TZID=Europe/Paris:20270122T130000
+SUMMARY:Économie politique du changement institutionnel (EPCI)
+DESCRIPTION:Séminaire\nhttps://www.parisschoolofeconomics.eu/evenements/ec
+ onomie-politique-du-changement-institutionnel-epci/
+LOCATION:MSE\, salle du 6e étage — Paris School of Economics\, 48 boulev
+ ard Jourdan\, Paris 14e
+URL:https://www.parisschoolofeconomics.eu/evenements/economie-politique-du-
+ changement-institutionnel-epci/
+END:VEVENT
+BEGIN:VEVENT
 UID:2a50bbecb0af@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270122T130000
 DTEND;TZID=Europe/Paris:20270122T150000
 SUMMARY:Casual Friday Development
@@ -131,21 +169,8 @@ URL:https://www.parisschoolofeconomics.eu/evenements/casual-friday-developm
  ent/
 END:VEVENT
 BEGIN:VEVENT
-UID:7526851ade73@paris-academique
-DTSTAMP:20261221T193956Z
-DTSTART;TZID=Europe/Paris:20270127T160000
-DTEND;TZID=Europe/Paris:20270127T180000
-SUMMARY:Histoire des entreprises et de la finance
-DESCRIPTION:Séminaire\nhttps://www.parisschoolofeconomics.eu/evenements/dh
- istoire-des-entreprises-et-de-la-finance/
-LOCATION:R1-14 — Paris School of Economics\, 48 boulevard Jourdan\, Paris
-  14e
-URL:https://www.parisschoolofeconomics.eu/evenements/dhistoire-des-entrepri
- ses-et-de-la-finance/
-END:VEVENT
-BEGIN:VEVENT
 UID:2fb35641c800@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270127T170000
 DTEND;TZID=Europe/Paris:20270127T190000
 SUMMARY:Bonnes pratiques pour éliminer les préjugés liés au genre au se
@@ -161,7 +186,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/bonnes-pratiques-en-ma
 END:VEVENT
 BEGIN:VEVENT
 UID:db52e93cacb3@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270129T090000
 DTEND;TZID=Europe/Paris:20270129T110000
 SUMMARY:Nowcasting
@@ -173,7 +198,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/nowcasting-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:83781c735e62@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270129T111500
 DTEND;TZID=Europe/Paris:20270129T131500
 SUMMARY:Economics and Psychology Seminar
@@ -186,7 +211,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/economics-and-psycholo
 END:VEVENT
 BEGIN:VEVENT
 UID:0dde99eb9e94@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270201T110000
 DTEND;TZID=Europe/Paris:20270201T130000
 SUMMARY:Régulation et Environnement
@@ -199,7 +224,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/regulation-et-environn
 END:VEVENT
 BEGIN:VEVENT
 UID:ee02392061b7@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270222T160000
 DTEND;TZID=Europe/Paris:20270222T180000
 SUMMARY:Théorie économique Roy-Adres
@@ -211,8 +236,21 @@ URL:https://www.parisschoolofeconomics.eu/evenements/theorie-economique-roy
  -adres/
 END:VEVENT
 BEGIN:VEVENT
+UID:3be1476021fe@paris-academique
+DTSTAMP:20261222T112029Z
+DTSTART;TZID=Europe/Paris:20270225T123000
+DTEND;TZID=Europe/Paris:20270225T143000
+SUMMARY:Groupe de travail : Macro Workshop
+DESCRIPTION:Séminaire\nhttps://www.parisschoolofeconomics.eu/evenements/gr
+ oupe-de-travail-macro-workshop/
+LOCATION:R1-15 — Paris School of Economics\, 48 boulevard Jourdan\, Paris
+  14e
+URL:https://www.parisschoolofeconomics.eu/evenements/groupe-de-travail-macr
+ o-workshop/
+END:VEVENT
+BEGIN:VEVENT
 UID:9567fa7e421c@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270225T160000
 DTEND;TZID=Europe/Paris:20270225T180000
 SUMMARY:Macroéconomie
@@ -224,7 +262,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/macroeconomie/
 END:VEVENT
 BEGIN:VEVENT
 UID:199563320cd8@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270302T123000
 DTEND;TZID=Europe/Paris:20270302T143000
 SUMMARY:Paris trade seminar
@@ -236,7 +274,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/paris-trade-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:226507b6d4e6@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270315T160000
 DTEND;TZID=Europe/Paris:20270315T180000
 SUMMARY:Économétrie
@@ -247,7 +285,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/econometrie/
 END:VEVENT
 BEGIN:VEVENT
 UID:65f7fad31047@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Dynamiques à long terme en économie
@@ -259,7 +297,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/dynamiques-a-long-term
 END:VEVENT
 BEGIN:VEVENT
 UID:c6a7a84fe997@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Printemps de l’économie 2027
@@ -272,7 +310,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/printemps-de-leconomie
 END:VEVENT
 BEGIN:VEVENT
 UID:e1c18a90d749@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Atelier Parisien d’économie de l’environnement
@@ -285,7 +323,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/atelier-parisien-decon
 END:VEVENT
 BEGIN:VEVENT
 UID:d034a30133d3@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Doctorissimes 2027
@@ -296,7 +334,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/doctorissimes-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:6e3ece1b11fa@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Décision : Théorie\, expériences et applications
@@ -309,7 +347,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/decision-theorie-exper
 END:VEVENT
 BEGIN:VEVENT
 UID:0a0548b54396@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20270617T090000
 DTEND;TZID=Europe/Paris:20270617T110000
 SUMMARY:PSE-CEPR Policy Forum 2027

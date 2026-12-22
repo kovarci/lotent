@@ -23,4 +23,16 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:200bc67c979e@paris-academique
+DTSTAMP:20261222T112029Z
+DTSTART;TZID=Europe/Paris:20270125T183000
+DTEND;TZID=Europe/Paris:20270125T203000
+SUMMARY:Henri Giscard d’Estaing reçoit Jean-Charles Decaux
+DESCRIPTION:ATELIER DU LEADERSHIP\nhttps://escp.eu/fr/events/henri-giscard-
+ destaing-recoit-jean-charles-decaux
+LOCATION:Campus Montparnasse - 3\, rue Armand Moisant - Paris\, France
+URL:https://escp.eu/fr/events/henri-giscard-destaing-recoit-jean-charles-de
+ caux
+END:VEVENT
 END:VCALENDAR

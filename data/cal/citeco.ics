@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2afe2b45b9fb@paris-academique
-DTSTAMP:20261221T193956Z
-DTSTART;TZID=Europe/Paris:20261220T150000
-DTEND;TZID=Europe/Paris:20261220T160000
-SUMMARY:Marcel le Père Noël et le Petit Livreur de pizzas
-DESCRIPTION:https://www.citeco.fr/agenda/marcel-le-pere-noel-et-le-petit-li
- vreur-de-pizzas
-LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
-URL:https://www.citeco.fr/agenda/marcel-le-pere-noel-et-le-petit-livreur-de
- -pizzas
-END:VEVENT
-BEGIN:VEVENT
 UID:51e1c933ed5c@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20261222T143000
 DTEND;TZID=Europe/Paris:20261222T153000
 SUMMARY:C'est quoi la monnaie ?
@@ -47,7 +35,7 @@ URL:https://www.citeco.fr/agenda/visite-guidee-monnaie
 END:VEVENT
 BEGIN:VEVENT
 UID:4e320735d3a8@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20261224T103000
 DTEND;TZID=Europe/Paris:20261224T120000
 SUMMARY:Art d'éco
@@ -57,7 +45,7 @@ URL:https://www.citeco.fr/agenda/art-deco
 END:VEVENT
 BEGIN:VEVENT
 UID:8dcc75ad1c78@paris-academique
-DTSTAMP:20261221T193956Z
+DTSTAMP:20261222T112029Z
 DTSTART;TZID=Europe/Paris:20261224T143000
 DTEND;TZID=Europe/Paris:20261224T153000
 SUMMARY:Écogame – Les Stats en jeux
