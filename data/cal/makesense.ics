@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:88eae62cf770@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Me préparer à l'entretien d'embauche📍Paris 13
@@ -40,7 +40,7 @@ URL:https://chiche.makesense.org/events/e/me-preparer-a-lentretien-dembauch
 END:VEVENT
 BEGIN:VEVENT
 UID:bf099383c0e0@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Atelier - Construire un modèle économique pérenne dans l'ESS
@@ -55,7 +55,7 @@ URL:https://chiche.makesense.org/events/e/atelier-construire-un-modele-econ
 END:VEVENT
 BEGIN:VEVENT
 UID:3eb1623baa2e@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;TZID=Europe/Paris:20270104T193000
 DTEND;TZID=Europe/Paris:20270104T213000
 SUMMARY:Workshop Capoeira Angola
@@ -71,7 +71,7 @@ URL:https://chiche.makesense.org/events/e/workshop-capoeira-angola-6b290f37
 END:VEVENT
 BEGIN:VEVENT
 UID:6f2fadafcafc@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;TZID=Europe/Paris:20270106T164500
 DTEND;TZID=Europe/Paris:20270106T184500
 SUMMARY:Visite de la maison de la Conversation
@@ -86,7 +86,7 @@ URL:https://chiche.makesense.org/events/e/visite-de-la-maison-de-la-convers
 END:VEVENT
 BEGIN:VEVENT
 UID:c25eda0ae84d@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;TZID=Europe/Paris:20270109T153000
 DTEND;TZID=Europe/Paris:20270109T173000
 SUMMARY:Sur Écoute : Âge Manach
@@ -101,7 +101,7 @@ URL:https://chiche.makesense.org/events/e/sur-ecoute-age-manach-6b292c17cda
 END:VEVENT
 BEGIN:VEVENT
 UID:f2832cb0cefe@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;TZID=Europe/Paris:20270111T193000
 DTEND;TZID=Europe/Paris:20270111T213000
 SUMMARY:Workshop Capoeira Angola
@@ -117,7 +117,7 @@ URL:https://chiche.makesense.org/events/e/workshop-capoeira-angola-6b290f37
 END:VEVENT
 BEGIN:VEVENT
 UID:076b22e2c879@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Spiritualité et politique : ça non plus\, on n’a jamais essayé
@@ -130,7 +130,7 @@ URL:https://chiche.makesense.org/events/e/spiritualite-et-politique-ca-non-
 END:VEVENT
 BEGIN:VEVENT
 UID:8bc77de086d3@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;TZID=Europe/Paris:20270112T095000
 DTEND;TZID=Europe/Paris:20270112T115000
 SUMMARY:Atelier - Négocier sans se renier : oser défendre son projet\, se
@@ -146,7 +146,7 @@ URL:https://chiche.makesense.org/events/e/atelier-negocier-sans-se-renier-o
 END:VEVENT
 BEGIN:VEVENT
 UID:0f835f5435e2@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;TZID=Europe/Paris:20270112T190000
 DTEND;TZID=Europe/Paris:20270112T210000
 SUMMARY:Gérer les conflits autrement : comprendre\, apaiser et transformer
@@ -162,7 +162,7 @@ URL:https://chiche.makesense.org/events/e/gerer-les-conflits-autrement-comp
 END:VEVENT
 BEGIN:VEVENT
 UID:79dfdc903c61@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;TZID=Europe/Paris:20270113T090000
 DTEND;TZID=Europe/Paris:20270113T173000
 SUMMARY:Journée Oasis par Ticket for Change\, à City’zen Paris
@@ -179,7 +179,7 @@ URL:https://chiche.makesense.org/events/e/journee-oasis-par-ticket-for-chan
 END:VEVENT
 BEGIN:VEVENT
 UID:f0e2c1175198@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;TZID=Europe/Paris:20270113T130000
 DTEND;TZID=Europe/Paris:20270113T170000
 SUMMARY:Atelier de théâtre à destination des femmes
@@ -195,7 +195,7 @@ URL:https://chiche.makesense.org/events/e/atelier-de-theatre-a-destination-
 END:VEVENT
 BEGIN:VEVENT
 UID:4be40c3f2aff@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:La grande tambouille #2\, soirée gourmande et intergé
@@ -209,7 +209,7 @@ URL:https://chiche.makesense.org/events/e/la-grande-tambouille-2-soiree-gou
 END:VEVENT
 BEGIN:VEVENT
 UID:3a5cf1adf5aa@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Prenons le contrôle
@@ -222,7 +222,7 @@ URL:https://chiche.makesense.org/events/e/prenons-le-controle-6b22bccdea364
 END:VEVENT
 BEGIN:VEVENT
 UID:9a812d6d6756@paris-academique
-DTSTAMP:20261222T112029Z
+DTSTAMP:20261222T194501Z
 DTSTART;TZID=Europe/Paris:20270114T142000
 DTEND;TZID=Europe/Paris:20270114T162000
 SUMMARY:Atelier - Réussir le lancement de sa communication
