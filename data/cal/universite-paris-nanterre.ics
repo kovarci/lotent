@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:98091584ba5b@paris-academique
-DTSTAMP:20261223T113304Z
+DTSTAMP:20261223T194556Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Fermeture administrative de l'université
@@ -38,7 +38,7 @@ URL:https://www.parisnanterre.fr/agenda/fermeture-administrative-de-luniver
 END:VEVENT
 BEGIN:VEVENT
 UID:0e629089df13@paris-academique
-DTSTAMP:20261223T113304Z
+DTSTAMP:20261223T194556Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Le village d'hiver solidaire - édition 2026
@@ -50,7 +50,7 @@ URL:https://www.parisnanterre.fr/agenda/le-village-dhiver-edition-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:d2583979c494@paris-academique
-DTSTAMP:20261223T113304Z
+DTSTAMP:20261223T194556Z
 DTSTART;TZID=Europe/Paris:20270130T110000
 DTEND;TZID=Europe/Paris:20270130T130000
 SUMMARY:Journée Portes Ouvertes IUT 2027 - Ville-d'Avray
@@ -63,7 +63,7 @@ URL:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-iut-2027-vi
 END:VEVENT
 BEGIN:VEVENT
 UID:f455daa83590@paris-academique
-DTSTAMP:20261223T113304Z
+DTSTAMP:20261223T194556Z
 DTSTART;TZID=Europe/Paris:20270130T110000
 DTEND;TZID=Europe/Paris:20270130T130000
 SUMMARY:Journée Portes Ouvertes IUT 2027 - Nanterre
@@ -76,7 +76,7 @@ URL:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-iut-2027-na
 END:VEVENT
 BEGIN:VEVENT
 UID:647f144c16cc@paris-academique
-DTSTAMP:20261223T113304Z
+DTSTAMP:20261223T194556Z
 DTSTART;TZID=Europe/Paris:20270130T143000
 DTEND;TZID=Europe/Paris:20270130T163000
 SUMMARY:Journée Portes Ouvertes IUT 2027 - Saint-Cloud
@@ -89,7 +89,7 @@ URL:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-iut-2027-sa
 END:VEVENT
 BEGIN:VEVENT
 UID:a0dcfaef2cd4@paris-academique
-DTSTAMP:20261223T113304Z
+DTSTAMP:20261223T194556Z
 DTSTART;TZID=Europe/Paris:20270203T130000
 DTEND;TZID=Europe/Paris:20270203T150000
 SUMMARY:Journée Portes Ouvertes (JPO) - Campus de Nanterre - Mercredi 03 F
@@ -103,7 +103,7 @@ URL:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-jpo-campus-
 END:VEVENT
 BEGIN:VEVENT
 UID:3bbd8a05a2ec@paris-academique
-DTSTAMP:20261223T113304Z
+DTSTAMP:20261223T194556Z
 DTSTART;TZID=Europe/Paris:20270203T130000
 DTEND;TZID=Europe/Paris:20270203T150000
 SUMMARY:Journée Portes Ouvertes IUT 2027 - Nanterre
@@ -116,7 +116,7 @@ URL:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-iut-2027-na
 END:VEVENT
 BEGIN:VEVENT
 UID:260a87edc829@paris-academique
-DTSTAMP:20261223T113304Z
+DTSTAMP:20261223T194556Z
 DTSTART;TZID=Europe/Paris:20270206T100000
 DTEND;TZID=Europe/Paris:20270206T120000
 SUMMARY:Journée Portes Ouvertes (JPO) - STAPS - Campus de Nanterre - Samed
@@ -130,7 +130,7 @@ URL:https://www.parisnanterre.fr/agenda/journee-portes-ouvertes-jpo-staps-c
 END:VEVENT
 BEGIN:VEVENT
 UID:477bc3a2bfc0@paris-academique
-DTSTAMP:20261223T113304Z
+DTSTAMP:20261223T194556Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:Fermeture administrative de l'université
