@@ -23,4 +23,17 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:66183898be8d@paris-academique
+DTSTAMP:20261223T113304Z
+DTSTART;TZID=Europe/Paris:20270112T123000
+DTEND;TZID=Europe/Paris:20270112T133000
+SUMMARY:Midis Europa Experience #9 Budget européen : gagnants ou perdants 
+ ?
+DESCRIPTION:En présentiel\nhttps://institutdelors.eu/evenements/midis-euro
+ pa-experience-9-budget-europeen-gagnants-ou-perdants/
+LOCATION:Paris — lieu précisé sur la page de l'événement
+URL:https://institutdelors.eu/evenements/midis-europa-experience-9-budget-e
+ uropeen-gagnants-ou-perdants/
+END:VEVENT
 END:VCALENDAR
