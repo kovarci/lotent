@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1c348bcaf640@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270105T143000
 DTEND;TZID=Europe/Paris:20270105T163000
 SUMMARY:Regards sur le monde - Habiter un territoire abîmé
@@ -36,8 +36,23 @@ URL:https://www.ehess.fr/jcms/338488_JEvent/fr/regards-sur-le-monde-habiter
  -un-territoire-abime
 END:VEVENT
 BEGIN:VEVENT
+UID:e80bf2d67381@paris-academique
+DTSTAMP:20261224T113817Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Je cuisine les légumes de saison
+DESCRIPTION:Organisé par Envie Le Labo — [Atelier de cuisine gratuit - I
+ nscription obligatoire] Et si on mettait les légumes de saison à l'honne
+ ur dans nos assiettes ? Venez cuisiner en famille et découvrir de nouvell
+ es façons de savourer les légumes d\nhttps://chiche.makesense.org/events
+ /e/je-cuisine-les-legumes-de-saison-6b2cdfee48cbea000724a9fd
+LOCATION:10 Rue Julien Lacroix\, 75020 Paris\, France
+URL:https://chiche.makesense.org/events/e/je-cuisine-les-legumes-de-saison-
+ 6b2cdfee48cbea000724a9fd
+END:VEVENT
+BEGIN:VEVENT
 UID:0e7f8b0cdc11@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270106T150000
 DTEND;TZID=Europe/Paris:20270106T170000
 SUMMARY:La légende des héros : Les Rois mages à travers les arts
@@ -49,7 +64,7 @@ URL:https://www.collegedesbernardins.fr/agenda/legende-des-heros-les-rois-m
 END:VEVENT
 BEGIN:VEVENT
 UID:92b93893c51c@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270106T150000
 DTEND;TZID=Europe/Paris:20270106T170000
 SUMMARY:Cultiver la coexistence entre humains\, éléphants et chimpanzés 
@@ -63,7 +78,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/cultiver-la-coexistence-entre
 END:VEVENT
 BEGIN:VEVENT
 UID:732c79a2c8da@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270108T100000
 DTEND;TZID=Europe/Paris:20270108T120000
 SUMMARY:Les violences inaudibles
@@ -73,7 +88,7 @@ URL:https://www.fmsh.fr/agenda/les-violences-inaudibles
 END:VEVENT
 BEGIN:VEVENT
 UID:250172d8ae30@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270111T190000
 DTEND;TZID=Europe/Paris:20270111T210000
 SUMMARY:Comment (vraiment) réenchanter la vie démocratique ?
@@ -85,7 +100,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/comment-vraiment-reenchanter-
 END:VEVENT
 BEGIN:VEVENT
 UID:4e57d00579eb@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270112T093000
 DTEND;TZID=Europe/Paris:20270112T123000
 SUMMARY:La grande migration des puces électroniques : comment les gouverne
@@ -99,7 +114,7 @@ URL:https://www.paris-iea.fr/fr/evenements/transplantations-geopolitiques-e
 END:VEVENT
 BEGIN:VEVENT
 UID:7d62fc03843d@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270112T173000
 DTEND;TZID=Europe/Paris:20270112T193000
 SUMMARY:Terrain d'entente
@@ -110,7 +125,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/terrain-dentente
 END:VEVENT
 BEGIN:VEVENT
 UID:36256b6e4cb5@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270112T183000
 DTEND;TZID=Europe/Paris:20270112T200000
 SUMMARY:Conférence du diplôme sur les enquêtes Trajectoires et Origines 
@@ -123,7 +138,7 @@ URL:https://www.ens-paris-saclay.fr/agenda/conference-du-diplome-sur-les-en
 END:VEVENT
 BEGIN:VEVENT
 UID:132faa1b2918@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270112T193000
 DTEND;TZID=Europe/Paris:20270112T213000
 SUMMARY:La BAC : 13 ans de terrain\, puis acteur. Les coulisses de ses deux
@@ -135,7 +150,7 @@ URL:https://amioclub.com/soiree/bac-nabil-drissi
 END:VEVENT
 BEGIN:VEVENT
 UID:4007157136b5@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270113T134500
 DTEND;TZID=Europe/Paris:20270113T154500
 SUMMARY:Les perspectives de l'idéologie
@@ -146,7 +161,7 @@ URL:https://www.fmsh.fr/agenda/les-perspectives-de-lideologie-2
 END:VEVENT
 BEGIN:VEVENT
 UID:087226904e3d@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270113T160000
 DTEND;TZID=Europe/Paris:20270113T180000
 SUMMARY:Bonnes pratiques en matière d'inclusion de genre au sein des organ
@@ -162,7 +177,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/bonnes-pratiques-en-ma
 END:VEVENT
 BEGIN:VEVENT
 UID:3000707220a6@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270114T130000
 DTEND;TZID=Europe/Paris:20270114T140000
 SUMMARY:Bugba du Burkina Faso : les chemins comme mémoire
@@ -174,7 +189,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/bugba-du-burkina-faso-les-che
 END:VEVENT
 BEGIN:VEVENT
 UID:ad91c2f1007e@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270116T113000
 DTEND;TZID=Europe/Paris:20270116T183000
 SUMMARY:Colloque - Faire corps avec la Terre
@@ -186,7 +201,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/colloque-faire-corps-avec-la-
 END:VEVENT
 BEGIN:VEVENT
 UID:b586328cb930@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270116T153000
 DTEND;TZID=Europe/Paris:20270116T170000
 SUMMARY:Les lois peuvent-elles sauver les animaux ?
@@ -201,7 +216,7 @@ URL:https://www.paris.fr/evenements/les-lois-peuvent-elles-sauver-les-anima
 END:VEVENT
 BEGIN:VEVENT
 UID:4fe937be2e22@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270119T170000
 DTEND;TZID=Europe/Paris:20270119T190000
 SUMMARY:Les enfants dans la ville
@@ -212,7 +227,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/les-enfants-dans-la-ville
 END:VEVENT
 BEGIN:VEVENT
 UID:51f11dd7338d@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270119T173000
 DTEND;TZID=Europe/Paris:20270119T193000
 SUMMARY:"La sociologie aux risques de l’Afrique épistémique"\, de Rémy
@@ -225,7 +240,7 @@ URL:https://www.ehess.fr/jcms/336162_JEvent/fr/-la-sociologie-aux-risques-d
 END:VEVENT
 BEGIN:VEVENT
 UID:75ec8f9fe706@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270119T190000
 DTEND;TZID=Europe/Paris:20270119T210000
 SUMMARY:#Restitutions. Les restes humains en question
@@ -236,7 +251,7 @@ URL:https://www.fmsh.fr/agenda/restitutions-les-restes-humains-en-question
 END:VEVENT
 BEGIN:VEVENT
 UID:a7446d7382b6@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270119T190000
 DTEND;TZID=Europe/Paris:20270119T210000
 SUMMARY:Justice sociale : quelles visibilités pour les invisibles ?
@@ -251,7 +266,7 @@ URL:https://www.paris.fr/evenements/justice-sociale-quelles-visibilites-pou
 END:VEVENT
 BEGIN:VEVENT
 UID:c5f581b80e49@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270121T090000
 DTEND;TZID=Europe/Paris:20270121T110000
 SUMMARY:Workshop sur l’IA et société : interactions et gouvernance
@@ -264,7 +279,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/intellig
 END:VEVENT
 BEGIN:VEVENT
 UID:0b11ec43a28e@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270121T100000
 DTEND;TZID=Europe/Paris:20270121T120000
 SUMMARY:Cartographie de l'industrie de la désinformation en Russie : une m
@@ -277,7 +292,7 @@ URL:https://www.inalco.fr/evenements/cartographie-de-lindustrie-de-la-desin
 END:VEVENT
 BEGIN:VEVENT
 UID:fa4bbe78d6d6@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270121T103000
 DTEND;TZID=Europe/Paris:20270121T193000
 SUMMARY:Décembre 1986\, janvier 1987 : une grève à redécouvrir
@@ -289,7 +304,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/decembre-1986-janvier-1987-un
 END:VEVENT
 BEGIN:VEVENT
 UID:6d0828f8aba8@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270121T143000
 DTEND;TZID=Europe/Paris:20270121T173000
 SUMMARY:The Diversity Fresco (student workshop)
@@ -304,7 +319,7 @@ URL:https://www.sciencespo.fr/fr/evenements/the-diversity-fresco-student-wo
 END:VEVENT
 BEGIN:VEVENT
 UID:5b2ec3835ebc@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270121T173000
 DTEND;TZID=Europe/Paris:20270121T193000
 SUMMARY:Voix aux chapitres autour de Pierre Bourdieu #1
@@ -316,7 +331,7 @@ URL:https://www.ehess.fr/jcms/338959_JEvent/fr/voix-aux-chapitres-autour-de
 END:VEVENT
 BEGIN:VEVENT
 UID:abf1a2677482@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Comment décrire une société en période de globalisation ?
@@ -328,7 +343,7 @@ URL:https://www.univ-paris8.fr/Comment-decrire-une-societe-en-periode-de-gl
 END:VEVENT
 BEGIN:VEVENT
 UID:da0ba751db53@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270122T090000
 DTEND;TZID=Europe/Paris:20270122T190000
 SUMMARY:Colloque 2026-2027 de l’Institut d’études européennes de l’
@@ -341,7 +356,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/colloque-2026-2027-de-linstit
 END:VEVENT
 BEGIN:VEVENT
 UID:88b875120f03@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270122T100000
 DTEND;TZID=Europe/Paris:20270122T120000
 SUMMARY:Mondes oniriques en Amérique latine
@@ -352,7 +367,7 @@ URL:https://www.fmsh.fr/agenda/mondes-oniriques-en-amerique-latine
 END:VEVENT
 BEGIN:VEVENT
 UID:74fb7f1e01bf@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270125T173000
 DTEND;TZID=Europe/Paris:20270125T193000
 SUMMARY:Quels liens tisser dans une société fracturée ?
@@ -364,7 +379,7 @@ URL:https://www.paris-iea.fr/fr/evenements/quels-liens-tisser-dans-une-soci
 END:VEVENT
 BEGIN:VEVENT
 UID:36ff5b7bda5d@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270125T173000
 DTEND;TZID=Europe/Paris:20270125T193000
 SUMMARY:Crise de société\, crise de liens ?
@@ -375,7 +390,7 @@ URL:https://www.paris-iea.fr/fr/evenements/crise-de-societe-crise-de-liens
 END:VEVENT
 BEGIN:VEVENT
 UID:341fb659f551@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270126T173000
 DTEND;TZID=Europe/Paris:20270126T193000
 SUMMARY:Guangzhou\, une nouvelle ère
@@ -386,7 +401,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/guanzhou-une-nouvelle-ere
 END:VEVENT
 BEGIN:VEVENT
 UID:15803288af6c@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Exposition Bourdieu\, In Fieri
@@ -397,7 +412,7 @@ URL:https://www.ehess.fr/jcms/332237_JEvent/fr/exposition-bourdieu-in-fieri
 END:VEVENT
 BEGIN:VEVENT
 UID:00fd0db2404d@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270127T134500
 DTEND;TZID=Europe/Paris:20270127T154500
 SUMMARY:Les perspectives de l'idéologie
@@ -408,7 +423,7 @@ URL:https://www.fmsh.fr/agenda/les-perspectives-de-lideologie-3
 END:VEVENT
 BEGIN:VEVENT
 UID:9006d46f804e@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270127T150000
 DTEND;TZID=Europe/Paris:20270127T170000
 SUMMARY:Dans la tête de nos ancêtres
@@ -419,7 +434,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/dans-la-tete-de-nos-ancetres
 END:VEVENT
 BEGIN:VEVENT
 UID:2fb35641c800@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270127T170000
 DTEND;TZID=Europe/Paris:20270127T190000
 SUMMARY:Bonnes pratiques pour éliminer les préjugés liés au genre au se
@@ -435,7 +450,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/bonnes-pratiques-en-ma
 END:VEVENT
 BEGIN:VEVENT
 UID:8ac935012ffb@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270127T173000
 DTEND;TZID=Europe/Paris:20270127T193000
 SUMMARY:Voix aux chapitres autour de Pierre Bourdieu #2
@@ -447,7 +462,7 @@ URL:https://www.ehess.fr/jcms/339900_JEvent/fr/voix-aux-chapitres-autour-de
 END:VEVENT
 BEGIN:VEVENT
 UID:eb9f457196d0@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270128T160000
 DTEND;TZID=Europe/Paris:20270128T180000
 SUMMARY:Quand les féministes recourent à la violence
@@ -459,7 +474,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/quand-les-feministes-recouren
 END:VEVENT
 BEGIN:VEVENT
 UID:1437365418df@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270128T183000
 DTEND;TZID=Europe/Paris:20270128T230000
 SUMMARY:Les exils des jazzmen israeliens
@@ -472,7 +487,7 @@ URL:https://www.paris.fr/evenements/les-exils-des-jazzmen-israeliens-125394
 END:VEVENT
 BEGIN:VEVENT
 UID:0c8f0be86605@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270128T190000
 DTEND;TZID=Europe/Paris:20270128T210000
 SUMMARY:Plage à vendre
@@ -482,7 +497,7 @@ URL:https://www.fmsh.fr/agenda/plage-vendre
 END:VEVENT
 BEGIN:VEVENT
 UID:2e22aa6dbf23@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270128T190000
 DTEND;TZID=Europe/Paris:20270128T210000
 SUMMARY:Cyberviolences\, cyberharcèlement\, état des lieux et pratiques p
@@ -499,7 +514,7 @@ URL:https://www.paris.fr/evenements/cyberviolences-cyberharcelement-etat-de
 END:VEVENT
 BEGIN:VEVENT
 UID:57c942729a33@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270129T110000
 DTEND;TZID=Europe/Paris:20270129T130000
 SUMMARY:Actualité éditoriale sur le genre
@@ -512,7 +527,7 @@ URL:https://isjps.pantheonsorbonne.fr/evenements/actualite-editoriale-le-ge
 END:VEVENT
 BEGIN:VEVENT
 UID:72aad5cf1093@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270130T100000
 DTEND;TZID=Europe/Paris:20270130T120000
 SUMMARY:Café psychanalytique
@@ -523,7 +538,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/cafe-psychanalytique-3
 END:VEVENT
 BEGIN:VEVENT
 UID:742e095827b2@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270130T163000
 DTEND;TZID=Europe/Paris:20270130T180000
 SUMMARY:Banquet philo : La beauté guérira-t-elle nos cœurs ?
@@ -535,7 +550,7 @@ URL:https://www.collegedesbernardins.fr/agenda/banquet-philo-la-beaute-guer
 END:VEVENT
 BEGIN:VEVENT
 UID:9c47da6d68d5@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270202T173000
 DTEND;TZID=Europe/Paris:20270202T193000
 SUMMARY:Seen Unseen : an anthology of (auto)censorship
@@ -547,7 +562,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/seen-unseen-an-anthology-of-a
 END:VEVENT
 BEGIN:VEVENT
 UID:556860c98b77@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270204T183000
 DTEND;TZID=Europe/Paris:20270204T203000
 SUMMARY:Métropoles en miroir. Paris et Shanghai\, deux métropoles fluvial
@@ -560,7 +575,7 @@ URL:https://www.fmsh.fr/agenda/metropoles-en-miroir-paris-et-shanghai-deux-
 END:VEVENT
 BEGIN:VEVENT
 UID:dcdff2c48cab@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270204T190000
 DTEND;TZID=Europe/Paris:20270204T203000
 SUMMARY:Mayotte\, si loin si proche
@@ -579,7 +594,7 @@ URL:https://www.paris.fr/evenements/mayotte-si-loin-si-proche-128263
 END:VEVENT
 BEGIN:VEVENT
 UID:9ff7583f37c1@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270205T140000
 DTEND;TZID=Europe/Paris:20270205T160000
 SUMMARY:[EURIP Masterclass] Égalité de genre et droit : fondements\, limi
@@ -593,7 +608,7 @@ URL:https://u-paris.fr/events/évènement/eurip-masterclass-egalite-de-genr
 END:VEVENT
 BEGIN:VEVENT
 UID:f26acc2ca1e8@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270210T134500
 DTEND;TZID=Europe/Paris:20270210T154500
 SUMMARY:Les perspectives de l'idéologie
@@ -604,7 +619,7 @@ URL:https://www.fmsh.fr/agenda/les-perspectives-de-lideologie-4
 END:VEVENT
 BEGIN:VEVENT
 UID:0e859740f676@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270211T180000
 DTEND;TZID=Europe/Paris:20270211T200000
 SUMMARY:Disparitions en étoilement : un exil constellé
@@ -617,7 +632,7 @@ URL:https://institut-acte.pantheonsorbonne.fr/evenements/disparitions-en-et
 END:VEVENT
 BEGIN:VEVENT
 UID:d68c3826a245@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270223T183000
 DTEND;TZID=Europe/Paris:20270223T203000
 SUMMARY:La Responsabilité des Producteurs (REP) et la gestion des plastiqu
@@ -630,7 +645,7 @@ URL:https://www.fmsh.fr/agenda/la-responsabilite-des-producteurs-rep-et-la-
 END:VEVENT
 BEGIN:VEVENT
 UID:e9dd7e4bd759@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270224T150000
 DTEND;TZID=Europe/Paris:20270224T170000
 SUMMARY:Faut-il encore faire des enfants ?
@@ -641,7 +656,7 @@ URL:https://www.museedelhomme.fr/fr/faut-il-encore-faire-des-enfants
 END:VEVENT
 BEGIN:VEVENT
 UID:6c07fceb1b6b@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270225T160000
 DTEND;TZID=Europe/Paris:20270225T180000
 SUMMARY:Solidarités européennes face à la dictature dans la péninsule i
@@ -654,7 +669,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/solidarites-europeennes-face-
 END:VEVENT
 BEGIN:VEVENT
 UID:b64461abffb8@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270303T150000
 DTEND;TZID=Europe/Paris:20270303T170000
 SUMMARY:Les amulettes du car rapide sénégalais du Musée de l’Homme
@@ -666,7 +681,7 @@ URL:https://www.museedelhomme.fr/fr/les-amulettes-du-car-rapide-senegalais-
 END:VEVENT
 BEGIN:VEVENT
 UID:1f45b09b2bb6@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270305T100000
 DTEND;TZID=Europe/Paris:20270305T120000
 SUMMARY:Le travail de soin aux enfants en contexte esclavagiste
@@ -678,7 +693,7 @@ URL:https://www.fmsh.fr/agenda/le-travail-de-soin-aux-enfants-en-contexte-e
 END:VEVENT
 BEGIN:VEVENT
 UID:456496d1380c@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270309T170000
 DTEND;TZID=Europe/Paris:20270309T190000
 SUMMARY:Menaces sur la culture (en ville)
@@ -690,7 +705,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/menaces-sur-la-culture-en-vil
 END:VEVENT
 BEGIN:VEVENT
 UID:53106b291eef@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270311T180000
 DTEND;TZID=Europe/Paris:20270311T200000
 SUMMARY:L’épidémiologie des crises
@@ -702,7 +717,7 @@ URL:https://www.college-de-france.fr/fr/agenda/lecon-inaugurale/epidemiolog
 END:VEVENT
 BEGIN:VEVENT
 UID:14a6326ed723@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270314T143000
 DTEND;TZID=Europe/Paris:20270314T170000
 SUMMARY:(RENCONTRE) Le monde de Lubartów. Une histoire de migrations et de
@@ -717,7 +732,7 @@ URL:https://www.paris.fr/evenements/rencontre-le-monde-de-lubartow-une-hist
 END:VEVENT
 BEGIN:VEVENT
 UID:16fc0fe34af0@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270315T180000
 DTEND;TZID=Europe/Paris:20270315T200000
 SUMMARY:Chimpanzés : guides et sentinelles pour notre santé
@@ -729,7 +744,7 @@ URL:https://www.museedelhomme.fr/fr/conference/chimpanzes-guides-et-sentine
 END:VEVENT
 BEGIN:VEVENT
 UID:19f1a34367d5@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270317T093000
 DTEND;TZID=Europe/Paris:20270317T113000
 SUMMARY:L’invention de la sécurité sanitaire
@@ -743,7 +758,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ere-de-incertitude-ris
 END:VEVENT
 BEGIN:VEVENT
 UID:9161d9e3fa5b@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270317T104500
 DTEND;TZID=Europe/Paris:20270317T124500
 SUMMARY:L’ère de l’incertitude. Risques et crises dans l’organocène
@@ -759,7 +774,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/ere-de-incertitude
 END:VEVENT
 BEGIN:VEVENT
 UID:472b8e10bb2c@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270317T150000
 DTEND;TZID=Europe/Paris:20270317T170000
 SUMMARY:Paléoanthropologie virtuelle : applications à l'étude du crâne 
@@ -772,7 +787,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/paleoanthropologie-virtuelle-
 END:VEVENT
 BEGIN:VEVENT
 UID:c892fec0604f@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270317T161500
 DTEND;TZID=Europe/Paris:20270317T174500
 SUMMARY:La légende des héros : Shéhérazade
@@ -784,7 +799,7 @@ URL:https://www.collegedesbernardins.fr/agenda/la-legende-des-heros-shehera
 END:VEVENT
 BEGIN:VEVENT
 UID:711bccd61dc9@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270318T160000
 DTEND;TZID=Europe/Paris:20270318T180000
 SUMMARY:Mobilisations féministes contre les violences faites aux femmes
@@ -796,7 +811,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/mobilisations-feministes-cont
 END:VEVENT
 BEGIN:VEVENT
 UID:48ce253da049@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270324T093000
 DTEND;TZID=Europe/Paris:20270324T113000
 SUMMARY:Quand l’incertitude est controversée
@@ -810,7 +825,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ere-de-incertitude-ris
 END:VEVENT
 BEGIN:VEVENT
 UID:bd29e82bdab1@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270324T104500
 DTEND;TZID=Europe/Paris:20270324T124500
 SUMMARY:L’ère de l’incertitude. Risques et crises dans l’organocène
@@ -826,7 +841,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/ere-de-incertitude
 END:VEVENT
 BEGIN:VEVENT
 UID:95c695bd9ab5@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270327T100000
 DTEND;TZID=Europe/Paris:20270327T120000
 SUMMARY:Café psychanalytique
@@ -837,7 +852,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/cafe-psychanalytique-4
 END:VEVENT
 BEGIN:VEVENT
 UID:5665e9396e68@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270331T093000
 DTEND;TZID=Europe/Paris:20270331T113000
 SUMMARY:Le temps des crises
@@ -850,7 +865,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ere-de-incertitude-ris
 END:VEVENT
 BEGIN:VEVENT
 UID:cb801d593e78@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270331T104500
 DTEND;TZID=Europe/Paris:20270331T124500
 SUMMARY:L’ère de l’incertitude. Risques et crises dans l’organocène
@@ -866,7 +881,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/ere-de-incertitude
 END:VEVENT
 BEGIN:VEVENT
 UID:02e0cd0662fb@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270331T150000
 DTEND;TZID=Europe/Paris:20270331T170000
 SUMMARY:Comment la ville transforme nos corps ?
@@ -877,7 +892,7 @@ URL:https://www.museedelhomme.fr/fr/comment-la-ville-transforme-nos-corps
 END:VEVENT
 BEGIN:VEVENT
 UID:e3699fce8256@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270420T173000
 DTEND;TZID=Europe/Paris:20270420T193000
 SUMMARY:Nacemos de la tierra
@@ -888,7 +903,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/nacemos-de-la-tierra
 END:VEVENT
 BEGIN:VEVENT
 UID:ef6ae339d6ee@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270420T183000
 DTEND;TZID=Europe/Paris:20270420T203000
 SUMMARY:Les plastiques ont-ils inventé les déchets ?
@@ -899,7 +914,7 @@ URL:https://www.fmsh.fr/agenda/les-plastiques-ont-ils-invente-les-dechets
 END:VEVENT
 BEGIN:VEVENT
 UID:a2766d0f72e1@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270421T093000
 DTEND;TZID=Europe/Paris:20270421T113000
 SUMMARY:Agir dans la crise
@@ -912,7 +927,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ere-de-incertitude-ris
 END:VEVENT
 BEGIN:VEVENT
 UID:aa81c9f8cd26@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270421T104500
 DTEND;TZID=Europe/Paris:20270421T124500
 SUMMARY:L’ère de l’incertitude. Risques et crises dans l’organocène
@@ -928,7 +943,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/ere-de-incertitude
 END:VEVENT
 BEGIN:VEVENT
 UID:99fc560161dc@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270427T140000
 DTEND;TZID=Europe/Paris:20270427T160000
 SUMMARY:Lexique du désordre (1)
@@ -940,7 +955,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lexique-du-desordre/le
 END:VEVENT
 BEGIN:VEVENT
 UID:7ecb308808d2@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270427T163000
 DTEND;TZID=Europe/Paris:20270427T183000
 SUMMARY:Étude de cas (1)
@@ -952,7 +967,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/etude-de-cas/etude
 END:VEVENT
 BEGIN:VEVENT
 UID:ae08994b8f8d@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270428T093000
 DTEND;TZID=Europe/Paris:20270428T113000
 SUMMARY:Peut-on apprendre des crises ?
@@ -965,7 +980,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ere-de-incertitude-ris
 END:VEVENT
 BEGIN:VEVENT
 UID:f12d63d6caab@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270428T104500
 DTEND;TZID=Europe/Paris:20270428T124500
 SUMMARY:L’ère de l’incertitude. Risques et crises dans l’organocène
@@ -981,7 +996,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/ere-de-incertitude
 END:VEVENT
 BEGIN:VEVENT
 UID:cd8aef7bcc3b@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270429T190000
 DTEND;TZID=Europe/Paris:20270429T210000
 SUMMARY:PMA pour toutes ?
@@ -991,7 +1006,7 @@ URL:https://www.fmsh.fr/agenda/pma-pour-toutes
 END:VEVENT
 BEGIN:VEVENT
 UID:66abccd8f04d@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270504T140000
 DTEND;TZID=Europe/Paris:20270504T160000
 SUMMARY:Lexique du désordre (2)
@@ -1003,7 +1018,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lexique-du-desordre/le
 END:VEVENT
 BEGIN:VEVENT
 UID:31c4025b21f3@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270504T163000
 DTEND;TZID=Europe/Paris:20270504T183000
 SUMMARY:Étude de cas (2)
@@ -1015,7 +1030,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/etude-de-cas/etude
 END:VEVENT
 BEGIN:VEVENT
 UID:f82e44b67cb9@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270505T093000
 DTEND;TZID=Europe/Paris:20270505T113000
 SUMMARY:Prendre la mesure des crises
@@ -1028,7 +1043,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ere-de-incertitude-ris
 END:VEVENT
 BEGIN:VEVENT
 UID:afed92360c97@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270505T104500
 DTEND;TZID=Europe/Paris:20270505T124500
 SUMMARY:L’ère de l’incertitude. Risques et crises dans l’organocène
@@ -1044,7 +1059,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/ere-de-incertitude
 END:VEVENT
 BEGIN:VEVENT
 UID:2fe0a44fc5eb@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270511T140000
 DTEND;TZID=Europe/Paris:20270511T160000
 SUMMARY:Lexique du désordre (3)
@@ -1056,7 +1071,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lexique-du-desordre/le
 END:VEVENT
 BEGIN:VEVENT
 UID:d09e5c4f6675@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270511T163000
 DTEND;TZID=Europe/Paris:20270511T183000
 SUMMARY:Étude de cas (3)
@@ -1068,7 +1083,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/etude-de-cas/etude
 END:VEVENT
 BEGIN:VEVENT
 UID:59a55d7f64ae@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270511T170000
 DTEND;TZID=Europe/Paris:20270511T190000
 SUMMARY:Conception architecturale et urbanistique en débats
@@ -1080,7 +1095,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/conception-architecturale-et-
 END:VEVENT
 BEGIN:VEVENT
 UID:4161ecab367b@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270511T173000
 DTEND;TZID=Europe/Paris:20270511T193000
 SUMMARY:Entre les lignes & Madidi : vivre dans une forêt protégée
@@ -1092,7 +1107,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/entre-les-lignes-madidi-vivre
 END:VEVENT
 BEGIN:VEVENT
 UID:83d0eb333ffd@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270512T093000
 DTEND;TZID=Europe/Paris:20270512T113000
 SUMMARY:De quels droits
@@ -1105,7 +1120,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ere-de-incertitude-ris
 END:VEVENT
 BEGIN:VEVENT
 UID:3d1e803256dd@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270512T104500
 DTEND;TZID=Europe/Paris:20270512T124500
 SUMMARY:L’ère de l’incertitude. Risques et crises dans l’organocène
@@ -1121,7 +1136,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/ere-de-incertitude
 END:VEVENT
 BEGIN:VEVENT
 UID:5426505e6afc@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270518T140000
 DTEND;TZID=Europe/Paris:20270518T160000
 SUMMARY:Lexique du désordre (4)
@@ -1133,7 +1148,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lexique-du-desordre/le
 END:VEVENT
 BEGIN:VEVENT
 UID:7e439458cf4a@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270518T163000
 DTEND;TZID=Europe/Paris:20270518T183000
 SUMMARY:Étude de cas (4)
@@ -1145,7 +1160,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/etude-de-cas/etude
 END:VEVENT
 BEGIN:VEVENT
 UID:172a7078667b@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270518T173000
 DTEND;TZID=Europe/Paris:20270518T193000
 SUMMARY:Le journal de Sasha
@@ -1156,7 +1171,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/le-journal-de-sasha
 END:VEVENT
 BEGIN:VEVENT
 UID:91b57028ab95@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270519T093000
 DTEND;TZID=Europe/Paris:20270519T113000
 SUMMARY:Qu’est-ce qui n’est pas crise ?
@@ -1169,7 +1184,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/ere-de-incertitude-ris
 END:VEVENT
 BEGIN:VEVENT
 UID:379c75a4fbbb@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270519T104500
 DTEND;TZID=Europe/Paris:20270519T124500
 SUMMARY:L’ère de l’incertitude. Risques et crises dans l’organocène
@@ -1185,7 +1200,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/ere-de-incertitude
 END:VEVENT
 BEGIN:VEVENT
 UID:8ec3dec179f8@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270525T140000
 DTEND;TZID=Europe/Paris:20270525T160000
 SUMMARY:Lexique du désordre (5)
@@ -1197,7 +1212,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lexique-du-desordre/le
 END:VEVENT
 BEGIN:VEVENT
 UID:bb1d803ca38a@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270525T163000
 DTEND;TZID=Europe/Paris:20270525T183000
 SUMMARY:Étude de cas (5)
@@ -1209,7 +1224,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/etude-de-cas/etude
 END:VEVENT
 BEGIN:VEVENT
 UID:b369228afa1e@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270527T170000
 DTEND;TZID=Europe/Paris:20270527T190000
 SUMMARY:La société sous la domination du royaume de Mittani
@@ -1224,7 +1239,7 @@ URL:https://www.college-de-france.fr/fr/agenda/conferencier-invite/le-pays-
 END:VEVENT
 BEGIN:VEVENT
 UID:0822a96bbb19@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270529T100000
 DTEND;TZID=Europe/Paris:20270529T120000
 SUMMARY:Café psychanalytique
@@ -1235,7 +1250,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/cafe-psychanalytique-5
 END:VEVENT
 BEGIN:VEVENT
 UID:65dc8d30b30b@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270608T173000
 DTEND;TZID=Europe/Paris:20270608T193000
 SUMMARY:Paroles de Travailleuses / Words of Working Women - Grande Marée
@@ -1247,7 +1262,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/paroles-de-travailleuses-word
 END:VEVENT
 BEGIN:VEVENT
 UID:3a9490ca0c2b@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270608T183000
 DTEND;TZID=Europe/Paris:20270608T203000
 SUMMARY:Les plastiques\, quels usages essentiels ?
@@ -1258,7 +1273,7 @@ URL:https://www.fmsh.fr/agenda/les-plastiques-quels-usages-essentiels
 END:VEVENT
 BEGIN:VEVENT
 UID:4c98ac27c5b1@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270614T160000
 DTEND;TZID=Europe/Paris:20270614T180000
 SUMMARY:Homo Probabilis
@@ -1270,7 +1285,7 @@ URL:https://www.college-de-france.fr/fr/agenda/lecon-de-cloture/homo-probab
 END:VEVENT
 BEGIN:VEVENT
 UID:34e4f7da7ac8@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270626T100000
 DTEND;TZID=Europe/Paris:20270626T120000
 SUMMARY:Café psychanalytique
@@ -1281,7 +1296,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/cafe-psychanalytique-6
 END:VEVENT
 BEGIN:VEVENT
 UID:f57291e4041f@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271217
 SUMMARY:17e colloque de la Société Française des Etudes Japonaises (SFEJ

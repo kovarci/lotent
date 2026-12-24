@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:35c49f382fbd@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Pause hivernale
@@ -35,7 +35,7 @@ URL:https://www.ephe.psl.eu/pause-hivernale
 END:VEVENT
 BEGIN:VEVENT
 UID:17e703a4802d@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270129T100000
 DTEND;TZID=Europe/Paris:20270129T120000
 SUMMARY:Des montagnes à la ville. Formes et évolutions du paysage religie
@@ -49,7 +49,7 @@ URL:https://www.ephe.psl.eu/montagnes-ville-formes-evolutions-du-paysage-re
 END:VEVENT
 BEGIN:VEVENT
 UID:efa4460384ef@paris-academique
-DTSTAMP:20261223T194556Z
+DTSTAMP:20261224T113817Z
 DTSTART;TZID=Europe/Paris:20270215T150000
 DTEND;TZID=Europe/Paris:20270215T170000
 SUMMARY:Le développement du capitalisme\, le mouvement de codification et 
