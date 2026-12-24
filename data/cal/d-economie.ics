@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8dcc75ad1c78@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20261224T143000
 DTEND;TZID=Europe/Paris:20261224T153000
 SUMMARY:Écogame – Les Stats en jeux
@@ -35,7 +35,7 @@ URL:https://www.citeco.fr/agenda/ecogame-les-stats-en-jeux
 END:VEVENT
 BEGIN:VEVENT
 UID:bf099383c0e0@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Atelier - Construire un modèle économique pérenne dans l'ESS
@@ -50,7 +50,7 @@ URL:https://chiche.makesense.org/events/e/atelier-construire-un-modele-econ
 END:VEVENT
 BEGIN:VEVENT
 UID:84bf28ecaa25@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20261229T143000
 DTEND;TZID=Europe/Paris:20261229T153000
 SUMMARY:C'est quoi la monnaie ?
@@ -60,7 +60,7 @@ URL:https://www.citeco.fr/agenda/visite-guidee-monnaie
 END:VEVENT
 BEGIN:VEVENT
 UID:f5a3e257200c@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270104T180000
 DTEND;TZID=Europe/Paris:20270104T193000
 SUMMARY:BOOST MON CV
@@ -75,7 +75,7 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001pAsP
 END:VEVENT
 BEGIN:VEVENT
 UID:c7121b0c02f2@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270105T100000
 DTEND;TZID=Europe/Paris:20270105T120000
 SUMMARY:Au-delà du profit : pourquoi et vers quoi ?
@@ -88,7 +88,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/de-nouveaux-indicateur
 END:VEVENT
 BEGIN:VEVENT
 UID:e85113b23d1f@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270105T120000
 DTEND;TZID=Europe/Paris:20270105T140000
 SUMMARY:Commission Vie - Epargne
@@ -99,7 +99,7 @@ URL:https://www.institutdesactuaires.com/agenda/commission-vie-epargne-8297
 END:VEVENT
 BEGIN:VEVENT
 UID:5fb9a66c0ee5@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270105T123000
 DTEND;TZID=Europe/Paris:20270105T143000
 SUMMARY:Lunch séminaire d’économie appliquée
@@ -112,7 +112,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/lunch-seminaire-decono
 END:VEVENT
 BEGIN:VEVENT
 UID:efbdf8d83fe3@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270105T173000
 DTEND;TZID=Europe/Paris:20270105T193000
 SUMMARY:Petit Séminaire Informel de la Paris School of Economics
@@ -125,7 +125,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/petit-seminaire-inform
 END:VEVENT
 BEGIN:VEVENT
 UID:457346e346a1@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270106T083000
 DTEND;TZID=Europe/Paris:20270106T103000
 SUMMARY:20 ans de Paris School of Economics
@@ -138,7 +138,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/20-ans-de-paris-school
 END:VEVENT
 BEGIN:VEVENT
 UID:00c3c96b6973@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Co-working I Se motiver et s’entraider autour d'un espace partag
@@ -154,7 +154,7 @@ URL:https://chiche.makesense.org/events/e/co-working-i-se-motiver-et-sentra
 END:VEVENT
 BEGIN:VEVENT
 UID:2ece67c359cd@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270107T123000
 DTEND;TZID=Europe/Paris:20270107T143000
 SUMMARY:Lunch séminaire Théorie\, Organisation et Marchés (TOM)
@@ -167,7 +167,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/lunch-seminaire-theori
 END:VEVENT
 BEGIN:VEVENT
 UID:6aa3ce0b7d69@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270107T123000
 DTEND;TZID=Europe/Paris:20270107T143000
 SUMMARY:Travail et économie publique
@@ -180,7 +180,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/travail-et-economie-pu
 END:VEVENT
 BEGIN:VEVENT
 UID:77b51abcc1f1@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270107T180000
 DTEND;TZID=Europe/Paris:20270107T213000
 SUMMARY:Cocktail Accuracy
@@ -196,7 +196,7 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001znvr
 END:VEVENT
 BEGIN:VEVENT
 UID:d1667090fc00@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270108T134500
 DTEND;TZID=Europe/Paris:20270108T154500
 SUMMARY:Regional and Urban Economics Seminar (RUES)
@@ -209,7 +209,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/the-regional-and-urban
 END:VEVENT
 BEGIN:VEVENT
 UID:715bc25f5dc2@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270108T160000
 DTEND;TZID=Europe/Paris:20270108T180000
 SUMMARY:Lancement de l'axe méthodes d'évaluations d’impacts du LIEPP: e
@@ -225,7 +225,7 @@ URL:https://www.sciencespo.fr/fr/evenements/lancement-de-l-axe-methodes-d-e
 END:VEVENT
 BEGIN:VEVENT
 UID:6ed6ea154f2e@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270112T093000
 DTEND;TZID=Europe/Paris:20270112T113000
 SUMMARY:AI x Finance Sciences Po Paris Hackathon
@@ -241,7 +241,7 @@ URL:https://www.sciencespo.fr/fr/evenements/ai-x-finance-sciences-po-paris-
 END:VEVENT
 BEGIN:VEVENT
 UID:823334fb7b2a@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270112T100000
 DTEND;TZID=Europe/Paris:20270112T120000
 SUMMARY:Le bonheur national brut et ses limites
@@ -254,7 +254,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/de-nouveaux-indicateur
 END:VEVENT
 BEGIN:VEVENT
 UID:73ece624435d@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270113T083000
 DTEND;TZID=Europe/Paris:20270113T103000
 SUMMARY:Les petits-déjeuners de l’identité numérique #1 – Le modèle
@@ -265,7 +265,7 @@ URL:https://lu.ma/tio0im1d
 END:VEVENT
 BEGIN:VEVENT
 UID:7526851ade73@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270113T160000
 DTEND;TZID=Europe/Paris:20270113T180000
 SUMMARY:Histoire des entreprises et de la finance
@@ -278,7 +278,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/dhistoire-des-entrepri
 END:VEVENT
 BEGIN:VEVENT
 UID:c5a65c97408a@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270113T190000
 DTEND;TZID=Europe/Paris:20270113T210000
 SUMMARY:Paris Bitcoin Meetup - Le N'Importe Quoi
@@ -288,7 +288,7 @@ URL:https://lu.ma/ey8rd97w
 END:VEVENT
 BEGIN:VEVENT
 UID:7343e838da03@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270116T150000
 DTEND;TZID=Europe/Paris:20270116T160000
 SUMMARY:Apprendre à innover : mode d'emploi
@@ -304,7 +304,7 @@ URL:https://www.paris.fr/evenements/apprendre-a-innover-mode-d-emploi-13013
 END:VEVENT
 BEGIN:VEVENT
 UID:47d3196b7685@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270119T100000
 DTEND;TZID=Europe/Paris:20270119T120000
 SUMMARY:L'égalité des chances et la responsabilité individuelle
@@ -319,7 +319,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/de-nouveaux-indicateur
 END:VEVENT
 BEGIN:VEVENT
 UID:6827d5960615@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Les radicalités à l'épreuve de l'action publique et des réseaux
@@ -337,7 +337,7 @@ URL:https://radicalites2027.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:f392429a14de@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270120T090000
 DTEND;TZID=Europe/Paris:20270120T170000
 SUMMARY:Forum Métiers en Agriculture urbaine : trouver une formation\, un 
@@ -353,7 +353,7 @@ URL:https://www.paris.fr/evenements/forum-metiers-en-agriculture-urbaine-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:117d2d50b2d0@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270120T163000
 DTEND;TZID=Europe/Paris:20270120T183000
 SUMMARY:Économie du développement
@@ -366,7 +366,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/economie-du-developpem
 END:VEVENT
 BEGIN:VEVENT
 UID:34bf6c25d40b@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270120T183000
 DTEND;TZID=Europe/Paris:20270120T203000
 SUMMARY:Bitcoin Actu à Paris
@@ -376,18 +376,8 @@ LOCATION:Chez Ginette - Brasserie Paris 18\, 101 Rue Caulaincourt\, 75018 P
 URL:https://lu.ma/klq6mdv3
 END:VEVENT
 BEGIN:VEVENT
-UID:3cd55401d00a@paris-academique
-DTSTAMP:20261224T113817Z
-DTSTART;TZID=Europe/Paris:20270121T190000
-DTEND;TZID=Europe/Paris:20270121T210000
-SUMMARY:Paris Onchain – Afterwork #03
-DESCRIPTION:https://lu.ma/v5njft2o
-LOCATION:Avalon Villette\, 202 Av. Jean Jaurès\, 75019 Paris\, France
-URL:https://lu.ma/v5njft2o
-END:VEVENT
-BEGIN:VEVENT
 UID:776a000a79d6@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270121T190000
 DTEND;TZID=Europe/Paris:20270121T210000
 SUMMARY:La fabrique du vivant : l'art de la taxidermie - Cycle « Un état 
@@ -400,8 +390,18 @@ URL:https://www.mnhn.fr/fr/conference/la-fabrique-du-vivant-l-art-de-la-tax
  idermie
 END:VEVENT
 BEGIN:VEVENT
+UID:3cd55401d00a@paris-academique
+DTSTAMP:20261224T194250Z
+DTSTART;TZID=Europe/Paris:20270121T190000
+DTEND;TZID=Europe/Paris:20270121T210000
+SUMMARY:Paris Onchain – Afterwork #03
+DESCRIPTION:https://lu.ma/v5njft2o
+LOCATION:Avalon Villette\, 202 Av. Jean Jaurès\, 75019 Paris\, France
+URL:https://lu.ma/v5njft2o
+END:VEVENT
+BEGIN:VEVENT
 UID:a6e969c5e605@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270122T110000
 DTEND;TZID=Europe/Paris:20270122T130000
 SUMMARY:Économie politique du changement institutionnel (EPCI)
@@ -414,7 +414,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/economie-politique-du-
 END:VEVENT
 BEGIN:VEVENT
 UID:2a50bbecb0af@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270122T130000
 DTEND;TZID=Europe/Paris:20270122T150000
 SUMMARY:Casual Friday Development
@@ -427,7 +427,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/casual-friday-developm
 END:VEVENT
 BEGIN:VEVENT
 UID:1c97f17d0159@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270123T090000
 DTEND;TZID=Europe/Paris:20270123T170000
 SUMMARY:Samedi des lycéennes et lycéens
@@ -440,7 +440,7 @@ URL:https://dauphine.psl.eu/samedi-des-lyceens
 END:VEVENT
 BEGIN:VEVENT
 UID:200bc67c979e@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270125T183000
 DTEND;TZID=Europe/Paris:20270125T203000
 SUMMARY:Henri Giscard d’Estaing reçoit Jean-Charles Decaux
@@ -452,7 +452,7 @@ URL:https://escp.eu/fr/events/henri-giscard-destaing-recoit-jean-charles-de
 END:VEVENT
 BEGIN:VEVENT
 UID:43e78617f76e@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270126T100000
 DTEND;TZID=Europe/Paris:20270126T120000
 SUMMARY:Qu'est-ce que l'équité dans la diversité et l'incertitude ?
@@ -467,7 +467,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/de-nouveaux-indicateur
 END:VEVENT
 BEGIN:VEVENT
 UID:861c7afeea6d@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270126T183000
 DTEND;TZID=Europe/Paris:20270126T203000
 SUMMARY:Meet And Eat Pizzas By KPMG & KRYPTOSPHERE
@@ -477,7 +477,7 @@ URL:https://lu.ma/nqpmhtk5
 END:VEVENT
 BEGIN:VEVENT
 UID:bf17c4019900@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270127T083000
 DTEND;TZID=Europe/Paris:20270127T103000
 SUMMARY:Invitation à : Nos Finances à l’heure de la Fintech
@@ -486,18 +486,8 @@ LOCATION:Le Village by CA\, 55 Rue La Boétie\, 75008 Paris\, France
 URL:https://lu.ma/NosFinancesALheuredelaFintech
 END:VEVENT
 BEGIN:VEVENT
-UID:f6a28471f331@paris-academique
-DTSTAMP:20261224T113817Z
-DTSTART;TZID=Europe/Paris:20270128T183000
-DTEND;TZID=Europe/Paris:20270128T203000
-SUMMARY:AI+CX Club Paris 2027: soirée leaders e-commerce & CX
-DESCRIPTION:https://lu.ma/qcwo7z3m
-LOCATION:La Maison\, 2 Rue des Mathurins\, 75009 Paris\, France
-URL:https://lu.ma/qcwo7z3m
-END:VEVENT
-BEGIN:VEVENT
 UID:4fa231b31a8d@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270128T183000
 DTEND;TZID=Europe/Paris:20270128T203000
 SUMMARY:CORE - Club Of Retail & E-Commerce
@@ -506,8 +496,18 @@ LOCATION:Paris
 URL:https://lu.ma/o4xdzz1j
 END:VEVENT
 BEGIN:VEVENT
+UID:f6a28471f331@paris-academique
+DTSTAMP:20261224T194250Z
+DTSTART;TZID=Europe/Paris:20270128T183000
+DTEND;TZID=Europe/Paris:20270128T203000
+SUMMARY:AI+CX Club Paris 2027: soirée leaders e-commerce & CX
+DESCRIPTION:https://lu.ma/qcwo7z3m
+LOCATION:La Maison\, 2 Rue des Mathurins\, 75009 Paris\, France
+URL:https://lu.ma/qcwo7z3m
+END:VEVENT
+BEGIN:VEVENT
 UID:68117614716a@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270128T183000
 DTEND;TZID=Europe/Paris:20270128T203000
 SUMMARY:Booster sa recherche d'emploi avec l'IA · Boost Your Job Search wi
@@ -519,7 +519,7 @@ URL:https://lu.ma/ita1av1o
 END:VEVENT
 BEGIN:VEVENT
 UID:db52e93cacb3@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270129T090000
 DTEND;TZID=Europe/Paris:20270129T110000
 SUMMARY:Nowcasting
@@ -531,7 +531,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/nowcasting-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:83781c735e62@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270129T111500
 DTEND;TZID=Europe/Paris:20270129T131500
 SUMMARY:Economics and Psychology Seminar
@@ -544,7 +544,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/economics-and-psycholo
 END:VEVENT
 BEGIN:VEVENT
 UID:f6a272ede57d@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270130T090000
 DTEND;TZID=Europe/Paris:20270130T173000
 SUMMARY:Journée Portes Ouvertes de l’Institut Pratique du Journalisme Da
@@ -558,7 +558,7 @@ URL:https://ipj.eu/actu/journee-portes-ouvertes-2027-30-janvier-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:1fe8d2e157ff@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270130T160000
 DTEND;TZID=Europe/Paris:20270130T200000
 SUMMARY:Découvrez le Master 2 Ingénierie juridique et fiscale du dirigean
@@ -574,7 +574,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/decouvr
 END:VEVENT
 BEGIN:VEVENT
 UID:c1efb09de2a4@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270201T173000
 DTEND;TZID=Europe/Paris:20270201T193000
 SUMMARY:Les Journées des Masters
@@ -587,7 +587,7 @@ URL:https://dauphine.psl.eu/journee-des-masters
 END:VEVENT
 BEGIN:VEVENT
 UID:f733afaefdca@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270202T100000
 DTEND;TZID=Europe/Paris:20270202T120000
 SUMMARY:L'équité et la durabilité
@@ -600,7 +600,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/de-nouveaux-indicateur
 END:VEVENT
 BEGIN:VEVENT
 UID:535a607d7a46@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270202T180000
 DTEND;TZID=Europe/Paris:20270202T200000
 SUMMARY:La Grande Transformation du commerce. Face aux tensions\, penser le
@@ -616,7 +616,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/la-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:76b0d91e71a2@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270203T150000
 DTEND;TZID=Europe/Paris:20270203T173000
 SUMMARY:Et le travail alors ?
@@ -630,7 +630,7 @@ URL:https://executive-education.dauphine.psl.eu/evenements-actualites/artic
 END:VEVENT
 BEGIN:VEVENT
 UID:ebc8c888c8d3@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270203T180000
 DTEND;TZID=Europe/Paris:20270203T200000
 SUMMARY:Rcube Crypto Alpha Talk #3 | The Next Frontier of Alpha
@@ -641,7 +641,7 @@ URL:https://lu.ma/gkyp1ub8
 END:VEVENT
 BEGIN:VEVENT
 UID:25703853465a@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270203T183000
 DTEND;TZID=Europe/Paris:20270203T213000
 SUMMARY:Soirée métiers : communication\, marketing & Publicité
@@ -656,7 +656,7 @@ URL:https://article1.my.salesforce-sites.com/AG_VFP_Quiz?cid=701IV00001zlvA
 END:VEVENT
 BEGIN:VEVENT
 UID:374d92c958ae@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270204T190000
 DTEND;TZID=Europe/Paris:20270204T200000
 SUMMARY:En scène : la revue de presse économique de la campagne présiden
@@ -672,7 +672,7 @@ URL:https://www.paris.fr/evenements/en-scene-la-revue-de-presse-economique-
 END:VEVENT
 BEGIN:VEVENT
 UID:45d5f9229877@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270209T100000
 DTEND;TZID=Europe/Paris:20270209T120000
 SUMMARY:Au-delà de l’anthropocentrisme : valoriser le vivant
@@ -686,7 +686,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/de-nouveaux-indicateur
 END:VEVENT
 BEGIN:VEVENT
 UID:3f365c4cacbc@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270216T100000
 DTEND;TZID=Europe/Paris:20270216T120000
 SUMMARY:Au-delà de la justice : la quête collective d'une vie bonne
@@ -701,7 +701,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/de-nouveaux-indicateur
 END:VEVENT
 BEGIN:VEVENT
 UID:ee02392061b7@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270222T160000
 DTEND;TZID=Europe/Paris:20270222T180000
 SUMMARY:Théorie économique Roy-Adres
@@ -714,7 +714,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/theorie-economique-roy
 END:VEVENT
 BEGIN:VEVENT
 UID:3be1476021fe@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270225T123000
 DTEND;TZID=Europe/Paris:20270225T143000
 SUMMARY:Groupe de travail : Macro Workshop
@@ -727,7 +727,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/groupe-de-travail-macr
 END:VEVENT
 BEGIN:VEVENT
 UID:9567fa7e421c@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270225T160000
 DTEND;TZID=Europe/Paris:20270225T180000
 SUMMARY:Macroéconomie
@@ -739,7 +739,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/macroeconomie/
 END:VEVENT
 BEGIN:VEVENT
 UID:fecd11cde057@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270225T170000
 DTEND;TZID=Europe/Paris:20270225T190000
 SUMMARY:Blockstories Horizon 2027: Paris Summit 🇫🇷
@@ -749,7 +749,7 @@ URL:https://lu.ma/horizon-paris
 END:VEVENT
 BEGIN:VEVENT
 UID:199563320cd8@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270302T123000
 DTEND;TZID=Europe/Paris:20270302T143000
 SUMMARY:Paris trade seminar
@@ -761,7 +761,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/paris-trade-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:8ad591a721e1@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270304T180000
 DTEND;TZID=Europe/Paris:20270304T190000
 SUMMARY:Réglementation des banques : comprendre\, s'adapter\, prévenir le
@@ -778,7 +778,7 @@ URL:https://www.paris.fr/evenements/reglementation-des-banques-comprendre-s
 END:VEVENT
 BEGIN:VEVENT
 UID:0bc9d235274c@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270313T150000
 DTEND;TZID=Europe/Paris:20270313T160000
 SUMMARY:Innover pour le travail : quelle place pour l’humain
@@ -794,7 +794,7 @@ URL:https://www.paris.fr/evenements/innover-pour-le-travail-quelle-place-po
 END:VEVENT
 BEGIN:VEVENT
 UID:226507b6d4e6@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270315T160000
 DTEND;TZID=Europe/Paris:20270315T180000
 SUMMARY:Économétrie
@@ -805,7 +805,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/econometrie/
 END:VEVENT
 BEGIN:VEVENT
 UID:0379951dbe47@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Dark patterns : actualité du concept – définir\, réguler\, con
@@ -823,7 +823,7 @@ URL:https://darkpatterns.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:65f7fad31047@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Dynamiques à long terme en économie
@@ -835,7 +835,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/dynamiques-a-long-term
 END:VEVENT
 BEGIN:VEVENT
 UID:c6a7a84fe997@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Printemps de l’économie 2027
@@ -848,7 +848,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/printemps-de-leconomie
 END:VEVENT
 BEGIN:VEVENT
 UID:3ecb564346b7@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270323T190000
 DTEND;TZID=Europe/Paris:20270323T210000
 SUMMARY:Dîner-conférence - Économie circulaire : un pas vers la souverai
@@ -860,7 +860,7 @@ URL:https://lu.ma/evenem-pbnr
 END:VEVENT
 BEGIN:VEVENT
 UID:898b27b7db64@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270325T130000
 DTEND;TZID=Europe/Paris:20270325T150000
 SUMMARY:20th Financial Risks International Forum
@@ -873,7 +873,7 @@ URL:https://www.institutlouisbachelier.org/au-programme/evenements/20th-fin
 END:VEVENT
 BEGIN:VEVENT
 UID:e2f8071dc2c6@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270329T123000
 DTEND;TZID=Europe/Paris:20270329T143000
 SUMMARY:Séminaire PSE Interne
@@ -885,7 +885,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/seminaire-pse-interne/
 END:VEVENT
 BEGIN:VEVENT
 UID:c542a202b6b6@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Paris-London Economic Theory Workshop
@@ -898,7 +898,7 @@ URL:https://www.assas-universite.fr/fr/evenements/paris-london-economic-the
 END:VEVENT
 BEGIN:VEVENT
 UID:d034a30133d3@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Doctorissimes 2027
@@ -909,7 +909,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/doctorissimes-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:c7640486a003@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:Appel à communications: 3e conférence "Propriété\, contrôle et
@@ -925,7 +925,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/confere
 END:VEVENT
 BEGIN:VEVENT
 UID:6e3ece1b11fa@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Décision : Théorie\, expériences et applications
@@ -938,7 +938,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/decision-theorie-exper
 END:VEVENT
 BEGIN:VEVENT
 UID:0a0548b54396@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270617T090000
 DTEND;TZID=Europe/Paris:20270617T110000
 SUMMARY:PSE-CEPR Policy Forum 2027
@@ -951,7 +951,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/pse-cepr-policy-forum-
 END:VEVENT
 BEGIN:VEVENT
 UID:682b55afb229@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270705T090000
 DTEND;TZID=Europe/Paris:20270705T180000
 SUMMARY:École d’été d’économie 2027
@@ -962,7 +962,7 @@ URL:https://www.ens-paris-saclay.fr/agenda/ecole-dete-deconomie-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:4691517ef61d@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20271117T170000
 DTEND;TZID=Europe/Paris:20271117T190000
 SUMMARY:Agriculture familiale\, agriculture capitaliste
@@ -977,7 +977,7 @@ URL:https://www.college-de-france.fr/fr/agenda/conferencier-invite/paysanne
 END:VEVENT
 BEGIN:VEVENT
 UID:9370230c8112@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20271118T170000
 DTEND;TZID=Europe/Paris:20271118T190000
 SUMMARY:L’industrialisation des secteurs en amont et en aval de l’agric
@@ -993,7 +993,7 @@ URL:https://www.college-de-france.fr/fr/agenda/conferencier-invite/paysanne
 END:VEVENT
 BEGIN:VEVENT
 UID:1c0549d73240@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20271124T170000
 DTEND;TZID=Europe/Paris:20271124T190000
 SUMMARY:L’émergence de firmes agricoles
@@ -1006,7 +1006,7 @@ URL:https://www.college-de-france.fr/fr/agenda/conferencier-invite/paysanne
 END:VEVENT
 BEGIN:VEVENT
 UID:8d52d0565dd7@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20271125T170000
 DTEND;TZID=Europe/Paris:20271125T190000
 SUMMARY:Les luttes paysannes

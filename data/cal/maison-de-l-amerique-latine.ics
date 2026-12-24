@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:29848eec0304@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270106T210000
 DTEND;TZID=Europe/Paris:20270106T230000
 SUMMARY:Cartel franco-brésilien de psychanalyse — Peut-on parler d’une
@@ -39,7 +39,7 @@ URL:https://www.mal217.org/fr/agenda/cartel-franco-bresilien-de-psychanalys
 END:VEVENT
 BEGIN:VEVENT
 UID:93508dac5995@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270113T190000
 DTEND;TZID=Europe/Paris:20270113T210000
 SUMMARY:La Tribune des livres
@@ -51,7 +51,7 @@ URL:https://www.mal217.org/fr/agenda/la-tribune-des-livres-copie-73946700
 END:VEVENT
 BEGIN:VEVENT
 UID:3c5bce653381@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270113T210000
 DTEND;TZID=Europe/Paris:20270113T230000
 SUMMARY:Psychanalyse et transferts culturels — Traduction en psychanalyse

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1c348bcaf640@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270105T143000
 DTEND;TZID=Europe/Paris:20270105T163000
 SUMMARY:Regards sur le monde - Habiter un territoire abîmé
@@ -37,7 +37,7 @@ URL:https://www.ehess.fr/jcms/338488_JEvent/fr/regards-sur-le-monde-habiter
 END:VEVENT
 BEGIN:VEVENT
 UID:51f11dd7338d@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270119T173000
 DTEND;TZID=Europe/Paris:20270119T193000
 SUMMARY:"La sociologie aux risques de l’Afrique épistémique"\, de Rémy
@@ -50,7 +50,7 @@ URL:https://www.ehess.fr/jcms/336162_JEvent/fr/-la-sociologie-aux-risques-d
 END:VEVENT
 BEGIN:VEVENT
 UID:5b2ec3835ebc@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270121T173000
 DTEND;TZID=Europe/Paris:20270121T193000
 SUMMARY:Voix aux chapitres autour de Pierre Bourdieu #1
@@ -62,7 +62,7 @@ URL:https://www.ehess.fr/jcms/338959_JEvent/fr/voix-aux-chapitres-autour-de
 END:VEVENT
 BEGIN:VEVENT
 UID:15803288af6c@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Exposition Bourdieu\, In Fieri
@@ -73,7 +73,7 @@ URL:https://www.ehess.fr/jcms/332237_JEvent/fr/exposition-bourdieu-in-fieri
 END:VEVENT
 BEGIN:VEVENT
 UID:8ac935012ffb@paris-academique
-DTSTAMP:20261224T113817Z
+DTSTAMP:20261224T194250Z
 DTSTART;TZID=Europe/Paris:20270127T173000
 DTEND;TZID=Europe/Paris:20270127T193000
 SUMMARY:Voix aux chapitres autour de Pierre Bourdieu #2
