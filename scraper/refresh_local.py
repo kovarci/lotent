@@ -118,7 +118,8 @@ def main():
                scrape.scrape_carrieres_verifiees, scrape.scrape_evenements_pro,
                scrape.scrape_associations_verifiees, scrape.scrape_maison_poesie,
                scrape.scrape_france_digitale, scrape.scrape_petit_palais,
-               scrape.scrape_smf, scrape.scrape_afgap):
+               scrape.scrape_smf, scrape.scrape_afgap, scrape.scrape_heinrich_heine,
+               scrape.scrape_conseil_etat, scrape.scrape_academie_agriculture):
         try:
             blocked += fn()
         except Exception as e:
