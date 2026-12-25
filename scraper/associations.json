@@ -663,6 +663,77 @@
       "lieu": "UFR des sciences, UVSQ, Versailles",
       "url": "https://www.uvsq.fr/agenda-en-ligne?toPdf=true",
       "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "CAREP Paris",
+      "titre": "Souverainetés libanaises",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-01-07",
+      "lieu": "CAREP Paris, 12 rue Raymond Aron, 75013 Paris",
+      "url": "https://carep-paris.org/prochain-evenement/souverainetes-libanaises/",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "PHILIA",
+      "titre": "Les Soirées de la Philo, « Les Grandes Questions »",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-01-11",
+      "heure": "20:30",
+      "lieu": "Théâtre Antoine, 14 boulevard de Strasbourg, 75010 Paris",
+      "url": "https://www.philia-asso.fr/programme-saison-14/",
+      "description": "Sur abonnement",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Le Grand Continent",
+      "titre": "Une campagne peut-elle faire changer d'avis ?",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-01-11",
+      "heure": "19:30",
+      "fin": "21:00",
+      "lieu": "Amphithéâtre Burg, 12 rue Lhomond, 75005 Paris",
+      "url": "https://legrandcontinent.eu/fr/evenements/lecon-une-campagne-peut-elle-vraiment-faire-changer-davis/",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Le Grand Continent",
+      "titre": "Le centre peut-il survivre à Macron ?",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-01-18",
+      "heure": "19:30",
+      "fin": "21:00",
+      "lieu": "Amphithéâtre Burg, 12 rue Lhomond, 75005 Paris",
+      "url": "https://legrandcontinent.eu/fr/evenements/lecon-le-centre-peut-il-survivre-a-macron/",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Le Grand Continent",
+      "titre": "Comprendre la genèse de l'alt-right",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-01-20",
+      "heure": "19:30",
+      "fin": "21:00",
+      "lieu": "Amphithéâtre Burg, 12 rue Lhomond, 75005 Paris",
+      "url": "https://legrandcontinent.eu/fr/evenements/de-la-crise-du-conservatisme-a-la-naissance-de-lalt-right/",
+      "description": "Inscription obligatoire",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Le Grand Continent",
+      "titre": "Introduction : empire, impérialisme, hégémonie",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-01-28",
+      "heure": "19:30",
+      "fin": "21:00",
+      "lieu": "Institut Curie, 12 rue Lhomond, 75005 Paris",
+      "url": "https://legrandcontinent.eu/fr/evenements/empire-imperialisme-hegemonie-les-mots-de-la-domination/",
+      "verifie_le": "2026-12-25"
     }
   ]
 }

@@ -57,3 +57,13 @@ def test_france_digitale_year_and_place(monkeypatch):
     [ev] = scrape.scrape_france_digitale()
     assert (ev["title"], ev["date"], ev["kind"]) == (f"CFO Day {d.year}", d.isoformat(), "pro")
     assert ev["location"] == "Qonto, Paris" and ev["url"].endswith(f"/agenda/cfo-day-{d.year}")
+
+
+def test_local_refresh_reads_the_verified_lists():
+    """La maj locale publie aussi les listes vérifiées et les sources ajoutées
+    fin 2026 : elle doit suffire quand le robot GitHub ne tourne pas."""
+    import refresh_local
+    used = refresh_local.main.__code__.co_names
+    for fn in ("scrape_evenements_pro", "scrape_associations_verifiees", "scrape_carrieres_verifiees",
+               "scrape_maison_poesie", "scrape_france_digitale"):
+        assert fn in used
