@@ -112,7 +112,13 @@ def main():
                # Louvre : même chose (403 depuis GitHub, normal d'ici)
                scrape.scrape_louvre,
                # Paris 8, IPGP : délai dépassé depuis GitHub (02/10/2026)
-               scrape.scrape_paris8, scrape.scrape_ipgp):
+               scrape.scrape_paris8, scrape.scrape_ipgp,
+               # Listes vérifiées à la main et sources de fin 2026 : publiées aussi
+               # d'ici, pour ne pas dépendre du robot GitHub
+               scrape.scrape_carrieres_verifiees, scrape.scrape_evenements_pro,
+               scrape.scrape_associations_verifiees, scrape.scrape_maison_poesie,
+               scrape.scrape_france_digitale, scrape.scrape_petit_palais,
+               scrape.scrape_smf, scrape.scrape_afgap):
         try:
             blocked += fn()
         except Exception as e:

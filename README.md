@@ -65,6 +65,10 @@ pour un dépôt public. Le domaine `lotent.fr` est branché via le fichier `CNAM
 | Muséum (MNHN), Cité des sciences    | cartes HTML, conférences seulement   | Musée          |
 | BnF                                 | agenda filtré « Conférences »        | Bibliothèque   |
 | Collège des Bernardins              | cartes HTML (Webflow)                | Lieu de débat  |
+| Maison de la Poésie                 | cartes HTML, un mois par page (`?mois=`) | Culture     |
+| Petit Palais                        | agenda filtré par type, date dans le lien | Musée      |
+| Société mathématique de France      | cartes HTML, Paris seulement         | Association    |
+| France Digitale, AFGAP              | cartes HTML (vue Entreprises)        | Entreprises    |
 | Luma (Paris + 8 pages thématiques)  | interception des appels JSON         | Plateforme     |
 | Article 1                           | capture remoting Salesforce          | Association    |
 | Sciences et Cultures / Citoy.ENS    | Linktree → Framaforms (date dans l'URL) | Association |
@@ -82,6 +86,10 @@ recrutement étudiants à Paris, façon Trackr.
 - Portails **Eightfold** (BCG, Kering, Morgan Stanley, HSBC, Accenture, EY, Citi) lus chaque jour
   par l'API publique (`/api/events/open/list`, autorisée par leur robots.txt), filtrés Île-de-France.
 - Une recherche hebdomadaire (tâche Claude planifiée) ajoute les nouveaux événements au fichier.
+
+**Entreprises** (`kind: "pro"`, bouton « 🏢 Entreprises », `?pros=1`) : salons, congrès et rencontres
+professionnels, lus dans `scraper/evenements_pro.json`. N'y mettre que des dates lues sur la page de
+l'organisateur (`statut_date: "officiel"`, `verifie_le`) : les autres entrées sont ignorées.
 
 **Réservé aux membres** : `members: true` (Article 1 hors public « Extérieur », rencontres de membres des
 Jeunes IHEDN, phrases « réservé aux adhérents / membres only… » repérées sur toutes les sources, champ

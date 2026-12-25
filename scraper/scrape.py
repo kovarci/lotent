@@ -214,6 +214,9 @@ _INSTITUTION_DEFAULT = {
     "Mines Paris - PSL": "Sciences",
     "Musée de l'Homme": "Sociologie & Anthropologie",
     "Ined": "Sociologie & Anthropologie",
+    "Maison de la Poésie": "Littérature",
+    "Petit Palais": "Arts & Culture",
+    "Société mathématique de France": "Mathématiques",
     # Mon Île de Sciences (culture scientifique) et ses organisateurs
     "Mon Île de Sciences": "Sciences", "Association française d'astronomie": "Sciences",
     "Institut d'astrophysique de Paris": "Sciences",
@@ -2663,6 +2666,102 @@ def scrape_carrieres_verifiees():
     return events
 
 
+# ── Entreprises (salons, congrès et rencontres professionnels) ────────────────
+# Catégorie à part (kind="pro", masquée du fil principal, bouton
+# « 🏢 Entreprises »). Même principe que les carrières : liste vérifiée à la
+# main dans scraper/evenements_pro.json.
+
+EVENEMENTS_PRO_FILE = Path(__file__).parent / "evenements_pro.json"
+_PRO_DISCIPLINE = {
+    "Tech et IA": "Sciences", "Cybersécurité et sûreté": "Sciences", "Santé": "Sciences",
+    "Industrie et labo": "Sciences", "Énergie et climat": "Sciences", "Art et culture": "Arts & Culture",
+    "Finance et assurance": "Économie", "Entreprendre": "Économie",
+    "Marketing, commerce et médias": "Économie", "Services aux entreprises": "Économie",
+}
+
+
+def _evenement_pro_refus(x):
+    """Raison d'écarter une entrée de evenements_pro.json ("" si elle est bonne)."""
+    if not (x.get("titre") or "").strip():
+        return "titre vide"
+    if not (x.get("organisateur") or "").strip():
+        return "organisateur absent"
+    try:
+        d = date.fromisoformat(x.get("date") or "")
+        end = date.fromisoformat(x.get("date_fin") or x["date"])
+    except ValueError:
+        return "date absente ou invalide"
+    if end < d:
+        return "date de fin avant le début"
+    if not (x.get("url") or "").startswith("https://"):
+        return "lien absent ou non https"
+    if x.get("statut_date") != "officiel" or not x.get("verifie_le"):
+        return "date non vérifiée sur une page officielle"
+    return ""
+
+
+def scrape_evenements_pro():
+    """Événements vérifiés à la main dans scraper/evenements_pro.json."""
+    print("→ Entreprises · sélection vérifiée...")
+    try:
+        cfg = json.loads(EVENEMENTS_PRO_FILE.read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"   [warn] evenements_pro.json: {e}")
+        return []
+    events, seen = [], set()
+    for x in cfg.get("evenements", []):
+        why = _evenement_pro_refus(x)
+        key = (x.get("date"), slugify(x.get("titre") or ""))
+        if not why and key in seen:
+            why = "doublon"
+        if why:
+            print(f"   [warn] {x.get('titre') or '?'} : {why}")
+            continue
+        seen.add(key)
+        d = date.fromisoformat(x["date"])
+        if not in_window(d):
+            continue
+        ev = new_event(x["organisateur"], x["titre"], d, time_str=x.get("heure", ""),
+                       end_time=x.get("fin", ""), location=x.get("lieu", ""),
+                       desc=" — ".join(p for p in (x.get("type"), x.get("description")) if p),
+                       url=x["url"], source_type="entreprise")
+        ev["kind"] = "pro"
+        ev["discipline"] = _PRO_DISCIPLINE.get(x.get("theme"), "Autre")
+        if x.get("prix"):
+            ev["price"] = x["prix"]
+        events.append(ev)
+    print(f"   ✓ Total Entreprises · sélection: {len(events)} events")
+    return events
+
+
+def scrape_france_digitale():
+    """Rendez-vous de France Digitale à Paris (kind="pro"). Les cartes donnent
+    « 19 janv. » sans année et gardent les éditions passées : l'année est lue
+    dans l'adresse (/agenda/cfo-day-2027), sans elle la carte est ignorée."""
+    print("→ France Digitale...")
+    base, events, seen = "https://francedigitale.org", [], set()
+    for a in _soup(base + "/agenda").select('a[href^="/agenda/"]'):
+        title, day = a.select_one("h3"), a.select_one('[class*="date-label__text"]')
+        place = a.select_one('[class*="pretitle"]')
+        year = re.search(r"-(20\d\d)$", a["href"])
+        if not (title and day and place and year) or a["href"] in seen:
+            continue
+        if title.get_text().strip().startswith("FDTour x"):   # 2e fiche du même rendez-vous
+            continue
+        place = re.sub(r",\s*France$", "", clean_text(place.get_text(" ")))
+        d = parse_french_date_text(f"{clean_text(day.get_text(' '))} {year.group(1)}")
+        if not d or not in_window(d) or not _IDF_RE.search(place):
+            continue
+        seen.add(a["href"])
+        ev = new_event("France Digitale", clean_text(title.get_text(" ")), d, location=place,
+                       desc="Rencontre professionnelle", url=base + a["href"], source_type="entreprise")
+        ev["kind"] = "pro"
+        ev["discipline"] = "Économie"
+        events.append(ev)
+    print(f"   ✓ Total France Digitale: {len(events)} events")
+    return events
+
+
 # ── Associations étudiantes ───────────────────────────────────────────────────
 # Même principe que les carrières : scraper/associations.json liste les
 # associations suivies et les événements vérifiés à la main (celles qui ne
@@ -4198,6 +4297,119 @@ def scrape_ined():
     return evs
 
 
+# ── Maison de la Poésie ───────────────────────────────────────────────────────
+
+def scrape_maison_poesie():
+    """Rencontres, lectures et conférences (pas les concerts ni les performances).
+    /programme/ n'affiche que le mois en cours ; ses liens « ?mois=AAAAMM »
+    mènent aux suivants : leurs cartes sont ajoutées à la même page."""
+    def all_months(url):
+        soup = _soup(url)
+        months = {m.group(1): a["href"] for a in soup.select('a[href*="?mois="]')
+                  if (m := re.search(r"\?mois=(\d{6})$", a["href"]))}
+        for month in sorted(months):
+            if month > f"{TODAY:%Y%m}":
+                for card in _soup(months[month]).select("article.event"):
+                    soup.body.append(card)
+        return soup
+
+    return _scrape_cards(
+        "Maison de la Poésie", "https://maisondelapoesieparis.com/programme/", "article.event",
+        title=".entry-title", date=".dates", link=".entry-title a", kind=".category", summary=".subtitle",
+        keep_kind=["rencontre", "lecture", "conférence", "entretien", "débat"],
+        base="https://maisondelapoesieparis.com", fetch=all_months,
+        location="Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris")
+
+
+# ── Petit Palais ──────────────────────────────────────────────────────────────
+
+def scrape_petit_palais():
+    """Conférences, rencontres, journées d'études, colloques et lectures (?type=…).
+    La carte ne donne que l'heure ; la date est dans son lien (?datetime=<epoch>)."""
+    print("→ Petit Palais...")
+    base = "https://www.petitpalais.paris.fr"
+    agenda = base + "/decouvrir-la-programmation/agenda"
+    events, seen = [], set()
+    for kind in (96, 97, 100, 102, 116):
+        page = 0
+        while page is not None and page < 10:
+            soup = _soup(f"{agenda}?type={kind}" + (f"&page={page}" if page else ""))
+            for card in soup.select(".card-inline"):
+                title, link = card.select_one(".card-title"), card.select_one('a[href*="datetime="]')
+                when = link and re.search(r"datetime=(\d+)", link["href"])
+                if not (title and when) or link["href"] in seen:
+                    continue
+                seen.add(link["href"])
+                dt = datetime.fromtimestamp(int(when.group(1)), PARIS_TZ)
+                if not in_window(dt):
+                    continue
+                label = card.select_one(".card-category")
+                name = re.sub(r"^«\s*([^«»]+?)\s*»$", r"\1", clean_text(title.get_text(" ")))
+                ev = new_event("Petit Palais", name, dt.date(),
+                               time_str=dt.strftime("%H:%M"),
+                               location="Petit Palais, avenue Winston-Churchill, 75008 Paris",
+                               desc=clean_text(label.get_text(" ")) if label else "",
+                               url=base + link["href"].split("?")[0])
+                if re.search(r"\bGratuit\b", card.get_text(" ")):
+                    ev["price"] = "Gratuit"
+                events.append(ev)
+            page = page + 1 if soup.select_one(f'a[href*="page={page + 1}"]') else None
+    print(f"   ✓ Total Petit Palais: {len(events)} events")
+    return events
+
+
+# ── Société mathématique de France ────────────────────────────────────────────
+
+def scrape_smf():
+    """Conférences et journées à Paris (l'agenda couvre toute la France), sauf le
+    cycle « Un texte, une aventure mathématique », déjà lu par Mon Île de Sciences."""
+    def first_day(url):
+        # « Du 12 au 16.07.2027 » se lisait 16 juillet : on garde le premier jour
+        soup = _soup(url)
+        for el in soup.select(".node_teaser__new_event-date"):
+            m = re.search(r"Du (\d{1,2})(\.\d{1,2})? au \d{1,2}(\.\d{1,2})(\.\d{4})", el.get_text(" "))
+            if m:
+                el.string = m.group(1) + (m.group(2) or m.group(3)) + m.group(4)
+        return soup
+
+    evs = _scrape_cards(
+        "Société mathématique de France", "https://smf.emath.fr/evenements",
+        "a.node_teaser__new_event-container", title=".node_teaser__new_event-titre",
+        date=".node_teaser__new_event-date", place=".node_teaser__new_event-place",
+        summary=".node_teaser__new_event-chapo", keep_loc=_IDF_RE, place_only=True,
+        base="https://smf.emath.fr", location="", fetch=first_day)
+    return [e for e in evs if e["location"]           # sans lieu : peut-être hors de Paris
+            and "une aventure mathématique" not in e["description"]]
+
+
+# ── AFGAP (gestion actif-passif, vue Entreprises) ─────────────────────────────
+
+def scrape_afgap():
+    """Petits-déjeuners de l'AFGAP à Paris (kind="pro"). Le mois est le titre
+    du bloc (« Janvier 2027 »), la carte ne donne que le jour."""
+    print("→ AFGAP...")
+    events = []
+    for card in _soup("https://www.afgap.org/evenements/").select("li"):
+        link, day = card.select_one("h3 a[href]"), card.select_one(".tabular-nums")
+        month = card.find_previous("h3", string=re.compile(r"^\s*[^\W\d_]+ 20\d\d\s*$"))
+        if not (link and day and month):
+            continue
+        d = parse_french_date_text(f"{clean_text(day.get_text())} {clean_text(month.get_text())}")
+        text = card.get_text(" ")
+        if (not d or not in_window(d) or not _IDF_RE.search(text)
+                or not re.search(r"Séance(?! passée)|Petit-déjeuner", text)):     # « Autre » : des vœux
+            continue
+        start, end = _times(text)
+        title = re.sub(r"^Petit-déjeuner.*?(–|:|(?=«))\s*", "", clean_text(link.get_text(" ")))
+        ev = new_event("AFGAP", title.strip("«» \u00a0"), d, time_str=start, end_time=end, location="Paris",
+                       desc="Rencontre professionnelle", url=link["href"], source_type="entreprise")
+        ev["kind"] = "pro"
+        ev["discipline"] = "Économie"
+        events.append(ev)
+    print(f"   ✓ Total AFGAP: {len(events)} events")
+    return events
+
+
 # ── Mon Île de Sciences (Région Île-de-France) ─────────────────────────────────
 # Agenda régional de la culture scientifique : une application Angular, mais
 # son API publique rend tout en JSON — la liste paginée (15 par page), puis une
@@ -4369,6 +4581,7 @@ NEW_INSTITUTIONS = [
     "Institut des actuaires", "École polytechnique",
     "IHES", "Labos de maths d'Île-de-France", "IPGP", "Maison de l'Amérique latine", "Institut culturel italien", "Maison de la culture du Japon",
     "Académie nationale de médecine", "Académie des inscriptions et belles-lettres", "Mines Paris - PSL", "Musée de l'Homme", "Ined",
+    "Maison de la Poésie", "Petit Palais", "Société mathématique de France",
 ]
 
 # Ordre = ordre d'exécution dans main() ; tous sans navigateur.
@@ -4378,7 +4591,7 @@ STATIC_SOURCES = [
     scrape_bernardins, scrape_academie_sciences, scrape_cite_sciences,
     scrape_sorbonne_nouvelle, scrape_paris8, scrape_nanterre,
     scrape_ijclab, scrape_in2p3_paris, scrape_observatoire, scrape_sciencesconf,
-    scrape_eightfold, scrape_carrieres_verifiees, scrape_salons_etudiant,
+    scrape_eightfold, scrape_carrieres_verifiees, scrape_evenements_pro, scrape_france_digitale, scrape_salons_etudiant,
     scrape_jeunes_ihedn, scrape_makesense, scrape_associations_verifiees,
     scrape_paris1, scrape_assas, scrape_paris_saclay, scrape_condorcet, scrape_iea, scrape_fmsh, scrape_quai_branly,
     scrape_hi_paris, scrape_ens_maths, scrape_prairie, scrape_item_ens, scrape_ciens, scrape_ceres,
@@ -4389,7 +4602,8 @@ STATIC_SOURCES = [
     scrape_escp, scrape_sorbonne_paris_nord, scrape_chartes,
     scrape_lamsade, scrape_cmap, scrape_actuaires, scrape_institut_engagement, scrape_crous,
     scrape_ipgp, scrape_amerique_latine, scrape_institut_italien, scrape_mcjp,
-    scrape_academie_medecine, scrape_aibl, scrape_mines, scrape_musee_homme, scrape_ined,
+    scrape_academie_medecine, scrape_aibl, scrape_mines, scrape_musee_homme, scrape_ined, scrape_maison_poesie,
+    scrape_petit_palais, scrape_smf, scrape_afgap,
     scrape_amio,
     # En dernier : ses doublons de Paris-Saclay passent après la source directe
     scrape_mon_ile_de_sciences,
@@ -4809,7 +5023,8 @@ def merge_cross_source(events):
         if len({e.get("institution") for e in g}) < 2:
             out.extend(g)
             continue
-        best = max(g, key=_richness)
+        # Une fiche « Entreprises » (masquée) n'absorbe jamais celle du fil principal
+        best = max(g, key=lambda e: (e.get("kind") != "pro", _richness(e)))
         others = sorted({e.get("institution") for e in g} - {best.get("institution")})
         best["also"] = sorted(set(best.get("also", [])) | set(others))
         for e in g:
@@ -4917,7 +5132,7 @@ def _merge_prefix_titles(events):
     événement par niveau ou par tarif."""
     by_date = {}
     for i, e in enumerate(events):
-        if e.get("source_type") != "luma":
+        if e.get("source_type") != "luma" and e.get("kind") != "pro":
             by_date.setdefault(e.get("date"), []).append(i)
     drop, n = set(), 0
     for idx in by_date.values():
@@ -5116,6 +5331,8 @@ INSTITUTION_COORDS = {
     "Mines Paris - PSL": [48.8455, 2.3398],
     "Musée de l'Homme": [48.8625, 2.2877],
     "Ined": [48.9068, 2.3719],
+    "Maison de la Poésie": [48.8619, 2.3524],
+    "Petit Palais": [48.8661, 2.3146],
 }
 
 # A location worth geocoding looks like a real street address (postal code,
@@ -5650,6 +5867,9 @@ INSTITUTION_URLS = {
     "Mines Paris - PSL": "https://www.minesparis.psl.eu",
     "Musée de l'Homme": "https://www.museedelhomme.fr",
     "Ined": "https://www.ined.fr",
+    "Maison de la Poésie": "https://maisondelapoesieparis.com",
+    "Petit Palais": "https://www.petitpalais.paris.fr",
+    "Société mathématique de France": "https://smf.emath.fr",
 }
 
 
@@ -6542,7 +6762,8 @@ SELECTIONS = [("s/cette-semaine.html", "Cette semaine"), ("s/ce-week-end.html", 
               ("s/talks-in-english.html", "Conférences en anglais"),
               ("s/soutenances-de-these.html", "Soutenances de thèse"),
               ("s/carrieres.html", "Événements carrières"),
-              ("s/salons-etudiants.html", "Salons étudiants"), ("p/", "Intervenants")]
+              ("s/salons-etudiants.html", "Salons étudiants"),
+              ("s/entreprises.html", "Événements professionnels"), ("p/", "Intervenants")]
 PAGES_CSS = OUTPUT_FILE.parent.parent / "pages.css"
 _LOGO_SVG = (LOGO_MARK.replace("__S__", "28").replace('fill="#f4f4f5"', 'fill="currentColor"')
              .replace('fill="#8CA7FF"', 'class="brand-dot"'))
@@ -7056,7 +7277,7 @@ def _speaker_groups(events):
     for e in _drop_daily_ghosts(events):
         eid = e.get("id") or ""
         if (not re.fullmatch(r"[0-9a-f]{12}", eid) or eid in seen
-                or e.get("kind") in ("carriere", "salon")):
+                or e.get("kind") in ("carriere", "salon", "pro")):
             continue
         seen.add(eid)
         for name in _person_names(e.get("speaker") or ""):
@@ -7263,6 +7484,7 @@ def write_selection_pages(events):
     theses = [e for e in side if e["kind"] == "soutenance"]
     careers = [e for e in side if e["kind"] == "carriere"]
     fairs = [e for e in side if e["kind"] == "salon"]
+    pros = [e for e in side if e["kind"] == "pro"]
     # « Cette semaine » = jusqu'à dimanche (le dimanche : jusqu'au suivant),
     # comme le filtre du site (WEEK_END dans web/src/lib.js) vers lequel la
     # page renvoie — avant, 7 jours glissants : les deux listes différaient
@@ -7340,6 +7562,12 @@ def write_selection_pages(events):
          f"alternance… Dates, horaires et lieux, entrée gratuite sur invitation.",
          "Salons d'orientation et de recrutement pour lycéens et étudiants, entrée gratuite sur invitation."
          if fairs else "", "fr"),
+        ("entreprises", "Événements professionnels à Paris", pros, "/?pros=1",
+         "Salons professionnels et congrès à Paris : l'agenda · Lotent",
+         f"{len(pros)} salons professionnels, congrès et rencontres d'entrepreneurs à Paris et en "
+         f"Île-de-France, dates vérifiées sur une page officielle.",
+         "Salons professionnels, congrès et rencontres d'entrepreneurs, dates vérifiées sur une page officielle."
+         if pros else "", "fr"),
     ]
     written = set()
     for slug, name, evts, target, title, desc, intro, lang in pages:

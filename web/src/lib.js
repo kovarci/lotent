@@ -26,7 +26,8 @@ export const MAIN_INST = ["Collège de France", "Institut Henri Poincaré", "Uni
   "ESCP Business School", "Université Sorbonne Paris Nord", "École nationale des chartes",
   "Institut des actuaires", "École polytechnique",
   "IHES", "Labos de maths d'Île-de-France", "IPGP", "Maison de l'Amérique latine", "Institut culturel italien", "Maison de la culture du Japon",
-  "Académie nationale de médecine", "Académie des inscriptions et belles-lettres", "Mines Paris - PSL", "Musée de l'Homme", "Ined"];
+  "Académie nationale de médecine", "Académie des inscriptions et belles-lettres", "Mines Paris - PSL", "Musée de l'Homme", "Ined",
+  "Maison de la Poésie", "Petit Palais", "Société mathématique de France"];
 export const WD = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
 export const WDS = ["dim", "lun", "mar", "mer", "jeu", "ven", "sam"];
 export const MO = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
@@ -96,6 +97,7 @@ export const SIDE_KINDS = {
   soutenance: { param: "soutenances", icon: "🎓", label: "btn_theses", hint: "btn_theses_hint", kind: "Soutenance" },
   carriere: { param: "carrieres", icon: "💼", label: "btn_careers", hint: "btn_careers_hint", kind: "Recrutement" },
   salon: { param: "salons", icon: "🧭", label: "btn_fairs", hint: "btn_fairs_hint", kind: "Salon" },
+  pro: { param: "pros", icon: "🏢", label: "btn_pros", hint: "btn_pros_hint", kind: "Professionnel" },
 };
 export const isSide = e => !!SIDE_KINDS[e.kind];
 // Réservé aux membres (adhérents, bénéficiaires, élèves d'une école…) : 🔒
