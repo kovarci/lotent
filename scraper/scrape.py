@@ -219,6 +219,8 @@ _INSTITUTION_DEFAULT = {
     "Société mathématique de France": "Mathématiques",
     "Société astronomique de France": "Sciences",
     "Le Grand Continent": "Droit & Sciences politiques",
+    "Conseil d'État": "Droit & Sciences politiques",
+    "Académie d'agriculture": "Sciences",
     # Mon Île de Sciences (culture scientifique) et ses organisateurs
     "Mon Île de Sciences": "Sciences", "Association française d'astronomie": "Sciences",
     "Institut d'astrophysique de Paris": "Sciences",
@@ -4384,6 +4386,88 @@ def scrape_smf():
             and "une aventure mathématique" not in e["description"]]
 
 
+# ── Maison Heinrich Heine, Conseil d'État, Académie d'agriculture ─────────────
+
+def scrape_heinrich_heine():
+    def films(url):
+        # « Karla » seul serait pris pour un bouton (titre de moins de 6 lettres)
+        soup = _soup(url)
+        for c in soup.select(".event_item"):
+            if "Ciné-débat" in c.select_one(".evnt_cats").get_text():
+                (c.h3.a or c.h3).insert(0, "Ciné-débat : ")
+        return soup
+
+    base = "https://www.maison-heinrich-heine.org/culture/agenda/"
+    evs = _scrape_cards(
+        "Maison Heinrich Heine", base, ".event_item", title="h3", date=".evnt_date", kind=".evnt_cats",
+        drop_kind=("concert", "ciné-club", "exposition"), page_url=base + "?mhh_p={n}", page_start=2,
+        base="https://www.maison-heinrich-heine.org",
+        location="Maison Heinrich Heine, 27C boulevard Jourdan, 75014 Paris", fetch=films)
+    for e in evs:                              # l'heure n'est que sur la fiche
+        try:
+            el = _soup(e["url"]).select_one(".event-format-time")
+        except Exception as ex:
+            print(f"   [warn] {e['url']}: {ex}")
+            continue
+        e["time"], e["end_time"] = _times(el.get_text(" ")) if el else ("", "")
+    return evs
+
+
+CONSEIL_ETAT_AGENDA = "https://conseil-etat.fr/site/actualites/agenda-les-evenements-du-conseil-d-etat-a-venir"
+
+
+def scrape_conseil_etat():
+    """Une page : « Mercredi 20 janvier (17h30 - 19h30) » puis le titre. Sans
+    année : c'est celle où ce jour de la semaine tombe à cette date. Contenus
+    réutilisables à condition de citer la source."""
+    print("→ Conseil d'État...")
+    days = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
+    events = []
+    for h in _soup(CONSEIL_ETAT_AGENDA).select(".ezrichtext-field h2"):
+        text, p = clean_text(h.get_text(" ")), h.find_next_sibling("p")
+        m = re.match(r"([^\W\d_]+) (\d{1,2})(?:er)? ([^\W\d_]+)", text)
+        if not (m and p and m.group(1).lower() in days):
+            continue
+        d = next((x for y in (TODAY.year, TODAY.year + 1)
+                  if (x := parse_french_date_text(f"{m.group(2)} {m.group(3)} {y}"))
+                  and x.weekday() == days.index(m.group(1).lower())), None)
+        if not in_window(d):
+            continue
+        start, end = _times(text[m.end():])
+        a = p.find("a", href=True)
+        events.append(new_event(
+            "Conseil d'État", clean_text(p.get_text()), d, time_str=start, end_time=end, location="Paris",
+            desc="Lieu et inscription à vérifier sur le site — Source : site internet du Conseil d'État",
+            url=absolute_url(a["href"], "https://conseil-etat.fr") if a else CONSEIL_ETAT_AGENDA))
+    print(f"   ✓ Total Conseil d'État: {len(events)} events")
+    return events
+
+
+def scrape_academie_agriculture():
+    base = "https://www.academie-agriculture.fr"
+    evs = _scrape_cards(
+        "Académie d'agriculture", base + "/actualites/academie/agenda", ".views-table tr",
+        title=".views-field-title", date=".seance-date", kind=".views-field-type", keep_kind=("publique",),
+        base=base, location="Académie d'agriculture de France, 18 rue de Bellechasse, 75007 Paris",
+        fetch=lambda u: _join_seance_dates(_soup(u)))
+    for e in evs:                              # l'heure n'est que sur la fiche
+        time.sleep(10)                         # robots.txt : Crawl-delay 10
+        try:
+            m = re.search(r"\d\d/\d\d/\d{4} à (\d{1,2}h\d{0,2})", _soup(e["url"]).get_text(" "))
+        except Exception as ex:
+            print(f"   [warn] {e['url']}: {ex}")
+            continue
+        e["time"] = _time_of(m.group(1)) if m else ""
+    return evs
+
+
+def _join_seance_dates(soup):
+    """« 13 / 01 » et « 2027 » sont dans des balises séparées → « 13/01/2027 »."""
+    for el in soup.select(".seance-date"):
+        el.string = re.sub(r"^(\d\d/\d\d)(\d{4})", r"\1/\2", re.sub(r"\s", "", el.get_text()))
+    return soup
+
+
 # ── AFGAP (gestion actif-passif, vue Entreprises) ─────────────────────────────
 
 def scrape_afgap():
@@ -4584,6 +4668,7 @@ NEW_INSTITUTIONS = [
     "IHES", "Labos de maths d'Île-de-France", "IPGP", "Maison de l'Amérique latine", "Institut culturel italien", "Maison de la culture du Japon",
     "Académie nationale de médecine", "Académie des inscriptions et belles-lettres", "Mines Paris - PSL", "Musée de l'Homme", "Ined",
     "Maison de la Poésie", "Petit Palais", "Société mathématique de France",
+    "Maison Heinrich Heine", "Conseil d'État", "Académie d'agriculture",
 ]
 
 # Ordre = ordre d'exécution dans main() ; tous sans navigateur.
@@ -4606,6 +4691,7 @@ STATIC_SOURCES = [
     scrape_ipgp, scrape_amerique_latine, scrape_institut_italien, scrape_mcjp,
     scrape_academie_medecine, scrape_aibl, scrape_mines, scrape_musee_homme, scrape_ined, scrape_maison_poesie,
     scrape_petit_palais, scrape_smf, scrape_afgap,
+    scrape_heinrich_heine, scrape_conseil_etat, scrape_academie_agriculture,
     scrape_amio,
     # En dernier : ses doublons de Paris-Saclay passent après la source directe
     scrape_mon_ile_de_sciences,
@@ -5335,6 +5421,9 @@ INSTITUTION_COORDS = {
     "Ined": [48.9068, 2.3719],
     "Maison de la Poésie": [48.8619, 2.3524],
     "Petit Palais": [48.8661, 2.3146],
+    "Maison Heinrich Heine": [48.8199, 2.3411],
+    "Conseil d'État": [48.8634, 2.3370],
+    "Académie d'agriculture": [48.8583, 2.3247],
 }
 
 # A location worth geocoding looks like a real street address (postal code,
@@ -5872,6 +5961,9 @@ INSTITUTION_URLS = {
     "Maison de la Poésie": "https://maisondelapoesieparis.com",
     "Petit Palais": "https://www.petitpalais.paris.fr",
     "Société mathématique de France": "https://smf.emath.fr",
+    "Maison Heinrich Heine": "https://www.maison-heinrich-heine.org",
+    "Conseil d'État": "https://conseil-etat.fr",
+    "Académie d'agriculture": "https://www.academie-agriculture.fr",
 }
 
 
