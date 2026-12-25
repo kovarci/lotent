@@ -174,17 +174,6 @@
       "statut_date": "officiel"
     },
     {
-      "titre": "CFO Day (France Digitale)",
-      "organisateur": "France Digitale",
-      "type": "Rencontre professionnelle",
-      "theme": "Finance et assurance",
-      "date": "2027-01-19",
-      "lieu": "Qonto, Paris 9e",
-      "url": "https://francedigitale.org/agenda/cfo-day-2027",
-      "verifie_le": "2026-12-25",
-      "statut_date": "officiel"
-    },
-    {
       "titre": "GS Days",
       "organisateur": "Global Security Mag",
       "type": "Rencontre professionnelle",
@@ -441,18 +430,6 @@
       "statut_date": "officiel"
     },
     {
-      "titre": "AI Day (France Digitale)",
-      "organisateur": "France Digitale",
-      "type": "Rencontre professionnelle",
-      "theme": "Tech et IA",
-      "date": "2027-02-02",
-      "lieu": "Station F, Paris 13e",
-      "url": "https://francedigitale.org/agenda/ai-day-2027",
-      "description": "Fondateurs, investisseurs, chercheurs et doctorants",
-      "verifie_le": "2026-12-25",
-      "statut_date": "officiel"
-    },
-    {
       "titre": "Grande Soirée de l'Attractivité (CCI 94)",
       "organisateur": "CCI Paris Île-de-France",
       "type": "Rencontre professionnelle",
@@ -618,18 +595,6 @@
       "date": "2027-03-09",
       "lieu": "Paris (lieu à préciser)",
       "url": "https://www.assurances-affinitaires.com/",
-      "verifie_le": "2026-12-25",
-      "statut_date": "officiel"
-    },
-    {
-      "titre": "Sommet des Fondatrices (France Digitale)",
-      "organisateur": "France Digitale",
-      "type": "Rencontre professionnelle",
-      "theme": "Entreprendre",
-      "date": "2027-03-09",
-      "lieu": "Théâtre de Paris, Paris 9e",
-      "url": "https://francedigitale.org/agenda/sommet-des-fondatrices-2027",
-      "description": "Gratuit pour les membres, billet Eventbrite pour les autres",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },

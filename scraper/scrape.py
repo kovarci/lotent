@@ -214,6 +214,7 @@ _INSTITUTION_DEFAULT = {
     "Mines Paris - PSL": "Sciences",
     "Musée de l'Homme": "Sociologie & Anthropologie",
     "Ined": "Sociologie & Anthropologie",
+    "Maison de la Poésie": "Littérature",
     # Mon Île de Sciences (culture scientifique) et ses organisateurs
     "Mon Île de Sciences": "Sciences", "Association française d'astronomie": "Sciences",
     "Institut d'astrophysique de Paris": "Sciences",
@@ -2731,6 +2732,34 @@ def scrape_evenements_pro():
     return events
 
 
+def scrape_france_digitale():
+    """Rendez-vous de France Digitale à Paris (kind="pro"). Les cartes donnent
+    « 19 janv. » sans année et gardent les éditions passées : l'année est lue
+    dans l'adresse (/agenda/cfo-day-2027), sans elle la carte est ignorée."""
+    print("→ France Digitale...")
+    base, events, seen = "https://francedigitale.org", [], set()
+    for a in _soup(base + "/agenda").select('a[href^="/agenda/"]'):
+        title, day = a.select_one("h3"), a.select_one('[class*="date-label__text"]')
+        place = a.select_one('[class*="pretitle"]')
+        year = re.search(r"-(20\d\d)$", a["href"])
+        if not (title and day and place and year) or a["href"] in seen:
+            continue
+        if title.get_text().strip().startswith("FDTour x"):   # 2e fiche du même rendez-vous
+            continue
+        place = re.sub(r",\s*France$", "", clean_text(place.get_text(" ")))
+        d = parse_french_date_text(f"{clean_text(day.get_text(' '))} {year.group(1)}")
+        if not d or not in_window(d) or not _IDF_RE.search(place):
+            continue
+        seen.add(a["href"])
+        ev = new_event("France Digitale", clean_text(title.get_text(" ")), d, location=place,
+                       desc="Rencontre professionnelle", url=base + a["href"], source_type="entreprise")
+        ev["kind"] = "pro"
+        ev["discipline"] = "Économie"
+        events.append(ev)
+    print(f"   ✓ Total France Digitale: {len(events)} events")
+    return events
+
+
 # ── Associations étudiantes ───────────────────────────────────────────────────
 # Même principe que les carrières : scraper/associations.json liste les
 # associations suivies et les événements vérifiés à la main (celles qui ne
@@ -4266,6 +4295,30 @@ def scrape_ined():
     return evs
 
 
+# ── Maison de la Poésie ───────────────────────────────────────────────────────
+
+def scrape_maison_poesie():
+    """Rencontres, lectures et conférences (pas les concerts ni les performances).
+    /programme/ n'affiche que le mois en cours ; ses liens « ?mois=AAAAMM »
+    mènent aux suivants : leurs cartes sont ajoutées à la même page."""
+    def all_months(url):
+        soup = _soup(url)
+        months = {m.group(1): a["href"] for a in soup.select('a[href*="?mois="]')
+                  if (m := re.search(r"\?mois=(\d{6})$", a["href"]))}
+        for month in sorted(months):
+            if month > f"{TODAY:%Y%m}":
+                for card in _soup(months[month]).select("article.event"):
+                    soup.body.append(card)
+        return soup
+
+    return _scrape_cards(
+        "Maison de la Poésie", "https://maisondelapoesieparis.com/programme/", "article.event",
+        title=".entry-title", date=".dates", link=".entry-title a", kind=".category", summary=".subtitle",
+        keep_kind=["rencontre", "lecture", "conférence", "entretien", "débat"],
+        base="https://maisondelapoesieparis.com", fetch=all_months,
+        location="Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris")
+
+
 # ── Mon Île de Sciences (Région Île-de-France) ─────────────────────────────────
 # Agenda régional de la culture scientifique : une application Angular, mais
 # son API publique rend tout en JSON — la liste paginée (15 par page), puis une
@@ -4437,6 +4490,7 @@ NEW_INSTITUTIONS = [
     "Institut des actuaires", "École polytechnique",
     "IHES", "Labos de maths d'Île-de-France", "IPGP", "Maison de l'Amérique latine", "Institut culturel italien", "Maison de la culture du Japon",
     "Académie nationale de médecine", "Académie des inscriptions et belles-lettres", "Mines Paris - PSL", "Musée de l'Homme", "Ined",
+    "Maison de la Poésie",
 ]
 
 # Ordre = ordre d'exécution dans main() ; tous sans navigateur.
@@ -4446,7 +4500,7 @@ STATIC_SOURCES = [
     scrape_bernardins, scrape_academie_sciences, scrape_cite_sciences,
     scrape_sorbonne_nouvelle, scrape_paris8, scrape_nanterre,
     scrape_ijclab, scrape_in2p3_paris, scrape_observatoire, scrape_sciencesconf,
-    scrape_eightfold, scrape_carrieres_verifiees, scrape_evenements_pro, scrape_salons_etudiant,
+    scrape_eightfold, scrape_carrieres_verifiees, scrape_evenements_pro, scrape_france_digitale, scrape_salons_etudiant,
     scrape_jeunes_ihedn, scrape_makesense, scrape_associations_verifiees,
     scrape_paris1, scrape_assas, scrape_paris_saclay, scrape_condorcet, scrape_iea, scrape_fmsh, scrape_quai_branly,
     scrape_hi_paris, scrape_ens_maths, scrape_prairie, scrape_item_ens, scrape_ciens, scrape_ceres,
@@ -4457,7 +4511,7 @@ STATIC_SOURCES = [
     scrape_escp, scrape_sorbonne_paris_nord, scrape_chartes,
     scrape_lamsade, scrape_cmap, scrape_actuaires, scrape_institut_engagement, scrape_crous,
     scrape_ipgp, scrape_amerique_latine, scrape_institut_italien, scrape_mcjp,
-    scrape_academie_medecine, scrape_aibl, scrape_mines, scrape_musee_homme, scrape_ined,
+    scrape_academie_medecine, scrape_aibl, scrape_mines, scrape_musee_homme, scrape_ined, scrape_maison_poesie,
     scrape_amio,
     # En dernier : ses doublons de Paris-Saclay passent après la source directe
     scrape_mon_ile_de_sciences,
@@ -5185,6 +5239,7 @@ INSTITUTION_COORDS = {
     "Mines Paris - PSL": [48.8455, 2.3398],
     "Musée de l'Homme": [48.8625, 2.2877],
     "Ined": [48.9068, 2.3719],
+    "Maison de la Poésie": [48.8619, 2.3524],
 }
 
 # A location worth geocoding looks like a real street address (postal code,
@@ -5719,6 +5774,7 @@ INSTITUTION_URLS = {
     "Mines Paris - PSL": "https://www.minesparis.psl.eu",
     "Musée de l'Homme": "https://www.museedelhomme.fr",
     "Ined": "https://www.ined.fr",
+    "Maison de la Poésie": "https://maisondelapoesieparis.com",
 }
 
 

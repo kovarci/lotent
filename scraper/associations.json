@@ -381,17 +381,6 @@
       "verifie_le": "2026-12-25"
     },
     {
-      "association": "Maison de la Poésie",
-      "titre": "Manuel Vilas, Islandia",
-      "type": "Rencontre",
-      "source": "institution",
-      "date": "2027-01-06",
-      "heure": "19:00",
-      "lieu": "Maison de la Poésie, Paris 3e",
-      "url": "https://maisondelapoesieparis.com/programme/manuel-vilas-islandia/",
-      "verifie_le": "2026-12-25"
-    },
-    {
       "association": "Librairie Le Delta",
       "titre": "Climat, santé et passage à l'action",
       "type": "Rencontre",
@@ -402,17 +391,6 @@
       "url": "https://librairieledelta.com/products/climat-sante-et-passage-a-laction-rencontre-croisee-avec-kevin-jean-et-melusine-boon-falleur",
       "description": "Sur réservation",
       "prix": "Gratuit",
-      "verifie_le": "2026-12-25"
-    },
-    {
-      "association": "Maison de la Poésie",
-      "titre": "Marie Darrieussecq, Cracher dans l'océan",
-      "type": "Rencontre",
-      "source": "institution",
-      "date": "2027-01-07",
-      "heure": "20:00",
-      "lieu": "Maison de la Poésie, Paris 3e",
-      "url": "https://maisondelapoesieparis.com/programme/marie-darrieussecq-cracher-dans-locean/",
       "verifie_le": "2026-12-25"
     },
     {
@@ -428,17 +406,6 @@
       "verifie_le": "2026-12-25"
     },
     {
-      "association": "Maison de la Poésie",
-      "titre": "Virginie Poitrasson, Le Livre des débords",
-      "type": "Rencontre",
-      "source": "institution",
-      "date": "2027-01-08",
-      "heure": "20:00",
-      "lieu": "Maison de la Poésie, Paris 3e",
-      "url": "https://maisondelapoesieparis.com/programme/virginie-poitrasson-le-livre-des-debords/",
-      "verifie_le": "2026-12-25"
-    },
-    {
       "association": "Librairie Le Delta",
       "titre": "Décolonialiser les arts et les institutions",
       "type": "Rencontre",
@@ -448,17 +415,6 @@
       "lieu": "Librairie Le Delta, Paris",
       "url": "https://librairieledelta.com/products/decolonialiser-les-arts-et-les-institutions-rencontre-croisee-autour-de-notes-preliminaires-pour-un-manifeste-noir-et-faire-alliance-artec",
       "prix": "Gratuit",
-      "verifie_le": "2026-12-25"
-    },
-    {
-      "association": "Maison de la Poésie",
-      "titre": "Eshkol Nevo, Les cœurs affamés",
-      "type": "Rencontre",
-      "source": "institution",
-      "date": "2027-01-11",
-      "heure": "19:00",
-      "lieu": "Maison de la Poésie, Paris 3e",
-      "url": "https://maisondelapoesieparis.com/programme/eshkol-nevo-les-coeurs-affames/",
       "verifie_le": "2026-12-25"
     },
     {
@@ -473,17 +429,6 @@
       "url": "https://www.institutdefrance.fr/wp-content/uploads/2026/09/15_AGENDA-CULTUREL_2026_27.pdf",
       "description": "Sur inscription",
       "prix": "Gratuit",
-      "verifie_le": "2026-12-25"
-    },
-    {
-      "association": "Maison de la Poésie",
-      "titre": "Arnaud Cathrine, Hommes perdus",
-      "type": "Rencontre",
-      "source": "institution",
-      "date": "2027-01-12",
-      "heure": "19:30",
-      "lieu": "Maison de la Poésie, Paris 3e",
-      "url": "https://maisondelapoesieparis.com/programme/arnaud-cathrine-hommes-perdus/",
       "verifie_le": "2026-12-25"
     },
     {
@@ -548,39 +493,6 @@
       "verifie_le": "2026-12-25"
     },
     {
-      "association": "Maison de la Poésie",
-      "titre": "À l'écoute des baleines (petites conférences #13)",
-      "type": "Rencontre",
-      "source": "institution",
-      "date": "2027-01-17",
-      "heure": "15:00",
-      "lieu": "Maison de la Poésie, Paris 3e",
-      "url": "https://maisondelapoesieparis.com/programme/les-petites-conferences-13-a-lecoute-des-baleines/",
-      "verifie_le": "2026-12-25"
-    },
-    {
-      "association": "Maison de la Poésie",
-      "titre": "Maria Pourchet, De beaux draps",
-      "type": "Rencontre",
-      "source": "institution",
-      "date": "2027-01-18",
-      "heure": "19:00",
-      "lieu": "Maison de la Poésie, Paris 3e",
-      "url": "https://maisondelapoesieparis.com/programme/pourchet-de-beaux-draps/",
-      "verifie_le": "2026-12-25"
-    },
-    {
-      "association": "Maison de la Poésie",
-      "titre": "Brigitte Giraud, Je n'ai besoin de rien",
-      "type": "Rencontre",
-      "source": "institution",
-      "date": "2027-01-19",
-      "heure": "19:00",
-      "lieu": "Maison de la Poésie, Paris 3e",
-      "url": "https://maisondelapoesieparis.com/programme/brigitte-giraud-je-nai-besoin-de-rien/",
-      "verifie_le": "2026-12-25"
-    },
-    {
       "association": "Librairie Le Delta",
       "titre": "Ce n'est pas de la science, c'est de l'idéologie (lancement)",
       "type": "Rencontre",
@@ -638,17 +550,6 @@
       "url": "https://www.sfds.asso.fr/fr/",
       "description": "Gratuit, 120 places, inscription obligatoire",
       "prix": "Gratuit",
-      "verifie_le": "2026-12-25"
-    },
-    {
-      "association": "Maison de la Poésie",
-      "titre": "Lydie Salvayre, Leçons de scélératesse",
-      "type": "Rencontre",
-      "source": "institution",
-      "date": "2027-01-22",
-      "heure": "19:00",
-      "lieu": "Maison de la Poésie, Paris 3e",
-      "url": "https://maisondelapoesieparis.com/programme/lydie-salvayre-lecons-de-sceleratesse-a-lusage-des-aspirants-a-gouverner/",
       "verifie_le": "2026-12-25"
     },
     {
