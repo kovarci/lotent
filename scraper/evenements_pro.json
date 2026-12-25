@@ -19,6 +19,20 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Secure AI Bootcamp",
+      "organisateur": "Forum INCYBER et datacraft",
+      "type": "Rencontre professionnelle",
+      "theme": "Cybersécurité et sûreté",
+      "date": "2027-01-07",
+      "heure": "14:00",
+      "fin": "20:00",
+      "lieu": "Le Village by CA, Paris 8e",
+      "url": "https://europe.forum-incyber.com/secure-ai-bootcamp/",
+      "prix": "350 € HT",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Journées scientifiques du PEPR Cybersécurité",
       "organisateur": "PEPR Cybersécurité",
       "type": "Salon",
@@ -41,6 +55,20 @@
       "fin": "19:30",
       "lieu": "Locaux du GIM, 34 avenue Charles-de-Gaulle, Neuilly-sur-Seine",
       "url": "https://cpmeparis.fr/event/la-grande-consultation-des-entrepreneurs-paris/",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Matin HEC avec Thomas Buberl (AXA)",
+      "organisateur": "HEC Alumni",
+      "type": "Rencontre professionnelle",
+      "theme": "Finance et assurance",
+      "date": "2027-01-12",
+      "heure": "08:15",
+      "fin": "09:30",
+      "lieu": "Pavillon Vendôme, 7 place Vendôme, 75001 Paris",
+      "url": "https://www.hecalumni.fr/fr/event/matin-hec-autour-de-thomas-buberl-directeur-general-d-axa/2026/12/09/14445",
+      "prix": "90 €",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -174,6 +202,18 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "European Data Platform & AI Summit",
+      "organisateur": "Progress",
+      "type": "Rencontre professionnelle",
+      "theme": "Tech et IA",
+      "date": "2027-01-19",
+      "heure": "08:30",
+      "lieu": "Carré Édouard VII, 13 bis rue Bruno Coquatrix, 75009 Paris",
+      "url": "https://www.progress.com/events/european-data-platform-summit-2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "GS Days",
       "organisateur": "Global Security Mag",
       "type": "Rencontre professionnelle",
@@ -264,6 +304,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Quand l'IA touche terre : IA physique (Leonard)",
+      "organisateur": "Leonard",
+      "type": "Rencontre professionnelle",
+      "theme": "Tech et IA",
+      "date": "2027-01-21",
+      "heure": "09:30",
+      "fin": "11:00",
+      "lieu": "Leonard, 6 place du Colonel Bourgoin, 75012 Paris",
+      "url": "https://www.eventbrite.fr/e/quand-lia-touche-terre-specificites-de-lia-physique-tickets-2004950928198",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "RDV de l'IA : agents IA (CCI 92)",
       "organisateur": "CCI Paris Île-de-France",
       "type": "Rencontre professionnelle",
@@ -295,6 +348,19 @@
       "lieu": "Parc des expositions du Bourget, Le Bourget",
       "url": "https://texworld-paris.fr.messefrankfurt.com/paris/fr.html",
       "description": "Jusqu’au 27/01/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Les Grandes Tendances de la e-santé",
+      "organisateur": "Interaction Healthcare",
+      "type": "Rencontre professionnelle",
+      "theme": "Santé",
+      "date": "2027-01-26",
+      "heure": "09:00",
+      "fin": "18:00",
+      "lieu": "Station F, 5 parvis Alan Turing, 75013 Paris",
+      "url": "https://www.grandes-tendances-esante.com/",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -426,6 +492,17 @@
       "lieu": "Cité internationale universitaire, 17 boulevard Jourdan, Paris 14e",
       "url": "https://www.ladn.eu/journee-des-tendances-2027/",
       "description": "198 € HT jusqu'au 31/12 puis 248 € HT",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Cyber-IA Expo",
+      "organisateur": "Cyber-IA Expo",
+      "type": "Rencontre professionnelle",
+      "theme": "Cybersécurité et sûreté",
+      "date": "2027-02-02",
+      "lieu": "Palais des Congrès de Paris, Paris 17e",
+      "url": "https://ia-cyber.com/inscription/",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },

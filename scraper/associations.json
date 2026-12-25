@@ -734,6 +734,55 @@
       "lieu": "Institut Curie, 12 rue Lhomond, 75005 Paris",
       "url": "https://legrandcontinent.eu/fr/evenements/empire-imperialisme-hegemonie-les-mots-de-la-domination/",
       "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Cnam",
+      "titre": "Danah Boyd, sociologie des données",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-01-11",
+      "heure": "09:30",
+      "fin": "12:00",
+      "lieu": "Amphithéâtre Abbé Grégoire, Cnam, 292 rue Saint-Martin, 75003 Paris",
+      "url": "https://culture.cnam.fr/janvier/conference-danah-boyd-sociologie-des-donnees-1634505.kjsp?RH=age_janv",
+      "prix": "Gratuit sur inscription",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "IHEDN",
+      "titre": "Idées reçues sur la Pologne",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-01-18",
+      "heure": "18:00",
+      "lieu": "École militaire, Paris 7e",
+      "url": "https://ihedn.fr/uncategorized/idees-recues-sur-la-pologne/",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Musée d'Art et d'Histoire du Judaïsme",
+      "titre": "Les Illégaux",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-01-27",
+      "heure": "19:00",
+      "fin": "21:00",
+      "lieu": "Auditorium du mahJ, 71 rue du Temple, 75003 Paris",
+      "url": "https://www.mahj.org/fr/programme/les-illegaux-1144",
+      "prix": "Gratuit",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Université Paris-Saclay",
+      "titre": "Portes ouvertes de l'Université Paris-Saclay",
+      "type": "Portes ouvertes",
+      "source": "institution",
+      "date": "2027-01-30",
+      "heure": "10:00",
+      "fin": "17:00",
+      "lieu": "Paris-Saclay",
+      "url": "https://www.universite-paris-saclay.fr/actualites/journees-portes-ouvertes-de-luniversite-paris-saclay-2027",
+      "verifie_le": "2026-12-25"
     }
   ]
 }
