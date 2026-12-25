@@ -66,7 +66,9 @@ pour un dépôt public. Le domaine `lotent.fr` est branché via le fichier `CNAM
 | BnF                                 | agenda filtré « Conférences »        | Bibliothèque   |
 | Collège des Bernardins              | cartes HTML (Webflow)                | Lieu de débat  |
 | Maison de la Poésie                 | cartes HTML, un mois par page (`?mois=`) | Culture     |
-| France Digitale                     | cartes HTML (vue Entreprises)        | Entreprises    |
+| Petit Palais                        | agenda filtré par type, date dans le lien | Musée      |
+| Société mathématique de France      | cartes HTML, Paris seulement         | Association    |
+| France Digitale, AFGAP              | cartes HTML (vue Entreprises)        | Entreprises    |
 | Luma (Paris + 8 pages thématiques)  | interception des appels JSON         | Plateforme     |
 | Article 1                           | capture remoting Salesforce          | Association    |
 | Sciences et Cultures / Citoy.ENS    | Linktree → Framaforms (date dans l'URL) | Association |

@@ -27,7 +27,7 @@ export const MAIN_INST = ["Collège de France", "Institut Henri Poincaré", "Uni
   "Institut des actuaires", "École polytechnique",
   "IHES", "Labos de maths d'Île-de-France", "IPGP", "Maison de l'Amérique latine", "Institut culturel italien", "Maison de la culture du Japon",
   "Académie nationale de médecine", "Académie des inscriptions et belles-lettres", "Mines Paris - PSL", "Musée de l'Homme", "Ined",
-  "Maison de la Poésie"];
+  "Maison de la Poésie", "Petit Palais", "Société mathématique de France"];
 export const WD = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
 export const WDS = ["dim", "lun", "mar", "mer", "jeu", "ven", "sam"];
 export const MO = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
