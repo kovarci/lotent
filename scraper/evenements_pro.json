@@ -215,6 +215,22 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Salon du Mariage de Paris",
+      "organisateur": "Le Salon du Mariage",
+      "type": "Salon",
+      "theme": "Loisirs et bien-être",
+      "date": "2027-01-16",
+      "date_fin": "2027-01-17",
+      "heure": "10:00",
+      "fin": "19:00",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://www.lesalondumariage.com/paris",
+      "description": "Jusqu’au 17/01/2027",
+      "prix": "Gratuit sur invitation",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Shoppe Object Paris (janvier)",
       "organisateur": "WSN",
       "type": "Salon",
@@ -2185,6 +2201,19 @@
       "lieu": "Paris Nord Villepinte, Villepinte",
       "url": "https://www.maison-objet.com/paris",
       "description": "Jusqu’au 13/09/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Gourmet Selection",
+      "organisateur": "Gourmet Selection",
+      "type": "Salon",
+      "theme": "Alimentation et vins",
+      "date": "2027-09-12",
+      "date_fin": "2027-09-14",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://www.salon-gourmet-selection.com/en",
+      "description": "Jusqu’au 14/09/2027. Deux dates circulent : 13-14 juin ou 12-14 septembre",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
