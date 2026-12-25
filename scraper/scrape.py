@@ -217,6 +217,8 @@ _INSTITUTION_DEFAULT = {
     "Maison de la Poésie": "Littérature",
     "Petit Palais": "Arts & Culture",
     "Société mathématique de France": "Mathématiques",
+    "Société astronomique de France": "Sciences",
+    "Le Grand Continent": "Droit & Sciences politiques",
     # Mon Île de Sciences (culture scientifique) et ses organisateurs
     "Mon Île de Sciences": "Sciences", "Association française d'astronomie": "Sciences",
     "Institut d'astrophysique de Paris": "Sciences",

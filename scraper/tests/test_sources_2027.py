@@ -128,6 +128,13 @@ def test_afgap_joins_the_day_and_the_month(monkeypatch):
     assert ev["time"] == "08:30" and ev["location"] == "Paris" and ev["url"] == f"https://www.afgap.org/evenements/s-{d}/"
 
 
+def test_added_series_fall_back_on_their_field():
+    d = date.today() + timedelta(days=20)
+    field = lambda name, title: scrape.new_event(name, title, d)["discipline"]
+    assert field("Société astronomique de France", "Mercure et BepiColombo") == "Sciences"
+    assert field("Le Grand Continent", "Le centre peut-il survivre ?") == "Droit & Sciences politiques"
+
+
 def test_local_refresh_reads_the_verified_lists():
     """La maj locale publie aussi les listes vérifiées et les sources ajoutées
     fin 2026 : elle doit suffire quand le robot GitHub ne tourne pas."""
