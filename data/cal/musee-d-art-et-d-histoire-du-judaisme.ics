@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Musée d'Art et d'Histoire du Judaïsme · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:93a5a6a9c691@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270127T190000
+DTEND;TZID=Europe/Paris:20270127T210000
+SUMMARY:Les Illégaux
+DESCRIPTION:Conférence\nhttps://www.mahj.org/fr/programme/les-illegaux-114
+ 4
+LOCATION:Auditorium du mahJ\, 71 rue du Temple\, 75003 Paris
+URL:https://www.mahj.org/fr/programme/les-illegaux-1144
+END:VEVENT
+BEGIN:VEVENT
+UID:16afa287da3a@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270513T123000
+DTEND;TZID=Europe/Paris:20270513T140000
+SUMMARY:Max Liebermann
+DESCRIPTION:Conférence\nhttps://www.mahj.org/fr/programme/max-liebermann-3
+ 2216
+LOCATION:Auditorium du mahJ\, 71 rue du Temple\, 75003 Paris
+URL:https://www.mahj.org/fr/programme/max-liebermann-32216
+END:VEVENT
+BEGIN:VEVENT
+UID:05c43c1ce9ac@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270603T123000
+DTEND;TZID=Europe/Paris:20270603T140000
+SUMMARY:Art et archéologie du judaïsme
+DESCRIPTION:Conférence\nhttps://www.mahj.org/fr/programme/art-et-archeolog
+ ie-du-judaisme-32209
+LOCATION:Auditorium du mahJ\, 71 rue du Temple\, 75003 Paris
+URL:https://www.mahj.org/fr/programme/art-et-archeologie-du-judaisme-32209
+END:VEVENT
+END:VCALENDAR

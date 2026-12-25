@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UVSQ · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3dd9e988b5b2@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Journée d'étude : les collaborateurs d'élus (UVSQ)
+DESCRIPTION:Journée d'étude\nhttps://www.uvsq.fr/agenda-en-ligne?toPdf=tr
+ ue
+LOCATION:UVSQ (lieu à préciser)
+URL:https://www.uvsq.fr/agenda-en-ligne?toPdf=true
+END:VEVENT
+BEGIN:VEVENT
+UID:9bcc88d47e75@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Journées portes ouvertes de l'UVSQ
+DESCRIPTION:Portes ouvertes — Aussi les 3 et 5 février\nhttps://www.uvsq
+ .fr/agenda-en-ligne?toPdf=true
+LOCATION:Campus de l'UVSQ\, Yvelines
+URL:https://www.uvsq.fr/agenda-en-ligne?toPdf=true
+END:VEVENT
+BEGIN:VEVENT
+UID:797666e16a71@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Symposium IA\, recherche fondamentale et entreprises (UVSQ)
+DESCRIPTION:Conférence\nhttps://www.uvsq.fr/agenda-en-ligne?toPdf=true
+LOCATION:UFR des sciences\, UVSQ\, Versailles
+URL:https://www.uvsq.fr/agenda-en-ligne?toPdf=true
+END:VEVENT
+END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:82c23cbffba2@paris-academique
-DTSTAMP:20261225T114559Z
+DTSTAMP:20261225T194412Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:2è Séminaire SPID
@@ -34,8 +34,21 @@ LOCATION:Cnam\, 292 rue Saint-Martin\, Paris 3e
 URL:https://www.cnam.fr/qui-sommes-nous/2e-seminaire-spid
 END:VEVENT
 BEGIN:VEVENT
+UID:6a8ee1619594@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270111T093000
+DTEND;TZID=Europe/Paris:20270111T120000
+SUMMARY:Danah Boyd\, sociologie des données
+DESCRIPTION:Conférence\nhttps://culture.cnam.fr/janvier/conference-danah-b
+ oyd-sociologie-des-donnees-1634505.kjsp?RH=age_janv
+LOCATION:Amphithéâtre Abbé Grégoire\, Cnam\, 292 rue Saint-Martin\, 750
+ 03 Paris
+URL:https://culture.cnam.fr/janvier/conference-danah-boyd-sociologie-des-do
+ nnees-1634505.kjsp?RH=age_janv
+END:VEVENT
+BEGIN:VEVENT
 UID:4cd897bcd863@paris-academique
-DTSTAMP:20261225T114559Z
+DTSTAMP:20261225T194412Z
 DTSTART;TZID=Europe/Paris:20270114T093000
 DTEND;TZID=Europe/Paris:20270114T173000
 SUMMARY:Scolarité\, maladie grave et soins palliatifs pédiatriques : deux
@@ -48,5 +61,18 @@ LOCATION:Cnam\, 292 rue Saint-Martin\, Paris 3e
 URL:https://www.cnam.fr/actualites/recherche-innovation/agenda-actus/ludovi
  c-garattini-pour-une-meilleure-connaissance-des-competences-necessaires-a-
  la-transition-ecologique-en-europe
+END:VEVENT
+BEGIN:VEVENT
+UID:c84cd9e42d00@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270128T183000
+DTEND;TZID=Europe/Paris:20270128T200000
+SUMMARY:Photographier l'Univers
+DESCRIPTION:Conférence\nhttps://culture.cnam.fr/janvier/photographier-l-un
+ ivers--1634923.kjsp?RH=age_janv
+LOCATION:Amphithéâtre Abbé Grégoire\, Cnam\, 292 rue Saint-Martin\, 750
+ 03 Paris
+URL:https://culture.cnam.fr/janvier/photographier-l-univers--1634923.kjsp?R
+ H=age_janv
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ministère de la Culture · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4aa1b21d7066@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Nuit européenne des musées
+DESCRIPTION:Conférence\nhttps://www.culture.gouv.fr/en/Nous-connaitre/Even
+ ements-nationaux
+LOCATION:Musées de Paris et d'Île-de-France
+URL:https://www.culture.gouv.fr/en/Nous-connaitre/Evenements-nationaux
+END:VEVENT
+BEGIN:VEVENT
+UID:d59e3158fa43@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Festival de l'histoire de l'art (Pologne invitée)
+DESCRIPTION:Conférence — Jusqu’au 06/06/2027\nhttps://www.culture.gouv
+ .fr/en/Nous-connaitre/Evenements-nationaux
+LOCATION:Château de Fontainebleau
+URL:https://www.culture.gouv.fr/en/Nous-connaitre/Evenements-nationaux
+END:VEVENT
+BEGIN:VEVENT
+UID:175299f3d3f1@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Journées européennes du patrimoine
+DESCRIPTION:Conférence — Jusqu’au 19/09/2027\nhttps://www.culture.gouv
+ .fr/en/Nous-connaitre/Evenements-nationaux
+LOCATION:Paris et Île-de-France
+URL:https://www.culture.gouv.fr/en/Nous-connaitre/Evenements-nationaux
+END:VEVENT
+END:VCALENDAR

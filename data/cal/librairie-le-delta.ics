@@ -1,0 +1,212 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Librairie Le Delta · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:712821a341ed@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270105T190000
+DTEND;TZID=Europe/Paris:20270105T210000
+SUMMARY:L'amour est belle\, rencontre avec Carl Pierrecq
+DESCRIPTION:Rencontre\nhttps://librairieledelta.com/products/l-amour-est-be
+ lle-rencontre-avec-carl-pierrecq
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/l-amour-est-belle-rencontre-avec-
+ carl-pierrecq
+END:VEVENT
+BEGIN:VEVENT
+UID:03379b43d27b@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270106T190000
+DTEND;TZID=Europe/Paris:20270106T210000
+SUMMARY:L'urbanisme\, entre technique et politique
+DESCRIPTION:Rencontre\nhttps://librairieledelta.com/products/lurbanisme-ent
+ re-technique-et-politique-rencontre-avec-joel-idt
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/lurbanisme-entre-technique-et-pol
+ itique-rencontre-avec-joel-idt
+END:VEVENT
+BEGIN:VEVENT
+UID:8e3998f0504d@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270107T190000
+DTEND;TZID=Europe/Paris:20270107T210000
+SUMMARY:Climat\, santé et passage à l'action
+DESCRIPTION:Rencontre — Sur réservation\nhttps://librairieledelta.com/pr
+ oducts/climat-sante-et-passage-a-laction-rencontre-croisee-avec-kevin-jean
+ -et-melusine-boon-falleur
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/climat-sante-et-passage-a-laction
+ -rencontre-croisee-avec-kevin-jean-et-melusine-boon-falleur
+END:VEVENT
+BEGIN:VEVENT
+UID:b006578d3848@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270108T193000
+DTEND;TZID=Europe/Paris:20270108T213000
+SUMMARY:Que serions-nous sans nos passions ?
+DESCRIPTION:Rencontre\nhttps://librairieledelta.com/products/que-serions-no
+ us-sans-nos-passions-conference-de-marianne-chaillan
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/que-serions-nous-sans-nos-passion
+ s-conference-de-marianne-chaillan
+END:VEVENT
+BEGIN:VEVENT
+UID:1aee306c9932@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270111T190000
+DTEND;TZID=Europe/Paris:20270111T210000
+SUMMARY:Décolonialiser les arts et les institutions
+DESCRIPTION:Rencontre\nhttps://librairieledelta.com/products/decolonialiser
+ -les-arts-et-les-institutions-rencontre-croisee-autour-de-notes-preliminai
+ res-pour-un-manifeste-noir-et-faire-alliance-artec
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/decolonialiser-les-arts-et-les-in
+ stitutions-rencontre-croisee-autour-de-notes-preliminaires-pour-un-manifes
+ te-noir-et-faire-alliance-artec
+END:VEVENT
+BEGIN:VEVENT
+UID:c8b9e2b55964@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270112T193000
+DTEND;TZID=Europe/Paris:20270112T213000
+SUMMARY:Le ventre de Paris à travers les siècles
+DESCRIPTION:Rencontre\nhttps://librairieledelta.com/products/le-vente-de-pa
+ ris-a-travers-les-siecles
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/le-vente-de-paris-a-travers-les-s
+ iecles
+END:VEVENT
+BEGIN:VEVENT
+UID:a26871ea308c@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270113T193000
+DTEND;TZID=Europe/Paris:20270113T213000
+SUMMARY:Au loin\, la guerre\, rencontre avec Lolita Sene
+DESCRIPTION:Rencontre\nhttps://librairieledelta.com/products/au-loin-la-gue
+ rre-rencontre-avec-lolita-sene
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/au-loin-la-guerre-rencontre-avec-
+ lolita-sene
+END:VEVENT
+BEGIN:VEVENT
+UID:915523b2f8be@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270114T190000
+DTEND;TZID=Europe/Paris:20270114T210000
+SUMMARY:Défendre les animaux (rencontre sur l'antispécisme)
+DESCRIPTION:Rencontre\nhttps://librairieledelta.com/products/defendre-les-a
+ nimaux-sans-se-faire-bouffer-tout-e-cru-e-rencontre-croisee-avec-gabrielle
+ -pozzo-di-borgo-et-victor-duran-le-peuch
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/defendre-les-animaux-sans-se-fair
+ e-bouffer-tout-e-cru-e-rencontre-croisee-avec-gabrielle-pozzo-di-borgo-et-
+ victor-duran-le-peuch
+END:VEVENT
+BEGIN:VEVENT
+UID:b5e931b82422@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270115T190000
+DTEND;TZID=Europe/Paris:20270115T210000
+SUMMARY:Lire les fantômes\, rencontre avec Maxime Decout
+DESCRIPTION:Rencontre — Sur réservation\nhttps://librairieledelta.com/pr
+ oducts/lire-les-fantomes-rencontre-avec-maxime-decout
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/lire-les-fantomes-rencontre-avec-
+ maxime-decout
+END:VEVENT
+BEGIN:VEVENT
+UID:1ec096c2f2ae@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270119T190000
+DTEND;TZID=Europe/Paris:20270119T210000
+SUMMARY:Ce n'est pas de la science\, c'est de l'idéologie (lancement)
+DESCRIPTION:Rencontre\nhttps://librairieledelta.com/products/ce-nest-pas-de
+ -la-science-cest-de-lideologie-lancement-avec-les-auteur-ices
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/ce-nest-pas-de-la-science-cest-de
+ -lideologie-lancement-avec-les-auteur-ices
+END:VEVENT
+BEGIN:VEVENT
+UID:f6b1dc02286e@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270120T190000
+DTEND;TZID=Europe/Paris:20270120T210000
+SUMMARY:La vie dans le vide\, rencontre avec Achille Stocchi
+DESCRIPTION:Rencontre — Sur réservation\nhttps://librairieledelta.com/pr
+ oducts/la-vie-dans-le-vide-rencontre-avec-achille-stocchi
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/la-vie-dans-le-vide-rencontre-ave
+ c-achille-stocchi
+END:VEVENT
+BEGIN:VEVENT
+UID:37f53560fe70@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270121T190000
+DTEND;TZID=Europe/Paris:20270121T210000
+SUMMARY:En finir avec les idées fausses sur l'audiovisuel public
+DESCRIPTION:Rencontre — Sur réservation\nhttps://librairieledelta.com/pr
+ oducts/en-finir-avec-les-idees-fausses-sur-laudiovisuel-public-debat-avec-
+ les-redacteur-ices-de-louvrage
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/en-finir-avec-les-idees-fausses-s
+ ur-laudiovisuel-public-debat-avec-les-redacteur-ices-de-louvrage
+END:VEVENT
+BEGIN:VEVENT
+UID:6135bdc2b60e@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270126T193000
+DTEND;TZID=Europe/Paris:20270126T213000
+SUMMARY:Contre l'ère du toc : le souci des choses
+DESCRIPTION:Rencontre — Sur réservation\nhttps://librairieledelta.com/pr
+ oducts/lersatz-rencontre-avec-fanny-lederlin
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/lersatz-rencontre-avec-fanny-lede
+ rlin
+END:VEVENT
+BEGIN:VEVENT
+UID:4bc20a27e2f6@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270127T190000
+DTEND;TZID=Europe/Paris:20270127T210000
+SUMMARY:Exploiter\, opprimer\, dominer\, rencontre avec Danièle Kergoat
+DESCRIPTION:Rencontre\nhttps://librairieledelta.com/products/exploiter-oppr
+ imer-dominer-rencontre-avec-aurore-koechlin
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/exploiter-opprimer-dominer-rencon
+ tre-avec-aurore-koechlin
+END:VEVENT
+BEGIN:VEVENT
+UID:c4a6099056d2@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270128T190000
+DTEND;TZID=Europe/Paris:20270128T210000
+SUMMARY:Politique de l'IA\, avec Anne Alombert et Jean-Lou Fourquet
+DESCRIPTION:Rencontre\nhttps://librairieledelta.com/products/politique-de-l
+ ia-rencontre-avec-anne-alombert-et-jean-lou-fourquet
+LOCATION:Librairie Le Delta\, Paris
+URL:https://librairieledelta.com/products/politique-de-lia-rencontre-avec-a
+ nne-alombert-et-jean-lou-fourquet
+END:VEVENT
+END:VCALENDAR

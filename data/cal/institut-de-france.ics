@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Institut de France · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:41d65218d50e@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270111T180000
+DTEND;TZID=Europe/Paris:20270111T190000
+SUMMARY:Temps baroques\, temps indigènes : la conquête musicale des Amér
+ iques (S. Gruzinski)
+DESCRIPTION:Conférence — Sur inscription\nhttps://www.institutdefrance.f
+ r/wp-content/uploads/2026/09/15_AGENDA-CULTUREL_2026_27.pdf
+LOCATION:Auditorium Bettencourt\, Institut de France\, 3 rue Mazarine\, Par
+ is 6e
+URL:https://www.institutdefrance.fr/wp-content/uploads/2026/09/15_AGENDA-CU
+ LTUREL_2026_27.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:2231692fbd99@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270125T180000
+DTEND;TZID=Europe/Paris:20270125T190000
+SUMMARY:Musique\, temps et espace : un regard de mathématicien (B. Maury)
+DESCRIPTION:Conférence — Sur inscription\nhttps://www.institutdefrance.f
+ r/wp-content/uploads/2026/09/15_AGENDA-CULTUREL_2026_27.pdf
+LOCATION:Auditorium Bettencourt\, Institut de France\, 3 rue Mazarine\, Par
+ is 6e
+URL:https://www.institutdefrance.fr/wp-content/uploads/2026/09/15_AGENDA-CU
+ LTUREL_2026_27.pdf
+END:VEVENT
+END:VCALENDAR

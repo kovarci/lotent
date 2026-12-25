@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Le Bal Blomet · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a8753d4f7e54@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270112T190000
+DTEND;TZID=Europe/Paris:20270112T203000
+SUMMARY:Bal des Philosophes : La vie a-t-elle un sens ?
+DESCRIPTION:Conférence — Sartre\, Camus et Merleau-Ponty\nhttps://www.ba
+ lblomet.fr/evenement/lavieatelleunsens/edate/2027-01-12
+LOCATION:Le Bal Blomet\, 33 rue Blomet\, 75015 Paris
+URL:https://www.balblomet.fr/evenement/lavieatelleunsens/edate/2027-01-12
+END:VEVENT
+BEGIN:VEVENT
+UID:408c49d80f13@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270124T103000
+DTEND;TZID=Europe/Paris:20270124T120000
+SUMMARY:Dimanches de l'histoire de l'art : Calder
+DESCRIPTION:Conférence\nhttps://www.balblomet.fr/evenement/calder/edate/20
+ 27-01-24
+LOCATION:Le Bal Blomet\, 33 rue Blomet\, 75015 Paris
+URL:https://www.balblomet.fr/evenement/calder/edate/2027-01-24
+END:VEVENT
+END:VCALENDAR

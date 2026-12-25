@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:96c3a4ea0771@paris-academique
-DTSTAMP:20261225T114559Z
+DTSTAMP:20261225T194412Z
 DTSTART;TZID=Europe/Paris:20270105T093000
 DTEND;TZID=Europe/Paris:20270105T113000
 SUMMARY:CAD-C reveals centromere pairing and near-perfect alignment of sist
@@ -39,7 +39,7 @@ URL:https://curie.fr/evenements-scientifiques/cad-c-reveals-centromere-pair
 END:VEVENT
 BEGIN:VEVENT
 UID:71ffd1703f13@paris-academique
-DTSTAMP:20261225T114559Z
+DTSTAMP:20261225T194412Z
 DTSTART;TZID=Europe/Paris:20270114T120000
 DTEND;TZID=Europe/Paris:20270114T140000
 SUMMARY:Raising awareness to History\, Epistemology and Ethics of Science
@@ -51,7 +51,7 @@ URL:https://curie.fr/evenements-scientifiques/raising-awareness-history-epi
 END:VEVENT
 BEGIN:VEVENT
 UID:33751d573958@paris-academique
-DTSTAMP:20261225T114559Z
+DTSTAMP:20261225T194412Z
 DTSTART;TZID=Europe/Paris:20270115T113000
 DTEND;TZID=Europe/Paris:20270115T133000
 SUMMARY:Genetic Programs and Stochasticity in Brain Development: a Perspect
@@ -65,7 +65,7 @@ URL:https://curie.fr/evenements-scientifiques/genetic-programs-and-stochast
 END:VEVENT
 BEGIN:VEVENT
 UID:a4d62a00c520@paris-academique
-DTSTAMP:20261225T114559Z
+DTSTAMP:20261225T194412Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:22nd Cours d’épigénétique 2027 : Vers une compréhension quant
@@ -81,7 +81,7 @@ URL:https://curie.fr/evenements-scientifiques/22nd-cours-depigenetique-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:6fd3adf1c2a8@paris-academique
-DTSTAMP:20261225T114559Z
+DTSTAMP:20261225T194412Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:7ème édition - Instabilité des Génomes & Pathologies Humaines
@@ -94,7 +94,7 @@ URL:https://curie.fr/evenements-scientifiques/7eme-edition-instabilite-des-
 END:VEVENT
 BEGIN:VEVENT
 UID:ea0414f7d4e5@paris-academique
-DTSTAMP:20261225T114559Z
+DTSTAMP:20261225T194412Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:1ère édition - Biologie et gestion de la rechute du cancer

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Théâtre L'Étoile du nord · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:65365fe0571c@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270123T190000
+DTEND;TZID=Europe/Paris:20270123T210000
+SUMMARY:Prendre part (débat et performance)
+DESCRIPTION:Conférence\nhttps://etoiledunord-theatre.mapado.com/event/7362
+ 01-prendre-part-debat-performance
+LOCATION:Théâtre L'Étoile du nord\, 16 rue Georgette Agutte\, 75018 Pari
+ s
+URL:https://etoiledunord-theatre.mapado.com/event/736201-prendre-part-debat
+ -performance
+END:VEVENT
+BEGIN:VEVENT
+UID:d0aaa8ba5e32@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270129T200000
+DTEND;TZID=Europe/Paris:20270129T220000
+SUMMARY:Parcours littéraire #2 avec Fatima Daas et Sara Mychkine
+DESCRIPTION:Conférence\nhttps://etoiledunord-theatre.mapado.com/event/7461
+ 27-parcours-litteraire-2-avec-fatima-daas-et-sara-mychkine
+LOCATION:Théâtre L'Étoile du nord\, 16 rue Georgette Agutte\, 75018 Pari
+ s
+URL:https://etoiledunord-theatre.mapado.com/event/746127-parcours-litterair
+ e-2-avec-fatima-daas-et-sara-mychkine
+END:VEVENT
+BEGIN:VEVENT
+UID:81aadf2709a8@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270423T200000
+DTEND;TZID=Europe/Paris:20270423T220000
+SUMMARY:Plastiques\, comprendre pour agir (Nelly Pons)
+DESCRIPTION:Conférence — Dès 5\,95 €\nhttps://etoiledunord-theatre.ma
+ pado.com/event/740835-conference-plastiques-comprendre-pour-agir-par-nelly
+ -pons
+LOCATION:Théâtre L'Étoile du nord\, 16 rue Georgette Agutte\, 75018 Pari
+ s
+URL:https://etoiledunord-theatre.mapado.com/event/740835-conference-plastiq
+ ues-comprendre-pour-agir-par-nelly-pons
+END:VEVENT
+END:VCALENDAR

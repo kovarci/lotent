@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Césure · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e23bf2a45774@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270126T180000
+DTEND;TZID=Europe/Paris:20270126T200000
+SUMMARY:Paysagistes maîtres d'œuvre : Pascale Hannetel\, Projet de campag
+ ne
+DESCRIPTION:Conférence — Sur réservation\nhttps://cesure.paris/evenemen
+ ts/cycle-de-conferences-paysagistes-maitres-doeuvre-4/
+LOCATION:Césure\, amphi B\, 13 rue Santeuil\, 75005 Paris
+URL:https://cesure.paris/evenements/cycle-de-conferences-paysagistes-maitre
+ s-doeuvre-4/
+END:VEVENT
+END:VCALENDAR

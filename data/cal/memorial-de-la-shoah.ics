@@ -1,0 +1,204 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mémorial de la Shoah · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ae0feab305a7@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270204T190000
+DTEND;TZID=Europe/Paris:20270204T210000
+SUMMARY:La Shoah\, son histoire par l'infographie
+DESCRIPTION:Conférence\nhttps://billetterie.memorialdelashoah.org/fr/evene
+ ment/la-shoah-son-histoire-par-linfographie-de-tal-bruttmann-christoph-kre
+ utzmuller-christophe-tarricone
+LOCATION:Auditorium Edmond J. Safra\, Mémorial de la Shoah\, 17 rue Geoffr
+ oy l'Asnier\, 75004 Paris
+URL:https://billetterie.memorialdelashoah.org/fr/evenement/la-shoah-son-his
+ toire-par-linfographie-de-tal-bruttmann-christoph-kreutzmuller-christophe-
+ tarricone
+END:VEVENT
+BEGIN:VEVENT
+UID:002f8a97932b@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270207T170000
+DTEND;TZID=Europe/Paris:20270207T200000
+SUMMARY:(CONFÉRENCE) Comment les nazis ont-ils compté les Juifs ciblés p
+ ar la« Solution finale » ?
+DESCRIPTION:Le 20 janvier 1942\, à Wannsee\, dans la banlieue de Berlin\, 
+ une réunion rassemble 15 représentants de diverses administrations et or
+ ganisations du IIIe Reich avec pour ordre du jour « la Solution finale de
+  la question juive ».\nhttps://www.paris.fr/evenements/conference-comment
+ -les-nazis-ont-ils-compte-les-juifs-cibles-par-la-solution-finale-129243
+LOCATION:Mémorial de la Shoah\, 17 rue Geoffroy l'Asnier\, 75004 Paris
+URL:https://www.paris.fr/evenements/conference-comment-les-nazis-ont-ils-co
+ mpte-les-juifs-cibles-par-la-solution-finale-129243
+END:VEVENT
+BEGIN:VEVENT
+UID:96471f9d9751@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270304T190000
+DTEND;TZID=Europe/Paris:20270304T220000
+SUMMARY:(AVANT-PREMIÈRE) Projection - rencontre\, Refuge de Janni Jungblut
+DESCRIPTION:Allemagne\, France\, documentaire\, 75 min\, film speed e.V.\, 
+ 2026.\nhttps://www.paris.fr/evenements/avant-premiere-projection-rencontre
+ -refuge-de-janni-jungblut-129661
+LOCATION:Mémorial de la Shoah\, 17 rue Geoffroy l'Asnier\, 75004 Paris
+URL:https://www.paris.fr/evenements/avant-premiere-projection-rencontre-ref
+ uge-de-janni-jungblut-129661
+END:VEVENT
+BEGIN:VEVENT
+UID:d119a7c94587@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270307T100000
+DTEND;TZID=Europe/Paris:20270307T170000
+SUMMARY:(JOURNÉE D'ÉTUDES) Journaux intimes de la Shoah
+DESCRIPTION:Les journaux personnels occupent une place singulière parmi le
+ s sources de l’histoire de la Shoah. Écrits au coeur des événements\,
+  sans connaître leur issue\, ils donnent accès à l’expérience intime
+  de la persécution\, vécue au jour le jour par celles et ceux qui ont ch
+ oisi de prendre la plume pour préserver une trace de leur existence et du
+  monde dans lequel ils vivaient.\nhttps://www.paris.fr/evenements/journee-
+ d-etudes-journaux-intimes-de-la-shoah-129278
+LOCATION:Mémorial de la Shoah\, 17 rue Geoffroy l'Asnier\, 75004 Paris
+URL:https://www.paris.fr/evenements/journee-d-etudes-journaux-intimes-de-la
+ -shoah-129278
+END:VEVENT
+BEGIN:VEVENT
+UID:5cde337a6576@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270311T190000
+DTEND;TZID=Europe/Paris:20270311T220000
+SUMMARY:LECTURE / VIVES MÉMOIRES : L’extinction des vaches de mer d’Ad
+ èle Rosenfeld
+DESCRIPTION:Cycle de rencontres en partenariat avec le Théâtre de la Vill
+ e. Lieu : Mémorial de la Shoah Grasset\, 2026.\nhttps://www.paris.fr/even
+ ements/lecture-vives-memoires-l-extinction-des-vaches-de-mer-d-adele-rosen
+ feld-129663
+LOCATION:Mémorial de la Shoah\, 17 rue Geoffroy l'Asnier\, 75004 Paris
+URL:https://www.paris.fr/evenements/lecture-vives-memoires-l-extinction-des
+ -vaches-de-mer-d-adele-rosenfeld-129663
+END:VEVENT
+BEGIN:VEVENT
+UID:14a6326ed723@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270314T143000
+DTEND;TZID=Europe/Paris:20270314T170000
+SUMMARY:(RENCONTRE) Le monde de Lubartów. Une histoire de migrations et de
+  persécutionsde Claire Zalc
+DESCRIPTION:Les Éditions de Minuit\, 2026. Lubartów\, Pologne\, années 1
+ 930. Petite ville ordinaire\, point de départ d’une enquête extraordin
+ aire.\nhttps://www.paris.fr/evenements/rencontre-le-monde-de-lubartow-une-
+ histoire-de-migrations-et-de-persecutionsde-claire-zalc-129666
+LOCATION:Mémorial de la Shoah\, 17 rue Geoffroy l'Asnier\, 75004 Paris
+URL:https://www.paris.fr/evenements/rencontre-le-monde-de-lubartow-une-hist
+ oire-de-migrations-et-de-persecutionsde-claire-zalc-129666
+END:VEVENT
+BEGIN:VEVENT
+UID:a605c76e5130@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270314T143000
+DTEND;TZID=Europe/Paris:20270314T170000
+SUMMARY:(RENCONTRE) Adieu ma Russie. Mémoires orphelines de Nicolas Werth
+DESCRIPTION:Les Belles Lettres\, 2026. Mars 1969. Désespéré par l’entr
+ ée des chars soviétiques à Prague\, Alexander Werth met fin à ses jour
+ s.\nhttps://www.paris.fr/evenements/rencontre-adieu-ma-russie-memoires-orp
+ helines-de-nicolas-werth-129679
+LOCATION:Mémorial de la Shoah\, 17 rue Geoffroy l'Asnier\, 75004 Paris
+URL:https://www.paris.fr/evenements/rencontre-adieu-ma-russie-memoires-orph
+ elines-de-nicolas-werth-129679
+END:VEVENT
+BEGIN:VEVENT
+UID:b3c3023ca005@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270321T140000
+DTEND;TZID=Europe/Paris:20270321T170000
+SUMMARY:(PROJECTION - RENCONTRE) La haine en stage de Camille Levavasseur
+DESCRIPTION:France\, documentaire\, 53 min\, Les Batelières Productions\, 
+ Public Sénat\, CNRS Images\, CNC\, Procirep Angoa\, 2027.\nhttps://www.pa
+ ris.fr/evenements/projection-rencontre-la-haine-en-stage-de-camille-levava
+ sseur-129680
+LOCATION:Mémorial de la Shoah\, 17 rue Geoffroy l'Asnier\, 75004 Paris
+URL:https://www.paris.fr/evenements/projection-rencontre-la-haine-en-stage-
+ de-camille-levavasseur-129680
+END:VEVENT
+BEGIN:VEVENT
+UID:bf57cb6572f3@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270321T170000
+DTEND;TZID=Europe/Paris:20270321T200000
+SUMMARY:(PROJECTION - RENCONTRE) Semer quelques graines de Bernard Mangiant
+ e
+DESCRIPTION:France\, documentaire\, 68 min\, Les Films du Tambour de Soie\,
+  Multimed\, Maritima TV\, 2024.\nhttps://www.paris.fr/evenements/projectio
+ n-rencontre-semer-quelques-graines-de-bernard-mangiante-129681
+LOCATION:Mémorial de la Shoah\, 17 rue Geoffroy l'Asnier\, 75004 Paris
+URL:https://www.paris.fr/evenements/projection-rencontre-semer-quelques-gra
+ ines-de-bernard-mangiante-129681
+END:VEVENT
+BEGIN:VEVENT
+UID:a33040c34865@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270325T190000
+DTEND;TZID=Europe/Paris:20270325T210000
+SUMMARY:(RENCONTRE - SÉANCE D'ÉCOUTE) Juifs\, Musulmans : tenir ensemble
+DESCRIPTION:Podcast créé par Carole Harari et David Brun‑Lambert\, Chah
+ ut Média\, 2026.\nhttps://www.paris.fr/evenements/rencontre-seance-d-ecou
+ te-juifs-musulmans-tenir-ensemble-129683
+LOCATION:Mémorial de la Shoah\, 17 rue Geoffroy l'Asnier\, 75004 Paris
+URL:https://www.paris.fr/evenements/rencontre-seance-d-ecoute-juifs-musulma
+ ns-tenir-ensemble-129683
+END:VEVENT
+BEGIN:VEVENT
+UID:b91404ef79ed@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270328T140000
+DTEND;TZID=Europe/Paris:20270328T170000
+SUMMARY:(CONFÉRENCE INAUGURALE EXPOSITION + PROJECTION) Se souvenir du pre
+ mier convoi. Histoire et mémoire du convoi 1 du 27 mars 1942
+DESCRIPTION:Se souvenir du premier convoi. Histoire et mémoire du convoi 1
+  du 27 mars 1942\nhttps://www.paris.fr/evenements/conference-inaugurale-ex
+ position-projection-se-souvenir-du-premier-convoi-histoire-et-memoire-du-c
+ onvoi-1-du-27-mars-1942-129684
+LOCATION:Mémorial de la Shoah\, 17 rue Geoffroy l'Asnier\, 75004 Paris
+URL:https://www.paris.fr/evenements/conference-inaugurale-exposition-projec
+ tion-se-souvenir-du-premier-convoi-histoire-et-memoire-du-convoi-1-du-27-m
+ ars-1942-129684
+END:VEVENT
+BEGIN:VEVENT
+UID:3ef9c10ba5cf@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270328T170000
+DTEND;TZID=Europe/Paris:20270328T190000
+SUMMARY:(RENCONTRE) Regards croisés : de la honte à la solidarité\, l’
+ écriture contre les discriminations
+DESCRIPTION:À l’occasion de la parution de La honte. Quand le regard de 
+ l’autre nous façonne d’Aïda N’Diaye\, Autrement\, 2026\, et de La 
+ solidarité des ébranlés de Beata Umubyeyi Mairesse\, Gallimard\, 2026.\
+ nhttps://www.paris.fr/evenements/rencontre-regards-croises-de-la-honte-a-l
+ a-solidarite-l-ecriture-contre-les-discriminations-129685
+LOCATION:Mémorial de la Shoah\, 17 rue Geoffroy l'Asnier\, 75004 Paris
+URL:https://www.paris.fr/evenements/rencontre-regards-croises-de-la-honte-a
+ -la-solidarite-l-ecriture-contre-les-discriminations-129685
+END:VEVENT
+END:VCALENDAR

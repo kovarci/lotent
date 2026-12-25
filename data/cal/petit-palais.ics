@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Petit Palais · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d8a01a84e688@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270112T123000
+DTEND;TZID=Europe/Paris:20270112T143000
+SUMMARY:Eva Gonzalès à Dieppe et en Normandie
+DESCRIPTION:Conférence\nhttps://www.petitpalais.paris.fr/decouvrir-la-prog
+ rammation/agenda/eva-gonzales-dieppe-et-en-normandie
+LOCATION:Petit Palais\, avenue Winston-Churchill\, 75008 Paris
+URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/eva-
+ gonzales-dieppe-et-en-normandie
+END:VEVENT
+BEGIN:VEVENT
+UID:9dbc442f075b@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270114T123000
+DTEND;TZID=Europe/Paris:20270114T143000
+SUMMARY:Renouveau de l’architecture et des arts appliqués en Belgique (1
+ 890-1900)
+DESCRIPTION:Conférence\nhttps://www.petitpalais.paris.fr/decouvrir-la-prog
+ rammation/agenda/renouveau-de-larchitecture-et-des-arts-appliques-en-belgi
+ que-1890
+LOCATION:Petit Palais\, avenue Winston-Churchill\, 75008 Paris
+URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/reno
+ uveau-de-larchitecture-et-des-arts-appliques-en-belgique-1890
+END:VEVENT
+BEGIN:VEVENT
+UID:749f0bb86cd9@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270123T170000
+DTEND;TZID=Europe/Paris:20270123T190000
+SUMMARY:Prune Nourry et Ghada Hatem-Gantzer
+DESCRIPTION:Rencontre\nhttps://www.petitpalais.paris.fr/decouvrir-la-progra
+ mmation/agenda/prune-nourry-et-ghada-hatem-gantzer
+LOCATION:Petit Palais\, avenue Winston-Churchill\, 75008 Paris
+URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/prun
+ e-nourry-et-ghada-hatem-gantzer
+END:VEVENT
+BEGIN:VEVENT
+UID:d44e4ef2701d@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270204T123000
+DTEND;TZID=Europe/Paris:20270204T143000
+SUMMARY:Musée d’Ixelles 135 ans pour l’art une grande histoire à tail
+ le humaine
+DESCRIPTION:Conférence\nhttps://www.petitpalais.paris.fr/decouvrir-la-prog
+ rammation/agenda/musee-dixelles-135-ans-pour-lart-une-grande-histoire-tail
+ le
+LOCATION:Petit Palais\, avenue Winston-Churchill\, 75008 Paris
+URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/muse
+ e-dixelles-135-ans-pour-lart-une-grande-histoire-taille
+END:VEVENT
+BEGIN:VEVENT
+UID:80007e089cef@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270226T123000
+DTEND;TZID=Europe/Paris:20270226T143000
+SUMMARY:Les Belges à Paris au XIXe siècle : une communauté ?
+DESCRIPTION:Conférence\nhttps://www.petitpalais.paris.fr/decouvrir-la-prog
+ rammation/agenda/les-belges-paris-au-xixe-siecle-une-communaute
+LOCATION:Petit Palais\, avenue Winston-Churchill\, 75008 Paris
+URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/les-
+ belges-paris-au-xixe-siecle-une-communaute
+END:VEVENT
+BEGIN:VEVENT
+UID:5194e739ec19@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270312T123000
+DTEND;TZID=Europe/Paris:20270312T143000
+SUMMARY:Une admiration contrastée. Contacts culinaires entre Bruxelles et 
+ Paris durant la Belle Epoque (1895-1914)
+DESCRIPTION:Conférence\nhttps://www.petitpalais.paris.fr/decouvrir-la-prog
+ rammation/agenda/une-admiration-contrastee-contacts-culinaires-entre-bruxe
+ lles-et
+LOCATION:Petit Palais\, avenue Winston-Churchill\, 75008 Paris
+URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/une-
+ admiration-contrastee-contacts-culinaires-entre-bruxelles-et
+END:VEVENT
+BEGIN:VEVENT
+UID:8f4ddffbb448@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270423T123000
+DTEND;TZID=Europe/Paris:20270423T143000
+SUMMARY:France-Belgique (1830-1914) : une relation tumultueuse
+DESCRIPTION:Conférence\nhttps://www.petitpalais.paris.fr/decouvrir-la-prog
+ rammation/agenda/france-belgique-1830-1914-une-relation-tumultueuse-0
+LOCATION:Petit Palais\, avenue Winston-Churchill\, 75008 Paris
+URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/fran
+ ce-belgique-1830-1914-une-relation-tumultueuse-0
+END:VEVENT
+END:VCALENDAR

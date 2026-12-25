@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Studyrama · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bb0914a59774@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270116T100000
+DTEND;TZID=Europe/Paris:20270116T170000
+SUMMARY:Salon Studyrama des formations sport
+DESCRIPTION:Conférence\nhttps://www.studyrama.com/salons/salon-studyrama-d
+ es-formations-du-sport-et-de-la-97
+LOCATION:Espace Champerret\, hall A\, 6 rue Jean-Oestreicher\, 75017 Paris
+URL:https://www.studyrama.com/salons/salon-studyrama-des-formations-du-spor
+ t-et-de-la-97
+END:VEVENT
+BEGIN:VEVENT
+UID:82b1047303bf@paris-academique
+DTSTAMP:20261225T194412Z
+DTSTART;TZID=Europe/Paris:20270619T100000
+DTEND;TZID=Europe/Paris:20270619T170000
+SUMMARY:Salon Studyrama des Études supérieures et Sup'alternance
+DESCRIPTION:Conférence\nhttps://www.studyrama.com/salons/salon-des-etudes-
+ superieures-de-paris-ou-s-inscrire-encore-251403
+LOCATION:Paris Event Center\, 20 avenue de la Porte de la Villette\, 75019 
+ Paris
+URL:https://www.studyrama.com/salons/salon-des-etudes-superieures-de-paris-
+ ou-s-inscrire-encore-251403
+END:VEVENT
+END:VCALENDAR
