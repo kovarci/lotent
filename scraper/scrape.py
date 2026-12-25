@@ -7470,8 +7470,8 @@ def write_selection_pages(events):
         ("entreprises", "Événements professionnels à Paris", pros, "/?pros=1",
          "Salons professionnels et congrès à Paris : l'agenda · Lotent",
          f"{len(pros)} salons professionnels, congrès et rencontres d'entrepreneurs à Paris et en "
-         f"Île-de-France, dates vérifiées sur le site de l'organisateur.",
-         "Salons professionnels, congrès et rencontres d'entrepreneurs, dates vérifiées sur le site de l'organisateur."
+         f"Île-de-France, dates vérifiées sur une page officielle.",
+         "Salons professionnels, congrès et rencontres d'entrepreneurs, dates vérifiées sur une page officielle."
          if pros else "", "fr"),
     ]
     written = set()
