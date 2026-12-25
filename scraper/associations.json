@@ -950,6 +950,92 @@
       "url": "https://www.culture.gouv.fr/en/Nous-connaitre/Evenements-nationaux",
       "description": "Jusqu’au 19/09/2027",
       "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Théâtre L'Étoile du nord",
+      "titre": "Parcours littéraire #2 avec Fatima Daas et Sara Mychkine",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-01-29",
+      "heure": "20:00",
+      "lieu": "Théâtre L'Étoile du nord, 16 rue Georgette Agutte, 75018 Paris",
+      "url": "https://etoiledunord-theatre.mapado.com/event/746127-parcours-litteraire-2-avec-fatima-daas-et-sara-mychkine",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Palais de la découverte",
+      "titre": "Les conférences insolites",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-03-31",
+      "heure": "18:00",
+      "fin": "19:30",
+      "lieu": "Palais de la découverte, 17 avenue du Général Eisenhower, 75008 Paris",
+      "url": "https://openagenda.com/palais-de-la-decouverte/events/6344179_les-conferences-insolites",
+      "prix": "Gratuit sur inscription",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Petit Palais",
+      "titre": "France-Belgique (1830-1914), une relation tumultueuse",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-04-23",
+      "heure": "12:30",
+      "fin": "13:30",
+      "lieu": "Auditorium du Petit Palais, avenue Winston-Churchill, 75008 Paris",
+      "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/france-belgique-1830-1914-une-relation-tumultueuse-0",
+      "prix": "Gratuit",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Théâtre L'Étoile du nord",
+      "titre": "Plastiques, comprendre pour agir (Nelly Pons)",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-04-23",
+      "heure": "20:00",
+      "lieu": "Théâtre L'Étoile du nord, 16 rue Georgette Agutte, 75018 Paris",
+      "url": "https://etoiledunord-theatre.mapado.com/event/740835-conference-plastiques-comprendre-pour-agir-par-nelly-pons",
+      "description": "Dès 5,95 €",
+      "prix": "10 €",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Musée d'Art et d'Histoire du Judaïsme",
+      "titre": "Max Liebermann",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-05-13",
+      "heure": "12:30",
+      "fin": "14:00",
+      "lieu": "Auditorium du mahJ, 71 rue du Temple, 75003 Paris",
+      "url": "https://www.mahj.org/fr/programme/max-liebermann-32216",
+      "prix": "7 €",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Musée d'Art et d'Histoire du Judaïsme",
+      "titre": "Art et archéologie du judaïsme",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-06-03",
+      "heure": "12:30",
+      "fin": "14:00",
+      "lieu": "Auditorium du mahJ, 71 rue du Temple, 75003 Paris",
+      "url": "https://www.mahj.org/fr/programme/art-et-archeologie-du-judaisme-32209",
+      "prix": "7 €",
+      "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Studyrama",
+      "titre": "Salon Studyrama des Études supérieures et Sup'alternance",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-06-19",
+      "lieu": "Paris (lieu à confirmer)",
+      "url": "https://www.studyrama.com/salons/salon-des-etudes-superieures-de-paris-ou-s-inscrire-encore-251403",
+      "verifie_le": "2026-12-25"
     }
   ]
 }

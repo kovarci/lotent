@@ -202,6 +202,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Congrès Mobil'in Pulse (ex-ATEC ITS France)",
+      "organisateur": "Mobil'in Pulse",
+      "type": "Salon",
+      "theme": "Transport et mobilité",
+      "date": "2027-01-19",
+      "date_fin": "2027-01-20",
+      "lieu": "Le Beffroi, Montrouge",
+      "url": "https://mobilinpulse.com/congres",
+      "description": "Jusqu’au 20/01/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "European Data Platform & AI Summit",
       "organisateur": "Progress",
       "type": "Rencontre professionnelle",
@@ -756,6 +769,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Le 360° du CRiP",
+      "organisateur": "CRiP",
+      "type": "Rencontre professionnelle",
+      "theme": "Tech et IA",
+      "date": "2027-03-04",
+      "heure": "08:00",
+      "fin": "18:00",
+      "lieu": "Maison.A Verso, 52 rue de la Victoire, 75009 Paris",
+      "url": "https://www.crip-asso.fr/detail_event/le-360deg-du-crip",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "ObservabilityCON on the Road",
       "organisateur": "Grafana Labs",
       "type": "Rencontre professionnelle",
@@ -795,6 +821,20 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "360° Female Leadership Forum",
+      "organisateur": "Business O Féminin",
+      "type": "Rencontre professionnelle",
+      "theme": "Entreprendre",
+      "date": "2027-03-08",
+      "heure": "08:30",
+      "lieu": "Siège d'AXA, 25 avenue Matignon, 75008 Paris",
+      "url": "https://www.businessofeminin.com/360-female-leadership-forum/",
+      "description": "149 € jusqu’au 15 janvier 2027",
+      "prix": "199 €",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Assurances affinitaires (L'Argus)",
       "organisateur": "L'Argus de l'assurance",
       "type": "Rencontre professionnelle",
@@ -802,6 +842,20 @@
       "date": "2027-03-09",
       "lieu": "Paris (lieu à préciser)",
       "url": "https://www.assurances-affinitaires.com/",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "La Grosse Conf (OCTO)",
+      "organisateur": "OCTO Technology",
+      "type": "Rencontre professionnelle",
+      "theme": "Tech et IA",
+      "date": "2027-03-09",
+      "heure": "09:00",
+      "fin": "18:00",
+      "lieu": "Maison de la Chimie, 28 rue Saint-Dominique, 75007 Paris",
+      "url": "https://www.lagrosseconf.com",
+      "prix": "500 € HT",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -989,6 +1043,21 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Salon des Vignerons Indépendants (Champerret)",
+      "organisateur": "Vignerons Indépendants",
+      "type": "Salon",
+      "theme": "Alimentation et vins",
+      "date": "2027-03-18",
+      "date_fin": "2027-03-21",
+      "heure": "18:00",
+      "fin": "22:00",
+      "lieu": "Espace Champerret, Paris 17e",
+      "url": "https://www.vignerons-independants.com/agenda-des-salons/paris-champerret-2027",
+      "description": "Jusqu’au 21/03/2027. Vendredi et samedi 10 h-20 h, dimanche 10 h-18 h",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "pgDay Paris",
       "organisateur": "pgDay Paris",
       "type": "Rencontre professionnelle",
@@ -996,6 +1065,17 @@
       "date": "2027-03-18",
       "lieu": "Paris Marriott Opera Ambassador, Paris 9e",
       "url": "https://2027.pgday.paris/",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Access MBA Paris",
+      "organisateur": "Access MBA",
+      "type": "Rencontre professionnelle",
+      "theme": "RH et formation",
+      "date": "2027-03-20",
+      "lieu": "Paris (lieu à confirmer)",
+      "url": "https://www.accessmba.com/events/region/europe",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1102,6 +1182,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Salon Vivre Autrement",
+      "organisateur": "Salon Vivre Autrement",
+      "type": "Salon",
+      "theme": "Loisirs et bien-être",
+      "date": "2027-03-26",
+      "date_fin": "2027-03-29",
+      "lieu": "Parc Floral de Paris, Paris 12e",
+      "url": "https://www.salon-vivreautrement.com",
+      "description": "Jusqu’au 29/03/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Forum des investisseurs (France Invest)",
       "organisateur": "France Invest",
       "type": "Rencontre professionnelle",
@@ -1149,6 +1242,17 @@
       "lieu": "Paris Expo Porte de Versailles, Paris 15e, Hall 7.1",
       "url": "https://www.foodhoteltech.com/",
       "description": "Jusqu’au 01/04/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Forum Investir en Afrique",
+      "organisateur": "L'Opinion",
+      "type": "Rencontre professionnelle",
+      "theme": "Finance et assurance",
+      "date": "2027-03-31",
+      "lieu": "Novotel Paris Centre Tour Eiffel, 61 quai de Grenelle, 75015 Paris",
+      "url": "https://www.forum-investir-en-afrique-lopinion.fr/",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1257,6 +1361,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Modern Endpoint Management Summit",
+      "organisateur": "Modern Endpoint Management Summit",
+      "type": "Salon",
+      "theme": "Tech et IA",
+      "date": "2027-04-14",
+      "date_fin": "2027-04-16",
+      "lieu": "Paris (lieu à confirmer)",
+      "url": "https://www.endpointsummit.com/ModernEndpointManagementSUMMIT2027",
+      "description": "Jusqu’au 16/04/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "The MarTech Summit Paris",
       "organisateur": "BEETc (The MarTech Summit)",
       "type": "Rencontre professionnelle",
@@ -1277,6 +1394,46 @@
       "lieu": "Paris Nord Villepinte, Villepinte",
       "url": "https://www.intermatconstruction.com/",
       "description": "Jusqu’au 24/04/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Future of AI (Devoteam)",
+      "organisateur": "Devoteam",
+      "type": "Rencontre professionnelle",
+      "theme": "Tech et IA",
+      "date": "2027-04-22",
+      "heure": "08:30",
+      "lieu": "Pavillon Cambon Capucines, Paris 1er",
+      "url": "https://www.futureofai.fr",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Let's Talk RH Paris (Lucca)",
+      "organisateur": "Lucca",
+      "type": "Rencontre professionnelle",
+      "theme": "RH et formation",
+      "date": "2027-04-22",
+      "heure": "09:00",
+      "fin": "11:30",
+      "lieu": "Paris (lieu à confirmer)",
+      "url": "https://www.lucca.fr/events/lets-talk-rh-paris",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Salon des Vignerons Indépendants (Baltard)",
+      "organisateur": "Vignerons Indépendants",
+      "type": "Salon",
+      "theme": "Alimentation et vins",
+      "date": "2027-04-23",
+      "date_fin": "2027-04-25",
+      "heure": "15:00",
+      "fin": "20:00",
+      "lieu": "Pavillon Baltard, 12 avenue Victor Hugo, 94130 Nogent-sur-Marne",
+      "url": "https://www.vignerons-independants.com/agenda-des-salons/baltard-2027",
+      "description": "Jusqu’au 25/04/2027. Samedi 10 h-19 h 30, dimanche 10 h-19 h",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1321,6 +1478,17 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "IDC AI Leadership Summit France",
+      "organisateur": "IDC",
+      "type": "Rencontre professionnelle",
+      "theme": "Tech et IA",
+      "date": "2027-04-28",
+      "lieu": "Hôtel des Arts et Métiers, 9 bis avenue d'Iéna, 75116 Paris",
+      "url": "https://event.idc.com/event/ai-data-summit-france_en/",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Foire de Paris",
       "organisateur": "Comexposium",
       "type": "Salon",
@@ -1342,6 +1510,19 @@
       "lieu": "UGC Ciné Cité Bercy, 2 cour Saint-Émilion, 75012 Paris",
       "url": "https://mobilemakers.fr",
       "prix": "200 € HT",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "FinTech Week & Expo",
+      "organisateur": "EU FinTech Week",
+      "type": "Rencontre professionnelle",
+      "theme": "Finance et assurance",
+      "date": "2027-05-04",
+      "date_fin": "2027-05-05",
+      "lieu": "Paris (lieu à confirmer)",
+      "url": "https://eufintechweek.com/",
+      "description": "Jusqu’au 05/05/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1400,6 +1581,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Open Source Founders Summit",
+      "organisateur": "Open Source Founders Summit",
+      "type": "Salon",
+      "theme": "Tech et IA",
+      "date": "2027-05-20",
+      "date_fin": "2027-05-21",
+      "lieu": "CityZen, Parc Floral de Paris, route de la Pyramide, 75012 Paris",
+      "url": "https://05f5.com/",
+      "description": "Jusqu’au 21/05/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Augmented, la conf (ex-La Product Conf)",
       "organisateur": "Thiga",
       "type": "Rencontre professionnelle",
@@ -1407,6 +1601,20 @@
       "date": "2027-05-25",
       "lieu": "Ground Control, 81 rue du Charolais, 75012 Paris",
       "url": "https://augmented.thiga.co/la-conf",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "NG Baguette Conf",
+      "organisateur": "NG Baguette Conf",
+      "type": "Rencontre professionnelle",
+      "theme": "Tech et IA",
+      "date": "2027-05-28",
+      "heure": "09:00",
+      "fin": "18:00",
+      "lieu": "Paris (lieu à confirmer)",
+      "url": "https://ngbaguette.angulardevs.fr/en",
+      "prix": "99 €",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1476,6 +1684,17 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Cloud Native Days France",
+      "organisateur": "Cloud Native Days",
+      "type": "Rencontre professionnelle",
+      "theme": "Tech et IA",
+      "date": "2027-06-03",
+      "lieu": "CENTQUATRE-PARIS, Paris 19e",
+      "url": "https://www.cloudnativedays.fr",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Solutions CSE Disneyland Paris",
       "organisateur": "Comexposium",
       "type": "Salon",
@@ -1497,6 +1716,19 @@
       "date_fin": "2027-06-10",
       "lieu": "Paris (lieu à confirmer)",
       "url": "https://salon-documation.com/",
+      "description": "Jusqu’au 10/06/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "SIEC, immobilier d'entreprise commercial",
+      "organisateur": "SIEC",
+      "type": "Salon",
+      "theme": "Immobilier, BTP et déco",
+      "date": "2027-06-09",
+      "date_fin": "2027-06-10",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://www.siec-online.com",
       "description": "Jusqu’au 10/06/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
@@ -1524,6 +1756,19 @@
       "date": "2027-06-17",
       "lieu": "Parc des Princes, Paris 16e",
       "url": "https://www.eluceo.fr/",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Solarplaza Summit France",
+      "organisateur": "Solarplaza",
+      "type": "Rencontre professionnelle",
+      "theme": "Énergie et climat",
+      "date": "2027-06-24",
+      "heure": "08:00",
+      "fin": "19:00",
+      "lieu": "L'Usine Té, 379 avenue du Président Wilson, 93210 Saint-Denis",
+      "url": "https://www.solarplaza.com/event/solarplaza-summit-france/",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1626,6 +1871,19 @@
       "lieu": "Paris Nord Villepinte, Villepinte",
       "url": "https://paris.japan-expo.com/fr",
       "description": "Jusqu’au 11/07/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Conférence QRS (qualité et sécurité logicielles)",
+      "organisateur": "QRS",
+      "type": "Salon",
+      "theme": "Tech et IA",
+      "date": "2027-07-20",
+      "date_fin": "2027-07-22",
+      "lieu": "Paris (lieu à confirmer)",
+      "url": "https://qrs27.techconf.org",
+      "description": "Jusqu’au 22/07/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1734,6 +1992,47 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "FranSec",
+      "organisateur": "FranSec",
+      "type": "Salon",
+      "theme": "Cybersécurité et sûreté",
+      "date": "2027-09-14",
+      "date_fin": "2027-09-15",
+      "lieu": "Paris (lieu à confirmer)",
+      "url": "https://france.cyberseries.io/",
+      "description": "Jusqu’au 15/09/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Premium Sourcing",
+      "organisateur": "Premium Sourcing",
+      "type": "Salon",
+      "theme": "Marketing, commerce et médias",
+      "date": "2027-09-15",
+      "date_fin": "2027-09-16",
+      "heure": "09:30",
+      "fin": "18:00",
+      "lieu": "Carrousel du Louvre, 99 rue de Rivoli, 75001 Paris",
+      "url": "https://www.premium-sourcing.fr",
+      "description": "Jusqu’au 16/09/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Fine Arts Paris",
+      "organisateur": "Fine Arts Paris",
+      "type": "Salon",
+      "theme": "Art et culture",
+      "date": "2027-09-18",
+      "date_fin": "2027-09-22",
+      "lieu": "Grand Palais, Paris 8e",
+      "url": "https://www.finearts-paris.com",
+      "description": "Jusqu’au 22/09/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "SILMO Paris (optique)",
       "organisateur": "SILMO",
       "type": "Salon",
@@ -1788,6 +2087,45 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Rééduca Paris",
+      "organisateur": "Rééduca",
+      "type": "Salon",
+      "theme": "Santé",
+      "date": "2027-09-30",
+      "date_fin": "2027-10-02",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e, Pavillons 5.2 et 5.3",
+      "url": "https://www.salonreeduca.com",
+      "description": "Jusqu’au 02/10/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Salon Zen",
+      "organisateur": "Salon Zen",
+      "type": "Salon",
+      "theme": "Loisirs et bien-être",
+      "date": "2027-09-30",
+      "date_fin": "2027-10-04",
+      "lieu": "Espace Champerret, Paris 17e",
+      "url": "https://www.salon-zen.fr",
+      "description": "Jusqu’au 04/10/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Tranoï (septembre)",
+      "organisateur": "Tranoï",
+      "type": "Salon",
+      "theme": "Mode, beauté et luxe",
+      "date": "2027-09-30",
+      "date_fin": "2027-10-03",
+      "lieu": "Paris (lieu à confirmer)",
+      "url": "https://www.tranoi.com",
+      "description": "Jusqu’au 03/10/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Première Classe (octobre)",
       "organisateur": "WSN",
       "type": "Salon",
@@ -1808,6 +2146,19 @@
       "date": "2027-10-05",
       "lieu": "Accor Arena, Paris 12e",
       "url": "https://big.bpifrance.fr/",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "IBS Paris, Intelligent Building Systems",
+      "organisateur": "IBS",
+      "type": "Salon",
+      "theme": "Immobilier, BTP et déco",
+      "date": "2027-10-05",
+      "date_fin": "2027-10-06",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://salon-ibs.com/",
+      "description": "Jusqu’au 06/10/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1852,6 +2203,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Salon de la Photo",
+      "organisateur": "Salon de la Photo",
+      "type": "Salon",
+      "theme": "Art et culture",
+      "date": "2027-10-07",
+      "date_fin": "2027-10-10",
+      "lieu": "Grande Halle de la Villette, Paris 19e",
+      "url": "https://www.lesalondelaphoto.com",
+      "description": "Jusqu’au 10/10/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Equip Auto Paris",
       "organisateur": "Equip Auto",
       "type": "Salon",
@@ -1891,6 +2255,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Unleash Paris",
+      "organisateur": "UNLEASH",
+      "type": "Salon",
+      "theme": "RH et formation",
+      "date": "2027-10-19",
+      "date_fin": "2027-10-21",
+      "lieu": "Paris (lieu à confirmer)",
+      "url": "https://www.unleash.ai/unleashworld/",
+      "description": "Jusqu’au 21/10/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "dotAI 2027, conférence IA pour développeurs",
       "organisateur": "dotConferences",
       "type": "Rencontre professionnelle",
@@ -1926,6 +2303,32 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Paris Audio Video Show",
+      "organisateur": "Paris Audio Video Show",
+      "type": "Salon",
+      "theme": "Loisirs et bien-être",
+      "date": "2027-10-23",
+      "date_fin": "2027-10-24",
+      "lieu": "Palais des Congrès de Paris, Paris 17e",
+      "url": "https://www.parisaudiovideoshow.com",
+      "description": "Jusqu’au 24/10/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "FIAT/IFTA World Conference",
+      "organisateur": "FIAT/IFTA",
+      "type": "Salon",
+      "theme": "Marketing, commerce et médias",
+      "date": "2027-10-26",
+      "date_fin": "2027-10-29",
+      "lieu": "Université Panthéon-Assas, Paris",
+      "url": "https://fiatifta.org/world-conference/",
+      "description": "Jusqu’au 29/10/2027. Première journée à l'INA, Bry-sur-Marne",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "FranquiShop Paris (session 2)",
       "organisateur": "FranquiShop",
       "type": "Rencontre professionnelle",
@@ -1933,6 +2336,19 @@
       "date": "2027-10-27",
       "lieu": "Paris (lieu à confirmer)",
       "url": "https://www.franquishop.com/fr/fr/ferias",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Paris Games Week",
+      "organisateur": "Paris Games Week",
+      "type": "Salon",
+      "theme": "Loisirs et bien-être",
+      "date": "2027-10-28",
+      "date_fin": "2027-10-31",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://www.parisgamesweek.com",
+      "description": "Jusqu’au 31/10/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1959,6 +2375,19 @@
       "lieu": "Paris Expo Porte de Versailles, Paris 15e",
       "url": "https://www.salon-du-chocolat.com",
       "description": "Jusqu’au 01/11/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Heavent Paris, Séminaire Expo et Affaire de Cadeaux",
+      "organisateur": "Heavent",
+      "type": "Salon",
+      "theme": "Tourisme et événementiel",
+      "date": "2027-11-02",
+      "date_fin": "2027-11-04",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://www.heavent-paris.com/",
+      "description": "Jusqu’au 04/11/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -2053,6 +2482,34 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Funéraire Paris",
+      "organisateur": "Funéraire Paris",
+      "type": "Salon",
+      "theme": "Services aux entreprises",
+      "date": "2027-11-17",
+      "date_fin": "2027-11-19",
+      "heure": "09:00",
+      "fin": "19:00",
+      "lieu": "Parc des expositions du Bourget, Le Bourget, Hall 2B",
+      "url": "https://www.salon-funeraire.com",
+      "description": "Jusqu’au 19/11/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Créations & savoir-faire",
+      "organisateur": "Créations & savoir-faire",
+      "type": "Salon",
+      "theme": "Art et culture",
+      "date": "2027-11-24",
+      "date_fin": "2027-11-28",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://www.creations-savoir-faire.com",
+      "description": "Jusqu’au 28/11/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Assurer pour le climat (L'Argus de l'assurance)",
       "organisateur": "L'Argus de l'assurance",
       "type": "Rencontre professionnelle",
@@ -2060,6 +2517,19 @@
       "date": "2027-11-25",
       "lieu": "Paris (lieu à préciser)",
       "url": "https://www.assurerpourleclimat.com/",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Esprit Meuble Paris",
+      "organisateur": "Esprit Meuble",
+      "type": "Salon",
+      "theme": "Immobilier, BTP et déco",
+      "date": "2027-11-27",
+      "date_fin": "2027-11-30",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://www.espritmeuble.com",
+      "description": "Jusqu’au 30/11/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -2110,6 +2580,19 @@
       "lieu": "Paris Nord Villepinte, Villepinte, Halls 5A et 6",
       "url": "https://www.world-nuclear-exhibition.com",
       "description": "Jusqu’au 09/12/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Renodays",
+      "organisateur": "Renodays",
+      "type": "Salon",
+      "theme": "Immobilier, BTP et déco",
+      "date": "2027-12-15",
+      "date_fin": "2027-12-16",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://www.renodays.com",
+      "description": "Jusqu’au 16/12/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     }
