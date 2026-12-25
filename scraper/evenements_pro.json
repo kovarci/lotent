@@ -740,17 +740,6 @@
       "statut_date": "officiel"
     },
     {
-      "titre": "Soirée annuelle de la CPME Paris au Sénat",
-      "organisateur": "CPME Paris",
-      "type": "Rencontre professionnelle",
-      "theme": "Entreprendre",
-      "date": "2027-02-04",
-      "lieu": "Sénat, Paris 6e",
-      "url": "https://cpmeparis.fr/event/la-grande-consultation-des-entrepreneurs-paris/",
-      "verifie_le": "2026-12-25",
-      "statut_date": "officiel"
-    },
-    {
       "titre": "Université AFCDP des DPO",
       "organisateur": "AFCDP",
       "type": "Rencontre professionnelle",
@@ -772,6 +761,33 @@
       "lieu": "Paris Expo Porte de Versailles, Paris 15e",
       "url": "https://www.congres-esthetique-spa.com/",
       "description": "Jusqu’au 08/02/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Salon Au Cœur de l'Invisible",
+      "organisateur": "Salon Au Cœur de l'Invisible",
+      "type": "Salon",
+      "theme": "Loisirs et bien-être",
+      "date": "2027-02-11",
+      "date_fin": "2027-02-14",
+      "lieu": "Espace Champerret, rue Jean-Oestreicher, 75017 Paris",
+      "url": "https://www.salonaucoeurdelinvisible.com/",
+      "description": "Jusqu’au 14/02/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Degré Zéro Paris (sans alcool)",
+      "organisateur": "Degré Zéro",
+      "type": "Rencontre professionnelle",
+      "theme": "Alimentation et vins",
+      "date": "2027-02-14",
+      "heure": "10:00",
+      "fin": "18:00",
+      "lieu": "Paris",
+      "url": "https://www.salon-degrezero.com/e/paris",
+      "description": "Réservé aux professionnels, carte de visite demandée à l'entrée",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -822,6 +838,21 @@
       "lieu": "Paris Expo Porte de Versailles, Paris 15e",
       "url": "https://www.salon-agriculture.com/",
       "description": "Jusqu’au 07/03/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Crecendo Expo",
+      "organisateur": "Crecendo Expo",
+      "type": "Salon",
+      "theme": "Mode, beauté et luxe",
+      "date": "2027-02-28",
+      "date_fin": "2027-03-01",
+      "heure": "08:30",
+      "fin": "20:00",
+      "lieu": "Espace Champerret, rue Jean-Oestreicher, 75017 Paris",
+      "url": "https://www.crecendo.fr/",
+      "description": "Jusqu’au 01/03/2027. Réservé aux professionnels. Dimanche 8 h 30-20 h, lundi 8 h 30-18 h",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -885,6 +916,19 @@
       "lieu": "Palais Brongniart, Paris 2e",
       "url": "https://www.tranoi.com/",
       "description": "Jusqu’au 07/03/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Curate Paris",
+      "organisateur": "Curate",
+      "type": "Salon",
+      "theme": "Mode, beauté et luxe",
+      "date": "2027-03-05",
+      "date_fin": "2027-03-08",
+      "lieu": "7 rue Froissart, 75003 Paris",
+      "url": "https://paris.curateic.com/",
+      "description": "Jusqu’au 08/03/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -980,6 +1024,33 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "ASD Alliance",
+      "organisateur": "ASTech Paris Region",
+      "type": "Rencontre professionnelle",
+      "theme": "Industrie et labo",
+      "date": "2027-03-11",
+      "heure": "08:30",
+      "fin": "18:00",
+      "lieu": "Salons Hoche, 9 avenue Hoche, 75008 Paris",
+      "url": "https://asd-alliance.fr",
+      "description": "Gratuit pour les donneurs d'ordres et les académiques, 300 € HT pour les start-up, 600 € HT pour les autres entreprises",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Grand Salon de la Généalogie",
+      "organisateur": "Archives & Culture",
+      "type": "Salon",
+      "theme": "Loisirs et bien-être",
+      "date": "2027-03-11",
+      "date_fin": "2027-03-13",
+      "lieu": "Mairie du 15e, Paris",
+      "url": "https://salondegenealogie.com",
+      "description": "Jusqu’au 13/03/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Les Rencontres Flotauto Paris",
       "organisateur": "Flotauto",
       "type": "Rencontre professionnelle",
@@ -1032,6 +1103,21 @@
       "lieu": "Paris Expo Porte de Versailles, Paris 15e, Pavillons 4 et 6",
       "url": "https://www.franchiseparis.com/fr-fr/infos-pratiques.html",
       "description": "Jusqu’au 15/03/2027. 9 h 30-19 h (18 h le lundi). Premier badge gratuit jusqu'au 11/02/2027, puis 15 à 34 €",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Salon Baby Paris",
+      "organisateur": "Salon Baby",
+      "type": "Salon",
+      "theme": "Loisirs et bien-être",
+      "date": "2027-03-13",
+      "date_fin": "2027-03-14",
+      "heure": "10:00",
+      "fin": "18:00",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://www.enjoyfamily.fr/salon-baby-salon-des-futurs-et-jeunes-parents/",
+      "description": "Jusqu’au 14/03/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1178,6 +1264,19 @@
       "lieu": "Espace Champerret, Paris 17e",
       "url": "https://www.vignerons-independants.com/agenda-des-salons/paris-champerret-2027",
       "description": "Jusqu’au 21/03/2027. Vendredi et samedi 10 h-20 h, dimanche 10 h-18 h",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Salon du Vintage Ultimate Luxury",
+      "organisateur": "Salon du Vintage",
+      "type": "Salon",
+      "theme": "Mode, beauté et luxe",
+      "date": "2027-03-18",
+      "date_fin": "2027-03-20",
+      "lieu": "116 rue de Turenne, 75003 Paris",
+      "url": "https://www.salonduvintage.com/",
+      "description": "Jusqu’au 20/03/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1511,6 +1610,20 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Salon International d'Art Contemporain",
+      "organisateur": "Art Shopping",
+      "type": "Salon",
+      "theme": "Art et culture",
+      "date": "2027-04-02",
+      "date_fin": "2027-04-04",
+      "lieu": "Carrousel du Louvre, 99 rue de Rivoli, 75001 Paris",
+      "url": "https://salon-artshopping-expo.com/",
+      "description": "Jusqu’au 04/04/2027. Invitation à télécharger. Le 2 avril est réservé aux invités du vernissage",
+      "prix": "Gratuit",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Upperside World Congress et Quantum Networks Summit",
       "organisateur": "Upperside Conferences",
       "type": "Salon",
@@ -1796,6 +1909,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Tech For Industry Show",
+      "organisateur": "Tech For Industry Show",
+      "type": "Salon",
+      "theme": "Industrie et labo",
+      "date": "2027-05-19",
+      "date_fin": "2027-05-20",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e, Hall 7.1",
+      "url": "https://www.techforindustryshow.com/fr",
+      "description": "Jusqu’au 20/05/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Open Source Founders Summit",
       "organisateur": "Open Source Founders Summit",
       "type": "Salon",
@@ -1923,6 +2049,31 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Breakout Expo",
+      "organisateur": "BLOCKS",
+      "type": "Salon",
+      "theme": "Entreprendre",
+      "date": "2027-06-04",
+      "date_fin": "2027-06-05",
+      "lieu": "CNIT, Paris La Défense",
+      "url": "https://www.breakoutexpo.com",
+      "description": "Jusqu’au 05/06/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Salon de l'Automobile Électrique",
+      "organisateur": "Salon de l'Automobile Électrique",
+      "type": "Rencontre professionnelle",
+      "theme": "Transport et mobilité",
+      "date": "2027-06-06",
+      "lieu": "Hippodrome Paris-Vincennes",
+      "url": "https://automobile-electrique.com",
+      "prix": "Gratuit",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Documation, Digital Workplace et i-expo",
       "organisateur": "Documation",
       "type": "Salon",
@@ -1960,6 +2111,19 @@
       "lieu": "Carrousel du Louvre, 99 rue de Rivoli, 75001 Paris",
       "url": "https://www.makeup-in-paris.com/fr",
       "description": "Jusqu’au 17/06/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Korea Expo Paris",
+      "organisateur": "Korea Expo",
+      "type": "Salon",
+      "theme": "Loisirs et bien-être",
+      "date": "2027-06-17",
+      "date_fin": "2027-06-19",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://en.france.k-expo.org/",
+      "description": "Jusqu’au 19/06/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -2510,6 +2674,20 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Salon de l'Immobilier Local",
+      "organisateur": "Salon de l'Immobilier Local",
+      "type": "Salon",
+      "theme": "Immobilier, BTP et déco",
+      "date": "2027-10-02",
+      "date_fin": "2027-10-03",
+      "lieu": "Paris Montreuil Expo, 128 rue de Paris, 93100 Montreuil",
+      "url": "https://www.simmlo.com",
+      "description": "Jusqu’au 03/10/2027",
+      "prix": "Gratuit",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "BIG, Bpifrance Inno Génération",
       "organisateur": "Bpifrance",
       "type": "Rencontre professionnelle",
@@ -2569,6 +2747,19 @@
       "date_fin": "2027-10-06",
       "lieu": "Paris Expo Porte de Versailles, Paris 15e, Pavillon 5.2",
       "url": "https://supplychain-event.com",
+      "description": "Jusqu’au 06/10/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Mobility for Business",
+      "organisateur": "Mobility for Business",
+      "type": "Salon",
+      "theme": "Tech et IA",
+      "date": "2027-10-05",
+      "date_fin": "2027-10-06",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://www.mobility-for-business.com/",
       "description": "Jusqu’au 06/10/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
