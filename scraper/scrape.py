@@ -2663,6 +2663,74 @@ def scrape_carrieres_verifiees():
     return events
 
 
+# ── Entreprises (salons, congrès et rencontres professionnels) ────────────────
+# Catégorie à part (kind="pro", masquée du fil principal, bouton
+# « 🏢 Entreprises »). Même principe que les carrières : liste vérifiée à la
+# main dans scraper/evenements_pro.json.
+
+EVENEMENTS_PRO_FILE = Path(__file__).parent / "evenements_pro.json"
+_PRO_DISCIPLINE = {
+    "Tech et IA": "Sciences", "Cybersécurité et sûreté": "Sciences", "Santé": "Sciences",
+    "Industrie et labo": "Sciences", "Énergie et climat": "Sciences", "Art et culture": "Arts & Culture",
+    "Finance et assurance": "Économie", "Entreprendre": "Économie",
+    "Marketing, commerce et médias": "Économie", "Services aux entreprises": "Économie",
+}
+
+
+def _evenement_pro_refus(x):
+    """Raison d'écarter une entrée de evenements_pro.json ("" si elle est bonne)."""
+    if not (x.get("titre") or "").strip():
+        return "titre vide"
+    if not (x.get("organisateur") or "").strip():
+        return "organisateur absent"
+    try:
+        d = date.fromisoformat(x.get("date") or "")
+        end = date.fromisoformat(x.get("date_fin") or x["date"])
+    except ValueError:
+        return "date absente ou invalide"
+    if end < d:
+        return "date de fin avant le début"
+    if not (x.get("url") or "").startswith("https://"):
+        return "lien absent ou non https"
+    if x.get("statut_date") != "officiel" or not x.get("verifie_le"):
+        return "date non vérifiée sur une page officielle"
+    return ""
+
+
+def scrape_evenements_pro():
+    """Événements vérifiés à la main dans scraper/evenements_pro.json."""
+    print("→ Entreprises · sélection vérifiée...")
+    try:
+        cfg = json.loads(EVENEMENTS_PRO_FILE.read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"   [warn] evenements_pro.json: {e}")
+        return []
+    events, seen = [], set()
+    for x in cfg.get("evenements", []):
+        why = _evenement_pro_refus(x)
+        key = (x.get("date"), slugify(x.get("titre") or ""))
+        if not why and key in seen:
+            why = "doublon"
+        if why:
+            print(f"   [warn] {x.get('titre') or '?'} : {why}")
+            continue
+        seen.add(key)
+        d = date.fromisoformat(x["date"])
+        if not in_window(d):
+            continue
+        ev = new_event(x["organisateur"], x["titre"], d, time_str=x.get("heure", ""),
+                       end_time=x.get("fin", ""), location=x.get("lieu", ""),
+                       desc=" — ".join(p for p in (x.get("type"), x.get("description")) if p),
+                       url=x["url"], source_type="entreprise")
+        ev["kind"] = "pro"
+        ev["discipline"] = _PRO_DISCIPLINE.get(x.get("theme"), "Autre")
+        if x.get("prix"):
+            ev["price"] = x["prix"]
+        events.append(ev)
+    print(f"   ✓ Total Entreprises · sélection: {len(events)} events")
+    return events
+
+
 # ── Associations étudiantes ───────────────────────────────────────────────────
 # Même principe que les carrières : scraper/associations.json liste les
 # associations suivies et les événements vérifiés à la main (celles qui ne
@@ -4378,7 +4446,7 @@ STATIC_SOURCES = [
     scrape_bernardins, scrape_academie_sciences, scrape_cite_sciences,
     scrape_sorbonne_nouvelle, scrape_paris8, scrape_nanterre,
     scrape_ijclab, scrape_in2p3_paris, scrape_observatoire, scrape_sciencesconf,
-    scrape_eightfold, scrape_carrieres_verifiees, scrape_salons_etudiant,
+    scrape_eightfold, scrape_carrieres_verifiees, scrape_evenements_pro, scrape_salons_etudiant,
     scrape_jeunes_ihedn, scrape_makesense, scrape_associations_verifiees,
     scrape_paris1, scrape_assas, scrape_paris_saclay, scrape_condorcet, scrape_iea, scrape_fmsh, scrape_quai_branly,
     scrape_hi_paris, scrape_ens_maths, scrape_prairie, scrape_item_ens, scrape_ciens, scrape_ceres,
@@ -4809,7 +4877,8 @@ def merge_cross_source(events):
         if len({e.get("institution") for e in g}) < 2:
             out.extend(g)
             continue
-        best = max(g, key=_richness)
+        # Une fiche « Entreprises » (masquée) n'absorbe jamais celle du fil principal
+        best = max(g, key=lambda e: (e.get("kind") != "pro", _richness(e)))
         others = sorted({e.get("institution") for e in g} - {best.get("institution")})
         best["also"] = sorted(set(best.get("also", [])) | set(others))
         for e in g:
@@ -4917,7 +4986,7 @@ def _merge_prefix_titles(events):
     événement par niveau ou par tarif."""
     by_date = {}
     for i, e in enumerate(events):
-        if e.get("source_type") != "luma":
+        if e.get("source_type") != "luma" and e.get("kind") != "pro":
             by_date.setdefault(e.get("date"), []).append(i)
     drop, n = set(), 0
     for idx in by_date.values():
@@ -6542,7 +6611,8 @@ SELECTIONS = [("s/cette-semaine.html", "Cette semaine"), ("s/ce-week-end.html", 
               ("s/talks-in-english.html", "Conférences en anglais"),
               ("s/soutenances-de-these.html", "Soutenances de thèse"),
               ("s/carrieres.html", "Événements carrières"),
-              ("s/salons-etudiants.html", "Salons étudiants"), ("p/", "Intervenants")]
+              ("s/salons-etudiants.html", "Salons étudiants"),
+              ("s/entreprises.html", "Événements professionnels"), ("p/", "Intervenants")]
 PAGES_CSS = OUTPUT_FILE.parent.parent / "pages.css"
 _LOGO_SVG = (LOGO_MARK.replace("__S__", "28").replace('fill="#f4f4f5"', 'fill="currentColor"')
              .replace('fill="#8CA7FF"', 'class="brand-dot"'))
@@ -7056,7 +7126,7 @@ def _speaker_groups(events):
     for e in _drop_daily_ghosts(events):
         eid = e.get("id") or ""
         if (not re.fullmatch(r"[0-9a-f]{12}", eid) or eid in seen
-                or e.get("kind") in ("carriere", "salon")):
+                or e.get("kind") in ("carriere", "salon", "pro")):
             continue
         seen.add(eid)
         for name in _person_names(e.get("speaker") or ""):
@@ -7263,6 +7333,7 @@ def write_selection_pages(events):
     theses = [e for e in side if e["kind"] == "soutenance"]
     careers = [e for e in side if e["kind"] == "carriere"]
     fairs = [e for e in side if e["kind"] == "salon"]
+    pros = [e for e in side if e["kind"] == "pro"]
     # « Cette semaine » = jusqu'à dimanche (le dimanche : jusqu'au suivant),
     # comme le filtre du site (WEEK_END dans web/src/lib.js) vers lequel la
     # page renvoie — avant, 7 jours glissants : les deux listes différaient
@@ -7340,6 +7411,12 @@ def write_selection_pages(events):
          f"alternance… Dates, horaires et lieux, entrée gratuite sur invitation.",
          "Salons d'orientation et de recrutement pour lycéens et étudiants, entrée gratuite sur invitation."
          if fairs else "", "fr"),
+        ("entreprises", "Événements professionnels à Paris", pros, "/?pros=1",
+         "Salons professionnels et congrès à Paris : l'agenda · Lotent",
+         f"{len(pros)} salons professionnels, congrès et rencontres d'entrepreneurs à Paris et en "
+         f"Île-de-France, dates vérifiées sur le site de l'organisateur.",
+         "Salons professionnels, congrès et rencontres d'entrepreneurs, dates vérifiées sur le site de l'organisateur."
+         if pros else "", "fr"),
     ]
     written = set()
     for slug, name, evts, target, title, desc, intro, lang in pages:

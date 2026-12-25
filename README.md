@@ -83,6 +83,10 @@ recrutement étudiants à Paris, façon Trackr.
   par l'API publique (`/api/events/open/list`, autorisée par leur robots.txt), filtrés Île-de-France.
 - Une recherche hebdomadaire (tâche Claude planifiée) ajoute les nouveaux événements au fichier.
 
+**Entreprises** (`kind: "pro"`, bouton « 🏢 Entreprises », `?pros=1`) : salons, congrès et rencontres
+professionnels, lus dans `scraper/evenements_pro.json`. N'y mettre que des dates lues sur la page de
+l'organisateur (`statut_date: "officiel"`, `verifie_le`) : les autres entrées sont ignorées.
+
 **Réservé aux membres** : `members: true` (Article 1 hors public « Extérieur », rencontres de membres des
 Jeunes IHEDN, phrases « réservé aux adhérents / membres only… » repérées sur toutes les sources, champ
 `"membres": true` des fichiers vérifiés) → badge 🔒 et filtre « Accès » (`?acces=public|membres`).
