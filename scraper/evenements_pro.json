@@ -33,6 +33,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Cosmet'Agora",
+      "organisateur": "Société française de cosmétologie",
+      "type": "Salon",
+      "theme": "Mode, beauté et luxe",
+      "date": "2027-01-12",
+      "date_fin": "2027-01-13",
+      "lieu": "Espace Champerret, Paris 17e",
+      "url": "https://www.viparis.com/en/news-events/events/cosmet-agora-7",
+      "description": "Jusqu’au 13/01/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Journées scientifiques du PEPR Cybersécurité",
       "organisateur": "PEPR Cybersécurité",
       "type": "Salon",
@@ -81,6 +94,19 @@
       "date_fin": "2027-01-13",
       "lieu": "Paris Expo Porte de Versailles, Paris 15e",
       "url": "https://www.museumconnections.com/",
+      "description": "Jusqu’au 13/01/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Spinexpo Paris (SpinClub, janvier)",
+      "organisateur": "Spinexpo",
+      "type": "Salon",
+      "theme": "Mode, beauté et luxe",
+      "date": "2027-01-12",
+      "date_fin": "2027-01-13",
+      "lieu": "Espace 38, Paris 3e",
+      "url": "https://www.spinexpo.com/",
       "description": "Jusqu’au 13/01/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
@@ -158,6 +184,19 @@
       "date_fin": "2027-01-17",
       "lieu": "Paris Expo Porte de Versailles, Paris 15e",
       "url": "https://www.salon-de-la-plongee.com/",
+      "description": "Jusqu’au 17/01/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Salon de l'Escalade",
+      "organisateur": "Salon de l'Escalade",
+      "type": "Salon",
+      "theme": "Loisirs et bien-être",
+      "date": "2027-01-15",
+      "date_fin": "2027-01-17",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://www.viparis.com/en/news-events/events/salon-de-l-escalade-7th-edition",
       "description": "Jusqu’au 17/01/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
@@ -247,6 +286,19 @@
       "lieu": "Paris Expo Porte de Versailles, Paris 15e",
       "url": "https://www.hyvolution.com/",
       "description": "Jusqu’au 21/01/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Les Journées OTP Paris",
+      "organisateur": "Events OTP",
+      "type": "Salon",
+      "theme": "Marketing, commerce et médias",
+      "date": "2027-01-19",
+      "date_fin": "2027-01-20",
+      "lieu": "Espace Champerret, Paris 17e",
+      "url": "https://www.viparis.com/en/news-events/events/les-journees-otp-paris-2027-1",
+      "description": "Jusqu’au 20/01/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -397,6 +449,19 @@
       "date": "2027-01-26",
       "lieu": "2 place de la Bourse, Paris 2e",
       "url": "https://www.entreprises.cci-paris-idf.fr/evenements/petit-dejeuner-startups",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Première Vision Paris (janvier)",
+      "organisateur": "Première Vision",
+      "type": "Salon",
+      "theme": "Mode, beauté et luxe",
+      "date": "2027-01-26",
+      "date_fin": "2027-01-28",
+      "lieu": "Paris Nord Villepinte, Villepinte",
+      "url": "https://www.viparis.com/en/news-events/events/premiere-vision-paris-3",
+      "description": "Jusqu’au 28/01/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -808,6 +873,21 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Foire de Chatou",
+      "organisateur": "Foire de Chatou",
+      "type": "Salon",
+      "theme": "Art et culture",
+      "date": "2027-03-05",
+      "date_fin": "2027-03-14",
+      "heure": "10:00",
+      "fin": "19:00",
+      "lieu": "Île des Impressionnistes, Chatou",
+      "url": "https://www.foiredechatou.com",
+      "description": "Jusqu’au 14/03/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Première Classe et Matter and Shape (mars)",
       "organisateur": "WSN",
       "type": "Salon",
@@ -880,6 +960,19 @@
       "lieu": "Stade de France, Saint-Denis",
       "url": "https://www.eluceo.fr/",
       "description": "Jusqu’au 11/03/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Les Rencontres Flotauto Paris",
+      "organisateur": "Flotauto",
+      "type": "Rencontre professionnelle",
+      "theme": "Transport et mobilité",
+      "date": "2027-03-11",
+      "heure": "08:30",
+      "fin": "18:30",
+      "lieu": "Parc des expositions du Bourget, Le Bourget",
+      "url": "https://rencontres.flotauto.com/en",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1095,6 +1188,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Contaminexpo",
+      "organisateur": "Contaminexpo",
+      "type": "Salon",
+      "theme": "Industrie et labo",
+      "date": "2027-03-23",
+      "date_fin": "2027-03-25",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e, Hall 5.1",
+      "url": "https://www.contaminexpo.fr",
+      "description": "Jusqu’au 25/03/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "ParisTestConf",
       "organisateur": "ParisTestConf",
       "type": "Rencontre professionnelle",
@@ -1126,6 +1232,34 @@
       "date": "2027-03-23",
       "lieu": "Parc Floral de Paris, Paris 12e",
       "url": "https://www.techinnov.events/",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "C!BRAND Paris",
+      "organisateur": "C!Brand",
+      "type": "Salon",
+      "theme": "Marketing, commerce et médias",
+      "date": "2027-03-24",
+      "date_fin": "2027-03-25",
+      "heure": "09:00",
+      "fin": "18:00",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e, Hall 5",
+      "url": "https://www.salon-cbrand.com/en/",
+      "description": "Jusqu’au 25/03/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Congrès Détergence",
+      "organisateur": "Congrès Détergence",
+      "type": "Salon",
+      "theme": "Industrie et labo",
+      "date": "2027-03-24",
+      "date_fin": "2027-03-25",
+      "lieu": "Maison de la Mécanique, Courbevoie",
+      "url": "https://www.congres-detergence.com",
+      "description": "Jusqu’au 25/03/2027. Aussi en ligne",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1348,6 +1482,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "SIIMEA (immobilier et investissement Maroc-Afrique)",
+      "organisateur": "SIIMEA",
+      "type": "Salon",
+      "theme": "Immobilier, BTP et déco",
+      "date": "2027-04-09",
+      "date_fin": "2027-04-11",
+      "lieu": "Paris (lieu à confirmer)",
+      "url": "https://siimea.com",
+      "description": "Jusqu’au 11/04/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Vapexpo France",
       "organisateur": "Vapexpo",
       "type": "Salon",
@@ -1434,6 +1581,19 @@
       "lieu": "Pavillon Baltard, 12 avenue Victor Hugo, 94130 Nogent-sur-Marne",
       "url": "https://www.vignerons-independants.com/agenda-des-salons/baltard-2027",
       "description": "Jusqu’au 25/04/2027. Samedi 10 h-19 h 30, dimanche 10 h-19 h",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Vélo in Paris",
+      "organisateur": "Vélo in Paris",
+      "type": "Salon",
+      "theme": "Transport et mobilité",
+      "date": "2027-04-23",
+      "date_fin": "2027-04-25",
+      "lieu": "Parc Floral de Paris, Paris 12e",
+      "url": "https://www.velo-in-paris.com",
+      "description": "Jusqu’au 25/04/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1760,6 +1920,17 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "ZAK World of Façades France",
+      "organisateur": "ZAK World of Façades",
+      "type": "Rencontre professionnelle",
+      "theme": "Immobilier, BTP et déco",
+      "date": "2027-06-17",
+      "lieu": "Paris (lieu à confirmer)",
+      "url": "https://zakworldoffacades.com/event/zwof-fr27",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Solarplaza Summit France",
       "organisateur": "Solarplaza",
       "type": "Rencontre professionnelle",
@@ -1806,6 +1977,19 @@
       "date": "2027-06-29",
       "lieu": "Paris (lieu à préciser)",
       "url": "https://www.insideiard.com/",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Salon Souveraineté Numérique",
+      "organisateur": "Salon Souveraineté Numérique",
+      "type": "Salon",
+      "theme": "Tech et IA",
+      "date": "2027-06-29",
+      "date_fin": "2027-06-30",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e, Hall 5",
+      "url": "https://www.salon-souverainete-numerique.com",
+      "description": "Jusqu’au 30/06/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -1884,6 +2068,32 @@
       "lieu": "Paris (lieu à confirmer)",
       "url": "https://qrs27.techconf.org",
       "description": "Jusqu’au 22/07/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "SpinClub Paris (juillet)",
+      "organisateur": "Spinexpo",
+      "type": "Salon",
+      "theme": "Mode, beauté et luxe",
+      "date": "2027-07-20",
+      "date_fin": "2027-07-21",
+      "lieu": "Espace 38, Paris 3e",
+      "url": "https://www.spinexpo.com/",
+      "description": "Jusqu’au 21/07/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "SIBCA, immobilier bas carbone",
+      "organisateur": "SIBCA",
+      "type": "Salon",
+      "theme": "Immobilier, BTP et déco",
+      "date": "2027-09-01",
+      "date_fin": "2027-09-03",
+      "lieu": "Grand Palais, 7 avenue Winston-Churchill, 75008 Paris",
+      "url": "https://www.sibca.fr",
+      "description": "Jusqu’au 03/09/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -2005,6 +2215,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Les Journées du Courtage",
+      "organisateur": "Les Journées du Courtage",
+      "type": "Salon",
+      "theme": "Finance et assurance",
+      "date": "2027-09-14",
+      "date_fin": "2027-09-15",
+      "lieu": "Palais des Congrès de Paris, Paris 17e",
+      "url": "https://www.lesjourneesducourtage.com/",
+      "description": "Jusqu’au 15/09/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Premium Sourcing",
       "organisateur": "Premium Sourcing",
       "type": "Salon",
@@ -2016,6 +2239,19 @@
       "lieu": "Carrousel du Louvre, 99 rue de Rivoli, 75001 Paris",
       "url": "https://www.premium-sourcing.fr",
       "description": "Jusqu’au 16/09/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Congrès SFME (médecine esthétique)",
+      "organisateur": "SFME",
+      "type": "Salon",
+      "theme": "Santé",
+      "date": "2027-09-17",
+      "date_fin": "2027-09-18",
+      "lieu": "Palais des Congrès de Paris, Paris 17e",
+      "url": "https://www.congres-sfme.com/fr",
+      "description": "Jusqu’au 18/09/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -2074,6 +2310,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Big Data & AI Paris",
+      "organisateur": "Big Data & AI Paris",
+      "type": "Salon",
+      "theme": "Tech et IA",
+      "date": "2027-09-29",
+      "date_fin": "2027-09-30",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e, Pavillon 4",
+      "url": "https://www.bigdataparis.com/",
+      "description": "Jusqu’au 30/09/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Parcel+Post Expo",
       "organisateur": "Parcel+Post Expo",
       "type": "Salon",
@@ -2083,6 +2332,19 @@
       "lieu": "Paris Expo Porte de Versailles, Paris 15e",
       "url": "https://www.parcelandpostexpo.com",
       "description": "Jusqu’au 30/09/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Le Printemps des études",
+      "organisateur": "Le Printemps des études",
+      "type": "Salon",
+      "theme": "Marketing, commerce et médias",
+      "date": "2027-09-30",
+      "date_fin": "2027-10-01",
+      "lieu": "Palais des Congrès de Paris, Paris 17e",
+      "url": "https://www.printemps-etudes.com/",
+      "description": "Jusqu’au 01/10/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -2135,6 +2397,19 @@
       "lieu": "Jardin des Tuileries, Paris 1er",
       "url": "https://wsn-events.com/",
       "description": "Jusqu’au 04/10/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Patiss'Art",
+      "organisateur": "Pâtiss'Art",
+      "type": "Salon",
+      "theme": "Alimentation et vins",
+      "date": "2027-10-02",
+      "date_fin": "2027-10-03",
+      "lieu": "Jardin d'Acclimatation, Paris 16e",
+      "url": "https://www.patissart.com/",
+      "description": "Jusqu’au 03/10/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -2203,6 +2478,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Les Rendez-vous de la Matière",
+      "organisateur": "FORMÆ",
+      "type": "Salon",
+      "theme": "Immobilier, BTP et déco",
+      "date": "2027-10-07",
+      "date_fin": "2027-10-08",
+      "lieu": "Carreau du Temple, Paris 3e",
+      "url": "https://www.rendezvousdelamatiere.com/fr",
+      "description": "Jusqu’au 08/10/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Salon de la Photo",
       "organisateur": "Salon de la Photo",
       "type": "Salon",
@@ -2251,6 +2539,32 @@
       "lieu": "Palais des Congrès de Paris, Paris 17e",
       "url": "https://www.produrable.com/",
       "description": "Jusqu’au 14/10/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Solar & Storage Live Paris",
+      "organisateur": "Terrapinn",
+      "type": "Salon",
+      "theme": "Énergie et climat",
+      "date": "2027-10-13",
+      "date_fin": "2027-10-14",
+      "lieu": "Parc des expositions du Bourget, Le Bourget",
+      "url": "https://www.terrapinn.com/exhibition/solar-storage-live-paris/",
+      "description": "Jusqu’au 14/10/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Forum Teratec",
+      "organisateur": "Teratec",
+      "type": "Salon",
+      "theme": "Tech et IA",
+      "date": "2027-10-19",
+      "date_fin": "2027-10-20",
+      "lieu": "Palais des Congrès de Paris, 2 place de la Porte Maillot, 75017 Paris",
+      "url": "https://forum-teratec.com/",
+      "description": "Jusqu’au 20/10/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -2442,6 +2756,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Enlit Europe",
+      "organisateur": "Enlit Europe",
+      "type": "Salon",
+      "theme": "Énergie et climat",
+      "date": "2027-11-16",
+      "date_fin": "2027-11-18",
+      "lieu": "Paris (lieu à confirmer)",
+      "url": "https://www.enlit.world/enlit-europe",
+      "description": "Jusqu’au 18/11/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Milipol Paris",
       "organisateur": "Comexposium",
       "type": "Salon",
@@ -2493,6 +2820,19 @@
       "lieu": "Parc des expositions du Bourget, Le Bourget, Hall 2B",
       "url": "https://www.salon-funeraire.com",
       "description": "Jusqu’au 19/11/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Tech for Retail",
+      "organisateur": "Tech for Retail",
+      "type": "Salon",
+      "theme": "Marketing, commerce et médias",
+      "date": "2027-11-22",
+      "date_fin": "2027-11-23",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://www.techforretail.com/",
+      "description": "Jusqu’au 23/11/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
