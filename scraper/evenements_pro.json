@@ -1006,6 +1006,21 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Barbecue Expo",
+      "organisateur": "Barbecue Expo",
+      "type": "Salon",
+      "theme": "Alimentation et vins",
+      "date": "2027-03-12",
+      "date_fin": "2027-03-14",
+      "heure": "09:30",
+      "fin": "19:00",
+      "lieu": "Parc Floral de Paris, route de la Pyramide, 75012 Paris",
+      "url": "https://www.barbecue-expo.fr/en/billetterie",
+      "description": "Jusqu’au 14/03/2027. Vendredi et samedi 9 h 30-19 h, dimanche 9 h 30-18 h",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Franchise Expo Paris",
       "organisateur": "Franchise Expo Paris",
       "type": "Salon",
@@ -1178,6 +1193,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Expozoo, Paris Animal Show",
+      "organisateur": "Paris Animal Show",
+      "type": "Salon",
+      "theme": "Loisirs et bien-être",
+      "date": "2027-03-20",
+      "date_fin": "2027-03-21",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://www.parisanimalshow.fr/fr",
+      "description": "Jusqu’au 21/03/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Access MBA Paris",
       "organisateur": "Access MBA",
       "type": "Rencontre professionnelle",
@@ -1200,6 +1228,17 @@
       "lieu": "Paris Expo Porte de Versailles, Paris 15e, Pavillon 6",
       "url": "https://www.all4customer-paris.com/",
       "description": "Jusqu’au 25/03/2027. 9 h-18 h le 23, 9 h-20 h le 24, 9 h-17 h le 25",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Congrès Petite Enfance Paris",
+      "organisateur": "Congrès Petit 1",
+      "type": "Rencontre professionnelle",
+      "theme": "Collectivités et éducation",
+      "date": "2027-03-23",
+      "lieu": "Espace Champerret, rue Jean-Oestreicher, 75017 Paris",
+      "url": "https://paris.petitenfance.net/",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
@@ -2311,6 +2350,21 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Salon des Véhicules de Loisirs",
+      "organisateur": "Salon des Véhicules de Loisirs",
+      "type": "Salon",
+      "theme": "Transport et mobilité",
+      "date": "2027-09-25",
+      "date_fin": "2027-10-03",
+      "heure": "10:00",
+      "fin": "19:00",
+      "lieu": "Parc des expositions du Bourget, Le Bourget",
+      "url": "https://salonvdl.com/",
+      "description": "Jusqu’au 03/10/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Natexpo Paris",
       "organisateur": "Natexpo",
       "type": "Salon",
@@ -2334,6 +2388,19 @@
       "date_fin": "2027-09-30",
       "lieu": "Paris Expo Porte de Versailles, Paris 15e, Pavillon 5.1",
       "url": "https://www.salon-aps.com",
+      "description": "Jusqu’au 30/09/2027",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Metal Expo",
+      "organisateur": "Metal Expo",
+      "type": "Salon",
+      "theme": "Industrie et labo",
+      "date": "2027-09-28",
+      "date_fin": "2027-09-30",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e, Pavillon 7.1",
+      "url": "https://www.metal-expo.fr",
       "description": "Jusqu’au 30/09/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
@@ -2742,6 +2809,19 @@
       "date": "2027-11-04",
       "lieu": "Paris (lieu à préciser)",
       "url": "https://prevention-sante.eventmaker.io/",
+      "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Salon de la Copropriété et de l'Habitat",
+      "organisateur": "Salon de la Copropriété et de l'Habitat",
+      "type": "Salon",
+      "theme": "Immobilier, BTP et déco",
+      "date": "2027-11-09",
+      "date_fin": "2027-11-10",
+      "lieu": "Paris Expo Porte de Versailles, Paris 15e",
+      "url": "https://copropriete-habitat.com/",
+      "description": "Jusqu’au 10/11/2027",
       "verifie_le": "2026-12-25",
       "statut_date": "officiel"
     },
