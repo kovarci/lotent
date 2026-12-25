@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1c97f17d0159@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270123T090000
 DTEND;TZID=Europe/Paris:20270123T170000
 SUMMARY:Samedi des lycéennes et lycéens
@@ -38,7 +38,7 @@ URL:https://dauphine.psl.eu/samedi-des-lyceens
 END:VEVENT
 BEGIN:VEVENT
 UID:f6a272ede57d@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270130T090000
 DTEND;TZID=Europe/Paris:20270130T173000
 SUMMARY:Journée Portes Ouvertes de l’Institut Pratique du Journalisme Da
@@ -52,7 +52,7 @@ URL:https://ipj.eu/actu/journee-portes-ouvertes-2027-30-janvier-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:1fe8d2e157ff@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270130T160000
 DTEND;TZID=Europe/Paris:20270130T200000
 SUMMARY:Découvrez le Master 2 Ingénierie juridique et fiscale du dirigean
@@ -68,7 +68,7 @@ URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/decouvr
 END:VEVENT
 BEGIN:VEVENT
 UID:c1efb09de2a4@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270201T173000
 DTEND;TZID=Europe/Paris:20270201T193000
 SUMMARY:Les Journées des Masters
@@ -81,7 +81,7 @@ URL:https://dauphine.psl.eu/journee-des-masters
 END:VEVENT
 BEGIN:VEVENT
 UID:76b0d91e71a2@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270203T150000
 DTEND;TZID=Europe/Paris:20270203T173000
 SUMMARY:Et le travail alors ?
@@ -95,7 +95,7 @@ URL:https://executive-education.dauphine.psl.eu/evenements-actualites/artic
 END:VEVENT
 BEGIN:VEVENT
 UID:c7640486a003@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:Appel à communications: 3e conférence "Propriété\, contrôle et

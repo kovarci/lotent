@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:008435d47bae@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270108T140000
 DTEND;TZID=Europe/Paris:20270108T160000
 SUMMARY:What is Artifactual Epistemology?
@@ -36,7 +36,7 @@ URL:https://www.paris-iea.fr/fr/evenements/what-is-artifactual-epistemology
 END:VEVENT
 BEGIN:VEVENT
 UID:4e57d00579eb@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270112T093000
 DTEND;TZID=Europe/Paris:20270112T123000
 SUMMARY:La grande migration des puces électroniques : comment les gouverne
@@ -50,7 +50,7 @@ URL:https://www.paris-iea.fr/fr/evenements/transplantations-geopolitiques-e
 END:VEVENT
 BEGIN:VEVENT
 UID:7df0d779b684@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270114T140000
 DTEND;TZID=Europe/Paris:20270114T163000
 SUMMARY:Rencontre de la promotion 2026 des doctorantes et doctorants Cifre 
@@ -63,7 +63,7 @@ URL:https://www.paris-iea.fr/fr/evenements/rencontre-de-la-promotion-2026-d
 END:VEVENT
 BEGIN:VEVENT
 UID:989eda094ecf@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270121T090000
 DTEND;TZID=Europe/Paris:20270121T180000
 SUMMARY:Création de richesse et conscience morale. Injonctions paradoxales
@@ -76,7 +76,7 @@ URL:https://www.paris-iea.fr/fr/evenements/creation-de-richesse-et-conscien
 END:VEVENT
 BEGIN:VEVENT
 UID:74fb7f1e01bf@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270125T173000
 DTEND;TZID=Europe/Paris:20270125T193000
 SUMMARY:Quels liens tisser dans une société fracturée ?
@@ -88,7 +88,7 @@ URL:https://www.paris-iea.fr/fr/evenements/quels-liens-tisser-dans-une-soci
 END:VEVENT
 BEGIN:VEVENT
 UID:36ff5b7bda5d@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270125T173000
 DTEND;TZID=Europe/Paris:20270125T193000
 SUMMARY:Crise de société\, crise de liens ?

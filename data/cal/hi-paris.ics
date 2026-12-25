@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3ef1aee32b6c@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270106T160000
 DTEND;TZID=Europe/Paris:20270106T170000
 SUMMARY:AI Seminar Cycle: Justin Carpentier (Inria)
@@ -41,7 +41,7 @@ URL:https://hi-paris.fr/event/ai-seminar-cycle-justin-carpentier-inria/
 END:VEVENT
 BEGIN:VEVENT
 UID:33735b360164@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270112T083000
 DTEND;TZID=Europe/Paris:20270112T121500
 SUMMARY:AI and Health: A Multidisciplinary Approach from Robotics to Neuros
@@ -61,7 +61,7 @@ URL:https://hi-paris.fr/event/ai-and-health-a-multidisciplinary-approach-fr
 END:VEVENT
 BEGIN:VEVENT
 UID:b32301b0b466@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20270414T110000
 DTEND;TZID=Europe/Paris:20270414T120000
 SUMMARY:AI Seminar Cycle: Nuria Oliver (ELLIS Alicante)

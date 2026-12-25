@@ -24,33 +24,33 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4e320735d3a8@paris-academique
-DTSTAMP:20261224T194250Z
-DTSTART;TZID=Europe/Paris:20261224T103000
-DTEND;TZID=Europe/Paris:20261224T120000
-SUMMARY:Art d'éco
-DESCRIPTION:https://www.citeco.fr/agenda/art-deco
-LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
-URL:https://www.citeco.fr/agenda/art-deco
-END:VEVENT
-BEGIN:VEVENT
-UID:8dcc75ad1c78@paris-academique
-DTSTAMP:20261224T194250Z
-DTSTART;TZID=Europe/Paris:20261224T143000
-DTEND;TZID=Europe/Paris:20261224T153000
-SUMMARY:Écogame – Les Stats en jeux
-DESCRIPTION:https://www.citeco.fr/agenda/ecogame-les-stats-en-jeux
-LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
-URL:https://www.citeco.fr/agenda/ecogame-les-stats-en-jeux
-END:VEVENT
-BEGIN:VEVENT
 UID:84bf28ecaa25@paris-academique
-DTSTAMP:20261224T194250Z
+DTSTAMP:20261225T114559Z
 DTSTART;TZID=Europe/Paris:20261229T143000
 DTEND;TZID=Europe/Paris:20261229T153000
 SUMMARY:C'est quoi la monnaie ?
 DESCRIPTION:https://www.citeco.fr/agenda/visite-guidee-monnaie
 LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
 URL:https://www.citeco.fr/agenda/visite-guidee-monnaie
+END:VEVENT
+BEGIN:VEVENT
+UID:bc4d1852abe3@paris-academique
+DTSTAMP:20261225T114559Z
+DTSTART;TZID=Europe/Paris:20261231T103000
+DTEND;TZID=Europe/Paris:20261231T120000
+SUMMARY:Art d'éco
+DESCRIPTION:https://www.citeco.fr/agenda/art-deco
+LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
+URL:https://www.citeco.fr/agenda/art-deco
+END:VEVENT
+BEGIN:VEVENT
+UID:c01c6987908a@paris-academique
+DTSTAMP:20261225T114559Z
+DTSTART;TZID=Europe/Paris:20261231T143000
+DTEND;TZID=Europe/Paris:20261231T153000
+SUMMARY:Écogame – Les Stats en jeux
+DESCRIPTION:https://www.citeco.fr/agenda/ecogame-les-stats-en-jeux
+LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
+URL:https://www.citeco.fr/agenda/ecogame-les-stats-en-jeux
 END:VEVENT
 END:VCALENDAR
