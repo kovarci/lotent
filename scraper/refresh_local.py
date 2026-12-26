@@ -76,7 +76,9 @@ LOCAL_INSTITUTIONS = {"Collège de France", MNHN, "Académie des sciences", "Jeu
                       "Musée du Louvre",
                       # délai dépassé pour le robot GitHub depuis le 02/10/2026 au soir
                       # (1 à 2 s d'ici)
-                      "Université Paris 8", "IPGP"}
+                      "Université Paris 8", "IPGP",
+                      # Relu d'ici : ses anciennes fiches (heure fausse) laissent la place
+                      "Université PSL"}
 
 
 def _luma_count(events):
@@ -119,7 +121,11 @@ def main():
                scrape.scrape_associations_verifiees, scrape.scrape_maison_poesie,
                scrape.scrape_france_digitale, scrape.scrape_petit_palais,
                scrape.scrape_smf, scrape.scrape_afgap, scrape.scrape_heinrich_heine,
-               scrape.scrape_conseil_etat, scrape.scrape_academie_agriculture):
+               scrape.scrape_conseil_etat, scrape.scrape_academie_agriculture,
+               scrape.scrape_psl, scrape.scrape_universite_ouverte, scrape.scrape_prairie,
+               scrape.scrape_france_fintech,
+               # Clé privée présente ici seulement (~/.config/lotent/openagenda.key)
+               scrape.scrape_openagenda):
         try:
             blocked += fn()
         except Exception as e:
@@ -155,7 +161,7 @@ def main():
     # Recompose : tout le reste (intact) + sources locales + Luma frais.
     others = [e for e in events
               if e.get("institution") not in LOCAL_INSTITUTIONS
-              and e.get("source_type") != "luma"]
+              and e.get("source_type") != "luma" and e.get("via") != "OpenAgenda"]
     fresh = scrape.deduplicate(scrape.finalize_events(cdf + blocked + luma))
 
     # Filet de sécurité (comme le robot) : on réunit le scrape frais avec les
@@ -164,7 +170,8 @@ def main():
     # peut donc jamais FAIRE BAISSER une source — au pire il la laisse égale
     # (sauf les anciennes versions d'événements renommés, cf. carry_forward).
     carried = scrape.carry_forward(fresh, events, lambda e: (
-        e.get("institution") in LOCAL_INSTITUTIONS or e.get("source_type") == "luma"))
+        e.get("institution") in LOCAL_INSTITUTIONS or e.get("source_type") == "luma"
+        or e.get("via") == "OpenAgenda"))
 
     # Mêmes fusions que le robot : un événement Luma tenu à Sciences Po, une
     # conférence du Collège de France aussi publiée par la Ville de Paris…

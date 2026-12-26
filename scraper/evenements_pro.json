@@ -319,6 +319,19 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Colloque Risque Pays 2027",
+      "organisateur": "Coface",
+      "type": "Rencontre professionnelle",
+      "theme": "Finance et assurance",
+      "date": "2027-01-19",
+      "heure": "14:00",
+      "fin": "18:20",
+      "lieu": "Maison de la Chimie, 28 bis rue Saint-Dominique, 75007 Paris",
+      "url": "https://www.coface.com/fr/actualites-economie-conseils-d-experts/events/colloque-risque-pays-2027",
+      "verifie_le": "2026-12-26",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "HR Technologies France",
       "organisateur": "HR Technologies France",
       "type": "Salon",
@@ -347,6 +360,32 @@
       "url": "https://www.learningtechnologiesfrance.com/",
       "description": "Jusqu’au 21/01/2027",
       "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Et si le meilleur de votre entreprise était encore à inventer ?",
+      "organisateur": "Banque Populaire Val de France",
+      "type": "Rencontre professionnelle",
+      "theme": "Entreprendre",
+      "date": "2027-01-20",
+      "heure": "18:00",
+      "lieu": "La Terrasse Discovery, Saint-Aubin (Essonne), Paris-Saclay",
+      "url": "https://www.banquepopulaire.fr/valdefrance/entreprises/la-terrasse-discovery-x/soiree-voeux-2027/",
+      "description": "Soirée de vœux pour les entreprises",
+      "verifie_le": "2026-12-26",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "L'Encéphale 2027, congrès de psychiatrie",
+      "organisateur": "L'Encéphale",
+      "type": "Salon",
+      "theme": "Santé",
+      "date": "2027-01-20",
+      "date_fin": "2027-01-22",
+      "lieu": "Palais des Congrès de Paris, 2 place de la Porte Maillot, 75017 Paris",
+      "url": "https://www.encephale.com",
+      "description": "Jusqu'au 22/01/2027. Pour les professionnels de la santé mentale",
+      "verifie_le": "2026-12-26",
       "statut_date": "officiel"
     },
     {
@@ -395,6 +434,34 @@
       "lieu": "CCI Hauts-de-Seine",
       "url": "https://www.entreprises.cci-paris-idf.fr/evenements/rdv-de-lia-agents-ia-confiez-vos-taches-repetitives-un-assistant-qui-travaille-pour-vous",
       "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "La prospective, une pratique essentielle pour décider et agir",
+      "organisateur": "emlyon business school",
+      "type": "Rencontre professionnelle",
+      "theme": "Entreprendre",
+      "date": "2027-01-21",
+      "heure": "18:30",
+      "lieu": "campus emlyon, 15 boulevard Diderot, 75012 Paris",
+      "url": "https://em-lyon.com/fr/agenda/conference-21-janvier-thomas-gauthier",
+      "description": "Conférence de Thomas Gauthier",
+      "verifie_le": "2026-12-26",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Ce qui change au 1er janvier 2027",
+      "organisateur": "HD Avocats",
+      "type": "Rencontre professionnelle",
+      "theme": "Services aux entreprises",
+      "date": "2027-01-21",
+      "heure": "08:30",
+      "fin": "10:00",
+      "lieu": "HD Avocats, 14 bis boulevard de Bellechasse, 94100 Saint-Maur-des-Fossés",
+      "url": "https://hdavocats.fr/matinales/",
+      "description": "Matinale juridique pour les dirigeants et les RH de PME et d'ETI",
+      "prix": "Gratuit sur inscription",
+      "verifie_le": "2026-12-26",
       "statut_date": "officiel"
     },
     {
@@ -741,6 +808,21 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Pacte d'associés : prévenir les conflits",
+      "organisateur": "HD Avocats",
+      "type": "Rencontre professionnelle",
+      "theme": "Services aux entreprises",
+      "date": "2027-02-04",
+      "heure": "08:30",
+      "fin": "10:00",
+      "lieu": "HD Avocats, 14 bis boulevard de Bellechasse, 94100 Saint-Maur-des-Fossés",
+      "url": "https://hdavocats.fr/matinales/",
+      "description": "Matinale juridique pour les dirigeants et les RH de PME et d'ETI",
+      "prix": "Gratuit sur inscription",
+      "verifie_le": "2026-12-26",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Congrès International Esthétique et Spa",
       "organisateur": "Les Nouvelles Esthétiques",
       "type": "Salon",
@@ -815,6 +897,34 @@
       "lieu": "Palais des Congrès de Paris, 2 place de la Porte Maillot, 75017 Paris",
       "url": "https://datacenternation.com/dcn-paris-2027/",
       "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Zoom sur l'actualité sociale des ressources humaines, février 2027",
+      "organisateur": "CCI Paris Île-de-France",
+      "type": "Rencontre professionnelle",
+      "theme": "RH et formation",
+      "date": "2027-02-23",
+      "heure": "10:00",
+      "fin": "11:00",
+      "lieu": "En ligne",
+      "url": "https://www.entreprises.cci-paris-idf.fr/webinars/zoom-sur-lactualite-sociale-des-ressources-humaines-fevrier-2027",
+      "description": "Webinaire",
+      "verifie_le": "2026-12-26",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Salon RH en ligne, février 2027",
+      "organisateur": "Salon RH",
+      "type": "Salon",
+      "theme": "RH et formation",
+      "date": "2027-02-23",
+      "date_fin": "2027-02-24",
+      "lieu": "En ligne",
+      "url": "https://www.salonrh.com/en/onlineconference/",
+      "description": "Jusqu'au 24/02/2027. Pour les professionnels des RH",
+      "prix": "Gratuit sur inscription",
+      "verifie_le": "2026-12-26",
       "statut_date": "officiel"
     },
     {
@@ -906,6 +1016,18 @@
       "url": "https://www.tranoi.com/",
       "description": "Jusqu’au 07/03/2027",
       "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Conférence de Tessa Melkonian avec La Maison du Management",
+      "organisateur": "emlyon business school",
+      "type": "Rencontre professionnelle",
+      "theme": "RH et formation",
+      "date": "2027-03-04",
+      "heure": "18:30",
+      "lieu": "campus emlyon, 15 boulevard Diderot, 75012 Paris",
+      "url": "https://em-lyon.com/fr/agenda/conference-tessa-melkonian-4-mars",
+      "verifie_le": "2026-12-26",
       "statut_date": "officiel"
     },
     {
@@ -1063,6 +1185,21 @@
       "url": "https://www.salons-du-tourisme.com/paris",
       "description": "Jusqu’au 14/03/2027",
       "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Harcèlement : réussir et sécuriser l'enquête interne",
+      "organisateur": "HD Avocats",
+      "type": "Rencontre professionnelle",
+      "theme": "Services aux entreprises",
+      "date": "2027-03-11",
+      "heure": "08:30",
+      "fin": "10:00",
+      "lieu": "HD Avocats, 14 bis boulevard de Bellechasse, 94100 Saint-Maur-des-Fossés",
+      "url": "https://hdavocats.fr/matinales/",
+      "description": "Matinale juridique pour les dirigeants et les RH de PME et d'ETI",
+      "prix": "Gratuit sur inscription",
+      "verifie_le": "2026-12-26",
       "statut_date": "officiel"
     },
     {
@@ -1281,6 +1418,20 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Zoom sur l'actualité sociale des ressources humaines, mars 2027",
+      "organisateur": "CCI Paris Île-de-France",
+      "type": "Rencontre professionnelle",
+      "theme": "RH et formation",
+      "date": "2027-03-18",
+      "heure": "10:00",
+      "fin": "11:00",
+      "lieu": "En ligne",
+      "url": "https://www.entreprises.cci-paris-idf.fr/webinars/zoom-sur-lactualite-sociale-des-ressources-humaines-mars-2027",
+      "description": "Webinaire",
+      "verifie_le": "2026-12-26",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Expozoo, Paris Animal Show",
       "organisateur": "Paris Animal Show",
       "type": "Salon",
@@ -1302,6 +1453,21 @@
       "lieu": "Paris (lieu à confirmer)",
       "url": "https://www.accessmba.com/events/region/europe",
       "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Congrès des juristes d'entreprise 2027",
+      "organisateur": "AFJE",
+      "type": "Salon",
+      "theme": "Services aux entreprises",
+      "date": "2027-03-22",
+      "date_fin": "2027-03-23",
+      "heure": "13:00",
+      "lieu": "Pullman Paris Montparnasse, 19 rue du Commandant René Mouchotte, 75014 Paris",
+      "url": "https://www.afje.org/agenda/pullman-montparnasse-19-rue-du-commandant-rene-mouchotte-75014-paris-congres-des-juristes-d-entreprise--3809",
+      "description": "Jusqu'au 23/03/2027",
+      "prix": "319 €",
+      "verifie_le": "2026-12-26",
       "statut_date": "officiel"
     },
     {
@@ -1456,6 +1622,21 @@
       "url": "https://live.symfony.com/2027-paris/",
       "description": "Jusqu’au 26/03/2027",
       "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Contrats commerciaux : les clauses qui protègent",
+      "organisateur": "HD Avocats",
+      "type": "Rencontre professionnelle",
+      "theme": "Services aux entreprises",
+      "date": "2027-03-25",
+      "heure": "08:30",
+      "fin": "10:00",
+      "lieu": "HD Avocats, 14 bis boulevard de Bellechasse, 94100 Saint-Maur-des-Fossés",
+      "url": "https://hdavocats.fr/matinales/",
+      "description": "Matinale juridique pour les dirigeants et les RH de PME et d'ETI",
+      "prix": "Gratuit sur inscription",
+      "verifie_le": "2026-12-26",
       "statut_date": "officiel"
     },
     {
@@ -1639,6 +1820,21 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Départs négociés : rupture conventionnelle et transaction",
+      "organisateur": "HD Avocats",
+      "type": "Rencontre professionnelle",
+      "theme": "Services aux entreprises",
+      "date": "2027-04-08",
+      "heure": "08:30",
+      "fin": "10:00",
+      "lieu": "HD Avocats, 14 bis boulevard de Bellechasse, 94100 Saint-Maur-des-Fossés",
+      "url": "https://hdavocats.fr/matinales/",
+      "description": "Matinale juridique pour les dirigeants et les RH de PME et d'ETI",
+      "prix": "Gratuit sur inscription",
+      "verifie_le": "2026-12-26",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "SIIMEA (immobilier et investissement Maroc-Afrique)",
       "organisateur": "SIIMEA",
       "type": "Salon",
@@ -1724,6 +1920,18 @@
       "lieu": "Paris (lieu à confirmer)",
       "url": "https://www.lucca.fr/events/lets-talk-rh-paris",
       "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Leadership interculturel, conférence de Michelle Mielly",
+      "organisateur": "emlyon business school",
+      "type": "Rencontre professionnelle",
+      "theme": "RH et formation",
+      "date": "2027-04-22",
+      "heure": "18:30",
+      "lieu": "campus emlyon, 15 boulevard Diderot, 75012 Paris",
+      "url": "https://em-lyon.com/fr/agenda/conference-22-avril-2027",
+      "verifie_le": "2026-12-26",
       "statut_date": "officiel"
     },
     {
@@ -1924,6 +2132,21 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Dirigeant : responsabilités, révocation, contrat de travail",
+      "organisateur": "HD Avocats",
+      "type": "Rencontre professionnelle",
+      "theme": "Services aux entreprises",
+      "date": "2027-05-20",
+      "heure": "08:30",
+      "fin": "10:00",
+      "lieu": "HD Avocats, 14 bis boulevard de Bellechasse, 94100 Saint-Maur-des-Fossés",
+      "url": "https://hdavocats.fr/matinales/",
+      "description": "Matinale juridique pour les dirigeants et les RH de PME et d'ETI",
+      "prix": "Gratuit sur inscription",
+      "verifie_le": "2026-12-26",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Augmented, la conf (ex-La Product Conf)",
       "organisateur": "Thiga",
       "type": "Rencontre professionnelle",
@@ -2001,6 +2224,20 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Salon RH en ligne, juin 2027",
+      "organisateur": "Salon RH",
+      "type": "Salon",
+      "theme": "RH et formation",
+      "date": "2027-06-01",
+      "date_fin": "2027-06-02",
+      "lieu": "En ligne",
+      "url": "https://www.salonrh.com/en/onlineconference/",
+      "description": "Jusqu'au 02/06/2027. Pour les professionnels des RH",
+      "prix": "Gratuit sur inscription",
+      "verifie_le": "2026-12-26",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Proof of Talk",
       "organisateur": "X Ventures",
       "type": "Salon",
@@ -2011,6 +2248,19 @@
       "url": "https://www.proofoftalk.io/",
       "description": "Jusqu’au 03/06/2027",
       "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Conférence de Nathalie Belhost",
+      "organisateur": "emlyon business school",
+      "type": "Rencontre professionnelle",
+      "theme": "RH et formation",
+      "date": "2027-06-02",
+      "heure": "18:30",
+      "lieu": "campus emlyon, 15 boulevard Diderot, 75012 Paris",
+      "url": "https://em-lyon.com/fr/agenda/conference-2-juin-2027",
+      "description": "Thème à venir",
+      "verifie_le": "2026-12-26",
       "statut_date": "officiel"
     },
     {
@@ -2139,6 +2389,21 @@
       "statut_date": "officiel"
     },
     {
+      "titre": "Bilan de jurisprudence et vos questions",
+      "organisateur": "HD Avocats",
+      "type": "Rencontre professionnelle",
+      "theme": "Services aux entreprises",
+      "date": "2027-06-17",
+      "heure": "08:30",
+      "fin": "10:00",
+      "lieu": "HD Avocats, 14 bis boulevard de Bellechasse, 94100 Saint-Maur-des-Fossés",
+      "url": "https://hdavocats.fr/matinales/",
+      "description": "Matinale juridique pour les dirigeants et les RH de PME et d'ETI",
+      "prix": "Gratuit sur inscription",
+      "verifie_le": "2026-12-26",
+      "statut_date": "officiel"
+    },
+    {
       "titre": "Solarplaza Summit France",
       "organisateur": "Solarplaza",
       "type": "Rencontre professionnelle",
@@ -2149,6 +2414,21 @@
       "lieu": "L'Usine Té, 379 avenue du Président Wilson, 93210 Saint-Denis",
       "url": "https://www.solarplaza.com/event/solarplaza-summit-france/",
       "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Client en difficulté : protéger vos créances",
+      "organisateur": "HD Avocats",
+      "type": "Rencontre professionnelle",
+      "theme": "Services aux entreprises",
+      "date": "2027-06-24",
+      "heure": "08:30",
+      "fin": "10:00",
+      "lieu": "HD Avocats, 14 bis boulevard de Bellechasse, 94100 Saint-Maur-des-Fossés",
+      "url": "https://hdavocats.fr/matinales/",
+      "description": "Matinale juridique pour les dirigeants et les RH de PME et d'ETI",
+      "prix": "Gratuit sur inscription",
+      "verifie_le": "2026-12-26",
       "statut_date": "officiel"
     },
     {
@@ -3186,6 +3466,19 @@
       "url": "https://www.trustech-event.com",
       "description": "Jusqu’au 02/12/2027",
       "verifie_le": "2026-12-25",
+      "statut_date": "officiel"
+    },
+    {
+      "titre": "Adopt AI Summit 2027",
+      "organisateur": "Artefact",
+      "type": "Salon",
+      "theme": "Tech et IA",
+      "date": "2027-11-30",
+      "date_fin": "2027-12-02",
+      "lieu": "Grand Palais, Paris 8e",
+      "url": "https://adoptai.artefact.com/",
+      "description": "Jusqu'au 02/12/2027",
+      "verifie_le": "2026-12-26",
       "statut_date": "officiel"
     },
     {

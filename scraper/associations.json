@@ -1068,18 +1068,6 @@
       "verifie_le": "2026-12-25"
     },
     {
-      "association": "L'Étudiant",
-      "titre": "Salon du Lycéen et de l'Étudiant, études supérieures (Paris)",
-      "type": "Conférence",
-      "source": "institution",
-      "date": "2027-06-19",
-      "heure": "10:00",
-      "fin": "18:00",
-      "lieu": "Espace Champerret, rue Jean-Oestreicher, 75017 Paris",
-      "url": "https://salon-cap-sur-la-rentree-paris.salon.letudiant.fr",
-      "verifie_le": "2026-12-25"
-    },
-    {
       "association": "Le Grand Continent",
       "titre": "Que sont les « Lumières sombres » ?",
       "type": "Conférence",
@@ -1371,6 +1359,100 @@
       "intervenants": "Miguel Montargès",
       "description": "Réservation obligatoire, diffusée en direct",
       "verifie_le": "2026-12-25"
+    },
+    {
+      "association": "Université Paris Cité",
+      "titre": "Mieux comprendre le paysage politique français",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-01-21",
+      "heure": "16:30",
+      "fin": "18:00",
+      "lieu": "Digital Village, 21 rue Albert Bayet, 75013 Paris",
+      "url": "https://u-paris.fr/universite-ouverte/democratie-mode-demploi/",
+      "intervenants": "Nonna Mayer",
+      "description": "Université Ouverte, cycle « Démocratie : mode d'emploi ». Sur inscription",
+      "verifie_le": "2026-12-26"
+    },
+    {
+      "association": "Université Paris Cité",
+      "titre": "Pourquoi vote-t-on… ou pourquoi ne vote-t-on plus ?",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-03-12",
+      "heure": "18:30",
+      "fin": "20:00",
+      "lieu": "Digital Village, 21 rue Albert Bayet, 75013 Paris",
+      "url": "https://u-paris.fr/universite-ouverte/democratie-mode-demploi/",
+      "intervenants": "Imane Bounouh, Vincent Tiberj",
+      "description": "Université Ouverte, cycle « Démocratie : mode d'emploi ». Sur inscription",
+      "verifie_le": "2026-12-26"
+    },
+    {
+      "association": "BPMUN",
+      "titre": "BPMUN 2027, simulation des Nations unies",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-01-09",
+      "lieu": "Université Paris-Saclay, bâtiment Henri Moissan, Orsay",
+      "url": "https://mymun.com/conferences/bpmun-2026",
+      "description": "Simulation des Nations unies. Jusqu'au 10/01/2027. Collégiens, lycéens et étudiants, 8 €",
+      "verifie_le": "2026-12-26"
+    },
+    {
+      "association": "INDMUN",
+      "titre": "INDMUN 2027, simulation des Nations unies",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-01-30",
+      "lieu": "Saint-Germain-en-Laye",
+      "url": "https://mymun.com/conferences/indmun-2027",
+      "description": "Simulation des Nations unies. Jusqu'au 31/01/2027. Pour les lycéens",
+      "verifie_le": "2026-12-26"
+    },
+    {
+      "association": "ERIBMUN",
+      "titre": "ERIBMUN 2027, simulation des Nations unies",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-03-06",
+      "lieu": "Château de Maisons-Laffitte, Maisons-Laffitte",
+      "url": "https://mymun.com/conferences/eribmun-2027",
+      "description": "Simulation des Nations unies. Jusqu'au 08/03/2027. Pour les lycéens, 145 €",
+      "verifie_le": "2026-12-26"
+    },
+    {
+      "association": "MUN Paris",
+      "titre": "MUN Paris 2027, simulation des Nations unies",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-03-24",
+      "lieu": "25 rue des Jeûneurs, 75002 Paris",
+      "url": "https://mymun.com/conferences/mun-paris-2027",
+      "description": "Simulation des Nations unies. Jusqu'au 26/03/2027. 204 €",
+      "verifie_le": "2026-12-26"
+    },
+    {
+      "association": "IMCP",
+      "titre": "IMCP 2027, simulation des Nations unies",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-04-22",
+      "lieu": "Paris",
+      "url": "https://mymun.com/conferences/imcp-2027",
+      "description": "Simulation des Nations unies. Jusqu'au 25/04/2027. Lycéens et étudiants, lieu à venir",
+      "verifie_le": "2026-12-26"
+    },
+    {
+      "association": "PIMUN",
+      "titre": "PIMUN 2027, simulation des Nations unies",
+      "type": "Conférence",
+      "source": "institution",
+      "date": "2027-05-26",
+      "lieu": "Paris",
+      "url": "https://mymun.com/conferences/pimun-2027",
+      "description": "Simulation des Nations unies. Jusqu'au 29/05/2027. Candidatures dès le 1er janvier, lieu à venir",
+      "verifie_le": "2026-12-26"
     }
   ]
 }
