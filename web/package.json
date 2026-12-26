@@ -7,6 +7,7 @@
     "build:js": "esbuild src/main.jsx --bundle --minify --jsx=automatic --define:process.env.NODE_ENV=\\\"production\\\" --outfile=../app.js",
     "build:css": "tailwindcss -i src/app.css -o ../app.css --minify",
     "watch": "concurrently \"esbuild src/main.jsx --bundle --jsx=automatic --define:process.env.NODE_ENV=\\\"development\\\" --outfile=../app.js --watch\" \"tailwindcss -i src/app.css -o ../app.css --watch\"",
+    "test": "node --test tests/*.test.mjs",
     "brand": "node scripts/brand.mjs"
   },
   "dependencies": {

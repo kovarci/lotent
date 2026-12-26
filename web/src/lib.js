@@ -100,6 +100,8 @@ export const SIDE_KINDS = {
   salon: { param: "salons", icon: "🧭", label: "btn_fairs", hint: "btn_fairs_hint", kind: "Salon" },
   pro: { param: "pros", icon: "🏢", label: "btn_pros", hint: "btn_pros_hint", kind: "Professionnel" },
 };
+// Deux espaces séparés par les onglets du haut : grand public et entreprises (?pros=1)
+export const isPro = e => e.kind === "pro";
 export const isSide = e => !!SIDE_KINDS[e.kind];
 // Réservé aux membres (adhérents, bénéficiaires, élèves d'une école…) : 🔒
 export const isMembers = e => !!e.members;
@@ -121,6 +123,36 @@ export const isEnglish = e => {
   const et = nWords(EN_W, t), ft = nWords(FR_W, t), ed = nWords(EN_W, d), fd = nWords(FR_W, d);
   const words = t.split(/\s+/).filter(w => /[a-z]{2,}/i.test(w)).length;
   return (e._en = (ft === 0 && (et >= 2 || (et >= 1 && words >= 4) || (ed >= 5 && ed > 2 * fd))) || (et >= 3 && et > 2 * ft));
+};
+// Jour d'ajout le plus récent = dernière mise à jour qui a apporté quelque chose
+export const lastAdded = list => list.reduce((m, e) => (e.added_at || "") > m ? e.added_at : m, "");
+export const NEW_WEEK = iso(addDays(today, -6));
+/* Site source : le nom de domaine de la page officielle. Rien à tenir à jour :
+   une source ajoutée au scraper apparaît d'elle-même dans le filtre. */
+const SITES = new WeakMap();
+export const siteOf = e => {
+  let s = SITES.get(e);
+  if (s === undefined) {
+    try { s = new URL(e.url).hostname.replace(/^www\./, ""); } catch (err) { s = ""; }
+    if (s === "luma.com") s = "lu.ma";
+    SITES.set(e, s);
+  }
+  return s;
+};
+// Site → nom affiché et organisateurs (pour la recherche). Un site qui sert
+// surtout un organisateur porte son nom ; un site partagé garde son adresse.
+const SITE_NAMES = { "lu.ma": "Luma", "paris.fr": "Que faire à Paris" };
+export const siteNames = list => {
+  const orgs = new Map();
+  list.forEach(e => { const s = siteOf(e); if (!s) return; if (!orgs.has(s)) orgs.set(s, new Map()); const m = orgs.get(s); m.set(e.institution, (m.get(e.institution) || 0) + 1); });
+  const out = new Map([...orgs].map(([s, m]) => {
+    const total = [...m.values()].reduce((a, b) => a + b, 0), [top, n] = [...m].sort((a, b) => b[1] - a[1])[0];
+    return [s, { name: SITE_NAMES[s] || (n / total >= .8 ? top : s), orgs: new Set(m.keys()) }];
+  }));
+  // Plusieurs sites pour un même organisateur (ENS, Dauphine…) : l'adresse les départage
+  const seen = {}; out.forEach(x => { seen[x.name] = (seen[x.name] || 0) + 1; });
+  out.forEach((x, s) => { if (seen[x.name] > 1) x.name = `${x.name} (${s})`; });
+  return out;
 };
 export const isNew = e => e.added_at && e.added_at >= NEW_CUTOFF;
 export const fmtDay = s => { const d = parse(s); return `${WD[d.getDay()]} ${d.getDate()} ${MO[d.getMonth()]}`; };
@@ -163,7 +195,7 @@ export const relTime = ts => {
 };
 
 /* ── Filtrage ──────────────────────────────────────────────────── */
-export const EMPTY_FILTERS = { when: "all", disc: new Set(), inst: new Set(), src: new Set(), theme: new Set(), fav: false, online: false, free: false, en: false, cat: new Set(), access: new Set(), q: "", place: "" };
+export const EMPTY_FILTERS = { when: "all", disc: new Set(), inst: new Set(), src: new Set(), site: new Set(), theme: new Set(), pro: false, fav: false, online: false, free: false, en: false, cat: new Set(), access: new Set(), q: "", place: "" };
 // Lieu = coordonnées arrondies (le même point de la carte) : filtre « ?lieu= »
 // ouvert depuis la bulle d'un point de la carte
 export const placeKey = e => typeof e.lat === "number" ? `${e.lat.toFixed(4)},${e.lng.toFixed(4)}` : "";
@@ -172,7 +204,11 @@ export const placeKey = e => typeof e.lat === "number" ? `${e.lat.toFixed(4)},${
 // soutenances, carrières) sont des cases d'une même liste, cumulables (« Luma
 // + Carrières »). Rien de coché : le fil normal, sans les catégories à part —
 // sauf favori ou recherche (un nom de doctorant doit rester trouvable).
+// Les événements d'entreprises ont leur propre espace (f.pro) ; seuls les
+// favoris réunissent les deux.
 export function inSource(e, f) {
+  if (!f.fav && isPro(e) !== !!f.pro) return false;
+  if (isPro(e)) return !f.src.size && !f.cat.size;
   if (f.src.size || f.cat.size) return isSide(e) ? f.cat.has(e.kind) : f.src.has(e.source_type);
   return !isSide(e) || !!f.q || f.fav;
 }
@@ -192,9 +228,12 @@ export function matches(e, f, favs) {
   if (f.when === "tonight" && !(e.date === TODAY && (e.time || "") >= "17:30")) return false;
   if (f.when === "week" && e.date > WEEK_END) return false;
   if (f.when === "weekend" && !WE.includes(e.date)) return false;
-  if (f.when === "new" && !isNew(e)) return false;
+  // newDay : jour de la dernière mise à jour (lastAdded), calculé par l'application
+  if (f.when === "new" && !(f.newDay ? e.added_at === f.newDay : isNew(e))) return false;
+  if (f.when === "newweek" && !(e.added_at >= NEW_WEEK)) return false;
   if (f.disc.size && !f.disc.has(e.discipline)) return false;
   if (f.inst.size && !f.inst.has(e.institution)) return false;
+  if (f.site.size && !f.site.has(siteOf(e))) return false;
   if (f.access.size && !f.access.has(accessOf(e))) return false;
   if (f.theme.size && !(e.luma_categories || []).some(c => f.theme.has(c))) return false;
   if (f.q) { const hay = hayOf(e); if (!f.q.split(/\s+/).every(w => hay.includes(w))) return false; }
@@ -204,18 +243,21 @@ export function matches(e, f, favs) {
 /* ── URL ⇄ état (mêmes clés que l'ancien site : les liens partagés et les
    hubs i/*.html?institution=… continuent de fonctionner) ─────────────── */
 export function filtersFromURL() {
-  const p = new URLSearchParams(location.search), f = { ...EMPTY_FILTERS, disc: new Set(), inst: new Set(), src: new Set(), theme: new Set(), access: new Set(), cat: new Set() };
+  const p = new URLSearchParams(location.search), f = { ...EMPTY_FILTERS, disc: new Set(), inst: new Set(), src: new Set(), site: new Set(), theme: new Set(), access: new Set(), cat: new Set() };
   const list = k => (p.get(k) || "").split(",").filter(Boolean);
   if (p.get("date")) f.when = p.get("date");
   list("acces").forEach(v => f.access.add(v));
   list("discipline").forEach(v => f.disc.add(v)); list("institution").forEach(v => f.inst.add(v)); list("theme").forEach(v => f.theme.add(v));
   // ?source=luma,association : plusieurs sources cochées (une seule était gardée)
   const src = p.get("source"); list("source").forEach(v => { if (v !== "all" && v !== "history") f.src.add(v); });
+  list("site").forEach(v => f.site.add(v));
   if (p.get("favoris") === "1") f.fav = true;
   if (p.get("format") === "online") f.online = true;
   if (p.get("prix") === "gratuit") f.free = true;
   if (p.get("langue") === "en") f.en = true;
   Object.entries(SIDE_KINDS).forEach(([k, s]) => { if (p.get(s.param) === "1") f.cat.add(k); });
+  // Espace Entreprises : ni sources ni catégories du grand public
+  if (f.cat.has("pro")) { f.pro = true; f.cat.clear(); f.src.clear(); }
   if (p.get("q")) f.q = norm(p.get("q"));
   if (/^-?\d+\.\d{4},-?\d+\.\d{4}$/.test(p.get("lieu") || "")) f.place = p.get("lieu");
   return { filters: f, view: p.get("vue") || "list", history: src === "history", event: p.get("event") || null, rawQ: p.get("q") || "" };
@@ -231,10 +273,12 @@ export function urlFromState({ filters: f, view, history, rawQ }) {
   if (f.en) p.set("langue", "en");
   if (f.disc.size) p.set("discipline", [...f.disc].join(","));
   if (f.inst.size) p.set("institution", [...f.inst].join(","));
+  if (f.site.size) p.set("site", [...f.site].join(","));
   if (f.theme.size) p.set("theme", [...f.theme].join(","));
   if (f.access.size) p.set("acces", [...f.access].join(","));
   if (f.fav) p.set("favoris", "1");
   if (f.place) p.set("lieu", f.place);
+  if (f.pro) p.set(SIDE_KINDS.pro.param, "1");
   f.cat.forEach(k => SIDE_KINDS[k] && p.set(SIDE_KINDS[k].param, "1"));
   const qs = p.toString(); return qs ? "?" + qs : location.pathname;
 }

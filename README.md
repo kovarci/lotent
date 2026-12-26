@@ -89,7 +89,8 @@ recrutement étudiants à Paris, façon Trackr.
   par l'API publique (`/api/events/open/list`, autorisée par leur robots.txt), filtrés Île-de-France.
 - Une recherche hebdomadaire (tâche Claude planifiée) ajoute les nouveaux événements au fichier.
 
-**Entreprises** (`kind: "pro"`, bouton « 🏢 Entreprises », `?pros=1`) : salons, congrès et rencontres
+**Entreprises** (`kind: "pro"`, onglet « Entreprises » tout en haut du site, `?pros=1`) : un agenda séparé du
+grand public (seuls les favoris réunissent les deux) : salons, congrès et rencontres
 professionnels, lus dans `scraper/evenements_pro.json`. N'y mettre que des dates lues sur la page de
 l'organisateur (`statut_date: "officiel"`, `verifie_le`) : les autres entrées sont ignorées.
 
@@ -114,8 +115,10 @@ commités à la racine : `app.js` et `app.css`. GitHub Pages ne build rien.
 - **Hero** : compteurs animés (aujourd'hui / semaine / week-end), marquee des institutions.
 - **À la une** : bento avec la sélection éditoriale de la semaine (`data/digest.json`), « Ce soir »
   et le graphique des 7 prochains jours.
-- **Filtres** : période (dont « Nouveautés » = ajoutés depuis 48 h), discipline, institution,
-  source + thèmes Luma, favoris, « En ligne ». L'état est dans l'URL (`?date=…&discipline=…`),
+- **Nouveautés** : ce que la dernière mise à jour a ajouté (`?date=new`, dernier jour d'ajout de l'espace
+  ouvert) ou les 7 derniers jours (`?date=newweek`), du plus récent au plus ancien, avec les sites d'origine.
+- **Filtres** : période, discipline, institution, source (site d'origine avec recherche, `?site=psl.eu`,
+  déduit de l'adresse de chaque événement ; type de source ; thèmes Luma), favoris, « En ligne ». L'état est dans l'URL (`?date=…&discipline=…`),
   mêmes clés que l'ancien site : les liens partagés restent valides.
 - **3 vues** : Liste (groupée par jour), Semaine (lun→dim), Carte (Leaflet + OSM).
 - **Historique** : bouton central du dock, archive chargée à la demande, filtre par mois.
@@ -134,6 +137,7 @@ commités à la racine : `app.js` et `app.css`. GitHub Pages ne build rien.
 cd web
 npm install          # une seule fois
 npm run build        # → ../app.js + ../app.css (à commiter)
+npm test             # filtres (src/lib.js), sans navigateur
 npm run watch        # rebuild à chaque modification
 ```
 
