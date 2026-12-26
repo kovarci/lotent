@@ -1,5 +1,5 @@
 /* Lotent — front. `npm run build` dans web/ produit ../app.js + ../app.css. */
-import React, { useState, useEffect, useRef, useMemo, useCallback } from "react";
+import React, { useState, useEffect, useLayoutEffect, useRef, useMemo, useCallback } from "react";
 import { createRoot } from "react-dom/client";
 import { motion, AnimatePresence, MotionConfig } from "framer-motion";
 import L from "leaflet";
@@ -272,15 +272,14 @@ function MapView({ events, onOpen, onPlace, userPos }) {
 }
 
 /* ═════════════════════ Espaces, sites sources, nouveautés ═════════════════════ */
-// Tout en haut du site : le grand public et les entreprises, chacun son agenda.
+// Interrupteur à côté de la recherche : le grand public et les entreprises, chacun son agenda.
 // De vrais liens (nouvel onglet possible) ; clic simple : bascule sans recharger.
-function SpaceTabs({ pro, counts, onChange }) {
+function SpaceSwitch({ pro, counts, onChange, className }) {
   const { t, fmtNum } = useI18n();
-  return <nav aria-label={t("space_aria")} className="border-b bg-muted/50">
-    <div className="mx-auto flex max-w-7xl px-4 sm:px-6">{[[false, "/", t("space_public"), counts.public], [true, "/?pros=1", t("space_pro"), counts.pro]].map(([v, href, label, n]) =>
-      <a key={href} href={href} aria-current={pro === v ? "page" : undefined} onClick={ev => { if (ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return; ev.preventDefault(); if (pro !== v) onChange(v); }}
-        className={cn("-mb-px flex h-11 flex-1 items-center justify-center gap-2 border-b-2 px-4 text-sm font-medium sm:flex-none", pro === v ? "border-foreground text-foreground" : "border-transparent text-muted-foreground hover:text-foreground")}>
-        {label}<span className="min-w-8 text-xs font-normal tabular-nums text-muted-foreground">{n ? fmtNum(n) : ""}</span></a>)}</div>
+  return <nav aria-label={t("space_aria")} className={cn("h-9 [@media(pointer:coarse)]:h-11 items-center rounded-lg bg-muted p-1", className)}>
+    {[[false, "/", t("space_public"), counts.public], [true, "/?pros=1", t("space_pro"), counts.pro]].map(([v, href, label, n]) =>
+      <a key={href} href={href} aria-current={pro === v ? "page" : undefined} title={n ? `${label} · ${fmtNum(n)} ${t("noun_event", { n })}` : label} onClick={ev => { if (ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return; ev.preventDefault(); if (pro !== v) onChange(v); }}
+        className={cn("inline-flex h-full flex-1 items-center justify-center whitespace-nowrap rounded-md px-3 text-sm font-medium transition-colors", pro === v ? "bg-background text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground")}>{label}</a>)}
   </nav>;
 }
 // Liste des sites lus par Lotent, avec recherche : par nom, adresse ou organisateur
@@ -453,7 +452,7 @@ function App() {
   // Basculer agenda <-> historique ajoute ou retire tout le haut de page (hero,
   // carrousel, bento) : l'ancre mesurée avant le rendu est donc périmée de ~1000px.
   // On note où aller et on scrolle une fois la nouvelle mise en page posée.
-  const pendingScroll = useRef(null);
+  const pendingScroll = useRef(null), keepAgenda = useRef(false);
   const SRC_LABEL_T = { institution: t("src_institution"), luma: t("src_luma"), association: t("src_association"), ville: t("src_ville"), amio: t("src_amio") };
 
   /* données — l'agenda arrive mois par mois (data/m/AAAA-MM.json, écrits par le
@@ -605,7 +604,7 @@ function App() {
   const nNewDay = newMode ? pool.filter(e => matches(e, { ...F, when: "new" }, favs)).length : 0, nNewWeek = newMode ? pool.filter(e => matches(e, { ...F, when: "newweek" }, favs)).length : 0;
   // Recherche sans résultat ici : l'autre espace en a peut-être
   const otherHits = filters.q && !filtered.length ? pool.filter(e => matches(e, { ...EMPTY_FILTERS, q: filters.q, pro: !filters.pro }, favs)).length : 0;
-  const switchSpace = (pro, keepQ) => { setFilters(f => ({ ...EMPTY_FILTERS, pro, when: keepQ ? "all" : f.when, q: keepQ ? f.q : "" })); if (!keepQ) setRawQ(""); setNear(false); };
+  const switchSpace = (pro, keepQ) => { keepAgenda.current = (agendaRef.current?.getBoundingClientRect().top ?? 999) < 60; setFilters(f => ({ ...EMPTY_FILTERS, pro, when: keepQ ? "all" : f.when, q: keepQ ? f.q : "" })); if (!keepQ) setRawQ(""); setNear(false); };
   const lastRun = [meta.last_workflow_run, meta.last_manual_run].filter(Boolean).sort((a, b) => new Date(b) - new Date(a))[0];
   // Carrousel et accroche du haut de page : indépendants des filtres
   const instAll = useMemo(() => { const m = {}; UPc.forEach(e => m[e.institution] = (m[e.institution] || 0) + 1); return m; }, [UPc]);
@@ -655,6 +654,10 @@ function App() {
   const activeTags = [...[...filters.disc].map(v => [discName(v), () => toggleIn("disc")(v)]), ...[...filters.inst].map(v => [v, () => toggleIn("inst")(v)]), ...[...filters.src].map(v => [SRC_LABEL_T[v], () => toggleIn("src")(v)]), ...[...filters.site].map(s => [names.get(s)?.name || s, () => toggleIn("site")(s)]), ...[...filters.access].map(v => [t(v === "membres" ? "access_members" : "access_public"), () => toggleIn("access")(v)]), ...[...filters.theme].map(v => ["Luma · " + v, () => toggleIn("theme")(v)]), ...(filters.online ? [[t("btn_online"), () => setF({ online: false })]] : []), ...(filters.free ? [[t("badge_free"), () => setF({ free: false })]] : []), ...(filters.en ? [[t("filter_en"), () => setF({ en: false })]] : []), ...[...filters.cat].map(k => [`${SIDE_KINDS[k].icon} ${t(SIDE_KINDS[k].label)}`, () => toggleIn("cat")(k)]),
     ...(filters.place ? [["📍 " + ((pool.find(e => placeKey(e) === filters.place)?.location || "").split(",")[0] || t("map_title")), () => setF({ place: "" })]] : [])];
 
+  // Bascule faite au milieu de la liste : on reprend au début de l'autre agenda
+  // (le haut de page n'a pas la même hauteur dans les deux espaces)
+  useLayoutEffect(() => { if (keepAgenda.current) { keepAgenda.current = false; agendaRef.current?.scrollIntoView(); } }, [filters.pro]);
+
   /* actions */
   const onFavRef = useRef();
   onFavRef.current = id => { toggleFav(id); notify(favs.has(id) ? t("toast_fav_removed") : t("toast_fav_added")); };
@@ -681,13 +684,14 @@ function App() {
   return <>
     <Ambient />
     <a href="#contenu" onClick={ev => { ev.preventDefault(); const m = document.getElementById("contenu"); m?.focus({ preventScroll: true }); m?.scrollIntoView(); }} className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[80] focus:rounded-md focus:border focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:font-medium">{t("skip_link")}</a>
-    <SpaceTabs pro={filters.pro} counts={spaceCounts} onChange={switchSpace} />
     <header className="sticky top-0 z-40 border-b bg-background/90 backdrop-blur supports-[backdrop-filter]:bg-background/75">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 h-14 flex items-center gap-4">
         <a href="/" className="flex shrink-0 items-center gap-2"><Logo /></a>
         <nav className="hidden lg:flex items-center gap-1 text-sm text-muted-foreground ml-2 whitespace-nowrap"><button onClick={backToAgenda} className="px-3 py-1.5 rounded-md hover:text-foreground hover:bg-accent">{t("nav_agenda")}</button><button onClick={toggleHistory} className={cn("px-3 py-1.5 rounded-md hover:text-foreground hover:bg-accent", history && "text-foreground bg-accent")}>{t("nav_history")}</button><a href="apropos.html" className="px-3 py-1.5 rounded-md hover:text-foreground hover:bg-accent">{t("nav_about")}</a><a href={PROPOSE_URL} target="_blank" rel="noopener" className="hidden xl:inline px-3 py-1.5 rounded-md hover:text-foreground hover:bg-accent">{t("nav_propose")}</a></nav>
         <div className="ml-auto flex shrink-0 items-center gap-2">
-          <button onClick={() => setCmd(true)} className="inline-flex items-center gap-2 h-9 rounded-md border bg-background px-3 text-sm text-muted-foreground shadow-sm hover:bg-accent hover:text-foreground w-10 sm:w-52 xl:w-64 justify-center sm:justify-between" aria-label={t("search_ph")}><Icon d={ICONS.search} size={15} className="sm:hidden" /><span className="hidden sm:inline">{t("search_ph")}</span><Kbd className="hidden sm:inline-flex">{SHORTCUT}</Kbd></button>
+          {/* Sous 768 px, pas la place ici : il passe au-dessus de la grande recherche */}
+          <SpaceSwitch className="hidden md:inline-flex" pro={filters.pro} counts={spaceCounts} onChange={switchSpace} />
+          <button onClick={() => setCmd(true)} className="inline-flex items-center gap-2 h-9 rounded-md border bg-background px-3 text-sm text-muted-foreground shadow-sm hover:bg-accent hover:text-foreground w-10 sm:w-52 md:w-40 xl:w-52 justify-center sm:justify-between" aria-label={t("search_ph")}><Icon d={ICONS.search} size={15} className="sm:hidden" /><span className="hidden sm:inline">{t("search_ph")}</span><Kbd className="hidden sm:inline-flex md:hidden xl:inline-flex">{SHORTCUT}</Kbd></button>
           <Button variant="outline" size="icon" onClick={toggleLang} aria-label={t("lang_aria")} className="font-semibold text-xs">{lang === "en" ? "FR" : "EN"}</Button>
           <Button variant="outline" size="icon" onClick={toggleTheme} aria-label={t("theme_aria")}><Icon d={ICONS.moon} size={16} className="dark:hidden" /><Icon d={ICONS.sun} size={16} className="hidden dark:block" /></Button>
           <MovingBorderButton href="data/calendar.ics" onClick={ev => { ev.preventDefault(); openSubscribe("data/calendar.ics"); }} className="hidden sm:inline-flex h-9">{t("subscribe")}</MovingBorderButton>
@@ -699,6 +703,7 @@ function App() {
         <BlurFade inView={false}><div className="inline-flex items-center gap-1.5 rounded-full border bg-background/60 px-4 py-1 text-sm shadow-sm"><Icon d={ICONS.history} size={13} />{t("history_kicker")}</div></BlurFade>
         <BlurFade inView={false} delay={.1}><h1 className="mt-6 text-3xl sm:text-5xl font-bold tracking-tight [text-wrap:balance] max-w-3xl mx-auto leading-[1.05]">{t("history_title")}</h1></BlurFade>
         <BlurFade inView={false} delay={.2}><p className="mt-4 text-lg text-muted-foreground max-w-xl mx-auto [text-wrap:balance]">{archive ? t("history_lede", { n: archive.length }) : t("history_loading")}</p></BlurFade>
+        <SpaceSwitch className="mx-auto mt-6 flex max-w-xl md:hidden" pro={filters.pro} counts={spaceCounts} onChange={switchSpace} />
       </section> : <>
       {/* overflow-x-clip : le halo (thème sombre) dépassait à droite sur téléphone → défilement latéral */}
       <section className="pt-12 pb-8 sm:pt-16">
@@ -708,7 +713,8 @@ function App() {
             tenait sur une ligne, la phrase sur quatre (téléphone) — toute la page sautait de 84 px
             à l'arrivée des données (CLS 0,43, « mauvais » pour Google) */}
           {t(filters.pro ? "hero_lede_pro" : "hero_lede", events ? { n: Object.keys(instAll).length, f: UPc.filter(isFree).length } : { n: "…", f: "…" })}</p>
-        <button onClick={() => setCmd(true)} className="mt-8 flex h-12 w-full max-w-xl items-center gap-3 rounded-lg border bg-card px-4 text-left text-muted-foreground hover:border-foreground/40" aria-label={t("search_ph")}>
+        <SpaceSwitch className="mt-8 flex max-w-xl md:hidden" pro={filters.pro} counts={spaceCounts} onChange={switchSpace} />
+        <button onClick={() => setCmd(true)} className="mt-3 md:mt-8 flex h-12 w-full max-w-xl items-center gap-3 rounded-lg border bg-card px-4 text-left text-muted-foreground hover:border-foreground/40" aria-label={t("search_ph")}>
           <Icon d={ICONS.search} size={17} /><span className="flex-1 truncate">{t("hero_search")}</span><Kbd className="hidden sm:inline-flex">{SHORTCUT}</Kbd></button>
         <nav className="mt-4 flex flex-wrap gap-2 text-sm">
           {[[nToday, t("stat_today"), "today"], [nWeek, t("stat_week"), "week"], [nWe, t("stat_weekend"), "weekend"], ...(nNew ? [[nNew, t("tab_new"), "new"]] : [])].filter(([n]) => n || !filters.pro).map(([n, l, w]) => <button key={w} onClick={() => { setHistory(false); setF({ when: w }); goAgenda(); }} className="inline-flex h-11 items-center gap-1.5 rounded-lg border px-3.5 hover:bg-accent sm:h-9"><span className="first-letter:uppercase">{l}</span> <span className="tabular-nums text-muted-foreground">{Intl.NumberFormat(lang === "en" ? "en-US" : "fr-FR").format(n)}</span></button>)}

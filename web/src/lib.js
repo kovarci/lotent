@@ -100,7 +100,7 @@ export const SIDE_KINDS = {
   salon: { param: "salons", icon: "🧭", label: "btn_fairs", hint: "btn_fairs_hint", kind: "Salon" },
   pro: { param: "pros", icon: "🏢", label: "btn_pros", hint: "btn_pros_hint", kind: "Professionnel" },
 };
-// Deux espaces séparés par les onglets du haut : grand public et entreprises (?pros=1)
+// Deux espaces séparés par l'interrupteur du haut : grand public et entreprises (?pros=1)
 export const isPro = e => e.kind === "pro";
 export const isSide = e => !!SIDE_KINDS[e.kind];
 // Réservé aux membres (adhérents, bénéficiaires, élèves d'une école…) : 🔒
