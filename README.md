@@ -91,7 +91,7 @@ recrutement étudiants à Paris, façon Trackr.
   par l'API publique (`/api/events/open/list`, autorisée par leur robots.txt), filtrés Île-de-France.
 - Une recherche hebdomadaire (tâche Claude planifiée) ajoute les nouveaux événements au fichier.
 
-**Entreprises** (`kind: "pro"`, onglet « Entreprises » tout en haut du site, `?pros=1`) : un agenda séparé du
+**Entreprises** (`kind: "pro"`, interrupteur « Grand public / Entreprises » à côté de la recherche, `?pros=1`) : un agenda séparé du
 grand public (seuls les favoris réunissent les deux) : salons, congrès et rencontres
 professionnels, lus dans `scraper/evenements_pro.json`. N'y mettre que des dates lues sur la page de
 l'organisateur (`statut_date: "officiel"`, `verifie_le`) : les autres entrées sont ignorées.
