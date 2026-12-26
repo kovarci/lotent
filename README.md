@@ -28,7 +28,7 @@ pour un dépôt public. Le domaine `lotent.fr` est branché via le fichier `CNAM
 | Institut Henri Poincaré             | API Indico (catégorie 107)           | Institution    |
 | Collège de France                   | requests + headers navigateur        | Institution    |
 | Paris School of Economics           | scraping HTML paginé                 | Institution    |
-| Université PSL                      | scraping HTML paginé                 | Institution    |
+| Université PSL                      | cartes HTML paginées                 | Institution    |
 | EHESS                               | parseur dédié (Playwright)           | Institution    |
 | Sciences Po                         | scraping HTML paginé                 | Institution    |
 | ENS Paris                           | scraping HTML paginé                 | Institution    |
@@ -71,6 +71,8 @@ pour un dépôt public. Le domaine `lotent.fr` est branché via le fichier `CNAM
 | Maison Heinrich Heine, Académie d'agriculture | cartes HTML, heure sur la fiche | Institution |
 | Conseil d'État                      | une page, date sans année            | Institution    |
 | France Digitale, AFGAP              | cartes HTML (vue Entreprises)        | Entreprises    |
+| France FinTech                      | API The Events Calendar              | Entreprises    |
+| OpenAgenda (9 agendas franciliens)  | API officielle, clé privée (`~/.config/lotent/openagenda.key`) | Institution |
 | Luma (Paris + 8 pages thématiques)  | interception des appels JSON         | Plateforme     |
 | Article 1                           | capture remoting Salesforce          | Association    |
 | Sciences et Cultures / Citoy.ENS    | Linktree → Framaforms (date dans l'URL) | Association |

@@ -1768,12 +1768,43 @@ def scrape_pse(browser=None):
     return evs
 
 
-def scrape_psl(browser):
-    return scrape_paginated(browser, "Université PSL", [
-        ("https://psl.eu/agenda",
-         "Université PSL, 60 rue Mazarine, Paris 6e",
-         "https://psl.eu"),
-    ], max_pages=15)
+def scrape_psl():
+    """Agenda PSL (nouveau site, fin 2026). L'attribut datetime finit par
+    « +00:00 » mais porte l'heure de Paris : on la lit telle quelle. Liste du
+    plus lointain au plus ancien ; 1re carte de chaque page = mise en avant."""
+    print("→ Université PSL...")
+    events, seen = [], set()
+    for page in range(1, 16):
+        new = 0
+        for c in _soup(f"https://www.psl.eu/agenda-psl/?_pagination={page}").select("article.crd--event"):
+            a, start = c.select_one(".crd__title a[href]"), c.select_one(".event-dates__start[datetime]")
+            title = clean_text(a.get_text(" ")) if a else ""
+            if not title or not start or a["href"] in seen or re.match(r"event de test\b", title, re.I):
+                continue
+            dt = datetime.fromisoformat(start["datetime"][:19])
+            if not in_window(dt.date()):
+                continue
+            seen.add(a["href"])
+            new += 1
+            hours = c.select_one(".event-hours")
+            st, en = _times(hours.get_text(" ")) if hours else ("", "")
+            stop = c.select_one(".event-hours__end[datetime]") or c.select_one(".event-dates__end[datetime]")
+            last = date.fromisoformat(stop["datetime"][:10]) if stop else dt.date()
+            tags = [clean_text(li.get_text(" ")) for li in c.select(".crd__tags li")]
+            venue = c.select_one(".event-venue__text")
+            place = clean_text(venue.get_text(" ")) if venue else ""
+            if not place:
+                place = "En ligne" if "Live" in tags or re.search(r"webinaire", title, re.I) else "Université PSL, Paris"
+            elif not _IDF_RE.search(place):
+                place += ", Paris"
+            multi = last > dt.date()
+            events.append(new_event(
+                "Université PSL", title, dt.date(), time_str=st, end_time="" if multi else en, location=place,
+                desc=" · ".join(tags + ([f"Jusqu'au {last:%d/%m/%Y}"] if multi else [])), url=a["href"]))
+        if not new:
+            break
+    print(f"   ✓ Total Université PSL: {len(events)} events")
+    return events
 
 
 # ── Sources « cartes » (HTML statique, sans navigateur) ───────────────────────
@@ -3020,15 +3051,16 @@ _SHORTCODE = re.compile(r"\[/?[a-z][a-z0-9_]*(?:\s[^\]]*)?\]")
 
 
 def scrape_tribe(name, base, location, *, drop=None, source_type="institution",
-                 default_kind="Séminaire", discipline=None, speaker_titles=True):
+                 default_kind="Séminaire", discipline=None, speaker_titles=True, category="", headers=HEADERS):
     """Agenda WordPress « The Events Calendar » : son API REST publique
     (/wp-json/tribe/events/v1) rend dates, lieux et descriptions propres."""
     print(f"→ {name}...")
     events = []
     url = (f"{base}/wp-json/tribe/events/v1/events?per_page=50"
-           f"&start_date={TODAY.isoformat()}&end_date={HORIZON.isoformat()}")
+           f"&start_date={TODAY.isoformat()}&end_date={HORIZON.isoformat()}"
+           + (f"&categories={category}" if category else ""))
     for _ in range(10):
-        r = requests.get(url, headers=HEADERS, timeout=35)
+        r = requests.get(url, headers=headers, timeout=35)
         r.raise_for_status()
         data = r.json()
         for it in data.get("events", []):
@@ -3081,6 +3113,22 @@ def scrape_hi_paris():
                         "Institut Polytechnique de Paris, Palaiseau")
 
 
+def scrape_france_fintech():
+    """Rendez-vous de France FinTech (kind="pro"). Seulement « Nos événements » :
+    le reste relaie d'autres organisateurs."""
+    events = scrape_tribe("France FinTech", "https://francefintech.org", "Paris", source_type="entreprise",
+                          discipline="Économie", speaker_titles=False, category="nos-evenements",
+                          # Le site coupe la connexion au faux Chrome de HEADERS
+                          headers={"User-Agent": "Lotent (+https://lotent.fr)"})
+    for ev in events:
+        ev["title"] = re.sub(r"^\[France FinTech\]\s*", "", ev["title"])
+        ev["location"] = re.sub(r"^En ligne, Paris$", "En ligne", ev["location"])
+        ev["kind"] = "pro"
+        if "Club Métier" in ev["title"]:      # « réservé aux membres », souvent au-delà du texte gardé
+            ev["members"] = True
+    return events
+
+
 def scrape_ens_maths():
     # Département de mathématiques de l'ENS : colloquium, séminaires, « Maths + IA »
     return scrape_tribe("ENS Paris", "https://www.math.ens.psl.eu",
@@ -3088,7 +3136,7 @@ def scrape_ens_maths():
                         default_kind="Séminaire de mathématiques", discipline="Mathématiques")
 
 
-_PRAIRIE_SKIP = re.compile(r"formation qualifiante", re.I)
+_PRAIRIE_PRO = re.compile(r"formation qualifiante", re.I)   # pour les professionnels : vue Entreprises
 
 
 def scrape_prairie():
@@ -3103,7 +3151,7 @@ def scrape_prairie():
         dt = parse_date(" ".join(parts[:3])) if len(parts) >= 3 else None
         t_el = c.select_one("h2, h3, .wp-block-post-title")
         title = clean_text(t_el.get_text(" ")) if t_el else ""
-        if not dt or not title or not in_window(dt.date()) or _PRAIRIE_SKIP.search(title):
+        if not dt or not title or not in_window(dt.date()):
             continue
         a = t_el.find("a", href=True) or t_el.find_parent("a", href=True)
         lines = [clean_text(x) for x in c.stripped_strings]
@@ -3114,6 +3162,8 @@ def scrape_prairie():
             "PR[AI]RIE", title, dt.date(), url=make_absolute(a["href"], base) if a else f"{base}/agenda/",
             location=_where_or(place, "PR[AI]RIE-PSAI, Paris"),
             desc=" · ".join(x for x in lines[len(parts):] if x not in (title, place, ","))[:200]))
+        if _PRAIRIE_PRO.search(title):
+            events[-1]["kind"] = "pro"
     print(f"   ✓ Total PR[AI]RIE: {len(events)} events")
     return events
 
@@ -3770,9 +3820,15 @@ def scrape_universite_ouverte():
         body = art.get_text(" ", strip=True)
         head = body.split(clean_text(a.get_text(" ")), 1)[-1]
         # 1re date du chapeau, en sautant la date de publication (« 16 septembre 2026 | »)
-        head = re.sub(r"^\s*\d{1,2}\s+\S+\s+20\d\d", "", head)
+        pub = re.match(r"\s*\d{1,2}\s+\S+\s+20\d\d", head)
+        head = head[pub.end():] if pub else head
         dm = _DAY_MONTH_RE.search(head)
         d = _day_month_to_date(dm.group(1), dm.group(2)) if dm else None
+        # Jour sans année : le premier qui suit la publication (un article de
+        # novembre 2026 annonçait son « 7 décembre » passé pour 2027)
+        published = parse_french_date_text(pub.group(0)) if pub else None
+        if d and published and (d - published).days >= 365:
+            continue
         if not d or not in_window(d):
             continue
         tm = re.search(r"\b(?:à|de)\s*(\d{1,2})\s*h\s*(\d{2})?", head[dm.start():dm.start() + 80])
@@ -4496,6 +4552,95 @@ def scrape_afgap():
     return events
 
 
+# ── OpenAgenda (API officielle, clé gratuite) ─────────────────────────────────
+# Agendas publics sous Licence Ouverte 2.0 : réutilisables en citant la source.
+# La clé reste hors du dépôt (public) : fichier privé sur la machine qui lance
+# la maj, ou variable OPENAGENDA_KEY. Sans elle, la source est ignorée.
+OPENAGENDA_KEY_FILE = Path.home() / ".config" / "lotent" / "openagenda.key"
+OPENAGENDA_AGENDAS = {     # adresse de l'agenda sur openagenda.com → organisateur affiché
+    "universite-paris-saclay": "Université Paris-Saclay",
+    "upsaclay-recherche": "Université Paris-Saclay",
+    "universite-paris-nanterre": "Université Paris Nanterre",
+    "cite-des-sciences": "Cité des sciences",
+    "palais-de-la-decouverte": "Palais de la découverte",
+    "ficepparis": "FICEP",
+    "europe-direct-paris": "Maison de l'Europe de Paris",
+    "centre-culturel-canadien": "Centre culturel canadien",
+    "caue75": "CAUE de Paris",
+}
+_OA_TALK = re.compile(r"conf[ée]rence|d[ée]bat|rencontre|table[- ]ronde|colloque|s[ée]minaire|forum|masterclass|"
+                      r"journ[ée]e d['’][ée]tudes?|cours public|webinaire|portes ouvertes", re.I)
+
+
+def _openagenda_key():
+    key = os.environ.get("OPENAGENDA_KEY", "")
+    if not key and OPENAGENDA_KEY_FILE.exists():
+        key = OPENAGENDA_KEY_FILE.read_text(encoding="utf-8")
+    return key.strip()
+
+
+def scrape_openagenda():
+    print("→ OpenAgenda...")
+    key = _openagenda_key()
+    if not key:
+        print("   clé absente : source ignorée")
+        return []
+    api, headers = "https://api.openagenda.com/v2/agendas", {**HEADERS, "key": key}
+
+    def get(url, params):
+        r = requests.get(url, headers=headers, params=params, timeout=35)
+        r.raise_for_status()
+        return r.json()
+
+    uids = {a["slug"]: a["uid"] for a in
+            get(api, {"slug[]": list(OPENAGENDA_AGENDAS), "size": 100}).get("agendas", [])}
+    events = []
+    for slug, name in OPENAGENDA_AGENDAS.items():
+        if slug not in uids:
+            print(f"   [warn] agenda introuvable : {slug}")
+            continue
+        params = {"relative[]": ["current", "upcoming"], "monolingual": "fr", "detailed": 1, "size": 300}
+        for _ in range(10):
+            try:
+                data = get(f"{api}/{uids[slug]}/events", params)
+            except Exception as e:
+                print(f"   [warn] {slug} : {type(e).__name__}")
+                break
+            events += [ev for x in data.get("events", []) if (ev := _openagenda_event(x, slug, name))]
+            if not data.get("after"):
+                break
+            params["after[]"] = data["after"]
+    print(f"   ✓ Total OpenAgenda: {len(events)} events")
+    return events
+
+
+def _openagenda_event(x, slug, name):
+    title, desc = clean_text(x.get("title")), clean_text(x.get("description"))
+    words = f"{title} {' '.join(x.get('keywords') or [])}"
+    if (not title or not _OA_TALK.search(words) or _OFF_TOPIC.search(title) or _QFAP_SKIP.search(title)
+            or x.get("status") in (4, 6)):           # reporté, annulé
+        return None
+    # Prochaine séance ; le passage du lendemain prendra la suivante
+    begin, end = next(((b, parse_date(t.get("end"))) for t in x.get("timings") or []
+                       if (b := parse_date(t.get("begin"))) and in_window(b.date())), (None, None))
+    if not begin:
+        return None
+    loc = x.get("location") or {}
+    if x.get("attendanceMode") == 2:
+        where = "En ligne"
+    else:
+        where = ", ".join(p for p in (clean_text(loc.get("name")), clean_text(loc.get("address"))) if p)
+        region = loc.get("adminLevel1") or loc.get("region")
+        if region != "Île-de-France" and (region or not _IDF_RE.search(f"{where} {loc.get('city') or ''}")):
+            return None
+    ev = new_event(name, title, begin.date(), time_str=begin.strftime("%H:%M"),
+                   end_time=end.strftime("%H:%M") if end and end.date() == begin.date() else "",
+                   location=where, desc=f"{desc[:340]} (source : OpenAgenda)".strip(),
+                   url=f"https://openagenda.com/{slug}/events/{x.get('slug')}")
+    ev["via"] = "OpenAgenda"
+    return ev
+
+
 # ── Mon Île de Sciences (Région Île-de-France) ─────────────────────────────────
 # Agenda régional de la culture scientifique : une application Angular, mais
 # son API publique rend tout en JSON — la liste paginée (15 par page), puis une
@@ -4692,6 +4837,7 @@ STATIC_SOURCES = [
     scrape_academie_medecine, scrape_aibl, scrape_mines, scrape_musee_homme, scrape_ined, scrape_maison_poesie,
     scrape_petit_palais, scrape_smf, scrape_afgap,
     scrape_heinrich_heine, scrape_conseil_etat, scrape_academie_agriculture,
+    scrape_psl, scrape_france_fintech, scrape_openagenda,
     scrape_amio,
     # En dernier : ses doublons de Paris-Saclay passent après la source directe
     scrape_mon_ile_de_sciences,
@@ -6006,6 +6152,8 @@ def _free_likely(ev):
     et forums de recrutement compris)."""
     if _is_free(ev):
         return True
+    if ev.get("kind") == "pro" or re.match(r"cours du soir\b", ev.get("title", ""), re.I):
+        return False
     return not ev.get("price") and (ev.get("institution") in _FREE_BY_DEFAULT
                                     or ev.get("kind") in ("soutenance", "carriere", "salon"))
 
@@ -8233,6 +8381,13 @@ _NEWS_URL = re.compile(r"//www\.cnam\.fr/actualites/(?!.*agenda)")
 _LONE_SURROGATE = re.compile("[\\ud800-\\udfff]")
 
 
+# Publiés par erreur, puis reportés d'un passage à l'autre : rencontres 2026 de
+# l'Université Ouverte datées de 2027, salons de L'Étudiant en double, et chez
+# PSL un cycle lu à sa date de fin et une fiche supprimée.
+_WITHDRAWN = {"3fdaecd1590e", "c0823fcd652c", "ceb3dcd01d79", "f3d008baa9a6", "7ac517858d91", "909522bd3220",
+              "7f6acabe49f4", "9ec4322d87b1"}
+
+
 def finalize_events(events):
     """Règles communes au robot (main) et à la maj locale (refresh_local.py),
     appliquées à toutes les sources, événements reportés compris."""
@@ -8243,6 +8398,9 @@ def finalize_events(events):
         for k, v in e.items():
             if isinstance(v, str) and _LONE_SURROGATE.search(v):
                 e[k] = v.encode("utf-16", "surrogatepass").decode("utf-16", "ignore")
+    # Ancien agenda de PSL (psl.eu/agenda/…) : ses fiches n'existent plus
+    events = [e for e in events if e.get("id") not in _WITHDRAWN
+              and not (e.get("url") or "").startswith("https://psl.eu/agenda/")]
     # Titres parasites (menus lus comme événements)
     events = [e for e in events if not is_junk_title(e.get("title", ""))]
     # « [Reporté] Atelier… », « Meetup 5 (POSTPONED) », « [SÉANCE REPORTÉE] »
@@ -8777,7 +8935,7 @@ def main():
         try:
             for fn in [scrape_college_de_france, scrape_ehess, scrape_ens,
                        scrape_sciences_po, scrape_sorbonne, scrape_dauphine,
-                       scrape_pse, scrape_psl, scrape_luma, scrape_article1]:
+                       scrape_pse, scrape_luma, scrape_article1]:
                 try:
                     all_events.extend(fn(browser))
                 except Exception as e:
