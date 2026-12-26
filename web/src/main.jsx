@@ -3,7 +3,7 @@ import React, { useState, useEffect, useRef, useMemo, useCallback } from "react"
 import { createRoot } from "react-dom/client";
 import { motion, AnimatePresence, MotionConfig } from "framer-motion";
 import L from "leaflet";
-import { SITE, REPO, PROPOSE_URL, DISC, MAIN_INST, TODAY, TOMORROW, WEEK_END, WE, today, parisISO, iso, parse, addDays, norm, splitSpeakers, speaksAt, cn, dc, kindOf, SIDE_KINDS, isSide, isMembers, accessOf, titleOf, isFree, isOnline, isEnglish, isNew, when, thumb, haversine, fmtDist, slugify, escHtml, safeUrl, EMPTY_FILTERS, inSource, matches, placeKey, filtersFromURL, urlFromState, buildIcs, download, googleCalUrl, store, SHORTCUT } from "./lib.js";
+import { SITE, REPO, PROPOSE_URL, DISC, MAIN_INST, TODAY, TOMORROW, WEEK_END, WE, today, parisISO, iso, parse, addDays, norm, splitSpeakers, speaksAt, cn, dc, kindOf, SIDE_KINDS, isSide, isMembers, accessOf, titleOf, isFree, isOnline, isEnglish, isNew, when, thumb, haversine, fmtDist, slugify, escHtml, safeUrl, EMPTY_FILTERS, inSource, isPro, siteOf, siteNames, lastAdded, NEW_WEEK, matches, placeKey, filtersFromURL, urlFromState, buildIcs, download, googleCalUrl, store, SHORTCUT } from "./lib.js";
 import { Marquee, BlurFade, DotPattern, BentoGrid, BentoCard, Dock, DockIcon, DockSep, HoverEffect, MovingBorderButton, Ambient, Button, LinkButton, Badge, Kbd, Tabs, Popover, CheckList, Icon, ICONS, useFocusTrap, Arr } from "./ui.jsx";
 import { LangProvider, useI18n } from "./i18n.jsx";
 import { CommandDialog } from "./palette.jsx";
@@ -42,8 +42,8 @@ const openIn = (e, onOpen) => ev => {
   if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
   ev.preventDefault(); onOpen(e);
 };
-const EventCard = React.memo(function EventCard({ e, fav, onFav, onOpen, distance, past }) {
-  const { t, discName, locName } = useI18n();
+const EventCard = React.memo(function EventCard({ e, fav, onFav, onOpen, distance, past, showDate }) {
+  const { t, discName, locName, fmtShort } = useI18n();
   const act = () => onOpen(e);
   // Le titre est le bouton de la carte (Tab puis Entrée) et sa zone cliquable
   // (::after) couvre toute la carte : pas de bouton étoile imbriqué dans un
@@ -53,8 +53,8 @@ const EventCard = React.memo(function EventCard({ e, fav, onFav, onOpen, distanc
     <button onClick={ev => { ev.stopPropagation(); onFav(e.id); }} aria-label={t("favori")} aria-pressed={fav} className={cn("absolute top-2.5 right-2.5 z-10 inline-flex h-8 w-8 [@media(pointer:coarse)]:h-11 [@media(pointer:coarse)]:w-11 items-center justify-center rounded-md bg-background/90 shadow-sm transition", fav ? "text-amber-600 dark:text-amber-400" : "text-muted-foreground opacity-0 group-hover:opacity-100 group-has-[:focus-visible]:opacity-100 focus-visible:opacity-100 [@media(hover:none)]:opacity-100 hover:text-foreground")}>{fav ? "★" : "☆"}</button>
     <Cover e={e} compact={!e.image} className={e.image ? "aspect-[16/10]" : "min-h-[6.5rem]"} />
     <div className="p-4 flex flex-col gap-1.5 flex-1">
-      <div className="flex items-center gap-2 text-xs text-muted-foreground"><span className="h-2 w-2 rounded-full shrink-0" style={{ background: dc(e) }} /><span className="tabular-nums font-medium text-foreground whitespace-nowrap">{e.time ? `${e.time}${e.end_time ? " – " + e.end_time : ""}` : t("time_tbd")}</span><span className="truncate min-w-0">· {discName(e.discipline)}</span>
-        {distance !== undefined ? <Badge className="ml-auto shrink-0 tabular-nums">{fmtDist(distance)}</Badge> : isNew(e) && !past ? <Badge className="ml-auto shrink-0 border-sky-500/30 text-sky-700 dark:text-sky-400">{t("badge_new")}</Badge> : isFree(e) ? <Badge className="ml-auto shrink-0 border-emerald-500/30 text-emerald-700 dark:text-emerald-400">{t("badge_free")}</Badge> : null}</div>
+      <div className="flex items-center gap-2 text-xs text-muted-foreground"><span className="h-2 w-2 rounded-full shrink-0" style={{ background: dc(e) }} /><span className="tabular-nums font-medium text-foreground whitespace-nowrap">{showDate && `${fmtShort(e.date)}${e.date.slice(0, 4) !== TODAY.slice(0, 4) ? " " + e.date.slice(0, 4) : ""}${e.time ? " · " : ""}`}{showDate && !e.time ? "" : e.time ? `${e.time}${e.end_time ? " – " + e.end_time : ""}` : t("time_tbd")}</span><span className="truncate min-w-0">· {discName(e.discipline)}</span>
+        {distance !== undefined ? <Badge className="ml-auto shrink-0 tabular-nums">{fmtDist(distance)}</Badge> : isNew(e) && !past && !showDate ? <Badge className="ml-auto shrink-0 border-sky-500/30 text-sky-700 dark:text-sky-400">{t("badge_new")}</Badge> : isFree(e) ? <Badge className="ml-auto shrink-0 border-emerald-500/30 text-emerald-700 dark:text-emerald-400">{t("badge_free")}</Badge> : null}</div>
       <h3 className="font-serif text-[1.15rem] font-medium leading-snug line-clamp-3"><a href={evHref(e)} onClick={openIn(e, onOpen)} className="outline-none after:absolute after:inset-0 after:content-['']">{e.title}</a></h3>
       {/* Pas si le titre le donne déjà (« Séminaire de recherche HEC : Paul Fonantier (LBS) ») */}
       {e.speaker && !norm(e.title).includes(norm(e.speaker)) && <p className="text-sm text-muted-foreground line-clamp-1">{e.speaker}</p>}
@@ -269,6 +269,51 @@ function MapView({ events, onOpen, onPlace, userPos }) {
     if (userPos) L.marker([userPos.lat, userPos.lng], { title: t("you_are_here"), alt: t("you_are_here"), icon: L.divIcon({ className: "", html: '<div class="pin-me"></div>', iconSize: [14, 14], iconAnchor: [7, 7] }) }).bindPopup(t("you_are_here")).addTo(layer);
   }, [events, userPos]);
   return <div className="pt-6"><div ref={ref} className="relative isolate h-[70vh] rounded-xl border overflow-hidden z-0" /><p className="text-xs text-muted-foreground mt-2">{t("map_note", { n: events.filter(e => typeof e.lat === "number").length })}</p></div>;
+}
+
+/* ═════════════════════ Espaces, sites sources, nouveautés ═════════════════════ */
+// Tout en haut du site : le grand public et les entreprises, chacun son agenda.
+// De vrais liens (nouvel onglet possible) ; clic simple : bascule sans recharger.
+function SpaceTabs({ pro, counts, onChange }) {
+  const { t, fmtNum } = useI18n();
+  return <nav aria-label={t("space_aria")} className="border-b bg-muted/50">
+    <div className="mx-auto flex max-w-7xl px-4 sm:px-6">{[[false, "/", t("space_public"), counts.public], [true, "/?pros=1", t("space_pro"), counts.pro]].map(([v, href, label, n]) =>
+      <a key={href} href={href} aria-current={pro === v ? "page" : undefined} onClick={ev => { if (ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return; ev.preventDefault(); if (pro !== v) onChange(v); }}
+        className={cn("-mb-px flex h-11 flex-1 items-center justify-center gap-2 border-b-2 px-4 text-sm font-medium sm:flex-none", pro === v ? "border-foreground text-foreground" : "border-transparent text-muted-foreground hover:text-foreground")}>
+        {label}<span className="min-w-8 text-xs font-normal tabular-nums text-muted-foreground">{n ? fmtNum(n) : ""}</span></a>)}</div>
+  </nav>;
+}
+// Liste des sites lus par Lotent, avec recherche : par nom, adresse ou organisateur
+const SITES_SHOWN = 12, SITES_FOUND = 60;
+function SitePicker({ counts, names, set, onToggle }) {
+  const { t } = useI18n();
+  const [q, setQ] = useState("");
+  const words = norm(q).split(/\s+/).filter(Boolean);
+  const all = [...new Set([...set, ...Object.keys(counts)])].map(s => [s, counts[s] || 0]).sort((a, b) => set.has(b[0]) - set.has(a[0]) || b[1] - a[1]);
+  const hit = words.length ? all.filter(([s]) => { const hay = norm([s, names.get(s)?.name, ...(names.get(s)?.orgs || [])].join(" ")); return words.every(w => hay.includes(w)); }) : all;
+  const max = words.length ? SITES_FOUND : Math.max(SITES_SHOWN, set.size), rest = hit.length - max;
+  return <div className="sm:w-80">
+    <div className="px-2 pt-2 pb-1 text-xs font-medium text-muted-foreground">{t("group_sites", { n: all.length })}</div>
+    <div className="px-2 pb-1"><input type="search" value={q} onChange={ev => setQ(ev.target.value)} placeholder={t("site_search")} aria-label={t("site_search")} className="h-10 w-full rounded-md border bg-background px-3 text-base sm:h-9 sm:text-sm" /></div>
+    <CheckList values={hit.slice(0, max)} set={set} onToggle={onToggle} titleFn={s => s} labelFn={s => names.get(s)?.name || s} />
+    {!hit.length && <p className="px-2 py-2 text-sm text-muted-foreground">{t("site_none")}</p>}
+    {rest > 0 && <p className="px-2 py-2 text-xs text-muted-foreground">{t("site_rest", { n: rest })}</p>}
+  </div>;
+}
+// En tête des nouveautés : quelle mise à jour, et d'où viennent les ajouts
+function NewPanel({ when, day, nDay, nWeek, sites, names, set, onWhen, onToggle }) {
+  const { t, fmtDay, fmtNum } = useI18n();
+  // Sans les nombres sur téléphone : les deux onglets dépassaient de l'écran
+  const tab = (label, n) => <>{label}<span className="hidden sm:inline"> · {fmtNum(n)}</span></>;
+  return <section aria-label={t("tab_new")} className="mt-6 rounded-lg border p-4">
+    <div className="flex flex-wrap items-center justify-between gap-3">
+      <h2 className="font-serif text-xl font-medium">{when === "new" ? t("new_title_last", { d: fmtDay(day) }) : t("new_title_week")}</h2>
+      <Tabs value={when} onChange={onWhen} layoutId="new-pill" items={[["new", tab(t("new_last"), nDay)], ["newweek", tab(t("new_week"), nWeek)]]} />
+    </div>
+    {sites.length > 1 && <div className="mt-3 -mx-4 flex items-center gap-2 overflow-x-auto px-4 text-sm [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:flex-wrap sm:px-0"><span className="shrink-0 text-muted-foreground">{t("new_from")}</span>
+      {sites.slice(0, 8).map(([s, n]) => <button key={s} onClick={() => onToggle(s)} aria-pressed={set.has(s)} title={s} className={cn("inline-flex h-8 [@media(pointer:coarse)]:h-11 max-w-64 shrink-0 items-center gap-1.5 rounded-md border px-2.5", set.has(s) ? "bg-primary text-primary-foreground" : "hover:bg-accent")}><span className="truncate">{names.get(s)?.name || s}</span><span className="tabular-nums opacity-70">{n}</span></button>)}
+      {sites.length > 8 && <span className="shrink-0 text-muted-foreground">{t("new_more_sites", { n: sites.length - 8 })}</span>}</div>}
+  </section>;
 }
 
 /* ═════════════════════ Bandeaux institution / discipline (filtre unique) ═════════════════════ */
@@ -492,12 +537,21 @@ function App() {
   /* dérivés */
   const UP = useMemo(() => (events || []).filter(e => e.date >= TODAY), [events]);
   const pool = history ? (archive || []) : UP;
+  // Tous les événements de l'espace ouvert (grand public ou entreprises)
+  const spaceAll = useMemo(() => UP.filter(e => isPro(e) === filters.pro), [UP, filters.pro]);
+  // Catégories à part exclues : une mise à jour qui n'ajoute que des soutenances ne donnerait rien à voir
+  const newDay = useMemo(() => lastAdded(spaceAll.filter(e => isPro(e) || !isSide(e))), [spaceAll]);
+  const newMode = !history && (filters.when === "new" || filters.when === "newweek");
+  const F = useMemo(() => history ? { ...filters, when: "all" } : { ...filters, newDay }, [filters, history, newDay]);
+  const names = useMemo(() => siteNames(pool), [pool]);
   const filtered = useMemo(() => {
-    let list = pool.filter(e => matches(e, history ? { ...filters, when: "all" } : filters, favs));
+    let list = pool.filter(e => matches(e, F, favs));
+    // Nouveautés : les derniers ajouts d'abord, puis par date d'événement (tri stable)
+    if (newMode) list.sort((a, b) => b.added_at.localeCompare(a.added_at));
     if (history && histMonth !== "all") list = list.filter(e => e.date.startsWith(histMonth));
     if (near && userPos) list = list.filter(e => typeof e.lat === "number").map(e => ({ ...e, _d: haversine(userPos, { lat: e.lat, lng: e.lng }) })).sort((a, b) => a._d - b._d);
     return list;
-  }, [pool, filters, favs, history, histMonth, near, userPos]);
+  }, [pool, F, newMode, favs, history, histMonth, near, userPos]);
   // Saut vers un jour (graphique « 7 prochains jours ») : la liste n'affiche
   // que PAGE événements à la fois, il faut d'abord déplier jusqu'à ce jour.
   const jumpTo = useRef(null);
@@ -516,26 +570,29 @@ function App() {
   // ni dans les compteurs des filtres, ni dans « Ce soir », le graphique ou
   // la mini-carte (sinon une institution qui ne recrute qu'en « Carrières »
   // s'affiche dans la liste des filtres et donne 0 résultat).
-  const UPc = useMemo(() => UP.filter(e => !isSide(e)), [UP]);
+  const UPc = useMemo(() => spaceAll.filter(e => isPro(e) || !isSide(e)), [spaceAll]);
+  const spaceCounts = useMemo(() => ({ public: UP.filter(e => !isSide(e)).length, pro: UP.filter(isPro).length }), [UP]);
   const counts = useMemo(() => {
     // Compteurs « à facettes » : chaque case compte ce que la liste afficherait
     // une fois cochée, avec TOUS les autres filtres en place (période,
     // recherche, favoris, autres menus). Avant, seule la source comptait :
     // avec « Aujourd'hui », « Paris School of Economics 24 » donnait 0 résultat.
-    const f0 = history ? { ...filters, when: "all" } : filters, S = () => new Set();
+    const f0 = F, S = () => new Set();
     const pass = over => pool.filter(e => matches(e, { ...f0, ...over }, favs));
     const c = (list, k) => { const m = {}; list.forEach(e => m[e[k]] = (m[e[k]] || 0) + 1); return m; };
     const th = {}; pass({ theme: S() }).forEach(e => (e.luma_categories || []).forEach(t => th[t] = (th[t] || 0) + 1));
+    const site = {}; pass({ site: S() }).forEach(e => { const s = siteOf(e); if (s) site[s] = (site[s] || 0) + 1; });
     const acc = {}; pass({ access: S() }).forEach(e => { const a = accessOf(e); acc[a] = (acc[a] || 0) + 1; });
     // Menu Source : ses cases (sources, catégories à part) s'additionnent
     const side = {}, src = {};
-    pool.forEach(e => {
+    if (!filters.pro) pool.forEach(e => {
+      if (isPro(e)) return;
       if (isSide(e)) { if (matches(e, { ...f0, src: S(), cat: new Set([e.kind]) }, favs)) side[e.kind] = (side[e.kind] || 0) + 1; }
       else if (matches(e, { ...f0, src: new Set([e.source_type]), cat: S() }, favs)) src[e.source_type] = (src[e.source_type] || 0) + 1;
     });
-    return { disc: c(pass({ disc: S() }), "discipline"), inst: c(pass({ inst: S() }), "institution"), src, side, theme: th, access: acc,
+    return { disc: c(pass({ disc: S() }), "discipline"), inst: c(pass({ inst: S() }), "institution"), src, side, site, theme: th, access: acc,
       online: pass({ online: false }).filter(isOnline).length, free: pass({ free: false }).filter(isFree).length, en: pass({ en: false }).filter(isEnglish).length };
-  }, [pool, filters, favs, history]);
+  }, [pool, F, favs]);
   // Une case cochée reste dans son menu même à 0 (sinon impossible de la
   // décocher). Institution : établissements principaux, puis les 30 autres
   // organisateurs les plus actifs.
@@ -543,7 +600,13 @@ function App() {
     const top = Object.entries(counts.inst).filter(([i]) => !MAIN_INST.includes(i)).sort((a, b) => b[1] - a[1]).slice(0, 30);
     return [...top, ...[...filters.inst].filter(i => !MAIN_INST.includes(i) && !top.some(([j]) => j === i)).map(i => [i, counts.inst[i] || 0])];
   })();
-  const nToday = UPc.filter(e => e.date === TODAY).length, nWeek = UPc.filter(e => e.date <= WEEK_END).length, nWe = UPc.filter(e => WE.includes(e.date)).length, nNew = UPc.filter(isNew).length;
+  const nToday = UPc.filter(e => e.date === TODAY).length, nWeek = UPc.filter(e => e.date <= WEEK_END).length, nWe = UPc.filter(e => WE.includes(e.date)).length, nNew = newDay >= NEW_WEEK ? UPc.filter(e => e.added_at === newDay).length : 0;
+  const newSites = newMode ? Object.entries(counts.site).sort((a, b) => b[1] - a[1]) : [];
+  const nNewDay = newMode ? pool.filter(e => matches(e, { ...F, when: "new" }, favs)).length : 0, nNewWeek = newMode ? pool.filter(e => matches(e, { ...F, when: "newweek" }, favs)).length : 0;
+  // Recherche sans résultat ici : l'autre espace en a peut-être
+  const otherHits = filters.q && !filtered.length ? pool.filter(e => matches(e, { ...EMPTY_FILTERS, q: filters.q, pro: !filters.pro }, favs)).length : 0;
+  const switchSpace = (pro, keepQ) => { setFilters(f => ({ ...EMPTY_FILTERS, pro, when: keepQ ? "all" : f.when, q: keepQ ? f.q : "" })); if (!keepQ) setRawQ(""); setNear(false); };
+  const lastRun = [meta.last_workflow_run, meta.last_manual_run].filter(Boolean).sort((a, b) => new Date(b) - new Date(a))[0];
   // Carrousel et accroche du haut de page : indépendants des filtres
   const instAll = useMemo(() => { const m = {}; UPc.forEach(e => m[e.institution] = (m[e.institution] || 0) + 1); return m; }, [UPc]);
   const topInst = useMemo(() => Object.entries(instAll).sort((a, b) => b[1] - a[1]).slice(0, 18), [instAll]);
@@ -586,10 +649,10 @@ function App() {
     return lang === "en" ? `${MO[a.getMonth()]} ${a.getDate()}${y[0]} – ${MO[b.getMonth()]} ${b.getDate()}${y[1]}`
       : `du ${dayNum(a)} ${MO[a.getMonth()]}${y[0]} au ${dayNum(b)} ${MO[b.getMonth()]}${y[1]}`;
   });
-  const perDay = useMemo(() => { const c = {}; filtered.forEach(e => { c[e.date] = (c[e.date] || 0) + 1; }); return c; }, [filtered]);
-  const groups = useMemo(() => { const g = []; filtered.slice(0, shown).forEach(e => { if (!g.length || g[g.length - 1].date !== e.date) g.push({ date: e.date, items: [] }); g[g.length - 1].items.push(e); }); return g; }, [filtered, shown]);
+  const perDay = useMemo(() => { const c = {}; filtered.forEach(e => { const d = newMode ? e.added_at : e.date; c[d] = (c[d] || 0) + 1; }); return c; }, [filtered, newMode]);
+  const groups = useMemo(() => { const g = []; filtered.slice(0, shown).forEach(e => { const d = newMode ? e.added_at : e.date; if (!g.length || g[g.length - 1].date !== d) g.push({ date: d, items: [] }); g[g.length - 1].items.push(e); }); return g; }, [filtered, shown, newMode]);
   const histMonths = useMemo(() => [...new Set((archive || []).map(e => e.date.slice(0, 7)))].sort().reverse(), [archive]);
-  const activeTags = [...[...filters.disc].map(v => [discName(v), () => toggleIn("disc")(v)]), ...[...filters.inst].map(v => [v, () => toggleIn("inst")(v)]), ...[...filters.src].map(v => [SRC_LABEL_T[v], () => toggleIn("src")(v)]), ...[...filters.access].map(v => [t(v === "membres" ? "access_members" : "access_public"), () => toggleIn("access")(v)]), ...[...filters.theme].map(v => ["Luma · " + v, () => toggleIn("theme")(v)]), ...(filters.online ? [[t("btn_online"), () => setF({ online: false })]] : []), ...(filters.free ? [[t("badge_free"), () => setF({ free: false })]] : []), ...(filters.en ? [[t("filter_en"), () => setF({ en: false })]] : []), ...[...filters.cat].map(k => [`${SIDE_KINDS[k].icon} ${t(SIDE_KINDS[k].label)}`, () => toggleIn("cat")(k)]),
+  const activeTags = [...[...filters.disc].map(v => [discName(v), () => toggleIn("disc")(v)]), ...[...filters.inst].map(v => [v, () => toggleIn("inst")(v)]), ...[...filters.src].map(v => [SRC_LABEL_T[v], () => toggleIn("src")(v)]), ...[...filters.site].map(s => [names.get(s)?.name || s, () => toggleIn("site")(s)]), ...[...filters.access].map(v => [t(v === "membres" ? "access_members" : "access_public"), () => toggleIn("access")(v)]), ...[...filters.theme].map(v => ["Luma · " + v, () => toggleIn("theme")(v)]), ...(filters.online ? [[t("btn_online"), () => setF({ online: false })]] : []), ...(filters.free ? [[t("badge_free"), () => setF({ free: false })]] : []), ...(filters.en ? [[t("filter_en"), () => setF({ en: false })]] : []), ...[...filters.cat].map(k => [`${SIDE_KINDS[k].icon} ${t(SIDE_KINDS[k].label)}`, () => toggleIn("cat")(k)]),
     ...(filters.place ? [["📍 " + ((pool.find(e => placeKey(e) === filters.place)?.location || "").split(",")[0] || t("map_title")), () => setF({ place: "" })]] : [])];
 
   /* actions */
@@ -618,6 +681,7 @@ function App() {
   return <>
     <Ambient />
     <a href="#contenu" onClick={ev => { ev.preventDefault(); const m = document.getElementById("contenu"); m?.focus({ preventScroll: true }); m?.scrollIntoView(); }} className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[80] focus:rounded-md focus:border focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:font-medium">{t("skip_link")}</a>
+    <SpaceTabs pro={filters.pro} counts={spaceCounts} onChange={switchSpace} />
     <header className="sticky top-0 z-40 border-b bg-background/90 backdrop-blur supports-[backdrop-filter]:bg-background/75">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 h-14 flex items-center gap-4">
         <a href="/" className="flex shrink-0 items-center gap-2"><Logo /></a>
@@ -638,16 +702,16 @@ function App() {
       </section> : <>
       {/* overflow-x-clip : le halo (thème sombre) dépassait à droite sur téléphone → défilement latéral */}
       <section className="pt-12 pb-8 sm:pt-16">
-        <p className="text-sm text-muted-foreground">{meta.last_workflow_run ? t("live_updated", { rel: relTime(meta.last_workflow_run) }) : t("live_fallback")}{events && complete ? t("live_events_suffix", { n: UPc.length }) : ""}</p>
-        <h1 className="mt-3 max-w-3xl font-serif text-4xl font-medium leading-[1.05] tracking-tight [text-wrap:balance] sm:text-6xl">{t("hero_title_1")} {t("hero_title_2")}</h1>
+        <p className="text-sm text-muted-foreground">{lastRun ? t("live_updated", { rel: relTime(lastRun) }) : t("live_fallback")}{events && complete ? t("live_events_suffix", { n: UPc.length }) : ""}</p>
+        <h1 className="mt-3 max-w-3xl font-serif text-4xl font-medium leading-[1.05] tracking-tight [text-wrap:balance] sm:text-6xl">{filters.pro ? t("hero_title_pro") : `${t("hero_title_1")} ${t("hero_title_2")}`}</h1>
         <p className="mt-5 max-w-2xl text-lg text-muted-foreground">{/* Même phrase pendant le chargement (« … » à la place des nombres) : « chargement… »
             tenait sur une ligne, la phrase sur quatre (téléphone) — toute la page sautait de 84 px
             à l'arrivée des données (CLS 0,43, « mauvais » pour Google) */}
-          {t("hero_lede", events ? { n: Object.keys(instAll).length, f: UPc.filter(isFree).length } : { n: "…", f: "…" })}</p>
+          {t(filters.pro ? "hero_lede_pro" : "hero_lede", events ? { n: Object.keys(instAll).length, f: UPc.filter(isFree).length } : { n: "…", f: "…" })}</p>
         <button onClick={() => setCmd(true)} className="mt-8 flex h-12 w-full max-w-xl items-center gap-3 rounded-lg border bg-card px-4 text-left text-muted-foreground hover:border-foreground/40" aria-label={t("search_ph")}>
           <Icon d={ICONS.search} size={17} /><span className="flex-1 truncate">{t("hero_search")}</span><Kbd className="hidden sm:inline-flex">{SHORTCUT}</Kbd></button>
         <nav className="mt-4 flex flex-wrap gap-2 text-sm">
-          {[[nToday, t("stat_today"), "today"], [nWeek, t("stat_week"), "week"], [nWe, t("stat_weekend"), "weekend"]].map(([n, l, w]) => <button key={w} onClick={() => { setHistory(false); setF({ when: w }); goAgenda(); }} className="inline-flex h-11 items-center gap-1.5 rounded-lg border px-3.5 hover:bg-accent sm:h-9"><span className="first-letter:uppercase">{l}</span> <span className="tabular-nums text-muted-foreground">{Intl.NumberFormat(lang === "en" ? "en-US" : "fr-FR").format(n)}</span></button>)}
+          {[[nToday, t("stat_today"), "today"], [nWeek, t("stat_week"), "week"], [nWe, t("stat_weekend"), "weekend"], ...(nNew ? [[nNew, t("tab_new"), "new"]] : [])].filter(([n]) => n || !filters.pro).map(([n, l, w]) => <button key={w} onClick={() => { setHistory(false); setF({ when: w }); goAgenda(); }} className="inline-flex h-11 items-center gap-1.5 rounded-lg border px-3.5 hover:bg-accent sm:h-9"><span className="first-letter:uppercase">{l}</span> <span className="tabular-nums text-muted-foreground">{Intl.NumberFormat(lang === "en" ? "en-US" : "fr-FR").format(n)}</span></button>)}
         </nav>
       </section>
 
@@ -655,13 +719,14 @@ function App() {
           réservée — même grille, mêmes cases. Sans elle, l'agenda (déjà affiché
           en squelette) descendait de 830 à 1 450 px à leur arrivée : la page
           « sautait » pendant le chargement (CLS mesuré par Google). */}
-      {!events && <div aria-hidden="true"><div className="h-[74px]" /><section className="py-10"><div className="mb-5 h-[56px]" />
+      {!events && !filters.pro && <div aria-hidden="true"><div className="h-[74px]" /><section className="py-10"><div className="mb-5 h-[56px]" />
         <BentoGrid>{["lg:col-span-2 lg:row-span-2", "", "", "lg:col-span-2", "lg:col-span-2", "lg:col-span-2"].map((c, i) => <div key={i} className={cn("rounded-xl border bg-card/60 animate-pulse", c)} />)}</BentoGrid></section></div>}
       {topInst.length > 0 && <section className="py-2 relative [mask-image:linear-gradient(to_right,transparent,#000_10%,#000_90%,transparent)]">
         <Marquee pauseOnHover>{topInst.map(([i, n]) => <button key={i} onClick={() => { setHistory(false); setF({ inst: new Set([i]) }); goAgenda(); }} className="inline-flex min-h-11 items-center gap-2 rounded-lg border bg-card px-3 py-2 text-sm shadow-sm hover:bg-accent whitespace-nowrap"><span className="inline-flex h-6 w-6 items-center justify-center rounded-md bg-muted text-xs font-semibold">{i[0]}</span>{i}<span className="text-xs text-muted-foreground tabular-nums">{n}</span></button>)}</Marquee>
       </section>}
 
-      {events && <section className="py-10">
+      {/* Pas de sélection de la semaine pour les entreprises : on va droit à l'agenda */}
+      {events && !filters.pro && <section className="py-10">
         <BlurFade><div className="mb-5 flex items-end justify-between gap-4"><div><h2 className="font-serif text-3xl font-medium">{t("featured_title")}</h2><p className="text-sm text-muted-foreground mt-1">{digest && featured.length >= 3 ? t("featured_sub_digest", { period: digestPeriod() }) : t("featured_sub_auto")}</p></div></div></BlurFade>
         <BentoGrid>
           {featured[0] && <BentoCard className="lg:col-span-2 lg:row-span-2" name={featured[0].title} meta={`${relDay(featured[0].date, TODAY, TOMORROW) || fmtShort(featured[0].date)}${featured[0].time ? " · " + featured[0].time : ""}${featured[0].image ? " · " + featured[0].institution : ""}`} description={featured[0].speaker} onClick={() => setOpen(featured[0])}
@@ -683,18 +748,20 @@ function App() {
         <div className="flex items-center gap-2">
           {history
             ? <div className="flex min-w-0 flex-wrap items-center gap-2"><Badge variant="solid" className="h-9 px-3 text-sm">{t("history_badge")}</Badge><select value={histMonth} onChange={e => setHistMonth(e.target.value)} className="h-9 rounded-md border bg-background px-2 text-sm"><option value="all">{t("history_all_period")}</option>{histMonths.map(m => <option key={m} value={m}>{MO[+m.slice(5, 7) - 1]} {m.slice(0, 4)}</option>)}</select><Button variant="outline" size="sm" className="h-9" onClick={toggleHistory}><Arr text={t("history_back")} /></Button></div>
-            : <div className="min-w-0 flex-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [mask-image:linear-gradient(to_right,#000_calc(100%_-_20px),transparent)] sm:[mask-image:none]"><Tabs value={filters.when} onChange={w => setF({ when: w })} items={[["all", t("tab_all")], ["today", t("tab_today")], ["tonight", t("tab_tonight")], ["week", t("tab_week")], ["weekend", t("tab_weekend")], ...(nNew ? [["new", `${t("tab_new")} · ${fmtNum(nNew)}`, undefined, t("tab_new_hint")]] : [])]} /></div>}
+            : <div className="min-w-0 flex-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [mask-image:linear-gradient(to_right,#000_calc(100%_-_20px),transparent)] sm:[mask-image:none]"><Tabs value={newMode ? "new" : filters.when} onChange={w => setF({ when: w })} items={[["all", t("tab_all")], ["today", t("tab_today")], ["tonight", t("tab_tonight")], ["week", t("tab_week")], ["weekend", t("tab_weekend")], ...(nNew || newMode ? [["new", `${t("tab_new")} · ${fmtNum(nNew)}`, undefined, t("tab_new_hint")]] : [])]} /></div>}
           <span className="ml-auto shrink-0 pl-1 text-sm text-muted-foreground tabular-nums whitespace-nowrap"><b className="text-foreground font-medium">{fmtNum(filtered.length)}</b> {t("noun_event", { n: filtered.length })}</span>
         </div>
         <div className="mt-2 -mx-4 flex items-center gap-2 overflow-x-auto px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [mask-image:linear-gradient(to_right,#000_calc(100%_-_20px),transparent)] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:[mask-image:none]">
           <Popover closeLabel={t("fermer")} label={t("pop_discipline")} count={filters.disc.size}>{() => <CheckList values={Object.keys(DISC).filter(d => counts.disc[d] || filters.disc.has(d)).map(d => [d, counts.disc[d] || 0])} set={filters.disc} onToggle={toggleIn("disc")} labelFn={discName} swatch colorOf={v => `var(${DISC[v] || "--c-aut"})`} onClear={() => setF({ disc: new Set() })} clearLabel={t("clear_all")} />}</Popover>
           <Popover closeLabel={t("fermer")} label={t("pop_institution")} count={filters.inst.size}>{() => <CheckList values={[...MAIN_INST.filter(i => counts.inst[i] || filters.inst.has(i)).map((i, k) => [i, counts.inst[i] || 0, k === 0 ? t("group_establishments") : null]), ...instOthers.map(([i, n], k) => [i, n, k === 0 ? t("group_others") : null])]} set={filters.inst} onToggle={toggleIn("inst")} onClear={() => setF({ inst: new Set() })} clearLabel={t("clear_all")} />}</Popover>
-          <Popover closeLabel={t("fermer")} label={t("pop_source")} count={filters.src.size + filters.cat.size + filters.theme.size}>{() => <>
-            <CheckList values={[...Object.keys(SRC_LABEL_T).filter(v => counts.src[v] || filters.src.has(v)).map(v => [v, counts.src[v] || 0]), ...Object.keys(SIDE_KINDS).filter(k => counts.side[k] || filters.cat.has(k)).map((k, i) => ["cat:" + k, counts.side[k] || 0, i === 0 ? t("group_side") : null])]}
+          <Popover closeLabel={t("fermer")} label={t("pop_source")} count={filters.src.size + filters.cat.size + filters.theme.size + filters.site.size}>{() => <>
+            <SitePicker counts={counts.site} names={names} set={filters.site} onToggle={toggleIn("site")} />
+            {!filters.pro && <CheckList values={[...Object.keys(SRC_LABEL_T).filter(v => counts.src[v] || filters.src.has(v)).map((v, i) => [v, counts.src[v] || 0, i === 0 ? t("group_types") : null]), ...Object.keys(SIDE_KINDS).filter(k => k !== "pro").filter(k => counts.side[k] || filters.cat.has(k)).map((k, i) => ["cat:" + k, counts.side[k] || 0, i === 0 ? t("group_side") : null])]}
               set={new Set([...filters.src, ...[...filters.cat].map(k => "cat:" + k)])} onToggle={v => v.startsWith("cat:") ? toggleIn("cat")(v.slice(4)) : toggleIn("src")(v)}
               labelFn={v => v.startsWith("cat:") ? `${SIDE_KINDS[v.slice(4)].icon} ${t(SIDE_KINDS[v.slice(4)].label)}` : SRC_LABEL_T[v]} titleFn={v => v.startsWith("cat:") ? t(SIDE_KINDS[v.slice(4)].hint) : undefined}
-              onClear={Object.keys(counts.theme).length || filters.theme.size ? undefined : () => setF({ src: new Set(), cat: new Set(), theme: new Set() })} clearLabel={t("clear_all")} />
-            {(Object.keys(counts.theme).length > 0 || filters.theme.size > 0) && <CheckList values={[...Object.entries(counts.theme).sort((a, b) => b[1] - a[1]), ...[...filters.theme].filter(tm => !counts.theme[tm]).map(tm => [tm, 0])].map(([tm, n], k) => [tm, n, k === 0 ? t("group_luma_themes") : null])} set={filters.theme} onToggle={toggleIn("theme")} onClear={() => setF({ src: new Set(), cat: new Set(), theme: new Set() })} clearLabel={t("clear_all")} />}</>}</Popover>
+            />}
+            {(Object.keys(counts.theme).length > 0 || filters.theme.size > 0) && <CheckList values={[...Object.entries(counts.theme).sort((a, b) => b[1] - a[1]), ...[...filters.theme].filter(tm => !counts.theme[tm]).map(tm => [tm, 0])].map(([tm, n], k) => [tm, n, k === 0 ? t("group_luma_themes") : null])} set={filters.theme} onToggle={toggleIn("theme")} />}
+            <button onClick={() => setF({ src: new Set(), cat: new Set(), theme: new Set(), site: new Set() })} className="mt-1 w-full rounded-b-md border-t px-2 py-1.5 text-left text-sm text-muted-foreground hover:bg-accent">{t("clear_all")}</button></>}</Popover>
           {/* Accès : public / membres, puis format, tarif et langue — des critères
               « oui / non » rangés ici plutôt qu'en boutons dans la barre */}
           <Popover closeLabel={t("fermer")} label={t("pop_access")} count={filters.access.size + [filters.online, filters.free, filters.en].filter(Boolean).length}>{() => {
@@ -717,18 +784,21 @@ function App() {
       {!history && filters.inst.size === 1 && <InstitutionBanner name={[...filters.inst][0]} events={UP.filter(e => inSource(e, { ...filters, q: "", fav: false }))} onClear={() => setF({ inst: new Set() })} />}
       {!history && filters.disc.size === 1 && <DisciplineBanner name={[...filters.disc][0]} events={UP.filter(e => inSource(e, { ...filters, q: "", fav: false }))} onClear={() => setF({ disc: new Set() })} />}
 
+      {events && newMode && <NewPanel when={filters.when} day={newDay || TODAY} nDay={nNewDay} nWeek={nNewWeek} sites={newSites} names={names} set={filters.site} onWhen={w => setF({ when: w })} onToggle={toggleIn("site")} />}
+
       <section className="py-4 pb-36">
         {!events && <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 pt-6">{[...Array(8)].map((_, i) => <div key={i} className="rounded-xl border bg-card overflow-hidden animate-pulse"><div className="aspect-[16/10] bg-muted" /><div className="p-4 space-y-2"><div className="h-3 w-1/3 bg-muted rounded" /><div className="h-4 w-4/5 bg-muted rounded" /><div className="h-3 w-1/2 bg-muted rounded" /></div></div>)}</div>}
         {events && history && !archive && <p className="pt-6 text-sm text-muted-foreground">{t("history_loading")}</p>}
         {events && !filtered.length && (!history || archive) && <div className="mt-6 rounded-xl border border-dashed p-12 text-center"><p className="font-medium">{filters.fav && !favs.size ? t("empty_fav_title") : t("empty_generic_title")}</p><p className="text-sm text-muted-foreground mt-1">{filters.fav && !favs.size ? t("empty_fav_sub") : t("empty_generic_sub")}</p>
-          {!(filters.fav && !favs.size) && <Button variant="outline" className="mt-5" onClick={() => { setFilters(EMPTY_FILTERS); setRawQ(""); setNear(false); }}>{t("clear_filters")}</Button>}</div>}
+          {!(filters.fav && !favs.size) && <Button variant="outline" className="mt-5" onClick={() => { setFilters({ ...EMPTY_FILTERS, pro: filters.pro }); setRawQ(""); setNear(false); }}>{t("clear_filters")}</Button>}
+          {otherHits > 0 && <Button className="mt-5 ml-2" onClick={() => switchSpace(!filters.pro, true)}>{t(filters.pro ? "other_public" : "other_pro", { n: otherHits })}</Button>}</div>}
         {events && view === "week" && !history && <WeekView events={filtered} onOpen={setOpen} favs={favs} />}
         {events && view === "map" && !history && <MapView events={filtered} onOpen={setOpen} onPlace={showPlace} userPos={userPos} />}
         {events && (view === "list" || history) && (near && userPos
           ? <div className="pt-6"><p className="text-sm text-muted-foreground mb-2 px-2">{t("sorted_by_distance")}</p><HoverEffect items={filtered.slice(0, shown)} render={e => <EventCard e={e} fav={favs.has(e.id)} onFav={onFav} onOpen={setOpen} distance={e._d} />} /></div>
-          : groups.map(g => { const d = parse(g.date), n = perDay[g.date]; return <section key={g.date} data-date={g.date} className="pt-8 scroll-mt-32 [content-visibility:auto] [contain-intrinsic-size:auto_900px]">
-            <div className="flex items-baseline gap-3 mb-2 px-2"><h2 className="text-xl font-semibold tracking-tight first-letter:uppercase">{fmtDay(g.date)}{d.getFullYear() !== today.getFullYear() ? " " + d.getFullYear() : ""}</h2>{relDay(g.date, TODAY, TOMORROW) && <Badge variant="solid">{relDay(g.date, TODAY, TOMORROW)}</Badge>}<span className="ml-auto text-sm text-muted-foreground tabular-nums">{n}</span></div>
-            <HoverEffect items={g.items} render={e => <EventCard e={e} fav={favs.has(e.id)} onFav={onFav} onOpen={setOpen} past={history} />} />
+          : groups.map(g => { const d = parse(g.date), n = perDay[g.date]; return <section key={g.date} data-date={newMode ? undefined : g.date} className="pt-8 scroll-mt-32 [content-visibility:auto] [contain-intrinsic-size:auto_900px]">
+            <div className="flex items-baseline gap-3 mb-2 px-2"><h2 className="text-xl font-semibold tracking-tight first-letter:uppercase">{newMode ? t("new_added_on", { d: g.date === TODAY ? t("rel_today").toLowerCase() : fmtDay(g.date) }) : fmtDay(g.date)}{d.getFullYear() !== today.getFullYear() ? " " + d.getFullYear() : ""}</h2>{!newMode && relDay(g.date, TODAY, TOMORROW) && <Badge variant="solid">{relDay(g.date, TODAY, TOMORROW)}</Badge>}<span className="ml-auto text-sm text-muted-foreground tabular-nums">{n}</span></div>
+            <HoverEffect items={g.items} render={e => <EventCard e={e} fav={favs.has(e.id)} onFav={onFav} onOpen={setOpen} past={history} showDate={newMode} />} />
           </section>; }))}
         {events && (view === "list" || history) && shown < filtered.length && <div ref={moreRef} className="flex justify-center pt-10"><Button variant="outline" onClick={() => setShown(s => s + PAGE)}>{t("show_more", { n: filtered.length - shown })}</Button></div>}
       </section>
