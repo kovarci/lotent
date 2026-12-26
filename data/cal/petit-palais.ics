@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d8a01a84e688@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270112T123000
 DTEND;TZID=Europe/Paris:20270112T143000
 SUMMARY:Eva Gonzalès à Dieppe et en Normandie
@@ -37,7 +37,7 @@ URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/eva-
 END:VEVENT
 BEGIN:VEVENT
 UID:9dbc442f075b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270114T123000
 DTEND;TZID=Europe/Paris:20270114T143000
 SUMMARY:Renouveau de l’architecture et des arts appliqués en Belgique (1
@@ -51,7 +51,7 @@ URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/reno
 END:VEVENT
 BEGIN:VEVENT
 UID:749f0bb86cd9@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270123T170000
 DTEND;TZID=Europe/Paris:20270123T190000
 SUMMARY:Prune Nourry et Ghada Hatem-Gantzer
@@ -63,7 +63,7 @@ URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/prun
 END:VEVENT
 BEGIN:VEVENT
 UID:d44e4ef2701d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270204T123000
 DTEND;TZID=Europe/Paris:20270204T143000
 SUMMARY:Musée d’Ixelles 135 ans pour l’art une grande histoire à tail
@@ -77,7 +77,7 @@ URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/muse
 END:VEVENT
 BEGIN:VEVENT
 UID:80007e089cef@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270226T123000
 DTEND;TZID=Europe/Paris:20270226T143000
 SUMMARY:Les Belges à Paris au XIXe siècle : une communauté ?
@@ -89,7 +89,7 @@ URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/les-
 END:VEVENT
 BEGIN:VEVENT
 UID:5194e739ec19@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270312T123000
 DTEND;TZID=Europe/Paris:20270312T143000
 SUMMARY:Une admiration contrastée. Contacts culinaires entre Bruxelles et 
@@ -103,7 +103,7 @@ URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/une-
 END:VEVENT
 BEGIN:VEVENT
 UID:8f4ddffbb448@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270423T123000
 DTEND;TZID=Europe/Paris:20270423T143000
 SUMMARY:France-Belgique (1830-1914) : une relation tumultueuse

@@ -1,0 +1,272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maison Heinrich Heine · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2b85dee02cbf@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270109T093000
+DTEND;TZID=Europe/Paris:20270109T113000
+SUMMARY:J’écris comme on rêve
+DESCRIPTION:Conférences et débats\nhttps://www.maison-heinrich-heine.org/
+ culture/agenda/jecris-comme-on-reve/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/jecris-comme-on-re
+ ve/
+END:VEVENT
+BEGIN:VEVENT
+UID:2cdf98268c25@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270115T183000
+DTEND;TZID=Europe/Paris:20270115T203000
+SUMMARY:Autour de Minetti et Place des héros de Thomas Bernhard
+DESCRIPTION:Conférences et débats\nhttps://www.maison-heinrich-heine.org/
+ culture/agenda/autour-de-minetti-et-place-des-heros-de-thomas-bernhard/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/autour-de-minetti-
+ et-place-des-heros-de-thomas-bernhard/
+END:VEVENT
+BEGIN:VEVENT
+UID:43f66bd17ced@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270116T093000
+DTEND;TZID=Europe/Paris:20270116T170000
+SUMMARY:Heldenplatz de Thomas Bernhard – Contexte\, esthétique\, récept
+ ion
+DESCRIPTION:Journée d'étude\nhttps://www.maison-heinrich-heine.org/cultur
+ e/agenda/heldenplatz-de-thomas-bernhard-contexte-esthetique-reception/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/heldenplatz-de-tho
+ mas-bernhard-contexte-esthetique-reception/
+END:VEVENT
+BEGIN:VEVENT
+UID:bf056eb1a9c5@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270118T193000
+DTEND;TZID=Europe/Paris:20270118T213000
+SUMMARY:Ciné-débat : La Disparition de Josef Mengele (Das Verschwinden de
+ s Josef Mengele)
+DESCRIPTION:Ciné-débat\nhttps://www.maison-heinrich-heine.org/culture/age
+ nda/das-verschwinden-des-josef-mengele-la-disparition-de-josef-mengele/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/das-verschwinden-d
+ es-josef-mengele-la-disparition-de-josef-mengele/
+END:VEVENT
+BEGIN:VEVENT
+UID:8ec202f3827d@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270120T193000
+DTEND;TZID=Europe/Paris:20270120T213000
+SUMMARY:Allemagnes : une odyssée de ville en ville
+DESCRIPTION:Conférences et débats\nhttps://www.maison-heinrich-heine.org/
+ culture/agenda/allemagnes-une-odyssee-de-ville-en-ville/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/allemagnes-une-ody
+ ssee-de-ville-en-ville/
+END:VEVENT
+BEGIN:VEVENT
+UID:329d95bd07f5@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270122T190000
+DTEND;TZID=Europe/Paris:20270122T210000
+SUMMARY:Face au changement climatique : quelles réponses de part et d’au
+ tre du Rhin pour l’Europe ?
+DESCRIPTION:Arts et littérature\, Conférences et débats\nhttps://www.mai
+ son-heinrich-heine.org/culture/agenda/face-au-changement-climatique-quelle
+ s-reponses-de-part-et-dautre-du-rhin-pour-leurope/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/face-au-changement
+ -climatique-quelles-reponses-de-part-et-dautre-du-rhin-pour-leurope/
+END:VEVENT
+BEGIN:VEVENT
+UID:054e8ad7b2bc@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270123T180000
+DTEND;TZID=Europe/Paris:20270123T200000
+SUMMARY:DIE BRÜCKEN VON PARIS Drunter und Drüber. Une lecture musicale
+DESCRIPTION:Arts et littérature\nhttps://www.maison-heinrich-heine.org/cul
+ ture/agenda/die-brucken-von-paris-drunter-und-druber-une-declaration-damou
+ r-a-paris-a-ses-ponts-et-a-ses-profondeurs-cachees/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/die-brucken-von-pa
+ ris-drunter-und-druber-une-declaration-damour-a-paris-a-ses-ponts-et-a-ses
+ -profondeurs-cachees/
+END:VEVENT
+BEGIN:VEVENT
+UID:284020ef1d98@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270201T190000
+DTEND;TZID=Europe/Paris:20270201T210000
+SUMMARY:Ciné-débat : Notre Salut
+DESCRIPTION:Ciné-débat\nhttps://www.maison-heinrich-heine.org/culture/age
+ nda/notre-salut/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/notre-salut/
+END:VEVENT
+BEGIN:VEVENT
+UID:dcf95a723d82@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270202T193000
+DTEND;TZID=Europe/Paris:20270202T213000
+SUMMARY:Résistance et Collaboration dans le cinéma français contemporain
+DESCRIPTION:Conférences et débats\nhttps://www.maison-heinrich-heine.org/
+ culture/agenda/resistance-et-collaboration-dans-le-cinema-francais-contemp
+ orain-2/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/resistance-et-coll
+ aboration-dans-le-cinema-francais-contemporain-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:35d268bf419b@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270204T193000
+DTEND;TZID=Europe/Paris:20270204T213000
+SUMMARY:Comprendre le présent pour anticiper les futurs
+DESCRIPTION:Conférences et débats\nhttps://www.maison-heinrich-heine.org/
+ culture/agenda/comprendre-le-present-pour-anticiper-les-futurs/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/comprendre-le-pres
+ ent-pour-anticiper-les-futurs/
+END:VEVENT
+BEGIN:VEVENT
+UID:10b7f1898f37@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270206T093000
+DTEND;TZID=Europe/Paris:20270206T174500
+SUMMARY:Autour de Malaise dans la civilisation de Sigmund Freud
+DESCRIPTION:Journée d'étude\nhttps://www.maison-heinrich-heine.org/cultur
+ e/agenda/autour-de-malaise-dans-la-civilisation-de-sigmund-freud/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/autour-de-malaise-
+ dans-la-civilisation-de-sigmund-freud/
+END:VEVENT
+BEGIN:VEVENT
+UID:25630d4dc8a6@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270225T090000
+DTEND;TZID=Europe/Paris:20270225T100000
+SUMMARY:Ce qui fait bouger l’Allemagne
+DESCRIPTION:Conférences et débats\nhttps://www.maison-heinrich-heine.org/
+ culture/agenda/ce-qui-fait-bouger-lallemagne-3/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/ce-qui-fait-bouger
+ -lallemagne-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:7f0eb7a656c9@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270301T200000
+DTEND;TZID=Europe/Paris:20270301T220000
+SUMMARY:Ciné-débat : Karla
+DESCRIPTION:Ciné-débat\nhttps://www.maison-heinrich-heine.org/culture/age
+ nda/karla/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/karla/
+END:VEVENT
+BEGIN:VEVENT
+UID:76deac48c07d@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270308T200000
+DTEND;TZID=Europe/Paris:20270308T220000
+SUMMARY:Ciné-débat : Lisa
+DESCRIPTION:Ciné-débat\nhttps://www.maison-heinrich-heine.org/culture/age
+ nda/lisa/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/lisa/
+END:VEVENT
+BEGIN:VEVENT
+UID:04aaef55a356@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270311T193000
+DTEND;TZID=Europe/Paris:20270311T213000
+SUMMARY:Quand l’art rencontre le pouvoir : dialogue\, confrontation\, lib
+ erté
+DESCRIPTION:Conférences et débats\nhttps://www.maison-heinrich-heine.org/
+ culture/agenda/quand-lart-rencontre-le-pouvoir-dialogue-confrontation-libe
+ rte/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/quand-lart-rencont
+ re-le-pouvoir-dialogue-confrontation-liberte/
+END:VEVENT
+BEGIN:VEVENT
+UID:b54449f88da4@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270319T190000
+DTEND;TZID=Europe/Paris:20270319T210000
+SUMMARY:Le Prix du livre allemand en France (sélection 2026)
+DESCRIPTION:Conférences et débats\nhttps://www.maison-heinrich-heine.org/
+ culture/agenda/le-prix-du-livre-allemand-en-france-selection-2026/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/le-prix-du-livre-a
+ llemand-en-france-selection-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0d07f99d260@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270320T093000
+DTEND;TZID=Europe/Paris:20270320T170000
+SUMMARY:Nouvelles lectures des Buddenbrook de Thomas Mann
+DESCRIPTION:Journée d'étude\nhttps://www.maison-heinrich-heine.org/cultur
+ e/agenda/nouvelles-lectures-des-buddenbrook-de-thomas-mann/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/nouvelles-lectures
+ -des-buddenbrook-de-thomas-mann/
+END:VEVENT
+BEGIN:VEVENT
+UID:0f921756b53b@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270322T190000
+DTEND;TZID=Europe/Paris:20270322T210000
+SUMMARY:Rencontre avec Julia Schoch
+DESCRIPTION:Arts et littérature\nhttps://www.maison-heinrich-heine.org/cul
+ ture/agenda/rencontre-avec-julia-schoch/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/rencontre-avec-jul
+ ia-schoch/
+END:VEVENT
+BEGIN:VEVENT
+UID:bec225c1ddc8@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270323T193000
+DTEND;TZID=Europe/Paris:20270323T213000
+SUMMARY:Lost in translations
+DESCRIPTION:Arts et littérature\nhttps://www.maison-heinrich-heine.org/cul
+ ture/agenda/lost-in-translations/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/lost-in-translatio
+ ns/
+END:VEVENT
+BEGIN:VEVENT
+UID:180e81ed4f6c@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270325T193000
+DTEND;TZID=Europe/Paris:20270325T213000
+SUMMARY:D’où nous venons – Ce qui nous unit\, ce qui nous divise
+DESCRIPTION:Conférences et débats\nhttps://www.maison-heinrich-heine.org/
+ culture/agenda/dou-nous-venons-ce-qui-nous-unit-ce-qui-nous-divise/
+LOCATION:Maison Heinrich Heine\, 27C boulevard Jourdan\, 75014 Paris
+URL:https://www.maison-heinrich-heine.org/culture/agenda/dou-nous-venons-ce
+ -qui-nous-unit-ce-qui-nous-divise/
+END:VEVENT
+END:VCALENDAR

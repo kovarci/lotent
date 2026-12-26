@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Société astronomique de France · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3f3b91235271@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270113T190000
+DTEND;TZID=Europe/Paris:20270113T210000
+SUMMARY:À la chasse aux messagers de l'Univers violent
+DESCRIPTION:Conférence — Réservation obligatoire\, diffusée en direct\
+ nhttps://saf-astronomie.fr/event/a-la-chasse-aux-messagers-de-lunivers-vio
+ lent/
+LOCATION:Cnam\, 292 rue Saint-Martin\, 75003 Paris
+URL:https://saf-astronomie.fr/event/a-la-chasse-aux-messagers-de-lunivers-v
+ iolent/
+END:VEVENT
+BEGIN:VEVENT
+UID:e28cada77b72@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270126T183000
+DTEND;TZID=Europe/Paris:20270126T200000
+SUMMARY:Le monde de la (dé)mesure
+DESCRIPTION:Conférence — Inscription obligatoire\nhttps://saf-astronomie
+ .fr/event/le-monde-de-la-demesure/
+LOCATION:Lycée Louis-le-Grand\, 123 rue Saint-Jacques\, 75005 Paris
+URL:https://saf-astronomie.fr/event/le-monde-de-la-demesure/
+END:VEVENT
+BEGIN:VEVENT
+UID:daf12d64d8b1@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270126T202000
+DTEND;TZID=Europe/Paris:20270126T213000
+SUMMARY:La lumière et les grands observatoires
+DESCRIPTION:Conférence\nhttps://saf-astronomie.fr/event/la-lumiere-et-les-
+ grands-observatoires/
+LOCATION:Atrium de Chaville\, 3 parvis Robert-Schuman\, 92370 Chaville
+URL:https://saf-astronomie.fr/event/la-lumiere-et-les-grands-observatoires/
+END:VEVENT
+BEGIN:VEVENT
+UID:39b8ee21704a@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270210T190000
+DTEND;TZID=Europe/Paris:20270210T203000
+SUMMARY:Mercure et BepiColombo
+DESCRIPTION:Conférence — Réservation obligatoire\, diffusée en direct\
+ nhttps://saf-astronomie.fr/event/mercure-et-bepicolombo/
+LOCATION:Cnam\, 292 rue Saint-Martin\, 75003 Paris
+URL:https://saf-astronomie.fr/event/mercure-et-bepicolombo/
+END:VEVENT
+BEGIN:VEVENT
+UID:6f8f0604144a@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270310T190000
+DTEND;TZID=Europe/Paris:20270310T203000
+SUMMARY:Les météorites
+DESCRIPTION:Conférence — Réservation obligatoire\, diffusée en direct\
+ nhttps://saf-astronomie.fr/event/les-meteorites/
+LOCATION:Cnam\, 292 rue Saint-Martin\, 75003 Paris
+URL:https://saf-astronomie.fr/event/les-meteorites/
+END:VEVENT
+BEGIN:VEVENT
+UID:60b6bebc0545@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270414T190000
+DTEND;TZID=Europe/Paris:20270414T203000
+SUMMARY:Remise du prix Jules Janssen
+DESCRIPTION:Conférence — Réservation obligatoire\, diffusée en direct\
+ nhttps://saf-astronomie.fr/event/remise-du-prix-jules-janssen/
+LOCATION:Cnam\, 292 rue Saint-Martin\, 75003 Paris
+URL:https://saf-astronomie.fr/event/remise-du-prix-jules-janssen/
+END:VEVENT
+BEGIN:VEVENT
+UID:01ddb46e36d9@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270512T190000
+DTEND;TZID=Europe/Paris:20270512T203000
+SUMMARY:Apophis et l'année mondiale de la défense planétaire
+DESCRIPTION:Conférence — Réservation obligatoire\, diffusée en direct\
+ nhttps://saf-astronomie.fr/event/apophis-et-lannee-mondiale-de-la-defense-
+ planetaire/
+LOCATION:Cnam\, 292 rue Saint-Martin\, 75003 Paris
+URL:https://saf-astronomie.fr/event/apophis-et-lannee-mondiale-de-la-defens
+ e-planetaire/
+END:VEVENT
+BEGIN:VEVENT
+UID:a85a65655892@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270609T190000
+DTEND;TZID=Europe/Paris:20270609T203000
+SUMMARY:Dernières nouvelles de Bételgeuse
+DESCRIPTION:Conférence — Réservation obligatoire\, diffusée en direct\
+ nhttps://saf-astronomie.fr/event/dernieres-nouvelles-de-betelgeuse/
+LOCATION:Cnam\, 292 rue Saint-Martin\, 75003 Paris
+URL:https://saf-astronomie.fr/event/dernieres-nouvelles-de-betelgeuse/
+END:VEVENT
+END:VCALENDAR

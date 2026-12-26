@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bb0914a59774@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270116T100000
 DTEND;TZID=Europe/Paris:20270116T170000
 SUMMARY:Salon Studyrama des formations sport
@@ -37,7 +37,7 @@ URL:https://www.studyrama.com/salons/salon-studyrama-des-formations-du-spor
 END:VEVENT
 BEGIN:VEVENT
 UID:82b1047303bf@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270619T100000
 DTEND;TZID=Europe/Paris:20270619T170000
 SUMMARY:Salon Studyrama des Études supérieures et Sup'alternance

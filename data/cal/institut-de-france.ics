@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:41d65218d50e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270111T180000
 DTEND;TZID=Europe/Paris:20270111T190000
 SUMMARY:Temps baroques\, temps indigènes : la conquête musicale des Amér
@@ -39,7 +39,7 @@ URL:https://www.institutdefrance.fr/wp-content/uploads/2026/09/15_AGENDA-CU
 END:VEVENT
 BEGIN:VEVENT
 UID:2231692fbd99@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270125T180000
 DTEND;TZID=Europe/Paris:20270125T190000
 SUMMARY:Musique\, temps et espace : un regard de mathématicien (B. Maury)

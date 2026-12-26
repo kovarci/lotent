@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:82c23cbffba2@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:2è Séminaire SPID
@@ -35,7 +35,7 @@ URL:https://www.cnam.fr/qui-sommes-nous/2e-seminaire-spid
 END:VEVENT
 BEGIN:VEVENT
 UID:6a8ee1619594@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270111T093000
 DTEND;TZID=Europe/Paris:20270111T120000
 SUMMARY:Danah Boyd\, sociologie des données
@@ -48,7 +48,7 @@ URL:https://culture.cnam.fr/janvier/conference-danah-boyd-sociologie-des-do
 END:VEVENT
 BEGIN:VEVENT
 UID:4cd897bcd863@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270114T093000
 DTEND;TZID=Europe/Paris:20270114T173000
 SUMMARY:Scolarité\, maladie grave et soins palliatifs pédiatriques : deux
@@ -64,7 +64,7 @@ URL:https://www.cnam.fr/actualites/recherche-innovation/agenda-actus/ludovi
 END:VEVENT
 BEGIN:VEVENT
 UID:c84cd9e42d00@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270128T183000
 DTEND;TZID=Europe/Paris:20270128T200000
 SUMMARY:Photographier l'Univers

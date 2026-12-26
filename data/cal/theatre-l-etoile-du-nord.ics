@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:65365fe0571c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270123T190000
 DTEND;TZID=Europe/Paris:20270123T210000
 SUMMARY:Prendre part (débat et performance)
@@ -38,7 +38,7 @@ URL:https://etoiledunord-theatre.mapado.com/event/736201-prendre-part-debat
 END:VEVENT
 BEGIN:VEVENT
 UID:d0aaa8ba5e32@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270129T200000
 DTEND;TZID=Europe/Paris:20270129T220000
 SUMMARY:Parcours littéraire #2 avec Fatima Daas et Sara Mychkine
@@ -51,7 +51,7 @@ URL:https://etoiledunord-theatre.mapado.com/event/746127-parcours-litterair
 END:VEVENT
 BEGIN:VEVENT
 UID:81aadf2709a8@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270423T200000
 DTEND;TZID=Europe/Paris:20270423T220000
 SUMMARY:Plastiques\, comprendre pour agir (Nelly Pons)

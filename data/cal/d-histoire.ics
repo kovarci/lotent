@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:35c49f382fbd@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Pause hivernale
@@ -35,7 +35,7 @@ URL:https://www.ephe.psl.eu/pause-hivernale
 END:VEVENT
 BEGIN:VEVENT
 UID:32c9a9c6ceda@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20261227T153000
 DTEND;TZID=Europe/Paris:20261227T173000
 SUMMARY:🕵️‍♂️ OPÉRATION 1792 : Jeu de piste historique à Odéo
@@ -47,7 +47,7 @@ URL:https://lu.ma/hfb126bq
 END:VEVENT
 BEGIN:VEVENT
 UID:23d946add15e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20261228T183000
 DTEND;TZID=Europe/Paris:20261228T194000
 SUMMARY:Le Radeau de la Méduse
@@ -58,7 +58,7 @@ URL:https://www.paris.fr/evenements/le-radeau-de-la-meduse-118090
 END:VEVENT
 BEGIN:VEVENT
 UID:1ec2b132abbe@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20261229T193000
 DTEND;TZID=Europe/Paris:20261229T223000
 SUMMARY:Le RDV des curieux\, tous les mardis à 19h30
@@ -71,7 +71,7 @@ URL:https://www.paris.fr/evenements/le-rdv-des-curieux-tous-les-mardis-a-19
 END:VEVENT
 BEGIN:VEVENT
 UID:39522d91f576@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270104T110000
 DTEND;TZID=Europe/Paris:20270104T130000
 SUMMARY:La cour de l'épouse du dieu (suite et fin)
@@ -84,7 +84,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/les-epouses-du-dieu-th
 END:VEVENT
 BEGIN:VEVENT
 UID:2b45ec5a8252@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270104T170000
 DTEND;TZID=Europe/Paris:20270104T190000
 SUMMARY:Des objets et des mots. Assises de l’histoire de la culture maté
@@ -98,7 +98,7 @@ URL:https://www.inha.fr/agenda/des-objets-et-des-mots-assises-mondes-islam/
 END:VEVENT
 BEGIN:VEVENT
 UID:28feee70b549@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270105T090000
 DTEND;TZID=Europe/Paris:20270105T180000
 SUMMARY:Des objets et des mots. Assises de l’histoire de la culture maté
@@ -112,7 +112,7 @@ URL:https://www.inha.fr/agenda/des-objets-et-des-mots-assises-mondes-islam/
 END:VEVENT
 BEGIN:VEVENT
 UID:46c19d884f8b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270105T140000
 DTEND;TZID=Europe/Paris:20270105T160000
 SUMMARY:Vies et morts de François Villon (1)
@@ -125,7 +125,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/vies-et-morts-de-franc
 END:VEVENT
 BEGIN:VEVENT
 UID:4f1d71610b04@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270105T150000
 DTEND;TZID=Europe/Paris:20270105T170000
 SUMMARY:Les archives en Afrique : regards croisés entre réflexions et pra
@@ -138,7 +138,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/les-archives-en-afr
 END:VEVENT
 BEGIN:VEVENT
 UID:5b3f91805b4e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270106T110000
 DTEND;TZID=Europe/Paris:20270106T130000
 SUMMARY:Vierges ou épouses : le statut des prêtresses romaines
@@ -154,7 +154,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/autour-des-epouses
 END:VEVENT
 BEGIN:VEVENT
 UID:62f6351a967c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270106T110000
 DTEND;TZID=Europe/Paris:20270106T130000
 SUMMARY:Autour des « Épouses du dieu » en Égypte ancienne : recherches 
@@ -173,7 +173,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/autour-des-epouses
 END:VEVENT
 BEGIN:VEVENT
 UID:9406c518c798@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270106T140000
 DTEND;TZID=Europe/Paris:20270106T160000
 SUMMARY:Charlatans ! Trouble dans l’autorité (1)
@@ -186,7 +186,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/charlatans-trouble-dan
 END:VEVENT
 BEGIN:VEVENT
 UID:ec6544853a18@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270106T183000
 DTEND;TZID=Europe/Paris:20270106T200000
 SUMMARY:Cours du soir - Les arts décoratifs au XIXe siècle
@@ -197,7 +197,7 @@ URL:https://psl.eu/agenda/cours-du-soir-les-arts-decoratifs-au-xixe-siecle
 END:VEVENT
 BEGIN:VEVENT
 UID:4253c27a1290@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270106T190000
 DTEND;TZID=Europe/Paris:20270106T203000
 SUMMARY:Table-ronde « histoire ouvrière\, histoire d'ouvrières »
@@ -213,7 +213,7 @@ URL:https://www.paris.fr/evenements/table-ronde-histoire-ouvriere-histoire-
 END:VEVENT
 BEGIN:VEVENT
 UID:40923169f5c4@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270106T193000
 DTEND;TZID=Europe/Paris:20270106T213000
 SUMMARY:Cours du soir – Les arts décoratifs au XIXe siècle
@@ -225,7 +225,7 @@ URL:https://www.psl.eu/agenda-psl/cours-du-soir-les-arts-decoratifs-au-xixe
 END:VEVENT
 BEGIN:VEVENT
 UID:08f4b4c8a702@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270107T110000
 DTEND;TZID=Europe/Paris:20270107T130000
 SUMMARY:Retour vers le Dao : entre empire et emprise (7)
@@ -238,7 +238,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/retour-vers-le-dao-ent
 END:VEVENT
 BEGIN:VEVENT
 UID:23c7dafe2348@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270109T163000
 DTEND;TZID=Europe/Paris:20270109T180000
 SUMMARY:Conférence | L’héritage antique des arts du monde arabe
@@ -251,7 +251,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-herit
 END:VEVENT
 BEGIN:VEVENT
 UID:e9a3c9d7231c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270110T140000
 DTEND;TZID=Europe/Paris:20270110T170000
 SUMMARY:(AVANT-PREMIÈRE) Projection - rencontre\, L’Affaire Klarsfeld de
@@ -266,7 +266,7 @@ URL:https://www.paris.fr/evenements/avant-premiere-projection-rencontre-l-a
 END:VEVENT
 BEGIN:VEVENT
 UID:0e4d7c49ccda@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270110T170000
 DTEND;TZID=Europe/Paris:20270110T200000
 SUMMARY:(AVANT-PREMIÈRE) Projection - rencontre\, Clandestins 1940-1944 de
@@ -281,7 +281,7 @@ URL:https://www.paris.fr/evenements/avant-premiere-projection-rencontre-cla
 END:VEVENT
 BEGIN:VEVENT
 UID:4d57771691bf@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Les données en sciences du patrimoine
@@ -294,7 +294,7 @@ URL:https://dopamine8.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:9c1eac911b4a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270111T110000
 DTEND;TZID=Europe/Paris:20270111T130000
 SUMMARY:Villes de Sumer\, 1 : Ur : ville d'Abraham ?
@@ -309,7 +309,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-de-mesopotamie-
 END:VEVENT
 BEGIN:VEVENT
 UID:8d11a330df7a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270112T140000
 DTEND;TZID=Europe/Paris:20270112T160000
 SUMMARY:Vies et morts de François Villon (2)
@@ -322,7 +322,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/vies-et-morts-de-franc
 END:VEVENT
 BEGIN:VEVENT
 UID:4fd46b387d57@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270112T190000
 DTEND;TZID=Europe/Paris:20270112T210000
 SUMMARY:CERI-Cinéclub : Vesna de Rostislav Kirpičenko
@@ -339,7 +339,7 @@ URL:https://www.sciencespo.fr/fr/evenements/ceri-cineclub-vesna-de-rostisla
 END:VEVENT
 BEGIN:VEVENT
 UID:c8b9e2b55964@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270112T193000
 DTEND;TZID=Europe/Paris:20270112T213000
 SUMMARY:Le ventre de Paris à travers les siècles
@@ -351,7 +351,7 @@ URL:https://librairieledelta.com/products/le-vente-de-paris-a-travers-les-s
 END:VEVENT
 BEGIN:VEVENT
 UID:374f68885805@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270112T193000
 DTEND;TZID=Europe/Paris:20270112T213000
 SUMMARY:Amazonie : les cités-jardins cachées sous la forêt depuis 3 000 
@@ -363,7 +363,7 @@ URL:https://amioclub.com/soiree/amazonie-stephen-rostain
 END:VEVENT
 BEGIN:VEVENT
 UID:5d6fce6a4d3f@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270113T123000
 DTEND;TZID=Europe/Paris:20270113T143000
 SUMMARY:Histoire économique
@@ -375,7 +375,7 @@ URL:https://www.parisschoolofeconomics.eu/evenements/histoire-economique/
 END:VEVENT
 BEGIN:VEVENT
 UID:2fbb1afe2a25@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270113T140000
 DTEND;TZID=Europe/Paris:20270113T160000
 SUMMARY:Charlatans ! Trouble dans l’autorité (2)
@@ -388,7 +388,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/charlatans-trouble-dan
 END:VEVENT
 BEGIN:VEVENT
 UID:942515aacfa5@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270113T150000
 DTEND;TZID=Europe/Paris:20270113T170000
 SUMMARY:L’histoire génétique des couleurs de peau
@@ -400,7 +400,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/l-histoire-genetique-des-coul
 END:VEVENT
 BEGIN:VEVENT
 UID:a26871ea308c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270113T193000
 DTEND;TZID=Europe/Paris:20270113T213000
 SUMMARY:Au loin\, la guerre\, rencontre avec Lolita Sene
@@ -412,7 +412,7 @@ URL:https://librairieledelta.com/products/au-loin-la-guerre-rencontre-avec-
 END:VEVENT
 BEGIN:VEVENT
 UID:557e88c0cd97@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270113T193000
 DTEND;TZID=Europe/Paris:20270113T213000
 SUMMARY:Dans les coulisses de l'Élysée. Guerre en Ukraine : l'Europe face
@@ -425,7 +425,7 @@ URL:https://amioclub.com/soiree/elysee-guy-lagache
 END:VEVENT
 BEGIN:VEVENT
 UID:c03a650092bd@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270113T193000
 DTEND;TZID=Europe/Paris:20270113T213000
 SUMMARY:Criminologue : l'histoire des tueurs en série français
@@ -436,7 +436,7 @@ URL:https://amioclub.com/soiree/tueurs-en-serie-emily-tibatts
 END:VEVENT
 BEGIN:VEVENT
 UID:a2b990fce1bc@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Colloque "Engagement patrimonial"
@@ -450,7 +450,7 @@ URL:https://patrimengage.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:457b0adebf6b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270114T143000
 DTEND;TZID=Europe/Paris:20270114T163000
 SUMMARY:Retour vers le Dao : entre empire et emprise (8)
@@ -463,7 +463,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/retour-vers-le-dao-ent
 END:VEVENT
 BEGIN:VEVENT
 UID:3f605385c72a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270114T183000
 DTEND;TZID=Europe/Paris:20270114T193000
 SUMMARY:Désaliéner l’art brut : entre soin et réparation
@@ -476,7 +476,7 @@ URL:https://www.inha.fr/agenda/desaliener-lart-brut-entre-soin-et-reparatio
 END:VEVENT
 BEGIN:VEVENT
 UID:5408d341c60e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270114T190000
 DTEND;TZID=Europe/Paris:20270114T210000
 SUMMARY:(RENCONTRE) Les faussaires de la nation. Comment l’extrême droit
@@ -496,7 +496,7 @@ URL:https://www.paris.fr/evenements/rencontre-les-faussaires-de-la-nation-c
 END:VEVENT
 BEGIN:VEVENT
 UID:4c1be8f0a3d6@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270115T190000
 DTEND;TZID=Europe/Paris:20270115T210000
 SUMMARY:Georges Perec\, archives d’une enfance
@@ -509,7 +509,7 @@ URL:https://maisondelapoesieparis.com/programme/georges-perec-archives-dune
 END:VEVENT
 BEGIN:VEVENT
 UID:4d5f190f27bc@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270116T163000
 DTEND;TZID=Europe/Paris:20270116T180000
 SUMMARY:Conférence | Les arts au temps des califes (VIIe-XIIIe siècles)
@@ -522,7 +522,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-les-a
 END:VEVENT
 BEGIN:VEVENT
 UID:43a8fe145947@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270117T140000
 DTEND;TZID=Europe/Paris:20270117T180000
 SUMMARY:(PROJECTION - SÉANCE D'ÉCOUTE - RENCONTRE) Troisième et quatriè
@@ -538,7 +538,7 @@ URL:https://www.paris.fr/evenements/projection-seance-d-ecoute-rencontre-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:8b974efe6994@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270118T110000
 DTEND;TZID=Europe/Paris:20270118T130000
 SUMMARY:Villes de Sumer\, 2 : Larsa
@@ -552,7 +552,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-de-mesopotamie-
 END:VEVENT
 BEGIN:VEVENT
 UID:1cb7fdb2467a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270118T140000
 DTEND;TZID=Europe/Paris:20270118T160000
 SUMMARY:Villes en été\, villages en hiver : récentes découvertes au suj
@@ -571,7 +571,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-en-ete-villages
 END:VEVENT
 BEGIN:VEVENT
 UID:db875160db16@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Mardis de l'histoire 2027 : les lieux de justice et d'enfermement 
@@ -588,7 +588,7 @@ URL:https://www.paris.fr/evenements/mardis-de-l-histoire-2027-les-lieux-de-
 END:VEVENT
 BEGIN:VEVENT
 UID:39b368ca72f0@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270119T140000
 DTEND;TZID=Europe/Paris:20270119T160000
 SUMMARY:Vies et morts de François Villon (3)
@@ -601,7 +601,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/vies-et-morts-de-franc
 END:VEVENT
 BEGIN:VEVENT
 UID:b07eaf10cfcd@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270119T160000
 DTEND;TZID=Europe/Paris:20270119T190000
 SUMMARY:Les modalités de circulation et d’exportation des antiquités é
@@ -615,7 +615,7 @@ URL:https://www.inha.fr/agenda/les-modalites-de-circulation-et-dexportation
 END:VEVENT
 BEGIN:VEVENT
 UID:2ea23a96cf58@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270119T170000
 DTEND;TZID=Europe/Paris:20270119T181500
 SUMMARY:Un essai d’histoire mondiale : L’Asie orientale\, le Japon et l
@@ -628,7 +628,7 @@ URL:https://www.inalco.fr/evenements/un-essai-dhistoire-mondiale-lasie-orie
 END:VEVENT
 BEGIN:VEVENT
 UID:292a35fb38b8@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270119T180000
 DTEND;TZID=Europe/Paris:20270119T200000
 SUMMARY:La mémoire des mythes : vers une préhistoire des littératures
@@ -642,7 +642,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/litterature-genera
 END:VEVENT
 BEGIN:VEVENT
 UID:62bde99e9249@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270119T183000
 DTEND;TZID=Europe/Paris:20270119T210000
 SUMMARY:Mardis de l'histoire 2027 : soirée inaugurale
@@ -657,7 +657,7 @@ URL:https://www.paris.fr/evenements/mardis-de-l-histoire-2027-soiree-inaugu
 END:VEVENT
 BEGIN:VEVENT
 UID:3b16935ff3d9@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270119T190000
 DTEND;TZID=Europe/Paris:20270119T210000
 SUMMARY:Conversation Epop& - Le voyageur d'Histoire avec Bruno Solo et Math
@@ -669,7 +669,7 @@ URL:https://lu.ma/0umsk62h
 END:VEVENT
 BEGIN:VEVENT
 UID:a3dfc764d85b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:International Meeting on Curation of Samples returned by Space Miss
@@ -686,7 +686,7 @@ URL:https://cres2027mnhn.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:12f28e09978c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270120T140000
 DTEND;TZID=Europe/Paris:20270120T160000
 SUMMARY:Charlatans ! Trouble dans l’autorité (3)
@@ -699,7 +699,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/charlatans-trouble-dan
 END:VEVENT
 BEGIN:VEVENT
 UID:1b04e5fd49c2@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270120T150000
 DTEND;TZID=Europe/Paris:20270120T170000
 SUMMARY:Des humains et des animaux : quelles relations au cours de la Préh
@@ -712,7 +712,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/des-humains-et-des-animaux-qu
 END:VEVENT
 BEGIN:VEVENT
 UID:e9a5a72cf744@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270121T090000
 DTEND;TZID=Europe/Paris:20270121T154500
 SUMMARY:Penser la sobriété : vers des humanités numériques durables et 
@@ -725,7 +725,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/penser-la-sobriete-
 END:VEVENT
 BEGIN:VEVENT
 UID:58c8c08b77e8@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270121T110000
 DTEND;TZID=Europe/Paris:20270121T130000
 SUMMARY:Retour vers le Dao : entre empire et emprise (9)
@@ -738,7 +738,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/retour-vers-le-dao-ent
 END:VEVENT
 BEGIN:VEVENT
 UID:d3154488415b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270121T150000
 DTEND;TZID=Europe/Paris:20270121T163000
 SUMMARY:Table ronde – Choisir sa transmission de patrimoine
@@ -750,7 +750,7 @@ URL:https://www.collegedesbernardins.fr/agenda/table-ronde-choisir-sa-trans
 END:VEVENT
 BEGIN:VEVENT
 UID:d56244fda673@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270121T180000
 DTEND;TZID=Europe/Paris:20270121T193000
 SUMMARY:Les esclaves à Paris au XVIII e siècle
@@ -762,7 +762,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/les-esclaves-paris-
 END:VEVENT
 BEGIN:VEVENT
 UID:72ba5000be77@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270121T190000
 DTEND;TZID=Europe/Paris:20270121T210000
 SUMMARY:(CONFÉRENCE INAUGURALE) Les mille et une vies de Joseph Kessel
@@ -775,7 +775,7 @@ URL:https://www.paris.fr/evenements/conference-inaugurale-les-mille-et-une-
 END:VEVENT
 BEGIN:VEVENT
 UID:f34dfedd3aeb@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270122T173000
 DTEND;TZID=Europe/Paris:20270122T193000
 SUMMARY:Le droit romain comme système social : le prisme du furor
@@ -788,7 +788,7 @@ URL:https://www.assas-universite.fr/fr/evenements/droit-romain-systeme-soci
 END:VEVENT
 BEGIN:VEVENT
 UID:70671033e1bd@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270122T180000
 DTEND;TZID=Europe/Paris:20270122T190000
 SUMMARY:L’École participe à la 11 e édition des Nuits de la lecture
@@ -800,7 +800,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/lecole-participe-la
 END:VEVENT
 BEGIN:VEVENT
 UID:3e019e52e026@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270123T163000
 DTEND;TZID=Europe/Paris:20270123T180000
 SUMMARY:Conférence | Les arts au temps des Mongols (XIIIe-XVIe siècles)
@@ -813,7 +813,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-les-a
 END:VEVENT
 BEGIN:VEVENT
 UID:408c49d80f13@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270124T103000
 DTEND;TZID=Europe/Paris:20270124T120000
 SUMMARY:Dimanches de l'histoire de l'art : Calder
@@ -824,7 +824,7 @@ URL:https://www.balblomet.fr/evenement/calder/edate/2027-01-24
 END:VEVENT
 BEGIN:VEVENT
 UID:3e04271acf62@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270124T163000
 DTEND;TZID=Europe/Paris:20270124T190000
 SUMMARY:(PROJECTION - RENCONTRE) Joseph Kessel\, la mallette de l’ogre de
@@ -838,7 +838,7 @@ URL:https://www.paris.fr/evenements/projection-rencontre-joseph-kessel-la-m
 END:VEVENT
 BEGIN:VEVENT
 UID:1f52add5da64@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270125T110000
 DTEND;TZID=Europe/Paris:20270125T130000
 SUMMARY:Villes de Sumer\, 3 : Uruk
@@ -852,7 +852,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-de-mesopotamie-
 END:VEVENT
 BEGIN:VEVENT
 UID:b8a2826b76cc@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270125T140000
 DTEND;TZID=Europe/Paris:20270125T160000
 SUMMARY:Villes en été\, villages en hiver : récentes découvertes au suj
@@ -872,7 +872,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-en-ete-villages
 END:VEVENT
 BEGIN:VEVENT
 UID:43e0b8579e09@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270125T180000
 DTEND;TZID=Europe/Paris:20270125T200000
 SUMMARY:Histoire des psychotropes en Occident
@@ -884,7 +884,7 @@ URL:https://www.museedelhomme.fr/fr/rencontre/histoire-des-psychotropes-en-
 END:VEVENT
 BEGIN:VEVENT
 UID:5a9976f46e56@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Les sources du patrimoine
@@ -896,7 +896,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/les-sources-du-patr
 END:VEVENT
 BEGIN:VEVENT
 UID:5d3fc093ba72@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:CONFÉRENCE - Université des Savoirs
@@ -913,7 +913,7 @@ URL:https://www.paris.fr/evenements/conference-universite-des-savoirs-12923
 END:VEVENT
 BEGIN:VEVENT
 UID:56d780c19cf4@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270126T140000
 DTEND;TZID=Europe/Paris:20270126T160000
 SUMMARY:Vies et morts de François Villon (4)
@@ -926,7 +926,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/vies-et-morts-de-franc
 END:VEVENT
 BEGIN:VEVENT
 UID:62376baaacc2@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270126T140000
 DTEND;TZID=Europe/Paris:20270126T170000
 SUMMARY:Travailler sur la guerre en 2027
@@ -938,7 +938,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/travailler-sur-la-guerre-en-2
 END:VEVENT
 BEGIN:VEVENT
 UID:07857ca78a41@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270126T170000
 DTEND;TZID=Europe/Paris:20270126T200000
 SUMMARY:Faire\, écrire et transmettre l’histoire des arts à Madagascar 
@@ -952,7 +952,7 @@ URL:https://www.inha.fr/agenda/faire-ecrire-et-transmettre-lhistoire-des-ar
 END:VEVENT
 BEGIN:VEVENT
 UID:121843e18549@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270126T170000
 DTEND;TZID=Europe/Paris:20270126T190000
 SUMMARY:L’Histoire transnationale\, impériale et globale
@@ -964,7 +964,7 @@ URL:https://www.ens.psl.eu/agenda/l-histoire-transnationale-imperiale-et-gl
 END:VEVENT
 BEGIN:VEVENT
 UID:a5fd3fc3e529@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270126T180000
 DTEND;TZID=Europe/Paris:20270126T200000
 SUMMARY:À nouvelle guerre\, nouveau soin ?
@@ -976,7 +976,7 @@ URL:https://www.ens.psl.eu/agenda/nouvelle-guerre-nouveau-soin/2027-01-26t1
 END:VEVENT
 BEGIN:VEVENT
 UID:150dfd35e86d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270126T183000
 DTEND;TZID=Europe/Paris:20270126T200000
 SUMMARY:Voir ou ne pas voir la guerre. Reporters et reportages sur les gran
@@ -990,7 +990,7 @@ URL:https://www.bnf.fr/fr/agenda/voir-ou-ne-pas-voir-la-guerre-reporters-et
 END:VEVENT
 BEGIN:VEVENT
 UID:383b016b281e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270127T140000
 DTEND;TZID=Europe/Paris:20270127T160000
 SUMMARY:Charlatans ! Trouble dans l’autorité (4)
@@ -1003,7 +1003,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/charlatans-trouble-dan
 END:VEVENT
 BEGIN:VEVENT
 UID:50b96e6e179f@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270127T160000
 DTEND;TZID=Europe/Paris:20270127T190000
 SUMMARY:Histoire de la médecine et de la santé : perspectives transnation
@@ -1016,7 +1016,7 @@ URL:https://www.ens.psl.eu/agenda/histoire-de-la-medecine-et-de-la-sante-pe
 END:VEVENT
 BEGIN:VEVENT
 UID:e3ec487fbc65@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270127T180000
 DTEND;TZID=Europe/Paris:20270127T193000
 SUMMARY:Latin global\, latin chinois
@@ -1028,7 +1028,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/latin-global-latin-
 END:VEVENT
 BEGIN:VEVENT
 UID:b525a74c7ce4@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270128T110000
 DTEND;TZID=Europe/Paris:20270128T130000
 SUMMARY:Dans les cités (2) : la Grèce comme culture sacrifiante (3) (1)
@@ -1043,7 +1043,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/dans-les-cites-2-la-gr
 END:VEVENT
 BEGIN:VEVENT
 UID:0d823ffa319a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270128T170000
 DTEND;TZID=Europe/Paris:20270128T200000
 SUMMARY:Histoires de genre
@@ -1054,7 +1054,7 @@ URL:https://www.ens.psl.eu/agenda/histoires-de-genre/2027-01-28t160000
 END:VEVENT
 BEGIN:VEVENT
 UID:49221c8d5668@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270128T180000
 DTEND;TZID=Europe/Paris:20270128T193000
 SUMMARY:Au prix de la fatigue. Le chercheur au travail ( XVI e - XXI e siè
@@ -1067,7 +1067,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/au-prix-de-la-fatig
 END:VEVENT
 BEGIN:VEVENT
 UID:b9eb82ee429d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270128T190000
 DTEND;TZID=Europe/Paris:20270128T210000
 SUMMARY:Atelier Epop& - L’histoire du Bonheur : Et si notre quête du bon
@@ -1079,7 +1079,7 @@ URL:https://lu.ma/1wknc7zg
 END:VEVENT
 BEGIN:VEVENT
 UID:dbd13b79cd6a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270128T193000
 DTEND;TZID=Europe/Paris:20270128T210000
 SUMMARY:Introduction : empire\, impérialisme\, hégémonie
@@ -1091,7 +1091,7 @@ URL:https://legrandcontinent.eu/fr/evenements/empire-imperialisme-hegemonie
 END:VEVENT
 BEGIN:VEVENT
 UID:eb93ff6de490@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270129T100000
 DTEND;TZID=Europe/Paris:20270129T120000
 SUMMARY:Histoire des juristes et de l’enseignement du droit en Europe
@@ -1103,7 +1103,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/histoire-des-jurist
 END:VEVENT
 BEGIN:VEVENT
 UID:46101a06c91a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270129T123000
 DTEND;TZID=Europe/Paris:20270129T143000
 SUMMARY:L'eau dans l'antiquité au Louvre
@@ -1115,7 +1115,7 @@ URL:https://www.louvre.fr/agenda/l-eau-dans-l-antiquite-au-louvre
 END:VEVENT
 BEGIN:VEVENT
 UID:86d8af1efcb4@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270129T173000
 DTEND;TZID=Europe/Paris:20270129T193000
 SUMMARY:Restitutions\, pouvoir et patrimoine. Le droit face à l'histoire
@@ -1128,7 +1128,7 @@ URL:https://www.assas-universite.fr/fr/evenements/restitutions-pouvoir-patr
 END:VEVENT
 BEGIN:VEVENT
 UID:79da64812f30@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270130T110000
 DTEND;TZID=Europe/Paris:20270130T120000
 SUMMARY:L’histoire sonore du Centre Pompidou
@@ -1139,7 +1139,7 @@ URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/Bkau90m
 END:VEVENT
 BEGIN:VEVENT
 UID:8d426a66dfc8@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270130T120000
 DTEND;TZID=Europe/Paris:20270130T180000
 SUMMARY:Journée portes ouvertes de l’École
@@ -1150,8 +1150,20 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/journee-portes-ouve
  rtes-de-lecole-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:450ff79ccbea@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270130T150000
+DTEND;TZID=Europe/Paris:20270130T170000
+SUMMARY:Conférence : Une histoire de la pâtisserie
+DESCRIPTION:Une conférence dédiée à l'histoire de la pâtisserie franç
+ aise\nhttps://www.paris.fr/evenements/une-histoire-de-la-patisserie-128954
+LOCATION:Médiathèque Françoise Sagan\, 8 rue Léon Schwartzenberg\, 7501
+ 0 Paris
+URL:https://www.paris.fr/evenements/une-histoire-de-la-patisserie-128954
+END:VEVENT
+BEGIN:VEVENT
 UID:393b0efd10e6@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270130T150000
 DTEND;TZID=Europe/Paris:20270130T160000
 SUMMARY:"Pionnières du tourisme : une féminité à l’épreuve ?" Confé
@@ -1168,20 +1180,8 @@ URL:https://www.paris.fr/evenements/pionnieres-du-tourisme-une-feminite-a-l
  -epreuve-conference-de-catherine-bertho-lavenir-128248
 END:VEVENT
 BEGIN:VEVENT
-UID:450ff79ccbea@paris-academique
-DTSTAMP:20261225T194412Z
-DTSTART;TZID=Europe/Paris:20270130T150000
-DTEND;TZID=Europe/Paris:20270130T170000
-SUMMARY:Conférence : Une histoire de la pâtisserie
-DESCRIPTION:Une conférence dédiée à l'histoire de la pâtisserie franç
- aise\nhttps://www.paris.fr/evenements/une-histoire-de-la-patisserie-128954
-LOCATION:Médiathèque Françoise Sagan\, 8 rue Léon Schwartzenberg\, 7501
- 0 Paris
-URL:https://www.paris.fr/evenements/une-histoire-de-la-patisserie-128954
-END:VEVENT
-BEGIN:VEVENT
 UID:05ac8f60ad54@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270130T163000
 DTEND;TZID=Europe/Paris:20270130T180000
 SUMMARY:Conférence | Les arts au temps des Ottomans (XVIe-XIXe siècles)
@@ -1194,7 +1194,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-les-a
 END:VEVENT
 BEGIN:VEVENT
 UID:30ff44a80aeb@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270131T140000
 DTEND;TZID=Europe/Paris:20270131T150000
 SUMMARY:Effervescience : Histoires de couleurs
@@ -1206,7 +1206,7 @@ URL:https://www.mnhn.fr/fr/rencontre/effervescience-histoires-de-couleurs
 END:VEVENT
 BEGIN:VEVENT
 UID:7a98134b3be0@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270201T110000
 DTEND;TZID=Europe/Paris:20270201T130000
 SUMMARY:Villes de Sumer\, 4 : Lagaš et Girsu
@@ -1220,7 +1220,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-de-mesopotamie-
 END:VEVENT
 BEGIN:VEVENT
 UID:88bd0d28ed06@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270201T140000
 DTEND;TZID=Europe/Paris:20270201T160000
 SUMMARY:Villes en été\, villages en hiver : récentes découvertes au suj
@@ -1240,7 +1240,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-en-ete-villages
 END:VEVENT
 BEGIN:VEVENT
 UID:d5428678c0e5@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270202T123000
 DTEND;TZID=Europe/Paris:20270202T143000
 SUMMARY:Les preuves matérielles de l’histoire du vivant depuis 4 milliar
@@ -1254,7 +1254,7 @@ URL:https://www.academie-sciences.fr/les-preuves-materielles-de-lhistoire-d
 END:VEVENT
 BEGIN:VEVENT
 UID:bdc8a954fecc@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270202T124500
 DTEND;TZID=Europe/Paris:20270202T134500
 SUMMARY:Dans l’Afrique de saint Augustin : voyage archéologique au cœur
@@ -1267,7 +1267,7 @@ URL:https://www.collegedesbernardins.fr/agenda/dans-l-afrique-de-saint-augu
 END:VEVENT
 BEGIN:VEVENT
 UID:7b85b3bd68c9@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270202T140000
 DTEND;TZID=Europe/Paris:20270202T160000
 SUMMARY:Vies et morts de François Villon (5)
@@ -1280,7 +1280,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/vies-et-morts-de-franc
 END:VEVENT
 BEGIN:VEVENT
 UID:ef0f7bc2cdaf@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270202T183000
 DTEND;TZID=Europe/Paris:20270202T203000
 SUMMARY:Algues : la révolution invisible ? | Dialogues design & science
@@ -1293,7 +1293,7 @@ URL:https://www.universite-paris-saclay.fr/evenements/algues-la-revolution-
 END:VEVENT
 BEGIN:VEVENT
 UID:a7aca2867a72@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270202T190000
 DTEND;TZID=Europe/Paris:20270202T210000
 SUMMARY:Une œuvre / Une heure : « L'Enterrement à Ornans » de Courbet
@@ -1307,7 +1307,7 @@ URL:https://www.paris.fr/evenements/une-oeuvre-une-heure-l-enterrement-a-or
 END:VEVENT
 BEGIN:VEVENT
 UID:204261430489@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270203T110000
 DTEND;TZID=Europe/Paris:20270203T130000
 SUMMARY:Autour du Traité sur les hiéroglyphes d’Horapollon : hellénism
@@ -1324,7 +1324,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/autour-du-traite-sur-l
 END:VEVENT
 BEGIN:VEVENT
 UID:3887bef32edb@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270203T140000
 DTEND;TZID=Europe/Paris:20270203T160000
 SUMMARY:Charlatans ! Trouble dans l’autorité (5)
@@ -1337,7 +1337,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/charlatans-trouble-dan
 END:VEVENT
 BEGIN:VEVENT
 UID:5341cf09c3fc@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:D’après nature : les artistes et leurs modèles
@@ -1353,7 +1353,7 @@ URL:https://modele-nature.sciencesconf.org
 END:VEVENT
 BEGIN:VEVENT
 UID:3c946b0200e6@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270204T110000
 DTEND;TZID=Europe/Paris:20270204T130000
 SUMMARY:Dans les cités (2) : la Grèce comme culture sacrifiante (3) (2)
@@ -1368,7 +1368,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/dans-les-cites-2-la-gr
 END:VEVENT
 BEGIN:VEVENT
 UID:d44e4ef2701d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270204T123000
 DTEND;TZID=Europe/Paris:20270204T143000
 SUMMARY:Musée d’Ixelles 135 ans pour l’art une grande histoire à tail
@@ -1382,7 +1382,7 @@ URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/muse
 END:VEVENT
 BEGIN:VEVENT
 UID:7e8248bcc242@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270204T153000
 DTEND;TZID=Europe/Paris:20270204T173000
 SUMMARY:Nouveautés papyrologiques (1)
@@ -1395,7 +1395,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/nouveautes-papyrol
 END:VEVENT
 BEGIN:VEVENT
 UID:9904227b057e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270204T180000
 DTEND;TZID=Europe/Paris:20270204T193000
 SUMMARY:La pomme
@@ -1406,7 +1406,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/la-pomme
 END:VEVENT
 BEGIN:VEVENT
 UID:ae0feab305a7@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270204T190000
 DTEND;TZID=Europe/Paris:20270204T210000
 SUMMARY:La Shoah\, son histoire par l'infographie
@@ -1421,7 +1421,7 @@ URL:https://billetterie.memorialdelashoah.org/fr/evenement/la-shoah-son-his
 END:VEVENT
 BEGIN:VEVENT
 UID:8b27b96a1060@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270204T190000
 DTEND;TZID=Europe/Paris:20270204T200000
 SUMMARY:L’art au fil des innovations
@@ -1436,7 +1436,7 @@ URL:https://www.paris.fr/evenements/l-art-au-fil-des-innovations-130153
 END:VEVENT
 BEGIN:VEVENT
 UID:5483024d1108@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270204T190000
 DTEND;TZID=Europe/Paris:20270204T210000
 SUMMARY:La Voix des Indés : Une histoire africaine de l’Afrique : dans l
@@ -1452,8 +1452,21 @@ URL:https://www.paris.fr/evenements/une-histoire-africaine-de-l-afrique-dan
  s-les-coulisses-d-un-succes-editorial-127137
 END:VEVENT
 BEGIN:VEVENT
+UID:88199ecf0619@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270204T193000
+DTEND;TZID=Europe/Paris:20270204T210000
+SUMMARY:L'empire d'Alexandre le Grand et ses héritages
+DESCRIPTION:Conférence — Cycle « Introduction à la géopolitique des e
+ mpires »\, inscription en ligne\nhttps://legrandcontinent.eu/fr/evenement
+ s/lempire-dalexandre-le-grand-et-ses-heritages/
+LOCATION:Institut Curie\, 12 rue Lhomond\, 75005 Paris
+URL:https://legrandcontinent.eu/fr/evenements/lempire-dalexandre-le-grand-e
+ t-ses-heritages/
+END:VEVENT
+BEGIN:VEVENT
 UID:acf7e3c33d5d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270205T100000
 DTEND;TZID=Europe/Paris:20270205T120000
 SUMMARY:Parcours d’avortement clandestin au Chili (1960-1990)
@@ -1465,7 +1478,7 @@ URL:https://www.fmsh.fr/agenda/parcours-davortement-clandestin-au-chili-196
 END:VEVENT
 BEGIN:VEVENT
 UID:45b4baea8397@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270206T163000
 DTEND;TZID=Europe/Paris:20270206T180000
 SUMMARY:Conférence | Modernités arabes (de 1830 aux années 1970)
@@ -1478,7 +1491,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-moder
 END:VEVENT
 BEGIN:VEVENT
 UID:002f8a97932b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270207T170000
 DTEND;TZID=Europe/Paris:20270207T200000
 SUMMARY:(CONFÉRENCE) Comment les nazis ont-ils compté les Juifs ciblés p
@@ -1494,7 +1507,7 @@ URL:https://www.paris.fr/evenements/conference-comment-les-nazis-ont-ils-co
 END:VEVENT
 BEGIN:VEVENT
 UID:c92d28ae6c57@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270208T110000
 DTEND;TZID=Europe/Paris:20270208T130000
 SUMMARY:Villes de Sumer\, 5 : Isin
@@ -1508,7 +1521,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-de-mesopotamie-
 END:VEVENT
 BEGIN:VEVENT
 UID:c4d173310bec@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270208T183000
 DTEND;TZID=Europe/Paris:20270208T200000
 SUMMARY:Les métamorphoses du socialisme
@@ -1519,7 +1532,7 @@ URL:https://www.jean-jaures.org/agenda/les-metamorphoses-du-socialisme/
 END:VEVENT
 BEGIN:VEVENT
 UID:73f2747d3480@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270210T110000
 DTEND;TZID=Europe/Paris:20270210T130000
 SUMMARY:Autour du Traité sur les hiéroglyphes d’Horapollon : hellénism
@@ -1536,7 +1549,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/autour-du-traite-sur-l
 END:VEVENT
 BEGIN:VEVENT
 UID:bf046be6da15@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270210T140000
 DTEND;TZID=Europe/Paris:20270210T160000
 SUMMARY:Charlatans ! Trouble dans l’autorité (6)
@@ -1549,7 +1562,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/charlatans-trouble-dan
 END:VEVENT
 BEGIN:VEVENT
 UID:66506da7312b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270210T143000
 DTEND;TZID=Europe/Paris:20270210T163000
 SUMMARY:Sacrifices en comparaison (3) (1)
@@ -1562,7 +1575,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/sacrifices-en-comp
 END:VEVENT
 BEGIN:VEVENT
 UID:45f4648fe729@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270210T153000
 DTEND;TZID=Europe/Paris:20270210T183000
 SUMMARY:Guerre et rejeu de la guerre. Être chercheur et témoin
@@ -1574,7 +1587,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/guerre-et-rejeu-de-la-guerre-
 END:VEVENT
 BEGIN:VEVENT
 UID:b690c9078956@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270210T183000
 DTEND;TZID=Europe/Paris:20270210T200000
 SUMMARY:Une histoire [subjective] de l’art
@@ -1586,7 +1599,7 @@ URL:https://www.inha.fr/agenda/une-histoire-subjective-de-lart/
 END:VEVENT
 BEGIN:VEVENT
 UID:c5dfd8363d0e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270211T110000
 DTEND;TZID=Europe/Paris:20270211T130000
 SUMMARY:Dans les cités (2) : la Grèce comme culture sacrifiante (3) (3)
@@ -1601,7 +1614,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/dans-les-cites-2-la-gr
 END:VEVENT
 BEGIN:VEVENT
 UID:9fc8b0c9f116@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270211T153000
 DTEND;TZID=Europe/Paris:20270211T173000
 SUMMARY:Nouveautés papyrologiques (2)
@@ -1614,7 +1627,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/nouveautes-papyrol
 END:VEVENT
 BEGIN:VEVENT
 UID:f41bc42aaca1@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270211T183000
 DTEND;TZID=Europe/Paris:20270211T193000
 SUMMARY:Écrire au croisement des disciplines : enjeux et rôles de l’his
@@ -1628,8 +1641,21 @@ URL:https://www.inha.fr/agenda/ecrire-au-croisement-des-disciplines-enjeux-
  et-roles-de-lhistoire-de-larcheologie/
 END:VEVENT
 BEGIN:VEVENT
+UID:2fa810689ff0@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270211T193000
+DTEND;TZID=Europe/Paris:20270211T210000
+SUMMARY:L'empire sans fin : Rome ou la fabrique des citoyens
+DESCRIPTION:Conférence — Cycle « Introduction à la géopolitique des e
+ mpires »\, inscription en ligne\nhttps://legrandcontinent.eu/fr/evenement
+ s/lempire-sans-fin-rome-ou-la-fabrique-des-citoyens/
+LOCATION:Institut Curie\, 12 rue Lhomond\, 75005 Paris
+URL:https://legrandcontinent.eu/fr/evenements/lempire-sans-fin-rome-ou-la-f
+ abrique-des-citoyens/
+END:VEVENT
+BEGIN:VEVENT
 UID:5f1a07e64cad@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270211T193000
 DTEND;TZID=Europe/Paris:20270211T210000
 SUMMARY:RENVERSER LA TABLE avec Victoire Tuaillon – Comment désarmer ceu
@@ -1648,7 +1674,7 @@ URL:https://www.paris.fr/evenements/renverser-la-table-avec-victoire-tuaill
 END:VEVENT
 BEGIN:VEVENT
 UID:12b1246ed92d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270212T140000
 DTEND;TZID=Europe/Paris:20270212T180000
 SUMMARY:Faire dialoguer les historiennes et les historiens de l’archéolo
@@ -1663,7 +1689,7 @@ URL:https://www.inha.fr/agenda/faire-dialoguer-les-historiennes-et-les-hist
 END:VEVENT
 BEGIN:VEVENT
 UID:44ca36f5caf0@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270215T110000
 DTEND;TZID=Europe/Paris:20270215T130000
 SUMMARY:Villes de Sumer\, 6 : Nippur et Dur-Abi-ešuh
@@ -1678,7 +1704,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-de-mesopotamie-
 END:VEVENT
 BEGIN:VEVENT
 UID:01352ff56eef@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270215T140000
 DTEND;TZID=Europe/Paris:20270215T160000
 SUMMARY:Villes en été\, villages en hiver : récentes découvertes au suj
@@ -1697,7 +1723,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-en-ete-villages
 END:VEVENT
 BEGIN:VEVENT
 UID:efa4460384ef@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270215T150000
 DTEND;TZID=Europe/Paris:20270215T170000
 SUMMARY:Le développement du capitalisme\, le mouvement de codification et 
@@ -1711,7 +1737,7 @@ URL:https://www.ephe.psl.eu/developpement-capitalisme-mouvement-codificatio
 END:VEVENT
 BEGIN:VEVENT
 UID:000f9fb8ce6a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270217T110000
 DTEND;TZID=Europe/Paris:20270217T130000
 SUMMARY:Autour du Traité sur les hiéroglyphes d’Horapollon : hellénism
@@ -1728,7 +1754,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/autour-du-traite-sur-l
 END:VEVENT
 BEGIN:VEVENT
 UID:476d748a70da@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270218T110000
 DTEND;TZID=Europe/Paris:20270218T130000
 SUMMARY:Dans les cités (2) : la Grèce comme culture sacrifiante (3) (4)
@@ -1743,7 +1769,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/dans-les-cites-2-la-gr
 END:VEVENT
 BEGIN:VEVENT
 UID:36fc387c3cdf@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270218T153000
 DTEND;TZID=Europe/Paris:20270218T173000
 SUMMARY:Nouveautés papyrologiques (3)
@@ -1756,7 +1782,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/nouveautes-papyrol
 END:VEVENT
 BEGIN:VEVENT
 UID:8bde42c0e663@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270218T190000
 DTEND;TZID=Europe/Paris:20270218T210000
 SUMMARY:Les intellectuels et le pouvoir au Brésil (1920-1945)
@@ -1767,8 +1793,21 @@ URL:https://www.fmsh.fr/agenda/les-intellectuels-et-le-pouvoir-au-bresil-19
  20-1945
 END:VEVENT
 BEGIN:VEVENT
+UID:e6574e826de7@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270218T193000
+DTEND;TZID=Europe/Paris:20270218T210000
+SUMMARY:L'Empire ottoman entre trois continents
+DESCRIPTION:Conférence — Cycle « Introduction à la géopolitique des e
+ mpires »\, inscription en ligne\nhttps://legrandcontinent.eu/fr/evenement
+ s/lempire-ottoman-entre-trois-continents/
+LOCATION:Institut Curie\, 12 rue Lhomond\, 75005 Paris
+URL:https://legrandcontinent.eu/fr/evenements/lempire-ottoman-entre-trois-c
+ ontinents/
+END:VEVENT
+BEGIN:VEVENT
 UID:70670ac67194@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270219T173000
 DTEND;TZID=Europe/Paris:20270219T193000
 SUMMARY:Tester en grec dans l’Empire romain : les documents de la pratiqu
@@ -1782,7 +1821,7 @@ URL:https://www.assas-universite.fr/fr/evenements/tester-en-grec-lempire-ro
 END:VEVENT
 BEGIN:VEVENT
 UID:666ccd93a2be@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Semaine Edo / Grand Siècle
@@ -1795,7 +1834,7 @@ URL:https://www.paris.fr/evenements/semaine-edo-grand-siecle-128595
 END:VEVENT
 BEGIN:VEVENT
 UID:37c22c5e0019@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270222T110000
 DTEND;TZID=Europe/Paris:20270222T130000
 SUMMARY:Vallée de la Diyala\, 1 : Ešnunna
@@ -1809,7 +1848,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-de-mesopotamie-
 END:VEVENT
 BEGIN:VEVENT
 UID:056b80721b0f@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270222T140000
 DTEND;TZID=Europe/Paris:20270222T160000
 SUMMARY:Villes en été\, villages en hiver : récentes découvertes au suj
@@ -1829,7 +1868,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-en-ete-villages
 END:VEVENT
 BEGIN:VEVENT
 UID:93628d1ed577@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270222T180000
 DTEND;TZID=Europe/Paris:20270222T193000
 SUMMARY:La guerre des images : peut-on encore croire ce que l’on voit ?
@@ -1841,7 +1880,7 @@ URL:https://www.sorbonne-universite.fr/evenements/la-guerre-des-images-peut
 END:VEVENT
 BEGIN:VEVENT
 UID:1558f20a23ee@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270223T140000
 DTEND;TZID=Europe/Paris:20270223T160000
 SUMMARY:Vies et morts de François Villon (6)
@@ -1854,7 +1893,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/vies-et-morts-de-franc
 END:VEVENT
 BEGIN:VEVENT
 UID:63cdeb30e273@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270223T183000
 DTEND;TZID=Europe/Paris:20270223T200000
 SUMMARY:Rencontre avec le graphiste Dugudus autour de son livre « Cuba Gr
@@ -1868,7 +1907,7 @@ URL:https://www.inha.fr/agenda/rencontre-avec-le-graphiste-dugudus-autour-d
 END:VEVENT
 BEGIN:VEVENT
 UID:feb797ebac54@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270224T110000
 DTEND;TZID=Europe/Paris:20270224T130000
 SUMMARY:Autour du Traité sur les hiéroglyphes d’Horapollon : hellénism
@@ -1885,7 +1924,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/autour-du-traite-sur-l
 END:VEVENT
 BEGIN:VEVENT
 UID:f223a044d033@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270224T140000
 DTEND;TZID=Europe/Paris:20270224T160000
 SUMMARY:Charlatans ! Trouble dans l’autorité (7)
@@ -1898,7 +1937,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/charlatans-trouble-dan
 END:VEVENT
 BEGIN:VEVENT
 UID:67f2160c84ff@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270224T143000
 DTEND;TZID=Europe/Paris:20270224T163000
 SUMMARY:Sacrifices en comparaison (3) (2)
@@ -1911,7 +1950,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/sacrifices-en-comp
 END:VEVENT
 BEGIN:VEVENT
 UID:7a0fc4e11a20@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270225T110000
 DTEND;TZID=Europe/Paris:20270225T130000
 SUMMARY:Dans les cités (2) : la Grèce comme culture sacrifiante (3) (5)
@@ -1926,7 +1965,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/dans-les-cites-2-la-gr
 END:VEVENT
 BEGIN:VEVENT
 UID:629fdd08021e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270225T140000
 DTEND;TZID=Europe/Paris:20270225T160000
 SUMMARY:L'histoire des royautés israélites et judéennes : de Salomon à 
@@ -1943,7 +1982,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/histoire-des-royautes-
 END:VEVENT
 BEGIN:VEVENT
 UID:b26988f27688@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270225T153000
 DTEND;TZID=Europe/Paris:20270225T173000
 SUMMARY:Nouveautés papyrologiques (4)
@@ -1956,7 +1995,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/nouveautes-papyrol
 END:VEVENT
 BEGIN:VEVENT
 UID:5e3dec9abc8b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270225T180000
 DTEND;TZID=Europe/Paris:20270225T193000
 SUMMARY:Comprendre la Renaissance (1350-1550)
@@ -1968,7 +2007,7 @@ URL:https://www.chartes.psl.eu/gazette-chartiste/agenda/comprendre-la-renai
 END:VEVENT
 BEGIN:VEVENT
 UID:a632cd0cc1a7@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270225T183000
 DTEND;TZID=Europe/Paris:20270225T193000
 SUMMARY:Stan Getz\, le centenaire de «The Sound»
@@ -1982,7 +2021,7 @@ URL:https://www.paris.fr/evenements/norman-granz-le-jazz-comme-combat-12539
 END:VEVENT
 BEGIN:VEVENT
 UID:263d607690ce@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270225T190000
 DTEND;TZID=Europe/Paris:20270225T210000
 SUMMARY:Conférence "Le carnaval de Venise : des origines à nos jours"
@@ -1994,8 +2033,21 @@ URL:https://www.paris.fr/evenements/conference-le-carnaval-de-venise-des-or
  igines-a-nos-jours-127954
 END:VEVENT
 BEGIN:VEVENT
+UID:14503173458b@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270225T193000
+DTEND;TZID=Europe/Paris:20270225T210000
+SUMMARY:Un empire égalitaire ? Le laboratoire austro-hongrois
+DESCRIPTION:Conférence — Cycle « Introduction à la géopolitique des e
+ mpires »\, inscription en ligne\nhttps://legrandcontinent.eu/fr/evenement
+ s/un-empire-egalitaire-le-laboratoire-austro-hongrois/
+LOCATION:Institut Curie\, 12 rue Lhomond\, 75005 Paris
+URL:https://legrandcontinent.eu/fr/evenements/un-empire-egalitaire-le-labor
+ atoire-austro-hongrois/
+END:VEVENT
+BEGIN:VEVENT
 UID:80007e089cef@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270226T123000
 DTEND;TZID=Europe/Paris:20270226T143000
 SUMMARY:Les Belges à Paris au XIXe siècle : une communauté ?
@@ -2007,7 +2059,7 @@ URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/les-
 END:VEVENT
 BEGIN:VEVENT
 UID:146469de7c61@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270301T110000
 DTEND;TZID=Europe/Paris:20270301T130000
 SUMMARY:Vallée de la Diyala\, 2 : autres villes
@@ -2022,7 +2074,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-de-mesopotamie-
 END:VEVENT
 BEGIN:VEVENT
 UID:2fe3a7c3eda0@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270301T140000
 DTEND;TZID=Europe/Paris:20270301T160000
 SUMMARY:Villes en été\, villages en hiver : récentes découvertes au suj
@@ -2042,7 +2094,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-en-ete-villages
 END:VEVENT
 BEGIN:VEVENT
 UID:022962af1a10@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270302T140000
 DTEND;TZID=Europe/Paris:20270302T160000
 SUMMARY:Vies et morts de François Villon (7)
@@ -2055,7 +2107,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/vies-et-morts-de-franc
 END:VEVENT
 BEGIN:VEVENT
 UID:101bc2acaf44@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270303T110000
 DTEND;TZID=Europe/Paris:20270303T130000
 SUMMARY:Autour du Traité sur les hiéroglyphes d’Horapollon : hellénism
@@ -2072,7 +2124,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/autour-du-traite-sur-l
 END:VEVENT
 BEGIN:VEVENT
 UID:e079d3ca20df@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270303T140000
 DTEND;TZID=Europe/Paris:20270303T160000
 SUMMARY:Charlatans ! Trouble dans l’autorité (8)
@@ -2085,7 +2137,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/charlatans-trouble-dan
 END:VEVENT
 BEGIN:VEVENT
 UID:64d10230d5e8@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270303T153000
 DTEND;TZID=Europe/Paris:20270303T173000
 SUMMARY:Lieux communs. Histoire critique des idées reçues sur le droit ro
@@ -2100,8 +2152,18 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lieux-communs-histoire
  ique-des-idees-recues-sur-le-droit-romain-1
 END:VEVENT
 BEGIN:VEVENT
+UID:9dc7d6c6b5dc@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270303T170000
+DTEND;TZID=Europe/Paris:20270303T190000
+SUMMARY:1968 à Tokyo
+DESCRIPTION:https://www.inalco.fr/evenements/1968-tokyo
+LOCATION:Maison de la Recherche\, 2 rue de Lille\, 75007 Paris
+URL:https://www.inalco.fr/evenements/1968-tokyo
+END:VEVENT
+BEGIN:VEVENT
 UID:15247c34107c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270303T170000
 DTEND;TZID=Europe/Paris:20270303T190000
 SUMMARY:Le droit à travers ses lieux communs : regards du Moyen Âge à l
@@ -2117,18 +2179,8 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/le-droit-travers-s
  s-ses-lieux-communs-regards-du-moyen-age-epoque-contemporaine-1
 END:VEVENT
 BEGIN:VEVENT
-UID:9dc7d6c6b5dc@paris-academique
-DTSTAMP:20261225T194412Z
-DTSTART;TZID=Europe/Paris:20270303T170000
-DTEND;TZID=Europe/Paris:20270303T190000
-SUMMARY:1968 à Tokyo
-DESCRIPTION:https://www.inalco.fr/evenements/1968-tokyo
-LOCATION:Maison de la Recherche\, 2 rue de Lille\, 75007 Paris
-URL:https://www.inalco.fr/evenements/1968-tokyo
-END:VEVENT
-BEGIN:VEVENT
 UID:d25817556031@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270304T090000
 DTEND;TZID=Europe/Paris:20270304T180000
 SUMMARY:L’histoire de l’art ukrainien à l’épreuve des incertitudes
@@ -2141,7 +2193,7 @@ URL:https://www.inha.fr/agenda/lhistoire-de-lart-ukrainien-a-lepreuve-des-i
 END:VEVENT
 BEGIN:VEVENT
 UID:f69f7bd790bf@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270304T110000
 DTEND;TZID=Europe/Paris:20270304T130000
 SUMMARY:Dans les cités (2) : la Grèce comme culture sacrifiante (3) (6)
@@ -2156,7 +2208,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/dans-les-cites-2-la-gr
 END:VEVENT
 BEGIN:VEVENT
 UID:fa858091d02d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270304T123000
 DTEND;TZID=Europe/Paris:20270304T143000
 SUMMARY:Géoarchéologie des ports antiques de Carthage et de Tyr
@@ -2171,7 +2223,7 @@ URL:https://www.louvre.fr/agenda/geoarcheologie-des-ports-antiques-de-carth
 END:VEVENT
 BEGIN:VEVENT
 UID:339bc7d6c09c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270304T140000
 DTEND;TZID=Europe/Paris:20270304T160000
 SUMMARY:L'histoire des royautés israélites et judéennes : de Salomon à 
@@ -2188,7 +2240,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/histoire-des-royautes-
 END:VEVENT
 BEGIN:VEVENT
 UID:19853e695043@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270304T153000
 DTEND;TZID=Europe/Paris:20270304T173000
 SUMMARY:Nouveautés papyrologiques (5)
@@ -2201,7 +2253,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/nouveautes-papyrol
 END:VEVENT
 BEGIN:VEVENT
 UID:96471f9d9751@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270304T190000
 DTEND;TZID=Europe/Paris:20270304T220000
 SUMMARY:(AVANT-PREMIÈRE) Projection - rencontre\, Refuge de Janni Jungblut
@@ -2213,8 +2265,21 @@ URL:https://www.paris.fr/evenements/avant-premiere-projection-rencontre-ref
  uge-de-janni-jungblut-129661
 END:VEVENT
 BEGIN:VEVENT
+UID:5f039baa3c48@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270304T193000
+DTEND;TZID=Europe/Paris:20270304T210000
+SUMMARY:Régner par et sur les mers : l'Empire britannique
+DESCRIPTION:Conférence — Cycle « Introduction à la géopolitique des e
+ mpires »\, inscription en ligne\nhttps://legrandcontinent.eu/fr/evenement
+ s/regner-par-et-sur-les-mers-lempire-britannique/
+LOCATION:Institut Curie\, 12 rue Lhomond\, 75005 Paris
+URL:https://legrandcontinent.eu/fr/evenements/regner-par-et-sur-les-mers-le
+ mpire-britannique/
+END:VEVENT
+BEGIN:VEVENT
 UID:d119a7c94587@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270307T100000
 DTEND;TZID=Europe/Paris:20270307T170000
 SUMMARY:(JOURNÉE D'ÉTUDES) Journaux intimes de la Shoah
@@ -2231,7 +2296,7 @@ URL:https://www.paris.fr/evenements/journee-d-etudes-journaux-intimes-de-la
 END:VEVENT
 BEGIN:VEVENT
 UID:e78eedc88435@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270308T110000
 DTEND;TZID=Europe/Paris:20270308T130000
 SUMMARY:Villes de Babylonie\, 1 : Babylone
@@ -2245,7 +2310,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-de-mesopotamie-
 END:VEVENT
 BEGIN:VEVENT
 UID:fb63c4582e74@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270309T140000
 DTEND;TZID=Europe/Paris:20270309T160000
 SUMMARY:Vies et morts de François Villon (8)
@@ -2258,7 +2323,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/vies-et-morts-de-franc
 END:VEVENT
 BEGIN:VEVENT
 UID:d4c4924c8675@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270310T110000
 DTEND;TZID=Europe/Paris:20270310T130000
 SUMMARY:Autour du Traité sur les hiéroglyphes d’Horapollon : hellénism
@@ -2275,7 +2340,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/autour-du-traite-sur-l
 END:VEVENT
 BEGIN:VEVENT
 UID:7e2302523999@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270310T140000
 DTEND;TZID=Europe/Paris:20270310T160000
 SUMMARY:Charlatans ! Trouble dans l’autorité (9)
@@ -2288,7 +2353,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/charlatans-trouble-dan
 END:VEVENT
 BEGIN:VEVENT
 UID:5b8a636b15bf@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270310T143000
 DTEND;TZID=Europe/Paris:20270310T163000
 SUMMARY:Sacrifices en comparaison (3) (3)
@@ -2301,7 +2366,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/sacrifices-en-comp
 END:VEVENT
 BEGIN:VEVENT
 UID:5b8ce16c39ee@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270310T153000
 DTEND;TZID=Europe/Paris:20270310T173000
 SUMMARY:Lieux communs. Histoire critique des idées reçues sur le droit ro
@@ -2317,7 +2382,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lieux-communs-histoire
 END:VEVENT
 BEGIN:VEVENT
 UID:61cb6c4028cb@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270310T160000
 DTEND;TZID=Europe/Paris:20270310T180000
 SUMMARY:Michaël Ferrier\, Jean-Pierre Orban\, Jérôme Villeminoz : « L
@@ -2330,7 +2395,7 @@ URL:https://www.item.ens.fr/michael-ferrier-jean-pierre-orban-jerome-villem
 END:VEVENT
 BEGIN:VEVENT
 UID:f24c39d8c747@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270311T090000
 DTEND;TZID=Europe/Paris:20270311T173000
 SUMMARY:La vie des sculptures. « Réemployer » et « recycler » la sculp
@@ -2345,7 +2410,7 @@ URL:https://www.inha.fr/agenda/la-vie-des-sculptures-reemployer-et-recycler
 END:VEVENT
 BEGIN:VEVENT
 UID:fed7152f414e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270311T110000
 DTEND;TZID=Europe/Paris:20270311T130000
 SUMMARY:Dans les cités (2) : la Grèce comme culture sacrifiante (3) (7)
@@ -2360,7 +2425,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/dans-les-cites-2-la-gr
 END:VEVENT
 BEGIN:VEVENT
 UID:3146f9acd5bd@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270311T140000
 DTEND;TZID=Europe/Paris:20270311T160000
 SUMMARY:L'histoire des royautés israélites et judéennes : de Salomon à 
@@ -2377,7 +2442,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/histoire-des-royautes-
 END:VEVENT
 BEGIN:VEVENT
 UID:5e944df5b0ef@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270311T153000
 DTEND;TZID=Europe/Paris:20270311T173000
 SUMMARY:Nouveautés papyrologiques (6)
@@ -2390,7 +2455,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/nouveautes-papyrol
 END:VEVENT
 BEGIN:VEVENT
 UID:5cde337a6576@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270311T190000
 DTEND;TZID=Europe/Paris:20270311T220000
 SUMMARY:LECTURE / VIVES MÉMOIRES : L’extinction des vaches de mer d’Ad
@@ -2404,8 +2469,21 @@ URL:https://www.paris.fr/evenements/lecture-vives-memoires-l-extinction-des
  -vaches-de-mer-d-adele-rosenfeld-129663
 END:VEVENT
 BEGIN:VEVENT
+UID:6ce594fbfcb9@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270311T193000
+DTEND;TZID=Europe/Paris:20270311T210000
+SUMMARY:Comment dissimuler un empire ? L'énigme des États-Unis
+DESCRIPTION:Conférence — Cycle « Introduction à la géopolitique des e
+ mpires »\, inscription en ligne\nhttps://legrandcontinent.eu/fr/evenement
+ s/comment-dissimuler-un-empire-lenigme-des-etats-unis/
+LOCATION:Institut Curie\, 12 rue Lhomond\, 75005 Paris
+URL:https://legrandcontinent.eu/fr/evenements/comment-dissimuler-un-empire-
+ lenigme-des-etats-unis/
+END:VEVENT
+BEGIN:VEVENT
 UID:5194e739ec19@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270312T123000
 DTEND;TZID=Europe/Paris:20270312T143000
 SUMMARY:Une admiration contrastée. Contacts culinaires entre Bruxelles et 
@@ -2419,7 +2497,7 @@ URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/une-
 END:VEVENT
 BEGIN:VEVENT
 UID:8f59b17763dd@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270315T110000
 DTEND;TZID=Europe/Paris:20270315T130000
 SUMMARY:Villes de Babylonie\, 2 : Kiš\, Damrum\, Lagaba
@@ -2434,7 +2512,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-de-mesopotamie-
 END:VEVENT
 BEGIN:VEVENT
 UID:bd20d94f56a3@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270316T140000
 DTEND;TZID=Europe/Paris:20270316T160000
 SUMMARY:Vies et morts de François Villon (9)
@@ -2447,7 +2525,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/vies-et-morts-de-franc
 END:VEVENT
 BEGIN:VEVENT
 UID:7ebdcc0813bb@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270316T181500
 DTEND;TZID=Europe/Paris:20270316T193000
 SUMMARY:Naissance du petit écran : trois « écrans panoramas » des frèr
@@ -2461,7 +2539,7 @@ URL:https://www.bnf.fr/fr/agenda/naissance-du-petit-ecran-trois-ecrans-pano
 END:VEVENT
 BEGIN:VEVENT
 UID:a5242c864710@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270317T110000
 DTEND;TZID=Europe/Paris:20270317T130000
 SUMMARY:Autour du Traité sur les hiéroglyphes d’Horapollon : hellénism
@@ -2478,7 +2556,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/autour-du-traite-sur-l
 END:VEVENT
 BEGIN:VEVENT
 UID:e4afcdc3203a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270317T140000
 DTEND;TZID=Europe/Paris:20270317T160000
 SUMMARY:Charlatans ! Trouble dans l’autorité (10)
@@ -2491,7 +2569,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/charlatans-trouble-dan
 END:VEVENT
 BEGIN:VEVENT
 UID:d360065b57b1@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270317T140000
 DTEND;TZID=Europe/Paris:20270317T170000
 SUMMARY:La matérialité de la guerre et de l’exil
@@ -2503,7 +2581,7 @@ URL:https://www.campus-condorcet.fr/fr/agenda/la-materialite-de-la-guerre-e
 END:VEVENT
 BEGIN:VEVENT
 UID:abd8c9113101@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270317T153000
 DTEND;TZID=Europe/Paris:20270317T173000
 SUMMARY:Lieux communs. Histoire critique des idées reçues sur le droit ro
@@ -2519,7 +2597,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lieux-communs-histoire
 END:VEVENT
 BEGIN:VEVENT
 UID:b439e79e7c7a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270317T170000
 DTEND;TZID=Europe/Paris:20270317T190000
 SUMMARY:Le droit à travers ses lieux communs : regards du Moyen Âge à l
@@ -2536,7 +2614,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/le-droit-travers-s
 END:VEVENT
 BEGIN:VEVENT
 UID:b1aecf412c28@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270318T110000
 DTEND;TZID=Europe/Paris:20270318T130000
 SUMMARY:Dans les cités (2) : la Grèce comme culture sacrifiante (3) (8)
@@ -2551,7 +2629,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/dans-les-cites-2-la-gr
 END:VEVENT
 BEGIN:VEVENT
 UID:f363424e87e9@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270318T140000
 DTEND;TZID=Europe/Paris:20270318T160000
 SUMMARY:L'histoire des royautés israélites et judéennes : de Salomon à 
@@ -2568,7 +2646,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/histoire-des-royautes-
 END:VEVENT
 BEGIN:VEVENT
 UID:349503b26613@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270318T153000
 DTEND;TZID=Europe/Paris:20270318T173000
 SUMMARY:Nouveautés papyrologiques (7)
@@ -2580,8 +2658,21 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/nouveautes-papyrol
  ogiques/nouveautes-papyrologiques-7
 END:VEVENT
 BEGIN:VEVENT
+UID:6f60caa03429@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270318T193000
+DTEND;TZID=Europe/Paris:20270318T210000
+SUMMARY:Aujourd'hui\, le retour des impérialismes ?
+DESCRIPTION:Conférence — Cycle « Introduction à la géopolitique des e
+ mpires »\, inscription en ligne\nhttps://legrandcontinent.eu/fr/evenement
+ s/aujourdhui-le-retour-des-imperialismes/
+LOCATION:Institut Curie\, 12 rue Lhomond\, 75005 Paris
+URL:https://legrandcontinent.eu/fr/evenements/aujourdhui-le-retour-des-impe
+ rialismes/
+END:VEVENT
+BEGIN:VEVENT
 UID:b3c3023ca005@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270321T140000
 DTEND;TZID=Europe/Paris:20270321T170000
 SUMMARY:(PROJECTION - RENCONTRE) La haine en stage de Camille Levavasseur
@@ -2595,7 +2686,7 @@ URL:https://www.paris.fr/evenements/projection-rencontre-la-haine-en-stage-
 END:VEVENT
 BEGIN:VEVENT
 UID:bf57cb6572f3@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270321T170000
 DTEND;TZID=Europe/Paris:20270321T200000
 SUMMARY:(PROJECTION - RENCONTRE) Semer quelques graines de Bernard Mangiant
@@ -2609,7 +2700,7 @@ URL:https://www.paris.fr/evenements/projection-rencontre-semer-quelques-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:36fb21262d0e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270322T110000
 DTEND;TZID=Europe/Paris:20270322T130000
 SUMMARY:Villes de Babylonie\, 3 : Dilbat
@@ -2623,7 +2714,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-de-mesopotamie-
 END:VEVENT
 BEGIN:VEVENT
 UID:716f63d6860c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270323T140000
 DTEND;TZID=Europe/Paris:20270323T160000
 SUMMARY:Vies et morts de François Villon (10)
@@ -2636,7 +2727,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/vies-et-morts-de-franc
 END:VEVENT
 BEGIN:VEVENT
 UID:0886fc8ca96d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270324T090000
 DTEND;TZID=Europe/Paris:20270324T200000
 SUMMARY:Sous nos yeux. Deux siècles d’archives photographiques. Colloque
@@ -2653,7 +2744,7 @@ URL:https://www.inha.fr/agenda/sous-nos-yeux-deux-siecles-darchives-photogr
 END:VEVENT
 BEGIN:VEVENT
 UID:06fbf772a615@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270324T110000
 DTEND;TZID=Europe/Paris:20270324T130000
 SUMMARY:Autour du Traité sur les hiéroglyphes d’Horapollon : hellénism
@@ -2670,7 +2761,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/autour-du-traite-sur-l
 END:VEVENT
 BEGIN:VEVENT
 UID:829eb8fc1aa9@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270324T140000
 DTEND;TZID=Europe/Paris:20270324T160000
 SUMMARY:Charlatans ! Trouble dans l’autorité (11)
@@ -2683,7 +2774,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/charlatans-trouble-dan
 END:VEVENT
 BEGIN:VEVENT
 UID:275eb512765d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270324T143000
 DTEND;TZID=Europe/Paris:20270324T163000
 SUMMARY:Sacrifices en comparaison (3) (4)
@@ -2696,7 +2787,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/sacrifices-en-comp
 END:VEVENT
 BEGIN:VEVENT
 UID:c81ce0b602b3@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270324T153000
 DTEND;TZID=Europe/Paris:20270324T173000
 SUMMARY:Lieux communs. Histoire critique des idées reçues sur le droit ro
@@ -2712,7 +2803,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lieux-communs-histoire
 END:VEVENT
 BEGIN:VEVENT
 UID:6219f44c96e7@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270324T183000
 DTEND;TZID=Europe/Paris:20270324T200000
 SUMMARY:Une histoire [subjective] de l’art
@@ -2723,8 +2814,22 @@ LOCATION:INHA\, galerie Colbert\, auditorium Jacqueline Lichtenstein — IN
 URL:https://www.inha.fr/agenda/une-histoire-subjective-de-lart-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:c70b88e7262c@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270325T110000
+DTEND;TZID=Europe/Paris:20270325T180000
+SUMMARY:Histoire des expositions\, critique d’art et historiographie : pe
+ rspectives autour de Jean-Marc Poinsot
+DESCRIPTION:Journée d'études\nhttps://www.inha.fr/agenda/histoire-des-exp
+ ositions-critique-dart-et-historiographie-perspectives-autour-de-jean-marc
+ -poinsot/
+LOCATION:Frac Bretagne — INHA\, 2 rue Vivienne\, Paris 2e
+URL:https://www.inha.fr/agenda/histoire-des-expositions-critique-dart-et-hi
+ storiographie-perspectives-autour-de-jean-marc-poinsot/
+END:VEVENT
+BEGIN:VEVENT
 UID:7f0afc80b988@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270325T110000
 DTEND;TZID=Europe/Paris:20270325T130000
 SUMMARY:Dans les cités (2) : la Grèce comme culture sacrifiante (3) (9)
@@ -2738,22 +2843,8 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/dans-les-cites-2-la-gr
  crifiante-3-9
 END:VEVENT
 BEGIN:VEVENT
-UID:c70b88e7262c@paris-academique
-DTSTAMP:20261225T194412Z
-DTSTART;TZID=Europe/Paris:20270325T110000
-DTEND;TZID=Europe/Paris:20270325T180000
-SUMMARY:Histoire des expositions\, critique d’art et historiographie : pe
- rspectives autour de Jean-Marc Poinsot
-DESCRIPTION:Journée d'études\nhttps://www.inha.fr/agenda/histoire-des-exp
- ositions-critique-dart-et-historiographie-perspectives-autour-de-jean-marc
- -poinsot/
-LOCATION:Frac Bretagne — INHA\, 2 rue Vivienne\, Paris 2e
-URL:https://www.inha.fr/agenda/histoire-des-expositions-critique-dart-et-hi
- storiographie-perspectives-autour-de-jean-marc-poinsot/
-END:VEVENT
-BEGIN:VEVENT
 UID:62964577b968@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270325T140000
 DTEND;TZID=Europe/Paris:20270325T160000
 SUMMARY:L'histoire des royautés israélites et judéennes : de Salomon à 
@@ -2770,7 +2861,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/histoire-des-royautes-
 END:VEVENT
 BEGIN:VEVENT
 UID:789e2bd68b2c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270325T153000
 DTEND;TZID=Europe/Paris:20270325T173000
 SUMMARY:Nouveautés papyrologiques (8)
@@ -2783,7 +2874,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/nouveautes-papyrol
 END:VEVENT
 BEGIN:VEVENT
 UID:a33040c34865@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270325T190000
 DTEND;TZID=Europe/Paris:20270325T210000
 SUMMARY:(RENCONTRE - SÉANCE D'ÉCOUTE) Juifs\, Musulmans : tenir ensemble
@@ -2796,7 +2887,7 @@ URL:https://www.paris.fr/evenements/rencontre-seance-d-ecoute-juifs-musulma
 END:VEVENT
 BEGIN:VEVENT
 UID:b91404ef79ed@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270328T140000
 DTEND;TZID=Europe/Paris:20270328T170000
 SUMMARY:(CONFÉRENCE INAUGURALE EXPOSITION + PROJECTION) Se souvenir du pre
@@ -2812,7 +2903,7 @@ URL:https://www.paris.fr/evenements/conference-inaugurale-exposition-projec
 END:VEVENT
 BEGIN:VEVENT
 UID:3ef9c10ba5cf@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270328T170000
 DTEND;TZID=Europe/Paris:20270328T190000
 SUMMARY:(RENCONTRE) Regards croisés : de la honte à la solidarité\, l’
@@ -2828,7 +2919,7 @@ URL:https://www.paris.fr/evenements/rencontre-regards-croises-de-la-honte-a
 END:VEVENT
 BEGIN:VEVENT
 UID:bc00f9788cc6@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270330T181500
 DTEND;TZID=Europe/Paris:20270330T193000
 SUMMARY:« Confucius ou la science des princes » (1687)\, traduit par Fran
@@ -2843,7 +2934,7 @@ URL:https://www.inha.fr/agenda/confucius-ou-la-science-des-princes-1687-tra
 END:VEVENT
 BEGIN:VEVENT
 UID:07333674febc@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270331T110000
 DTEND;TZID=Europe/Paris:20270331T130000
 SUMMARY:Autour du Traité sur les hiéroglyphes d’Horapollon : hellénism
@@ -2860,7 +2951,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/autour-du-traite-sur-l
 END:VEVENT
 BEGIN:VEVENT
 UID:f98d34ac00a8@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270331T140000
 DTEND;TZID=Europe/Paris:20270331T160000
 SUMMARY:Charlatans ! Trouble dans l’autorité (12)
@@ -2873,7 +2964,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/charlatans-trouble-dan
 END:VEVENT
 BEGIN:VEVENT
 UID:79d5bbcf10ef@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270331T143000
 DTEND;TZID=Europe/Paris:20270331T163000
 SUMMARY:Sacrifices en comparaison (3) (5)
@@ -2886,7 +2977,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/sacrifices-en-comp
 END:VEVENT
 BEGIN:VEVENT
 UID:4f1a37579569@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270331T153000
 DTEND;TZID=Europe/Paris:20270331T173000
 SUMMARY:Lieux communs. Histoire critique des idées reçues sur le droit ro
@@ -2902,7 +2993,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lieux-communs-histoire
 END:VEVENT
 BEGIN:VEVENT
 UID:40bebfa65462@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270331T170000
 DTEND;TZID=Europe/Paris:20270331T190000
 SUMMARY:Le droit à travers ses lieux communs : regards du Moyen Âge à l
@@ -2919,7 +3010,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/le-droit-travers-s
 END:VEVENT
 BEGIN:VEVENT
 UID:bd3a24981c34@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270401T110000
 DTEND;TZID=Europe/Paris:20270401T130000
 SUMMARY:Dans les cités (2) : la Grèce comme culture sacrifiante (3) (10)
@@ -2934,7 +3025,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/dans-les-cites-2-la-gr
 END:VEVENT
 BEGIN:VEVENT
 UID:2d71cd36b4a2@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270401T140000
 DTEND;TZID=Europe/Paris:20270401T160000
 SUMMARY:L'histoire des royautés israélites et judéennes : de Salomon à 
@@ -2951,7 +3042,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/histoire-des-royautes-
 END:VEVENT
 BEGIN:VEVENT
 UID:99611ff03e0d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270401T153000
 DTEND;TZID=Europe/Paris:20270401T173000
 SUMMARY:Nouveautés papyrologiques (9)
@@ -2964,7 +3055,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/nouveautes-papyrol
 END:VEVENT
 BEGIN:VEVENT
 UID:a336cd878bc0@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270419T110000
 DTEND;TZID=Europe/Paris:20270419T130000
 SUMMARY:Villes de Babylonie\, 4 : Sippar
@@ -2978,7 +3069,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-de-mesopotamie-
 END:VEVENT
 BEGIN:VEVENT
 UID:f5989bcde478@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270421T153000
 DTEND;TZID=Europe/Paris:20270421T173000
 SUMMARY:Lieux communs. Histoire critique des idées reçues sur le droit ro
@@ -2994,7 +3085,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lieux-communs-histoire
 END:VEVENT
 BEGIN:VEVENT
 UID:492d1abf5827@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270421T170000
 DTEND;TZID=Europe/Paris:20270421T190000
 SUMMARY:Le droit à travers ses lieux communs : regards du Moyen Âge à l
@@ -3011,7 +3102,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/le-droit-travers-s
 END:VEVENT
 BEGIN:VEVENT
 UID:ac198833508a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270422T140000
 DTEND;TZID=Europe/Paris:20270422T160000
 SUMMARY:L'histoire des royautés israélites et judéennes : de Salomon à 
@@ -3028,7 +3119,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/histoire-des-royautes-
 END:VEVENT
 BEGIN:VEVENT
 UID:8f4ddffbb448@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270423T123000
 DTEND;TZID=Europe/Paris:20270423T143000
 SUMMARY:France-Belgique (1830-1914) : une relation tumultueuse
@@ -3040,7 +3131,7 @@ URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/agenda/fran
 END:VEVENT
 BEGIN:VEVENT
 UID:1504927d52e1@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270426T110000
 DTEND;TZID=Europe/Paris:20270426T130000
 SUMMARY:Villes du Moyen-Euphrate : Harradum\, Hiddan\, Mari
@@ -3055,7 +3146,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/villes-de-mesopotamie-
 END:VEVENT
 BEGIN:VEVENT
 UID:cf79904cdf82@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270428T153000
 DTEND;TZID=Europe/Paris:20270428T173000
 SUMMARY:Lieux communs. Histoire critique des idées reçues sur le droit ro
@@ -3071,7 +3162,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lieux-communs-histoire
 END:VEVENT
 BEGIN:VEVENT
 UID:be368f6d13cc@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270428T183000
 DTEND;TZID=Europe/Paris:20270428T200000
 SUMMARY:Une histoire [subjective] de l’art
@@ -3083,7 +3174,7 @@ URL:https://www.inha.fr/agenda/une-histoire-subjective-de-lart-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:858f5338d311@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270428T220000
 DTEND;TZID=Europe/Paris:20270428T230000
 SUMMARY:Cours du soir – Les arts décoratifs au XIXe siècle
@@ -3095,7 +3186,7 @@ URL:https://www.psl.eu/agenda-psl/cours-du-soir-les-arts-decoratifs-au-xixe
 END:VEVENT
 BEGIN:VEVENT
 UID:ae21ef871004@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270429T140000
 DTEND;TZID=Europe/Paris:20270429T160000
 SUMMARY:L'histoire des royautés israélites et judéennes : de Salomon à 
@@ -3112,7 +3203,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/histoire-des-royautes-
 END:VEVENT
 BEGIN:VEVENT
 UID:0359ef331d1a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270503T180000
 DTEND;TZID=Europe/Paris:20270503T200000
 SUMMARY:Vingt ans après
@@ -3124,7 +3215,7 @@ URL:https://www.college-de-france.fr/fr/agenda/lecon-de-cloture/vingt-ans-a
 END:VEVENT
 BEGIN:VEVENT
 UID:3aef58f42c5b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270505T153000
 DTEND;TZID=Europe/Paris:20270505T173000
 SUMMARY:Lieux communs. Histoire critique des idées reçues sur le droit ro
@@ -3140,7 +3231,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lieux-communs-histoire
 END:VEVENT
 BEGIN:VEVENT
 UID:9abe4e6c9919@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270505T170000
 DTEND;TZID=Europe/Paris:20270505T190000
 SUMMARY:Le droit à travers ses lieux communs : regards du Moyen Âge à l
@@ -3157,7 +3248,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/le-droit-travers-s
 END:VEVENT
 BEGIN:VEVENT
 UID:19d6c98268d7@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:En hommage à János Kornai (1928–2021)
@@ -3169,7 +3260,7 @@ URL:https://www.inalco.fr/evenements/en-hommage-janos-kornai-1928-2021
 END:VEVENT
 BEGIN:VEVENT
 UID:b169f64a6617@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270511T150000
 DTEND;TZID=Europe/Paris:20270511T163000
 SUMMARY:La Statue de la Liberté\, une série de défis pour un cadeau hors
@@ -3184,7 +3275,7 @@ URL:https://www.paris.fr/evenements/la-statue-de-la-liberte-une-serie-de-de
 END:VEVENT
 BEGIN:VEVENT
 UID:2b9bcd95de7c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270512T153000
 DTEND;TZID=Europe/Paris:20270512T173000
 SUMMARY:Lieux communs. Histoire critique des idées reçues sur le droit ro
@@ -3200,7 +3291,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lieux-communs-histoire
 END:VEVENT
 BEGIN:VEVENT
 UID:0b2e4632004a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270518T160000
 DTEND;TZID=Europe/Paris:20270518T180000
 SUMMARY:Introduction générale. Paysages sonores et relations de pouvoir
@@ -3216,7 +3307,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/lieux-de-parole-li
 END:VEVENT
 BEGIN:VEVENT
 UID:e8c240c3ad61@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270518T160000
 DTEND;TZID=Europe/Paris:20270518T180000
 SUMMARY:Lieux de parole\, lieux d’écoute. Politiques de l’audience dep
@@ -3233,7 +3324,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/lieux-de-parole-li
 END:VEVENT
 BEGIN:VEVENT
 UID:615609caa704@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270519T153000
 DTEND;TZID=Europe/Paris:20270519T173000
 SUMMARY:Lieux communs. Histoire critique des idées reçues sur le droit ro
@@ -3249,7 +3340,7 @@ URL:https://www.college-de-france.fr/fr/agenda/cours/lieux-communs-histoire
 END:VEVENT
 BEGIN:VEVENT
 UID:52485b4709d7@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270519T170000
 DTEND;TZID=Europe/Paris:20270519T190000
 SUMMARY:Le droit à travers ses lieux communs : regards du Moyen Âge à l
@@ -3266,7 +3357,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/le-droit-travers-s
 END:VEVENT
 BEGIN:VEVENT
 UID:90c9bb2ad4f4@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270520T170000
 DTEND;TZID=Europe/Paris:20270520T190000
 SUMMARY:Les sources\, les États\, et l'histoire
@@ -3280,7 +3371,7 @@ URL:https://www.college-de-france.fr/fr/agenda/conferencier-invite/le-pays-
 END:VEVENT
 BEGIN:VEVENT
 UID:3a241dea6a9e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270524T183000
 DTEND;TZID=Europe/Paris:20270524T203000
 SUMMARY:Grand Amphi : Antoine Compagnon\, 1966\, année mirifique
@@ -3294,7 +3385,7 @@ URL:https://www.versailles.fr/fileadmin/www.versailles.fr/MEDIA/Culture/Uni
 END:VEVENT
 BEGIN:VEVENT
 UID:d3c675e4b1cb@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270525T160000
 DTEND;TZID=Europe/Paris:20270525T180000
 SUMMARY:Pourquoi faut-il prêter l’oreille aux plaintes de ses sujets ? E
@@ -3312,7 +3403,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/lieux-de-parole-li
 END:VEVENT
 BEGIN:VEVENT
 UID:c39c5edbfe20@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270525T160000
 DTEND;TZID=Europe/Paris:20270525T180000
 SUMMARY:Lieux de parole\, lieux d’écoute. Politiques de l’audience dep
@@ -3329,7 +3420,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/lieux-de-parole-li
 END:VEVENT
 BEGIN:VEVENT
 UID:e5ac811c9a77@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270527T140000
 DTEND;TZID=Europe/Paris:20270527T160000
 SUMMARY:Autour de l’authenticité : lectures de textes (1)
@@ -3342,7 +3433,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/autour-de-authenti
 END:VEVENT
 BEGIN:VEVENT
 UID:146f88045da4@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270527T183000
 DTEND;TZID=Europe/Paris:20270527T193000
 SUMMARY:Piano-voix\, les duos au sommet
@@ -3355,8 +3446,22 @@ LOCATION:ECUJE\, 119 Rue La Fayette\, 75010 Paris
 URL:https://www.paris.fr/evenements/piano-voix-les-duos-au-sommet-125398
 END:VEVENT
 BEGIN:VEVENT
+UID:bd8b9bc0bc4a@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270601T143000
+DTEND;TZID=Europe/Paris:20270601T163000
+SUMMARY:Notre histoire avec les animaux touche-t-elle à sa fin ?
+DESCRIPTION:Conférence\nhttps://www.cite-sciences.fr/fr/au-programme/activ
+ ites-spectacles/conferences/fevrier-juin-2027/les-apremsciences#item-grid-
+ 199937
+LOCATION:Cité des sciences et de l'industrie\, 30 avenue Corentin-Cariou\,
+  Paris 19e
+URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
+ rences/fevrier-juin-2027/les-apremsciences#item-grid-199937
+END:VEVENT
+BEGIN:VEVENT
 UID:5754c7877845@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270601T143000
 DTEND;TZID=Europe/Paris:20270601T163000
 SUMMARY:Écrire la magie : les scribes et leur parcours éducatif
@@ -3371,22 +3476,8 @@ URL:https://www.college-de-france.fr/fr/agenda/conferencier-invite/le-calam
  re-la-magie-les-scribes-et-leur-parcours-educatif
 END:VEVENT
 BEGIN:VEVENT
-UID:bd8b9bc0bc4a@paris-academique
-DTSTAMP:20261225T194412Z
-DTSTART;TZID=Europe/Paris:20270601T143000
-DTEND;TZID=Europe/Paris:20270601T163000
-SUMMARY:Notre histoire avec les animaux touche-t-elle à sa fin ?
-DESCRIPTION:Conférence\nhttps://www.cite-sciences.fr/fr/au-programme/activ
- ites-spectacles/conferences/fevrier-juin-2027/les-apremsciences#item-grid-
- 199937
-LOCATION:Cité des sciences et de l'industrie\, 30 avenue Corentin-Cariou\,
-  Paris 19e
-URL:https://www.cite-sciences.fr/fr/au-programme/activites-spectacles/confe
- rences/fevrier-juin-2027/les-apremsciences#item-grid-199937
-END:VEVENT
-BEGIN:VEVENT
 UID:17eb0967a6ad@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270601T160000
 DTEND;TZID=Europe/Paris:20270601T180000
 SUMMARY:Cours\, assemblées\, audiences : la spatialisation de la parole et
@@ -3403,7 +3494,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/lieux-de-parole-li
 END:VEVENT
 BEGIN:VEVENT
 UID:9b0746823206@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270601T160000
 DTEND;TZID=Europe/Paris:20270601T180000
 SUMMARY:Lieux de parole\, lieux d’écoute. Politiques de l’audience dep
@@ -3420,7 +3511,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/lieux-de-parole-li
 END:VEVENT
 BEGIN:VEVENT
 UID:93d08b380b42@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270603T140000
 DTEND;TZID=Europe/Paris:20270603T160000
 SUMMARY:Autour de l’authenticité : lectures de textes (2)
@@ -3433,7 +3524,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/autour-de-authenti
 END:VEVENT
 BEGIN:VEVENT
 UID:3c2c505eddb2@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270603T170000
 DTEND;TZID=Europe/Paris:20270603T190000
 SUMMARY:Un régime divisé : deux dynasties rivales avant la chute du Mitta
@@ -3449,7 +3540,7 @@ URL:https://www.college-de-france.fr/fr/agenda/conferencier-invite/le-pays-
 END:VEVENT
 BEGIN:VEVENT
 UID:d59e3158fa43@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Festival de l'histoire de l'art (Pologne invitée)
@@ -3460,7 +3551,7 @@ URL:https://www.culture.gouv.fr/en/Nous-connaitre/Evenements-nationaux
 END:VEVENT
 BEGIN:VEVENT
 UID:6d6db0be4742@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270608T143000
 DTEND;TZID=Europe/Paris:20270608T163000
 SUMMARY:Lire la magie : lecteurs\, notes et commentaires
@@ -3476,7 +3567,7 @@ URL:https://www.college-de-france.fr/fr/agenda/conferencier-invite/le-calam
 END:VEVENT
 BEGIN:VEVENT
 UID:7780dc2a9c0d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270608T160000
 DTEND;TZID=Europe/Paris:20270608T180000
 SUMMARY:Villes bruyantes et cris publics. Quand la parole déborde des « l
@@ -3493,7 +3584,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/lieux-de-parole-li
 END:VEVENT
 BEGIN:VEVENT
 UID:5616ef5545b9@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270608T160000
 DTEND;TZID=Europe/Paris:20270608T180000
 SUMMARY:Lieux de parole\, lieux d’écoute. Politiques de l’audience dep
@@ -3510,7 +3601,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/lieux-de-parole-li
 END:VEVENT
 BEGIN:VEVENT
 UID:5f2e2f8b7071@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270610T140000
 DTEND;TZID=Europe/Paris:20270610T160000
 SUMMARY:Autour de l’authenticité : lectures de textes (3)
@@ -3523,7 +3614,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/autour-de-authenti
 END:VEVENT
 BEGIN:VEVENT
 UID:1f472bb88620@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Journée sur les archives de Claude Chevalley
@@ -3534,7 +3625,7 @@ URL:https://www.item.ens.fr/journee-sur-les-archives-de-claude-chevalley
 END:VEVENT
 BEGIN:VEVENT
 UID:d33c6f9aee10@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270615T160000
 DTEND;TZID=Europe/Paris:20270615T180000
 SUMMARY:Écouter la justice. L’espace sonore des audiences judiciaires
@@ -3549,7 +3640,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/lieux-de-parole-li
 END:VEVENT
 BEGIN:VEVENT
 UID:9912a23f90bd@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270615T160000
 DTEND;TZID=Europe/Paris:20270615T180000
 SUMMARY:Lieux de parole\, lieux d’écoute. Politiques de l’audience dep
@@ -3566,7 +3657,7 @@ URL:https://www.college-de-france.fr/fr/agenda/seminaire/lieux-de-parole-li
 END:VEVENT
 BEGIN:VEVENT
 UID:5cde70f13381@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270616T143000
 DTEND;TZID=Europe/Paris:20270616T163000
 SUMMARY:Partager la magie : circulation et diffusion
@@ -3582,7 +3673,7 @@ URL:https://www.college-de-france.fr/fr/agenda/conferencier-invite/le-calam
 END:VEVENT
 BEGIN:VEVENT
 UID:e174489299b1@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270622T143000
 DTEND;TZID=Europe/Paris:20270622T163000
 SUMMARY:Détruire de la magie : persécution et interdiction
@@ -3598,7 +3689,7 @@ URL:https://www.college-de-france.fr/fr/agenda/conferencier-invite/le-calam
 END:VEVENT
 BEGIN:VEVENT
 UID:d71fe59f2c00@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270624T183000
 DTEND;TZID=Europe/Paris:20270624T193000
 SUMMARY:Panonnica\, la baronne du jazz
@@ -3612,7 +3703,7 @@ URL:https://www.paris.fr/evenements/panonnica-la-baronne-du-jazz-125399
 END:VEVENT
 BEGIN:VEVENT
 UID:c28a2b5edd4e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Sixth European Convention on Turkic\, Ottoman and Turkish Studies (
@@ -3623,7 +3714,7 @@ URL:https://turkologentag27.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:175299f3d3f1@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:Journées européennes du patrimoine
@@ -3634,7 +3725,7 @@ URL:https://www.culture.gouv.fr/en/Nous-connaitre/Evenements-nationaux
 END:VEVENT
 BEGIN:VEVENT
 UID:41f9a1b761db@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:Alter Bossuet : lectures de l'autre. Colloque international et inte
@@ -3651,7 +3742,7 @@ URL:https://www.sorbonne-nouvelle.fr/alter-bossuet-lectures-de-l-autre-coll
 END:VEVENT
 BEGIN:VEVENT
 UID:c0823fcd652c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20271001T170000
 DTEND;TZID=Europe/Paris:20271001T190000
 SUMMARY:Projection/rencontre : Madagascar\, le repaire secret des pirates
@@ -3668,7 +3759,7 @@ URL:https://u-paris.fr/universite-ouverte/madagascar-le-repaire-secret-des-
 END:VEVENT
 BEGIN:VEVENT
 UID:2969616120ef@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Colloque ""(Dés)Intégrations européennes aux XIXe-XXIe siècles.

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a8f2335e5ac3@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270108T140000
 DTEND;TZID=Europe/Paris:20270108T160000
 SUMMARY:[EURIP Masterclass] Éco-traduction et santé planétaire
@@ -38,7 +38,7 @@ URL:https://u-paris.fr/events/évènement/eurip-masterclass-eco-traduction-
 END:VEVENT
 BEGIN:VEVENT
 UID:c3e881d10972@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270119T120000
 DTEND;TZID=Europe/Paris:20270119T140000
 SUMMARY:Visite de la Méridienne des Grands Moulins
@@ -56,7 +56,7 @@ URL:https://u-paris.fr/events/évènement/visite-de-la-meridienne-des-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:3ed462f958ee@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270122T190000
 DTEND;TZID=Europe/Paris:20270122T210000
 SUMMARY:« Le procès du ciel »\, conférence théâtralisée
@@ -75,7 +75,7 @@ URL:https://u-paris.fr/events/évènement/le-proces-du-ciel-conference-thea
 END:VEVENT
 BEGIN:VEVENT
 UID:1a87d640b139@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270123T183000
 DTEND;TZID=Europe/Paris:20270123T203000
 SUMMARY:« La Vie de Galilée »\, pièce de Bertolt Brecht
@@ -94,7 +94,7 @@ URL:https://u-paris.fr/events/évènement/la-vie-de-galilee-piece-de-bertol
 END:VEVENT
 BEGIN:VEVENT
 UID:e70740651058@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270124T150000
 DTEND;TZID=Europe/Paris:20270124T170000
 SUMMARY:Match d’impro | Compagnie Gepetto
@@ -111,7 +111,7 @@ URL:https://u-paris.fr/events/évènement/match-dimpro-compagnie-gepetto-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:0a3f6c2a1436@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270201T120000
 DTEND;TZID=Europe/Paris:20270201T140000
 SUMMARY:[Webinaire] What research can tell us about investigating second-la
@@ -124,7 +124,7 @@ URL:https://u-paris.fr/events/évènement/webinaire-what-research-can-tell-
 END:VEVENT
 BEGIN:VEVENT
 UID:633800340d23@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270202T190000
 DTEND;TZID=Europe/Paris:20270202T210000
 SUMMARY:[Les Rencontres d’UPCité] Arts et Sciences : Éclats d’invisib
@@ -144,7 +144,7 @@ URL:https://u-paris.fr/events/évènement/les-rencontres-dupcite-arts-et-sc
 END:VEVENT
 BEGIN:VEVENT
 UID:9ff7583f37c1@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270205T140000
 DTEND;TZID=Europe/Paris:20270205T160000
 SUMMARY:[EURIP Masterclass] Égalité de genre et droit : fondements\, limi
@@ -158,7 +158,7 @@ URL:https://u-paris.fr/events/évènement/eurip-masterclass-egalite-de-genr
 END:VEVENT
 BEGIN:VEVENT
 UID:c117a403a0bd@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270223T120000
 DTEND;TZID=Europe/Paris:20270223T140000
 SUMMARY:Visite de la Méridienne des Grands Moulins
@@ -176,7 +176,7 @@ URL:https://u-paris.fr/events/évènement/visite-de-la-meridienne-des-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:a15867dc491b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270225T083000
 DTEND;TZID=Europe/Paris:20270225T103000
 SUMMARY:Journée des initiatives pédagogiques : les pédagogies actives
@@ -195,7 +195,7 @@ URL:https://u-paris.fr/events/évènement/journee-des-initiatives-pedagogiq
 END:VEVENT
 BEGIN:VEVENT
 UID:03b9fb86e99b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270309T190000
 DTEND;TZID=Europe/Paris:20270309T210000
 SUMMARY:[Les Rencontres d’UPCité] Ciné-débat : Fleurir malgré l’opp
@@ -215,7 +215,7 @@ URL:https://u-paris.fr/events/évènement/les-rencontres-dupcite-cine-debat
 END:VEVENT
 BEGIN:VEVENT
 UID:e39db318d23c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270323T120000
 DTEND;TZID=Europe/Paris:20270323T140000
 SUMMARY:Visite de la Méridienne des Grands Moulins
@@ -233,7 +233,7 @@ URL:https://u-paris.fr/events/évènement/visite-de-la-meridienne-des-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:44c254a5a3b5@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270420T120000
 DTEND;TZID=Europe/Paris:20270420T140000
 SUMMARY:Visite de la Méridienne des Grands Moulins
@@ -251,7 +251,7 @@ URL:https://u-paris.fr/events/évènement/visite-de-la-meridienne-des-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:b44338983398@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270518T120000
 DTEND;TZID=Europe/Paris:20270518T140000
 SUMMARY:Visite de la Méridienne des Grands Moulins
@@ -269,7 +269,7 @@ URL:https://u-paris.fr/events/évènement/visite-de-la-meridienne-des-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:c70795e49faf@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270622T120000
 DTEND;TZID=Europe/Paris:20270622T140000
 SUMMARY:Visite de la Méridienne des Grands Moulins
@@ -287,7 +287,7 @@ URL:https://u-paris.fr/events/évènement/visite-de-la-meridienne-des-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:3fdaecd1590e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270915T150000
 DTEND;TZID=Europe/Paris:20270915T170000
 SUMMARY:Rencontre auteurs You Young-kwang × Audrey Pleynet
@@ -304,7 +304,7 @@ URL:https://u-paris.fr/universite-ouverte/rencontre-autrices-you-young-kwan
 END:VEVENT
 BEGIN:VEVENT
 UID:c0823fcd652c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20271001T170000
 DTEND;TZID=Europe/Paris:20271001T190000
 SUMMARY:Projection/rencontre : Madagascar\, le repaire secret des pirates
@@ -321,7 +321,7 @@ URL:https://u-paris.fr/universite-ouverte/madagascar-le-repaire-secret-des-
 END:VEVENT
 BEGIN:VEVENT
 UID:ceb3dcd01d79@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20271019T180000
 DTEND;TZID=Europe/Paris:20271019T200000
 SUMMARY:Rencontre avec Kim Jiyun sur la tendance littéraire du k-healing
@@ -338,7 +338,7 @@ URL:https://u-paris.fr/universite-ouverte/rencontre-avec-kim-jiyun-sur-la-t
 END:VEVENT
 BEGIN:VEVENT
 UID:f3d008baa9a6@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20271207T140000
 DTEND;TZID=Europe/Paris:20271207T160000
 SUMMARY:La vie sensible des plantes

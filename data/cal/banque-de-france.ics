@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3281449a2cf7@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270119T143000
 DTEND;TZID=Europe/Paris:20270119T160000
 SUMMARY:Trade fragmentation\, (de-)globalization\, or both? (Banque de Fran
@@ -38,7 +38,7 @@ URL:https://www.banque-france.fr/en/events/trade-fragmentation-de-globaliza
 END:VEVENT
 BEGIN:VEVENT
 UID:28c261d81c0a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270126T090000
 DTEND;TZID=Europe/Paris:20270126T110000
 SUMMARY:Climate\, Nature and Central Banks (Banque de France)
@@ -50,7 +50,7 @@ URL:https://www.banque-france.fr/en/events/climate-nature-and-central-banks
 END:VEVENT
 BEGIN:VEVENT
 UID:ffa2f822216b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270203T093000
 DTEND;TZID=Europe/Paris:20270203T113000
 SUMMARY:The macroeconomics of climate and environmental change (Banque de F

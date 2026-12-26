@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:33e245fc8fab@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270106T190000
 DTEND;TZID=Europe/Paris:20270106T210000
 SUMMARY:Manuel Vilas\, Islandia
@@ -37,7 +37,7 @@ URL:https://maisondelapoesieparis.com/programme/manuel-vilas-islandia/
 END:VEVENT
 BEGIN:VEVENT
 UID:da133655d607@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270107T200000
 DTEND;TZID=Europe/Paris:20270107T220000
 SUMMARY:Marie Darrieussecq\, Cracher dans l’océan
@@ -51,7 +51,7 @@ URL:https://maisondelapoesieparis.com/programme/marie-darrieussecq-cracher-
 END:VEVENT
 BEGIN:VEVENT
 UID:aaf1571c692d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270108T193000
 DTEND;TZID=Europe/Paris:20270108T213000
 SUMMARY:Mots en exil #18
@@ -63,7 +63,7 @@ URL:https://maisondelapoesieparis.com/programme/mots-en-exil-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:3650ebfe8f11@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270108T200000
 DTEND;TZID=Europe/Paris:20270108T220000
 SUMMARY:Virginie Poitrasson\, Le Livre des débords
@@ -77,7 +77,7 @@ URL:https://maisondelapoesieparis.com/programme/virginie-poitrasson-le-livr
 END:VEVENT
 BEGIN:VEVENT
 UID:1fe433ce708d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270111T190000
 DTEND;TZID=Europe/Paris:20270111T210000
 SUMMARY:Eshkol Nevo\, Les cœurs affamés
@@ -90,7 +90,7 @@ URL:https://maisondelapoesieparis.com/programme/eshkol-nevo-les-coeurs-affa
 END:VEVENT
 BEGIN:VEVENT
 UID:99483d3dce1e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270112T193000
 DTEND;TZID=Europe/Paris:20270112T213000
 SUMMARY:Arnaud Cathrine\, Hommes perdus
@@ -103,7 +103,7 @@ URL:https://maisondelapoesieparis.com/programme/arnaud-cathrine-hommes-perd
 END:VEVENT
 BEGIN:VEVENT
 UID:e2bb68bacc1f@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270114T193000
 DTEND;TZID=Europe/Paris:20270114T213000
 SUMMARY:Artem Chapeye\, Voir la nuit fléchir et le vent changer
@@ -117,7 +117,7 @@ URL:https://maisondelapoesieparis.com/programme/artem-chapeye-voir-la-nuit-
 END:VEVENT
 BEGIN:VEVENT
 UID:4c1be8f0a3d6@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270115T190000
 DTEND;TZID=Europe/Paris:20270115T210000
 SUMMARY:Georges Perec\, archives d’une enfance
@@ -130,7 +130,7 @@ URL:https://maisondelapoesieparis.com/programme/georges-perec-archives-dune
 END:VEVENT
 BEGIN:VEVENT
 UID:94aef3931819@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270116T190000
 DTEND;TZID=Europe/Paris:20270116T210000
 SUMMARY:Hervé Mazurel\, Rimbaud\, l’odyssée silencieuse
@@ -144,7 +144,7 @@ URL:https://maisondelapoesieparis.com/programme/herve-mazurel-rimbaud-lodys
 END:VEVENT
 BEGIN:VEVENT
 UID:acdea14cdc4b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270117T150000
 DTEND;TZID=Europe/Paris:20270117T170000
 SUMMARY:Les petites conférences #13 « À l’écoute des baleines »
@@ -157,7 +157,7 @@ URL:https://maisondelapoesieparis.com/programme/les-petites-conferences-13-
 END:VEVENT
 BEGIN:VEVENT
 UID:1e03b09ab4fe@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270118T190000
 DTEND;TZID=Europe/Paris:20270118T210000
 SUMMARY:Maria Pourchet\, De beaux draps
@@ -169,7 +169,7 @@ URL:https://maisondelapoesieparis.com/programme/pourchet-de-beaux-draps/
 END:VEVENT
 BEGIN:VEVENT
 UID:b6c502f1115a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270119T190000
 DTEND;TZID=Europe/Paris:20270119T210000
 SUMMARY:Brigitte Giraud\, Je n’ai besoin de rien
@@ -182,7 +182,7 @@ URL:https://maisondelapoesieparis.com/programme/brigitte-giraud-je-nai-beso
 END:VEVENT
 BEGIN:VEVENT
 UID:9db47c336ad3@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270119T203000
 DTEND;TZID=Europe/Paris:20270119T223000
 SUMMARY:Maud Lübeck\, D’amour vide
@@ -194,7 +194,7 @@ URL:https://maisondelapoesieparis.com/programme/maud-lubeck-damour-vide/
 END:VEVENT
 BEGIN:VEVENT
 UID:3e5a564e0abc@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270120T190000
 DTEND;TZID=Europe/Paris:20270120T210000
 SUMMARY:Dominique Fortier\, Chambres noires
@@ -207,7 +207,7 @@ URL:https://maisondelapoesieparis.com/programme/dominique-fortier-chambres-
 END:VEVENT
 BEGIN:VEVENT
 UID:316a5a14e398@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270121T190000
 DTEND;TZID=Europe/Paris:20270121T210000
 SUMMARY:Patrick Deville\, Arabiya
@@ -219,7 +219,7 @@ URL:https://maisondelapoesieparis.com/programme/patrick-deville-arabiya/
 END:VEVENT
 BEGIN:VEVENT
 UID:34b596ba2624@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270122T190000
 DTEND;TZID=Europe/Paris:20270122T210000
 SUMMARY:Lydie Salvayre\, Leçons de scélératesse : À l’usage des aspir
@@ -233,7 +233,7 @@ URL:https://maisondelapoesieparis.com/programme/lydie-salvayre-lecons-de-sc
 END:VEVENT
 BEGIN:VEVENT
 UID:89f1a81a33d6@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270123T190000
 DTEND;TZID=Europe/Paris:20270123T210000
 SUMMARY:Monica Sabolo\, Ciao Love
@@ -245,7 +245,7 @@ URL:https://maisondelapoesieparis.com/programme/monica-sabolo-ciao-love/
 END:VEVENT
 BEGIN:VEVENT
 UID:145c63c218eb@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270124T150000
 DTEND;TZID=Europe/Paris:20270124T170000
 SUMMARY:Sieste acoustique & littéraire
@@ -258,7 +258,7 @@ URL:https://maisondelapoesieparis.com/programme/sieste-acoustique-litterair
 END:VEVENT
 BEGIN:VEVENT
 UID:25423114fe64@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270124T180000
 DTEND;TZID=Europe/Paris:20270124T200000
 SUMMARY:Chloé Delaume présente…
@@ -270,7 +270,7 @@ URL:https://maisondelapoesieparis.com/programme/chloe-delaume-presente-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:470c8f31cb7f@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270125T190000
 DTEND;TZID=Europe/Paris:20270125T210000
 SUMMARY:Justine Augier\, Avec Timoclée
@@ -283,7 +283,7 @@ URL:https://maisondelapoesieparis.com/programme/justine-augier-avec-timocle
 END:VEVENT
 BEGIN:VEVENT
 UID:39095cb822c0@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270125T193000
 DTEND;TZID=Europe/Paris:20270125T213000
 SUMMARY:Prix Alain Spiess du deuxième roman : Noam Selcer
@@ -297,7 +297,7 @@ URL:https://maisondelapoesieparis.com/programme/prix-alain-spiess-du-deuxie
 END:VEVENT
 BEGIN:VEVENT
 UID:336dee3e22c3@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270126T190000
 DTEND;TZID=Europe/Paris:20270126T210000
 SUMMARY:Margaux Cassan\, « Ceci est mon corps »
@@ -311,7 +311,7 @@ URL:https://maisondelapoesieparis.com/programme/margaux-cassan-ceci-est-mon
 END:VEVENT
 BEGIN:VEVENT
 UID:16d8d4e44ba6@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270127T190000
 DTEND;TZID=Europe/Paris:20270127T210000
 SUMMARY:Isabelle Pandazopoulos\, Éloge de l’immigré
@@ -324,7 +324,7 @@ URL:https://maisondelapoesieparis.com/programme/isabelle-pandazopoulos-elog
 END:VEVENT
 BEGIN:VEVENT
 UID:4689163745e2@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270127T203000
 DTEND;TZID=Europe/Paris:20270127T223000
 SUMMARY:Elitza Gueorguieva\, Le club des citoyennes inutiles
@@ -338,7 +338,7 @@ URL:https://maisondelapoesieparis.com/programme/elitza-gueorguieva-le-club-
 END:VEVENT
 BEGIN:VEVENT
 UID:90a64e25cb79@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270129T190000
 DTEND;TZID=Europe/Paris:20270129T210000
 SUMMARY:Jeanne Benameur\, Nul n’est tenu
@@ -351,7 +351,7 @@ URL:https://maisondelapoesieparis.com/programme/jeanne-benameur-nul-nest-te
 END:VEVENT
 BEGIN:VEVENT
 UID:d0c564254271@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270129T200000
 DTEND;TZID=Europe/Paris:20270129T220000
 SUMMARY:Les Rencontres de remue.net : Pierre Drogi\, poète paysagiste
@@ -364,7 +364,7 @@ URL:https://maisondelapoesieparis.com/programme/les-rencontres-de-remue-net
 END:VEVENT
 BEGIN:VEVENT
 UID:968c60e3d116@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270130T190000
 DTEND;TZID=Europe/Paris:20270130T210000
 SUMMARY:Agathe Saint-Maur\, Une famille
@@ -377,7 +377,7 @@ URL:https://maisondelapoesieparis.com/programme/agathe-saint-maur-une-famil
 END:VEVENT
 BEGIN:VEVENT
 UID:a937f953a1ce@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270201T190000
 DTEND;TZID=Europe/Paris:20270201T210000
 SUMMARY:Claire Castillon\, La nuit d’une femme
@@ -390,7 +390,7 @@ URL:https://maisondelapoesieparis.com/programme/claire-castillon-la-nuit-du
 END:VEVENT
 BEGIN:VEVENT
 UID:6ebcd211f0a5@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270202T190000
 DTEND;TZID=Europe/Paris:20270202T210000
 SUMMARY:Ruben Barrouk\, La vraie nature des hommes
@@ -403,7 +403,7 @@ URL:https://maisondelapoesieparis.com/programme/ruben-barrouk-la-vraie-natu
 END:VEVENT
 BEGIN:VEVENT
 UID:2986c9170220@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270202T193000
 DTEND;TZID=Europe/Paris:20270202T213000
 SUMMARY:Isabelle Desesquelles\, Toute la vie n’est pas assez
@@ -416,7 +416,7 @@ URL:https://maisondelapoesieparis.com/programme/isabelle-desesquelles-toute
 END:VEVENT
 BEGIN:VEVENT
 UID:12d9330d4d10@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270203T190000
 DTEND;TZID=Europe/Paris:20270203T210000
 SUMMARY:Frédéric Ciriez\, Le rayon rouge
@@ -429,7 +429,7 @@ URL:https://maisondelapoesieparis.com/programme/frederic-ciriez-le-rayon-ro
 END:VEVENT
 BEGIN:VEVENT
 UID:757a6f99ab88@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270203T200000
 DTEND;TZID=Europe/Paris:20270203T220000
 SUMMARY:Apostropher le monde\, L’Année poétique : 120 poètes d’aujou
@@ -446,7 +446,7 @@ URL:https://maisondelapoesieparis.com/programme/apostropher-le-monde-lannee
 END:VEVENT
 BEGIN:VEVENT
 UID:fdcdbae2d536@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270204T190000
 DTEND;TZID=Europe/Paris:20270204T210000
 SUMMARY:Emmanuel Venet\, Roman d’amours
@@ -459,7 +459,7 @@ URL:https://maisondelapoesieparis.com/programme/emmanuel-venet-roman-damour
 END:VEVENT
 BEGIN:VEVENT
 UID:8fe808165534@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270204T203000
 DTEND;TZID=Europe/Paris:20270204T223000
 SUMMARY:Anatole Edouard Nicolo\, Chronique d’un rêve
@@ -472,7 +472,7 @@ URL:https://maisondelapoesieparis.com/programme/anatole-edouard-nicolo-chro
 END:VEVENT
 BEGIN:VEVENT
 UID:81c90224591d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270205T190000
 DTEND;TZID=Europe/Paris:20270205T210000
 SUMMARY:Marie Solal\, Sur la colline
@@ -484,7 +484,7 @@ URL:https://maisondelapoesieparis.com/programme/marie-solal-sur-la-colline/
 END:VEVENT
 BEGIN:VEVENT
 UID:f59b01ba0985@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270205T203000
 DTEND;TZID=Europe/Paris:20270205T223000
 SUMMARY:Louise Chevillotte\, Dernier été premier hiver
@@ -497,7 +497,7 @@ URL:https://maisondelapoesieparis.com/programme/louise-chevillotte-dernier-
 END:VEVENT
 BEGIN:VEVENT
 UID:bf8d0882c828@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270206T190000
 DTEND;TZID=Europe/Paris:20270206T210000
 SUMMARY:Les Grands Entretiens : Joseph Kessel & Louise de Vilmorin
@@ -511,7 +511,7 @@ URL:https://maisondelapoesieparis.com/programme/les-grands-entretiens-josep
 END:VEVENT
 BEGIN:VEVENT
 UID:d5551d41ce34@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270208T190000
 DTEND;TZID=Europe/Paris:20270208T210000
 SUMMARY:Mathieu Lindon\, Quelqu’un pleure
@@ -524,7 +524,7 @@ URL:https://maisondelapoesieparis.com/programme/mathieu-lindon-quelquun-ple
 END:VEVENT
 BEGIN:VEVENT
 UID:325418402431@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270208T200000
 DTEND;TZID=Europe/Paris:20270208T220000
 SUMMARY:« Le marathon Autofictif » d’Éric Chevillard
@@ -537,7 +537,7 @@ URL:https://maisondelapoesieparis.com/programme/le-marathon-autofictif-deri
 END:VEVENT
 BEGIN:VEVENT
 UID:7dbd867c80b1@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270209T190000
 DTEND;TZID=Europe/Paris:20270209T210000
 SUMMARY:Tanguy Viel\, Sabotage
@@ -549,7 +549,7 @@ URL:https://maisondelapoesieparis.com/programme/tanguy-viel-sabotage/
 END:VEVENT
 BEGIN:VEVENT
 UID:379bb4671ec9@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270212T193000
 DTEND;TZID=Europe/Paris:20270212T213000
 SUMMARY:David Foenkinos\, Mon meilleur ami
@@ -562,7 +562,7 @@ URL:https://maisondelapoesieparis.com/programme/david-foenkinos-mon-meilleu
 END:VEVENT
 BEGIN:VEVENT
 UID:0514d0a17c4b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270213T190000
 DTEND;TZID=Europe/Paris:20270213T210000
 SUMMARY:Rim Battal\, Le chaos infini qui nous sépare
@@ -575,7 +575,7 @@ URL:https://maisondelapoesieparis.com/programme/rim-battal-le-chaos-infini-
 END:VEVENT
 BEGIN:VEVENT
 UID:8327a6eb2bc1@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270215T190000
 DTEND;TZID=Europe/Paris:20270215T210000
 SUMMARY:Andreï Kourkov\, Le chant souterrain des oiseaux
@@ -588,7 +588,7 @@ URL:https://maisondelapoesieparis.com/programme/andrei-kourkov-le-chant-sou
 END:VEVENT
 BEGIN:VEVENT
 UID:df3465a5312a@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270216T190000
 DTEND;TZID=Europe/Paris:20270216T210000
 SUMMARY:Parler en son « Je » avec bell hooks #2
@@ -602,7 +602,7 @@ URL:https://maisondelapoesieparis.com/programme/parler-en-son-je-avec-bell-
 END:VEVENT
 BEGIN:VEVENT
 UID:4b97035fc8d9@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270222T190000
 DTEND;TZID=Europe/Paris:20270222T210000
 SUMMARY:Éliane Jeannin-Garreau\, Une résistante
@@ -617,7 +617,7 @@ URL:https://maisondelapoesieparis.com/programme/eliane-jeannin-garreau-une-
 END:VEVENT
 BEGIN:VEVENT
 UID:74d8b1d02424@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270223T190000
 DTEND;TZID=Europe/Paris:20270223T210000
 SUMMARY:Laureline Amanieux\, La femme innombrable
@@ -630,7 +630,7 @@ URL:https://maisondelapoesieparis.com/programme/laureline-amanieux-la-femme
 END:VEVENT
 BEGIN:VEVENT
 UID:677c52c8326c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270224T190000
 DTEND;TZID=Europe/Paris:20270224T210000
 SUMMARY:Emma Cambier\, Notre-Dame-des-Laves
@@ -643,7 +643,7 @@ URL:https://maisondelapoesieparis.com/programme/emma-cambier-notre-dame-des
 END:VEVENT
 BEGIN:VEVENT
 UID:63bc02c185b5@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270224T200000
 DTEND;TZID=Europe/Paris:20270224T220000
 SUMMARY:Manifeste des possibles\, anthologie de poésie
@@ -656,7 +656,7 @@ URL:https://maisondelapoesieparis.com/programme/manifeste-des-possibles-ant
 END:VEVENT
 BEGIN:VEVENT
 UID:7de91f3cd26f@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270227T160000
 DTEND;TZID=Europe/Paris:20270227T180000
 SUMMARY:Les Entretiens de Po&sie : « Continuer\, Deguy »
@@ -669,7 +669,7 @@ URL:https://maisondelapoesieparis.com/programme/les-entretiens-de-posie-hom
 END:VEVENT
 BEGIN:VEVENT
 UID:4d4cb3821f72@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270227T193000
 DTEND;TZID=Europe/Paris:20270227T213000
 SUMMARY:Revue Les Chambres\, « Entrée dans les Chambres »
@@ -680,7 +680,7 @@ URL:https://maisondelapoesieparis.com/programme/revue-les-chambres/
 END:VEVENT
 BEGIN:VEVENT
 UID:e556d9314967@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270228T150000
 DTEND;TZID=Europe/Paris:20270228T170000
 SUMMARY:Sieste acoustique & littéraire
@@ -694,7 +694,7 @@ URL:https://maisondelapoesieparis.com/programme/sieste-acoustique-litterair
 END:VEVENT
 BEGIN:VEVENT
 UID:f25caa3ab912@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270228T180000
 DTEND;TZID=Europe/Paris:20270228T200000
 SUMMARY:Chloé Delaume présente…
@@ -707,7 +707,7 @@ URL:https://maisondelapoesieparis.com/programme/chloe-delaume-presente-7/
 END:VEVENT
 BEGIN:VEVENT
 UID:230e8a0ea045@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270306T190000
 DTEND;TZID=Europe/Paris:20270306T210000
 SUMMARY:Hommage à Vénus Khoury-Ghata

@@ -24,19 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bc98f734bbe8@paris-academique
-DTSTAMP:20261225T194412Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Data sur le pouce
-DESCRIPTION:https://www.univ-paris8.fr/Les-rendez-vous-de-la-BU-Data-sur-le
- -pouce
-LOCATION:Université Paris 8\, 2 rue de la Liberté\, Saint-Denis
-URL:https://www.univ-paris8.fr/Les-rendez-vous-de-la-BU-Data-sur-le-pouce
-END:VEVENT
-BEGIN:VEVENT
 UID:8f7ca3591f23@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Permanences RePOD
@@ -46,8 +35,19 @@ LOCATION:Université Paris 8\, 2 rue de la Liberté\, Saint-Denis
 URL:https://www.univ-paris8.fr/La-BU-vous-accueille-aux-permanences-RePOD
 END:VEVENT
 BEGIN:VEVENT
+UID:bc98f734bbe8@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Data sur le pouce
+DESCRIPTION:https://www.univ-paris8.fr/Les-rendez-vous-de-la-BU-Data-sur-le
+ -pouce
+LOCATION:Université Paris 8\, 2 rue de la Liberté\, Saint-Denis
+URL:https://www.univ-paris8.fr/Les-rendez-vous-de-la-BU-Data-sur-le-pouce
+END:VEVENT
+BEGIN:VEVENT
 UID:d4b1b10cce05@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Journée d’accueil des étudiants en échange 2026-2027 - Semestr
@@ -60,7 +60,7 @@ URL:https://www.univ-paris8.fr/Etudiants-en-echange-2026-2027-rendez-vous-p
 END:VEVENT
 BEGIN:VEVENT
 UID:44513f9e683b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270119T170000
 DTEND;TZID=Europe/Paris:20270119T190000
 SUMMARY:Séminaire - Art\, culture et création dans la fabrique des territ
@@ -73,7 +73,7 @@ URL:https://www.univ-paris8.fr/Seminaire-Art-culture-et-creation-dans-la-fa
 END:VEVENT
 BEGIN:VEVENT
 UID:abf1a2677482@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Comment décrire une société en période de globalisation ?
@@ -85,7 +85,7 @@ URL:https://www.univ-paris8.fr/Comment-decrire-une-societe-en-periode-de-gl
 END:VEVENT
 BEGIN:VEVENT
 UID:1e323efe93c9@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271009
 SUMMARY:Lancement de l’appel à projets Fonds vert 2027

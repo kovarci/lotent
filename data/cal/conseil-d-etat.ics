@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Conseil d'État · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3a9035471b91@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270120T173000
+DTEND;TZID=Europe/Paris:20270120T193000
+SUMMARY:2e conférence du cycle de l'étude annuelle 2027 sur « les enjeux
+  de sécurité et de justice face aux drogues »
+DESCRIPTION:Lieu et inscription à vérifier sur le site — Source : site 
+ internet du Conseil d'État\nhttps://conseil-etat.fr/site/actualites/agend
+ a-les-evenements-du-conseil-d-etat-a-venir
+LOCATION:Paris
+URL:https://conseil-etat.fr/site/actualites/agenda-les-evenements-du-consei
+ l-d-etat-a-venir
+END:VEVENT
+BEGIN:VEVENT
+UID:391cc13c2704@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270203T091500
+DTEND;TZID=Europe/Paris:20270203T123000
+SUMMARY:Entretiens du Conseil d'État – Social sur « les enjeux de sant
+ é publique face aux drogues »
+DESCRIPTION:Lieu et inscription à vérifier sur le site — Source : site 
+ internet du Conseil d'État\nhttps://conseil-etat.fr/site/actualites/agend
+ a-les-evenements-du-conseil-d-etat-a-venir
+LOCATION:Paris
+URL:https://conseil-etat.fr/site/actualites/agenda-les-evenements-du-consei
+ l-d-etat-a-venir
+END:VEVENT
+BEGIN:VEVENT
+UID:d1b3fffc9c03@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270324T100000
+DTEND;TZID=Europe/Paris:20270324T123000
+SUMMARY:Entretiens du Conseil d'État – Europe et international
+DESCRIPTION:Lieu et inscription à vérifier sur le site — Source : site 
+ internet du Conseil d'État\nhttps://conseil-etat.fr/site/actualites/agend
+ a-les-evenements-du-conseil-d-etat-a-venir
+LOCATION:Paris
+URL:https://conseil-etat.fr/site/actualites/agenda-les-evenements-du-consei
+ l-d-etat-a-venir
+END:VEVENT
+BEGIN:VEVENT
+UID:e9a4073c6568@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270421T173000
+DTEND;TZID=Europe/Paris:20270421T193000
+SUMMARY:3e et dernière conférence du cycle de l'étude annuelle 2027 déd
+ iée à la dimension internationale des enjeux de la drogue
+DESCRIPTION:Lieu et inscription à vérifier sur le site — Source : site 
+ internet du Conseil d'État\nhttps://conseil-etat.fr/site/actualites/agend
+ a-les-evenements-du-conseil-d-etat-a-venir
+LOCATION:Paris
+URL:https://conseil-etat.fr/site/actualites/agenda-les-evenements-du-consei
+ l-d-etat-a-venir
+END:VEVENT
+BEGIN:VEVENT
+UID:f863e5f4f8b7@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270510T091500
+DTEND;TZID=Europe/Paris:20270510T123000
+SUMMARY:Regards croisés Cour de cassation / Conseil d’État
+DESCRIPTION:Lieu et inscription à vérifier sur le site — Source : site 
+ internet du Conseil d'État\nhttps://conseil-etat.fr/site/actualites/agend
+ a-les-evenements-du-conseil-d-etat-a-venir
+LOCATION:Paris
+URL:https://conseil-etat.fr/site/actualites/agenda-les-evenements-du-consei
+ l-d-etat-a-venir
+END:VEVENT
+END:VCALENDAR

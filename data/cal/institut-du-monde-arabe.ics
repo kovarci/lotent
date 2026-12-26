@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:25b3f5a28a55@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270105T190000
 DTEND;TZID=Europe/Paris:20270105T210000
 SUMMARY:Dialectique et théologie du kalām chez Avicenne : une mise au poi
@@ -39,7 +39,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/dialectique-et-t
 END:VEVENT
 BEGIN:VEVENT
 UID:23c7dafe2348@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270109T163000
 DTEND;TZID=Europe/Paris:20270109T180000
 SUMMARY:Conférence | L’héritage antique des arts du monde arabe
@@ -52,7 +52,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-herit
 END:VEVENT
 BEGIN:VEVENT
 UID:4d5f190f27bc@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270116T163000
 DTEND;TZID=Europe/Paris:20270116T180000
 SUMMARY:Conférence | Les arts au temps des califes (VIIe-XIIIe siècles)
@@ -65,7 +65,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-les-a
 END:VEVENT
 BEGIN:VEVENT
 UID:bfc4d8b71f33@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270121T183000
 DTEND;TZID=Europe/Paris:20270121T203000
 SUMMARY:Célibat\, mariage tardif et émancipation dans le monde arabe
@@ -78,7 +78,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/celibat-mariage-
 END:VEVENT
 BEGIN:VEVENT
 UID:1b5a15b4f849@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270121T200000
 DTEND;TZID=Europe/Paris:20270121T220000
 SUMMARY:Contrat de mariage et droits des femmes : du Moyen Age à nos jours
@@ -91,7 +91,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/contrat-mariage-
 END:VEVENT
 BEGIN:VEVENT
 UID:3e019e52e026@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270123T163000
 DTEND;TZID=Europe/Paris:20270123T180000
 SUMMARY:Conférence | Les arts au temps des Mongols (XIIIe-XVIe siècles)
@@ -104,7 +104,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-les-a
 END:VEVENT
 BEGIN:VEVENT
 UID:6f8f5558b967@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270126T190000
 DTEND;TZID=Europe/Paris:20270126T210000
 SUMMARY:Rencontre avec Silvia Naef | “À la recherche d’une modernité 
@@ -118,7 +118,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/rencontre-avec-s
 END:VEVENT
 BEGIN:VEVENT
 UID:05ac8f60ad54@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270130T163000
 DTEND;TZID=Europe/Paris:20270130T180000
 SUMMARY:Conférence | Les arts au temps des Ottomans (XVIe-XIXe siècles)
@@ -131,7 +131,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-les-a
 END:VEVENT
 BEGIN:VEVENT
 UID:555d56442946@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270202T190000
 DTEND;TZID=Europe/Paris:20270202T210000
 SUMMARY:L'autre guérison : Avicenne et le Canon de la médecine
@@ -144,7 +144,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/autre-guerison-a
 END:VEVENT
 BEGIN:VEVENT
 UID:45b4baea8397@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270206T163000
 DTEND;TZID=Europe/Paris:20270206T180000
 SUMMARY:Conférence | Modernités arabes (de 1830 aux années 1970)
@@ -157,7 +157,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-moder
 END:VEVENT
 BEGIN:VEVENT
 UID:52c5971c0587@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270227T163000
 DTEND;TZID=Europe/Paris:20270227T180000
 SUMMARY:Conférence | Les artistes “arabes” à l’heure de la mondiali
@@ -171,7 +171,7 @@ URL:https://www.imarabe.org/fr/agenda/rencontres-et-debats/conference-les-a
 END:VEVENT
 BEGIN:VEVENT
 UID:f90ae3a91b2c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270302T190000
 DTEND;TZID=Europe/Paris:20270302T210000
 SUMMARY:L’instinct historique du philosophe : Avicenne sur l’épicurism

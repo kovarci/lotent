@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:349d14cbf16f@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270118T183000
 DTEND;TZID=Europe/Paris:20270118T203000
 SUMMARY:Grand Amphi : Christel Müller\, La fabrique du citoyen
@@ -39,7 +39,7 @@ URL:https://www.versailles.fr/fileadmin/www.versailles.fr/MEDIA/Culture/Uni
 END:VEVENT
 BEGIN:VEVENT
 UID:929e4a1c9efb@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270222T183000
 DTEND;TZID=Europe/Paris:20270222T203000
 SUMMARY:Grand Amphi : Renaud Piarroux\, Sapiens et les microbes
@@ -53,7 +53,7 @@ URL:https://www.versailles.fr/fileadmin/www.versailles.fr/MEDIA/Culture/Uni
 END:VEVENT
 BEGIN:VEVENT
 UID:ade72a0ef4d6@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270322T183000
 DTEND;TZID=Europe/Paris:20270322T203000
 SUMMARY:Grand Amphi : David Christoffel\, Les petits malins de la grande mu
@@ -68,7 +68,7 @@ URL:https://www.versailles.fr/fileadmin/www.versailles.fr/MEDIA/Culture/Uni
 END:VEVENT
 BEGIN:VEVENT
 UID:7bbcbe977f33@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270426T183000
 DTEND;TZID=Europe/Paris:20270426T203000
 SUMMARY:Grand Amphi : Maurane Nait Mazi\, Seconde main
@@ -82,7 +82,7 @@ URL:https://www.versailles.fr/fileadmin/www.versailles.fr/MEDIA/Culture/Uni
 END:VEVENT
 BEGIN:VEVENT
 UID:3a241dea6a9e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270524T183000
 DTEND;TZID=Europe/Paris:20270524T203000
 SUMMARY:Grand Amphi : Antoine Compagnon\, 1966\, année mirifique

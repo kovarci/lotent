@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:712821a341ed@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270105T190000
 DTEND;TZID=Europe/Paris:20270105T210000
 SUMMARY:L'amour est belle\, rencontre avec Carl Pierrecq
@@ -37,7 +37,7 @@ URL:https://librairieledelta.com/products/l-amour-est-belle-rencontre-avec-
 END:VEVENT
 BEGIN:VEVENT
 UID:03379b43d27b@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270106T190000
 DTEND;TZID=Europe/Paris:20270106T210000
 SUMMARY:L'urbanisme\, entre technique et politique
@@ -49,7 +49,7 @@ URL:https://librairieledelta.com/products/lurbanisme-entre-technique-et-pol
 END:VEVENT
 BEGIN:VEVENT
 UID:8e3998f0504d@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270107T190000
 DTEND;TZID=Europe/Paris:20270107T210000
 SUMMARY:Climat\, santé et passage à l'action
@@ -62,7 +62,7 @@ URL:https://librairieledelta.com/products/climat-sante-et-passage-a-laction
 END:VEVENT
 BEGIN:VEVENT
 UID:b006578d3848@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270108T193000
 DTEND;TZID=Europe/Paris:20270108T213000
 SUMMARY:Que serions-nous sans nos passions ?
@@ -74,7 +74,7 @@ URL:https://librairieledelta.com/products/que-serions-nous-sans-nos-passion
 END:VEVENT
 BEGIN:VEVENT
 UID:1aee306c9932@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270111T190000
 DTEND;TZID=Europe/Paris:20270111T210000
 SUMMARY:Décolonialiser les arts et les institutions
@@ -88,7 +88,7 @@ URL:https://librairieledelta.com/products/decolonialiser-les-arts-et-les-in
 END:VEVENT
 BEGIN:VEVENT
 UID:c8b9e2b55964@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270112T193000
 DTEND;TZID=Europe/Paris:20270112T213000
 SUMMARY:Le ventre de Paris à travers les siècles
@@ -100,7 +100,7 @@ URL:https://librairieledelta.com/products/le-vente-de-paris-a-travers-les-s
 END:VEVENT
 BEGIN:VEVENT
 UID:a26871ea308c@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270113T193000
 DTEND;TZID=Europe/Paris:20270113T213000
 SUMMARY:Au loin\, la guerre\, rencontre avec Lolita Sene
@@ -112,7 +112,7 @@ URL:https://librairieledelta.com/products/au-loin-la-guerre-rencontre-avec-
 END:VEVENT
 BEGIN:VEVENT
 UID:915523b2f8be@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270114T190000
 DTEND;TZID=Europe/Paris:20270114T210000
 SUMMARY:Défendre les animaux (rencontre sur l'antispécisme)
@@ -126,7 +126,7 @@ URL:https://librairieledelta.com/products/defendre-les-animaux-sans-se-fair
 END:VEVENT
 BEGIN:VEVENT
 UID:b5e931b82422@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270115T190000
 DTEND;TZID=Europe/Paris:20270115T210000
 SUMMARY:Lire les fantômes\, rencontre avec Maxime Decout
@@ -138,7 +138,7 @@ URL:https://librairieledelta.com/products/lire-les-fantomes-rencontre-avec-
 END:VEVENT
 BEGIN:VEVENT
 UID:1ec096c2f2ae@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270119T190000
 DTEND;TZID=Europe/Paris:20270119T210000
 SUMMARY:Ce n'est pas de la science\, c'est de l'idéologie (lancement)
@@ -150,7 +150,7 @@ URL:https://librairieledelta.com/products/ce-nest-pas-de-la-science-cest-de
 END:VEVENT
 BEGIN:VEVENT
 UID:f6b1dc02286e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270120T190000
 DTEND;TZID=Europe/Paris:20270120T210000
 SUMMARY:La vie dans le vide\, rencontre avec Achille Stocchi
@@ -162,7 +162,7 @@ URL:https://librairieledelta.com/products/la-vie-dans-le-vide-rencontre-ave
 END:VEVENT
 BEGIN:VEVENT
 UID:37f53560fe70@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270121T190000
 DTEND;TZID=Europe/Paris:20270121T210000
 SUMMARY:En finir avec les idées fausses sur l'audiovisuel public
@@ -175,7 +175,7 @@ URL:https://librairieledelta.com/products/en-finir-avec-les-idees-fausses-s
 END:VEVENT
 BEGIN:VEVENT
 UID:6135bdc2b60e@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270126T193000
 DTEND;TZID=Europe/Paris:20270126T213000
 SUMMARY:Contre l'ère du toc : le souci des choses
@@ -187,7 +187,7 @@ URL:https://librairieledelta.com/products/lersatz-rencontre-avec-fanny-lede
 END:VEVENT
 BEGIN:VEVENT
 UID:4bc20a27e2f6@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270127T190000
 DTEND;TZID=Europe/Paris:20270127T210000
 SUMMARY:Exploiter\, opprimer\, dominer\, rencontre avec Danièle Kergoat
@@ -199,7 +199,7 @@ URL:https://librairieledelta.com/products/exploiter-opprimer-dominer-rencon
 END:VEVENT
 BEGIN:VEVENT
 UID:c4a6099056d2@paris-academique
-DTSTAMP:20261225T194412Z
+DTSTAMP:20261226T111545Z
 DTSTART;TZID=Europe/Paris:20270128T190000
 DTEND;TZID=Europe/Paris:20270128T210000
 SUMMARY:Politique de l'IA\, avec Anne Alombert et Jean-Lou Fourquet

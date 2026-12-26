@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lotent//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Académie d'agriculture · Lotent
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1766b8ab89fe@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270113T143000
+DTEND;TZID=Europe/Paris:20270113T163000
+SUMMARY:Les biotechnologies végétales au service de l’amélioration des
+  plantes
+DESCRIPTION:Séances hebdomadaires publiques / Colloques\nhttps://www.acade
+ mie-agriculture.fr/actualites/academie/seance/academie/les-biotechnologies
+ -vegetales-au-service-de-lamelioration-des
+LOCATION:Académie d'agriculture de France\, 18 rue de Bellechasse\, 75007 
+ Paris
+URL:https://www.academie-agriculture.fr/actualites/academie/seance/academie
+ /les-biotechnologies-vegetales-au-service-de-lamelioration-des
+END:VEVENT
+BEGIN:VEVENT
+UID:37c3b2b7e1d9@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270120T143000
+DTEND;TZID=Europe/Paris:20270120T163000
+SUMMARY:Les biostimulants des plantes : solutions ou utopie face aux aléas
+  climatiques ?
+DESCRIPTION:Séances hebdomadaires publiques / Colloques\nhttps://www.acade
+ mie-agriculture.fr/actualites/academie/seance/academie/les-biostimulants-d
+ es-plantes-solutions-ou-utopie-face-aux-aleas
+LOCATION:Académie d'agriculture de France\, 18 rue de Bellechasse\, 75007 
+ Paris
+URL:https://www.academie-agriculture.fr/actualites/academie/seance/academie
+ /les-biostimulants-des-plantes-solutions-ou-utopie-face-aux-aleas
+END:VEVENT
+BEGIN:VEVENT
+UID:55466c2a9af9@paris-academique
+DTSTAMP:20261226T111545Z
+DTSTART;TZID=Europe/Paris:20270127T143000
+DTEND;TZID=Europe/Paris:20270127T163000
+SUMMARY:Enjeux de l’accord entre l’Union europénne et le Mercosur
+DESCRIPTION:Séances hebdomadaires publiques / Colloques\nhttps://www.acade
+ mie-agriculture.fr/actualites/academie/seance/academie/enjeux-de-laccord-e
+ ntre-lunion-europenne-et-le-mercosur
+LOCATION:Académie d'agriculture de France\, 18 rue de Bellechasse\, 75007 
+ Paris
+URL:https://www.academie-agriculture.fr/actualites/academie/seance/academie
+ /enjeux-de-laccord-entre-lunion-europenne-et-le-mercosur
+END:VEVENT
+END:VCALENDAR
