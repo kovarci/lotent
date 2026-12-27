@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1766b8ab89fe@paris-academique
-DTSTAMP:20261227T112445Z
+DTSTAMP:20261227T194303Z
 DTSTART;TZID=Europe/Paris:20270113T143000
 DTEND;TZID=Europe/Paris:20270113T163000
 SUMMARY:Les biotechnologies végétales au service de l’amélioration des
@@ -40,7 +40,7 @@ URL:https://www.academie-agriculture.fr/actualites/academie/seance/academie
 END:VEVENT
 BEGIN:VEVENT
 UID:37c3b2b7e1d9@paris-academique
-DTSTAMP:20261227T112445Z
+DTSTAMP:20261227T194303Z
 DTSTART;TZID=Europe/Paris:20270120T143000
 DTEND;TZID=Europe/Paris:20270120T163000
 SUMMARY:Les biostimulants des plantes : solutions ou utopie face aux aléas
@@ -55,7 +55,7 @@ URL:https://www.academie-agriculture.fr/actualites/academie/seance/academie
 END:VEVENT
 BEGIN:VEVENT
 UID:55466c2a9af9@paris-academique
-DTSTAMP:20261227T112445Z
+DTSTAMP:20261227T194303Z
 DTSTART;TZID=Europe/Paris:20270127T143000
 DTEND;TZID=Europe/Paris:20270127T163000
 SUMMARY:Enjeux de l’accord entre l’Union europénne et le Mercosur

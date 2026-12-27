@@ -1,6 +1,6 @@
 {
   "last_workflow_run": "2026-12-27T11:24:52Z",
-  "last_manual_run": "2026-12-26T19:50:27Z",
+  "last_manual_run": "2026-12-27T19:43:17Z",
   "fresh_counts": {
     "Cnam": 3,
     "Institut Pasteur": 7,
@@ -424,9 +424,9 @@
     "Article 1": 17
   },
   "stats": {
-    "total": 9478,
-    "upcoming": 2256,
-    "institutions": 1814,
+    "total": 9489,
+    "upcoming": 2267,
+    "institutions": 1815,
     "since": "2026-03-09"
   }
 }
