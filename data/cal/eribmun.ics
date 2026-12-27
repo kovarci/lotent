@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Lotent//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:L'Étudiant · Lotent
+X-WR-CALNAME:ERIBMUN · Lotent
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VTIMEZONE
 TZID:Europe/Paris
@@ -24,14 +24,15 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:909522bd3220@paris-academique
-DTSTAMP:20261226T195012Z
-DTSTART;TZID=Europe/Paris:20270619T100000
-DTEND;TZID=Europe/Paris:20270619T180000
-SUMMARY:Salon du Lycéen et de l'Étudiant\, études supérieures (Paris)
-DESCRIPTION:Conférence\nhttps://salon-cap-sur-la-rentree-paris.salon.letud
- iant.fr
-LOCATION:Espace Champerret\, rue Jean-Oestreicher\, 75017 Paris
-URL:https://salon-cap-sur-la-rentree-paris.salon.letudiant.fr
+UID:ecfcfa16a9b3@paris-academique
+DTSTAMP:20261227T112445Z
+DTSTART;TZID=Europe/Paris:20270306T083000
+DTEND;TZID=Europe/Paris:20270306T170000
+SUMMARY:ERIBMUN 2027\, simulation des Nations unies
+DESCRIPTION:Conférence — Simulation des Nations unies. Jusqu'au 08/03/20
+ 27. Pour les lycéens\, 145 €\nhttps://mymun.com/conferences/eribmun-202
+ 7
+LOCATION:Château de Maisons-Laffitte\, Maisons-Laffitte
+URL:https://mymun.com/conferences/eribmun-2027
 END:VEVENT
 END:VCALENDAR

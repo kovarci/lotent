@@ -23,4 +23,40 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:10ca5c035638@paris-academique
+DTSTAMP:20261227T112445Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Formation qualifiante : Conduire un projet IA en santé
+DESCRIPTION:Workshops\nhttps://www.prairie-psai.fr/agenda/formation-qualifi
+ ante-conduire-un-projet-ia-en-sante/
+LOCATION:Site Cochin\, PR[AI]RIE-PSAI\, Paris
+URL:https://www.prairie-psai.fr/agenda/formation-qualifiante-conduire-un-pr
+ ojet-ia-en-sante/
+END:VEVENT
+BEGIN:VEVENT
+UID:18058055d7ae@paris-academique
+DTSTAMP:20261227T112445Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Formation qualifiante : Intégrer l’IA générative en santé
+DESCRIPTION:Workshops\nhttps://www.prairie-psai.fr/agenda/workshops-ia-en-s
+ ante-1/
+LOCATION:Site Cochin\, PR[AI]RIE-PSAI\, Paris
+URL:https://www.prairie-psai.fr/agenda/workshops-ia-en-sante-1/
+END:VEVENT
+BEGIN:VEVENT
+UID:db3f1c8a98a1@paris-academique
+DTSTAMP:20261227T112445Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Formation qualifiante : Choisir et prioriser les bons cas d’usage
+  IA en santé
+DESCRIPTION:Workshops\nhttps://www.prairie-psai.fr/agenda/formation-qualifi
+ ante-choisir-et-prioriser-les-bons-cas-dusage-ia-en-sante/
+LOCATION:Site Cochin\, PR[AI]RIE-PSAI\, Paris
+URL:https://www.prairie-psai.fr/agenda/formation-qualifiante-choisir-et-pri
+ oriser-les-bons-cas-dusage-ia-en-sante/
+END:VEVENT
 END:VCALENDAR
