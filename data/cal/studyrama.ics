@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bb0914a59774@paris-academique
-DTSTAMP:20261227T194303Z
+DTSTAMP:20261228T130631Z
 DTSTART;TZID=Europe/Paris:20270116T100000
 DTEND;TZID=Europe/Paris:20270116T170000
 SUMMARY:Salon Studyrama des formations sport
@@ -36,8 +36,22 @@ URL:https://www.studyrama.com/salons/salon-studyrama-des-formations-du-spor
  t-et-de-la-97
 END:VEVENT
 BEGIN:VEVENT
+UID:65157205e9b7@paris-academique
+DTSTAMP:20261228T130631Z
+DTSTART;TZID=Europe/Paris:20270123T100000
+DTEND;TZID=Europe/Paris:20270123T170000
+SUMMARY:Salon Studyrama Sup'Alternance et Apprentissage de Paris
+DESCRIPTION:Salon de recrutement · Salon multi-entreprises — Formations 
+ en alternance du Bac au Bac+5 et conseils pour trouver une entreprise d'ac
+ cueil.\nhttps://www.studyrama.com/salons/salon-studyrama-sup-alternance-de
+ -paris-221
+LOCATION:Espace Champerret\, Hall A\, 6 rue Jean Oestreicher\, Paris 17e
+URL:https://www.studyrama.com/salons/salon-studyrama-sup-alternance-de-pari
+ s-221
+END:VEVENT
+BEGIN:VEVENT
 UID:82b1047303bf@paris-academique
-DTSTAMP:20261227T194303Z
+DTSTAMP:20261228T130631Z
 DTSTART;TZID=Europe/Paris:20270619T100000
 DTEND;TZID=Europe/Paris:20270619T170000
 SUMMARY:Salon Studyrama des Études supérieures et Sup'alternance

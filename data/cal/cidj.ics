@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:42608b2d7500@paris-academique
-DTSTAMP:20261227T194303Z
+DTSTAMP:20261228T130631Z
 DTSTART;TZID=Europe/Paris:20270407T100000
 DTEND;TZID=Europe/Paris:20270407T180000
 SUMMARY:Forum Jobs d'été du CIDJ
@@ -33,5 +33,17 @@ DESCRIPTION:Conférence\nhttps://www.cidj.com/agendas/forum-jobs-ete
 LOCATION:Conseil régional d'Île-de-France\, 8 boulevard Victor Hugo\, 934
  00 Saint-Ouen-sur-Seine
 URL:https://www.cidj.com/agendas/forum-jobs-ete
+END:VEVENT
+BEGIN:VEVENT
+UID:edbe1f927e6e@paris-academique
+DTSTAMP:20261228T130631Z
+DTSTART;TZID=Europe/Paris:20270428T100000
+DTEND;TZID=Europe/Paris:20270428T180000
+SUMMARY:Forum de l'Alternance du CIDJ
+DESCRIPTION:Forum · Salon multi-entreprises — Forum pour les jeunes à l
+ a recherche d'un contrat en alternance.\nhttps://www.cidj.com/agendas/foru
+ m-alternance
+LOCATION:CIDJ Quartier Jeunes\, 4 place du Louvre\, Paris 1er
+URL:https://www.cidj.com/agendas/forum-alternance
 END:VEVENT
 END:VCALENDAR
