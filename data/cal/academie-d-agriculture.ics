@@ -24,8 +24,38 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:0c4a31b7a505@paris-academique
+DTSTAMP:20261228T194549Z
+DTSTART;TZID=Europe/Paris:20270112T130000
+DTEND;TZID=Europe/Paris:20270112T150000
+SUMMARY:Les agrowebinaires du mardi\, Mini-série #1 : Comment faire de la 
+ vie des sols\, un levier de la transition agroécologique ? Épisode 1
+DESCRIPTION:Séances hebdomadaires publiques / Colloques\nhttps://www.acade
+ mie-agriculture.fr/actualites/academie/autre/academie/les-agrowebinaires-d
+ u-mardi-mini-serie-1-comment-faire-de-la-vie
+LOCATION:Académie d'agriculture de France\, 18 rue de Bellechasse\, 75007 
+ Paris
+URL:https://www.academie-agriculture.fr/actualites/academie/autre/academie/
+ les-agrowebinaires-du-mardi-mini-serie-1-comment-faire-de-la-vie
+END:VEVENT
+BEGIN:VEVENT
+UID:601a965999b3@paris-academique
+DTSTAMP:20261228T194549Z
+DTSTART;TZID=Europe/Paris:20270113T143000
+DTEND;TZID=Europe/Paris:20270113T163000
+SUMMARY:Les nouvelles techniques génomiques (NTG\, NTG) pour une agricultu
+ re durable : quelles perspectives ouvre le nouveau Règlement Européen
+DESCRIPTION:Séances hebdomadaires publiques / Colloques\nhttps://www.acade
+ mie-agriculture.fr/actualites/academie/seance/academie/les-nouvelles-techn
+ iques-genomiques-ntg-ntg-pour-une-agriculture
+LOCATION:Académie d'agriculture de France\, 18 rue de Bellechasse\, 75007 
+ Paris
+URL:https://www.academie-agriculture.fr/actualites/academie/seance/academie
+ /les-nouvelles-techniques-genomiques-ntg-ntg-pour-une-agriculture
+END:VEVENT
+BEGIN:VEVENT
 UID:1766b8ab89fe@paris-academique
-DTSTAMP:20261228T130631Z
+DTSTAMP:20261228T194549Z
 DTSTART;TZID=Europe/Paris:20270113T143000
 DTEND;TZID=Europe/Paris:20270113T163000
 SUMMARY:Les biotechnologies végétales au service de l’amélioration des
@@ -39,8 +69,23 @@ URL:https://www.academie-agriculture.fr/actualites/academie/seance/academie
  /les-biotechnologies-vegetales-au-service-de-lamelioration-des
 END:VEVENT
 BEGIN:VEVENT
+UID:47b753b31967@paris-academique
+DTSTAMP:20261228T194549Z
+DTSTART;TZID=Europe/Paris:20270119T130000
+DTEND;TZID=Europe/Paris:20270119T150000
+SUMMARY:Les agrowebinaires du mardi\, Mini-série #1 : Comment faire de la 
+ vie des sols\, un levier de la transition agroécologique ? Épisode 2
+DESCRIPTION:Séances hebdomadaires publiques / Colloques\nhttps://www.acade
+ mie-agriculture.fr/actualites/academie/autre/academie/les-agrowebinaires-d
+ u-mardi-mini-serie-1-comment-faire-de-la-0
+LOCATION:Académie d'agriculture de France\, 18 rue de Bellechasse\, 75007 
+ Paris
+URL:https://www.academie-agriculture.fr/actualites/academie/autre/academie/
+ les-agrowebinaires-du-mardi-mini-serie-1-comment-faire-de-la-0
+END:VEVENT
+BEGIN:VEVENT
 UID:37c3b2b7e1d9@paris-academique
-DTSTAMP:20261228T130631Z
+DTSTAMP:20261228T194549Z
 DTSTART;TZID=Europe/Paris:20270120T143000
 DTEND;TZID=Europe/Paris:20270120T163000
 SUMMARY:Les biostimulants des plantes : solutions ou utopie face aux aléas
@@ -54,8 +99,23 @@ URL:https://www.academie-agriculture.fr/actualites/academie/seance/academie
  /les-biostimulants-des-plantes-solutions-ou-utopie-face-aux-aleas
 END:VEVENT
 BEGIN:VEVENT
+UID:2ef0a0d77d78@paris-academique
+DTSTAMP:20261228T194549Z
+DTSTART;TZID=Europe/Paris:20270126T130000
+DTEND;TZID=Europe/Paris:20270126T150000
+SUMMARY:Les agrowebinaires du mardi\, Mini-série #1 : Comment faire de la 
+ vie des sols\, un levier de la transition agroécologique ? Épisode 3
+DESCRIPTION:Séances hebdomadaires publiques / Colloques\nhttps://www.acade
+ mie-agriculture.fr/actualites/academie/autre/academie/les-agrowebinaires-d
+ u-mardi-mini-serie-1-comment-faire-de-la-1
+LOCATION:Académie d'agriculture de France\, 18 rue de Bellechasse\, 75007 
+ Paris
+URL:https://www.academie-agriculture.fr/actualites/academie/autre/academie/
+ les-agrowebinaires-du-mardi-mini-serie-1-comment-faire-de-la-1
+END:VEVENT
+BEGIN:VEVENT
 UID:55466c2a9af9@paris-academique
-DTSTAMP:20261228T130631Z
+DTSTAMP:20261228T194549Z
 DTSTART;TZID=Europe/Paris:20270127T143000
 DTEND;TZID=Europe/Paris:20270127T163000
 SUMMARY:Enjeux de l’accord entre l’Union europénne et le Mercosur
