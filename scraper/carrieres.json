@@ -651,6 +651,30 @@
       "verifie_le": "2026-11-30"
     },
     {
+      "entreprise": "IPSA",
+      "secteur": "Spatial & défense",
+      "titre": "IPSAIR Paris 2027 — festival de l'air et de l'espace",
+      "type": "Salon professionnel",
+      "date": "2027-01-21",
+      "lieu": "Campus IPSA, 63 boulevard de Brandebourg, Ivry-sur-Seine (94)",
+      "url": "https://www.ipsa.fr/blogs/ipsair-2027/",
+      "description": "Du 21 au 23 janvier : conférences, table ronde et rencontres avec des acteurs de l'aéronautique et du spatial. Gratuit, ouvert à tous sur inscription dans la limite des places.",
+      "verifie_le": "2026-12-28"
+    },
+    {
+      "entreprise": "Studyrama",
+      "secteur": "Salon multi-entreprises",
+      "titre": "Salon Studyrama Sup'Alternance et Apprentissage de Paris",
+      "type": "Salon de recrutement",
+      "date": "2027-01-23",
+      "heure": "10:00",
+      "fin": "17:00",
+      "lieu": "Espace Champerret, Hall A, 6 rue Jean Oestreicher, Paris 17e",
+      "url": "https://www.studyrama.com/salons/salon-studyrama-sup-alternance-de-paris-221",
+      "description": "Formations en alternance du Bac au Bac+5 et conseils pour trouver une entreprise d'accueil.",
+      "verifie_le": "2026-12-28"
+    },
+    {
       "entreprise": "Musée de l'Air et de l'Espace / Aviation et Pilote",
       "secteur": "Spatial & défense",
       "titre": "Salon des formations et métiers aéronautiques (SFMA) 2027",
@@ -662,6 +686,18 @@
       "url": "https://www.museeairespace.fr/agenda/salon-des-formations-et-metiers-aeronautiques-2027/",
       "description": "Salon d'orientation et de recrutement de l'aérien et du spatial, du 29 au 31 janvier. Entrée gratuite incluant la visite du musée.",
       "verifie_le": "2026-11-30"
+    },
+    {
+      "entreprise": "Elles bougent",
+      "secteur": "Recherche & ingénierie",
+      "titre": "Forum Réseaux & Carrières au Féminin 2027 (en ligne)",
+      "type": "Forum",
+      "date": "2027-02-02",
+      "lieu": "En ligne (plateforme Seekube)",
+      "url": "https://www.ellesbougent.com/actions/grands-rendez-vous/forum-reseaux-carrieres-au-feminin-2027-49/",
+      "description": "Du 2 au 4 février : recrutement et ateliers RH gratuits pour les étudiantes et jeunes diplômées de filières scientifiques, techniques et d'ingénierie. Préinscription sur Seekube.",
+      "membres": true,
+      "verifie_le": "2026-12-28"
     },
     {
       "entreprise": "JEC Group",
@@ -721,6 +757,19 @@
       "url": "https://www.devoxx.fr/",
       "description": "15e édition, du 7 au 9 avril 2027 : trois jours de conférences pour développeurs, avec de nombreuses entreprises tech présentes. Billetterie ouverte début novembre 2026.",
       "verifie_le": "2026-09-24"
+    },
+    {
+      "entreprise": "CIDJ",
+      "secteur": "Salon multi-entreprises",
+      "titre": "Forum de l'Alternance du CIDJ",
+      "type": "Forum",
+      "date": "2027-04-28",
+      "heure": "10:00",
+      "fin": "18:00",
+      "lieu": "CIDJ Quartier Jeunes, 4 place du Louvre, Paris 1er",
+      "url": "https://www.cidj.com/agendas/forum-alternance",
+      "description": "Forum pour les jeunes à la recherche d'un contrat en alternance.",
+      "verifie_le": "2026-12-28"
     },
     {
       "entreprise": "SantExpo (Fédération hospitalière de France)",
