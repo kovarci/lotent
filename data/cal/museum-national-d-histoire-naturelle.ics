@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f9494b18536e@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270111T190000
 DTEND;TZID=Europe/Paris:20270111T200000
 SUMMARY:Poétisation du vivant
@@ -36,8 +36,22 @@ LOCATION:Grande Galerie de l'Évolution — Muséum national d'Histoire nat
 URL:https://www.mnhn.fr/fr/rencontre/poetisation-du-vivant
 END:VEVENT
 BEGIN:VEVENT
+UID:5b927b23c7ee@paris-academique
+DTSTAMP:20261229T194825Z
+DTSTART;TZID=Europe/Paris:20270114T180000
+DTEND;TZID=Europe/Paris:20270114T190000
+SUMMARY:La fabrique du dessin scientifique : dessiner aujourd’hui au Mus
+ éum
+DESCRIPTION:Rencontre\nhttps://www.mnhn.fr/fr/rencontre/la-fabrique-du-dess
+ in-scientifique-dessiner-aujourd-hui-au-museum
+LOCATION:Médiathèque — Muséum national d'Histoire naturelle\, 57 rue C
+ uvier\, Paris 5e
+URL:https://www.mnhn.fr/fr/rencontre/la-fabrique-du-dessin-scientifique-des
+ siner-aujourd-hui-au-museum
+END:VEVENT
+BEGIN:VEVENT
 UID:776a000a79d6@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270121T190000
 DTEND;TZID=Europe/Paris:20270121T210000
 SUMMARY:La fabrique du vivant : l'art de la taxidermie - Cycle « Un état 
@@ -50,8 +64,22 @@ URL:https://www.mnhn.fr/fr/conference/la-fabrique-du-vivant-l-art-de-la-tax
  idermie
 END:VEVENT
 BEGIN:VEVENT
+UID:51c899d2aee7@paris-academique
+DTSTAMP:20261229T194825Z
+DTSTART;TZID=Europe/Paris:20270128T180000
+DTEND;TZID=Europe/Paris:20270128T190000
+SUMMARY:La fabrique des souvenirs : le Muséum dans les arts décoratifs et
+  populaires
+DESCRIPTION:Rencontre\nhttps://www.mnhn.fr/fr/rencontre/la-fabrique-des-sou
+ venirs-le-museum-dans-les-arts-decoratifs-et-populaires
+LOCATION:Médiathèque — Muséum national d'Histoire naturelle\, 57 rue C
+ uvier\, Paris 5e
+URL:https://www.mnhn.fr/fr/rencontre/la-fabrique-des-souvenirs-le-museum-da
+ ns-les-arts-decoratifs-et-populaires
+END:VEVENT
+BEGIN:VEVENT
 UID:30ff44a80aeb@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270131T140000
 DTEND;TZID=Europe/Paris:20270131T150000
 SUMMARY:Effervescience : Histoires de couleurs
@@ -63,7 +91,7 @@ URL:https://www.mnhn.fr/fr/rencontre/effervescience-histoires-de-couleurs
 END:VEVENT
 BEGIN:VEVENT
 UID:be33f63a9562@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270201T190000
 DTEND;TZID=Europe/Paris:20270201T200000
 SUMMARY:Artistes engagés pour le vivant !
@@ -75,7 +103,7 @@ URL:https://www.mnhn.fr/fr/rencontre/artistes-engages-pour-le-vivant
 END:VEVENT
 BEGIN:VEVENT
 UID:1e975ec46190@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270205T090000
 DTEND;TZID=Europe/Paris:20270205T170000
 SUMMARY:D'après nature : les artistes et leurs modèles
@@ -87,8 +115,21 @@ URL:https://www.mnhn.fr/fr/conference/d-apres-nature-les-artistes-et-leurs-
  modeles
 END:VEVENT
 BEGIN:VEVENT
+UID:0fb36ace9802@paris-academique
+DTSTAMP:20261229T194825Z
+DTSTART;TZID=Europe/Paris:20270225T180000
+DTEND;TZID=Europe/Paris:20270225T190000
+SUMMARY:La fabrique du dessin scientifique : trois nouveaux vélins
+DESCRIPTION:Rencontre\nhttps://www.mnhn.fr/fr/rencontre/la-fabrique-du-dess
+ in-scientifique-trois-nouveaux-velins
+LOCATION:Médiathèque — Muséum national d'Histoire naturelle\, 57 rue C
+ uvier\, Paris 5e
+URL:https://www.mnhn.fr/fr/rencontre/la-fabrique-du-dessin-scientifique-tro
+ is-nouveaux-velins
+END:VEVENT
+BEGIN:VEVENT
 UID:c8d60a2c9858@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270306T150000
 DTEND;TZID=Europe/Paris:20270306T170000
 SUMMARY:Cycle Natures sonores : « La symphonie cachée des forêts marine 
@@ -102,7 +143,7 @@ URL:https://www.mnhn.fr/fr/conference/cycle-natures-sonores-la-symphonie-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:bb194f0fca5b@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Sciences et Recherches Participatives : les Journées nationales 20

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0c4a31b7a505@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270112T130000
 DTEND;TZID=Europe/Paris:20270112T150000
 SUMMARY:Les agrowebinaires du mardi\, Mini-série #1 : Comment faire de la 
@@ -40,7 +40,7 @@ URL:https://www.academie-agriculture.fr/actualites/academie/autre/academie/
 END:VEVENT
 BEGIN:VEVENT
 UID:601a965999b3@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270113T143000
 DTEND;TZID=Europe/Paris:20270113T163000
 SUMMARY:Les nouvelles techniques génomiques (NTG\, NTG) pour une agricultu
@@ -55,7 +55,7 @@ URL:https://www.academie-agriculture.fr/actualites/academie/seance/academie
 END:VEVENT
 BEGIN:VEVENT
 UID:1766b8ab89fe@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270113T143000
 DTEND;TZID=Europe/Paris:20270113T163000
 SUMMARY:Les biotechnologies végétales au service de l’amélioration des
@@ -70,7 +70,7 @@ URL:https://www.academie-agriculture.fr/actualites/academie/seance/academie
 END:VEVENT
 BEGIN:VEVENT
 UID:47b753b31967@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270119T130000
 DTEND;TZID=Europe/Paris:20270119T150000
 SUMMARY:Les agrowebinaires du mardi\, Mini-série #1 : Comment faire de la 
@@ -85,7 +85,7 @@ URL:https://www.academie-agriculture.fr/actualites/academie/autre/academie/
 END:VEVENT
 BEGIN:VEVENT
 UID:37c3b2b7e1d9@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270120T143000
 DTEND;TZID=Europe/Paris:20270120T163000
 SUMMARY:Les biostimulants des plantes : solutions ou utopie face aux aléas
@@ -100,7 +100,7 @@ URL:https://www.academie-agriculture.fr/actualites/academie/seance/academie
 END:VEVENT
 BEGIN:VEVENT
 UID:2ef0a0d77d78@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270126T130000
 DTEND;TZID=Europe/Paris:20270126T150000
 SUMMARY:Les agrowebinaires du mardi\, Mini-série #1 : Comment faire de la 
@@ -115,7 +115,7 @@ URL:https://www.academie-agriculture.fr/actualites/academie/autre/academie/
 END:VEVENT
 BEGIN:VEVENT
 UID:55466c2a9af9@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270127T143000
 DTEND;TZID=Europe/Paris:20270127T163000
 SUMMARY:Enjeux de l’accord entre l’Union europénne et le Mercosur

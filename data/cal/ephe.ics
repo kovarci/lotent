@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2068dc3fbaf5@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Restaurer\, réparer les œuvres antiques
@@ -36,7 +36,7 @@ URL:https://www.ephe.psl.eu/restaurer-reparer-les-oeuvres-antiques
 END:VEVENT
 BEGIN:VEVENT
 UID:17e703a4802d@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270129T100000
 DTEND;TZID=Europe/Paris:20270129T120000
 SUMMARY:Des montagnes à la ville. Formes et évolutions du paysage religie
@@ -50,7 +50,7 @@ URL:https://www.ephe.psl.eu/montagnes-ville-formes-evolutions-du-paysage-re
 END:VEVENT
 BEGIN:VEVENT
 UID:efa4460384ef@paris-academique
-DTSTAMP:20261229T122421Z
+DTSTAMP:20261229T194825Z
 DTSTART;TZID=Europe/Paris:20270215T150000
 DTEND;TZID=Europe/Paris:20270215T170000
 SUMMARY:Le développement du capitalisme\, le mouvement de codification et 
