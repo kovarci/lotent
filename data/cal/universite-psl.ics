@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:40923169f5c4@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270106T183000
 DTEND;TZID=Europe/Paris:20270106T203000
 SUMMARY:Cours du soir – Les arts décoratifs au XIXe siècle
@@ -37,7 +37,7 @@ URL:https://www.psl.eu/agenda-psl/cours-du-soir-les-arts-decoratifs-au-xixe
 END:VEVENT
 BEGIN:VEVENT
 UID:879fd56c2247@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270113T120000
 DTEND;TZID=Europe/Paris:20270113T130000
 SUMMARY:Paris Global Internship Track | Information session
@@ -49,7 +49,7 @@ URL:https://www.psl.eu/agenda-psl/paris-global-internship-track-information
 END:VEVENT
 BEGIN:VEVENT
 UID:66597f26c6be@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270115T100000
 DTEND;TZID=Europe/Paris:20270115T120000
 SUMMARY:Atelier Art-Thérapie
@@ -60,7 +60,7 @@ URL:https://www.psl.eu/agenda-psl/ateliers-dart-therapie-2-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:9d05b9ff01bb@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270118T130000
 DTEND;TZID=Europe/Paris:20270118T180000
 SUMMARY:Job Dating TechPourToutes : rencontrez les entreprises du numériqu
@@ -73,7 +73,7 @@ URL:https://www.psl.eu/agenda-psl/job-dating-techpourtoutes-rencontrez-les-
 END:VEVENT
 BEGIN:VEVENT
 UID:5232fe332e72@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270118T180000
 DTEND;TZID=Europe/Paris:20270118T190000
 SUMMARY:Bachelor I-BE³ : webinaire d’information le 18 janvier
@@ -85,7 +85,7 @@ URL:https://www.psl.eu/agenda-psl/bachelor-i-be%c2%b3-webinaire-dinformatio
 END:VEVENT
 BEGIN:VEVENT
 UID:3f46a32b7fbd@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270120T090000
 DTEND;TZID=Europe/Paris:20270120T110000
 SUMMARY:Journées portes ouvertes 2027 : Licences PSL
@@ -97,7 +97,7 @@ URL:https://www.psl.eu/agenda-psl/journees-portes-ouvertes-2027-licences-ps
 END:VEVENT
 BEGIN:VEVENT
 UID:493331bbbe10@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270204T090000
 DTEND;TZID=Europe/Paris:20270204T103000
 SUMMARY:Groupe de parole pour les doctorants 🗣️

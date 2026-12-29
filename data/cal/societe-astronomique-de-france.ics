@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3f3b91235271@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270113T190000
 DTEND;TZID=Europe/Paris:20270113T210000
 SUMMARY:À la chasse aux messagers de l'Univers violent
@@ -38,7 +38,7 @@ URL:https://saf-astronomie.fr/event/a-la-chasse-aux-messagers-de-lunivers-v
 END:VEVENT
 BEGIN:VEVENT
 UID:e28cada77b72@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270126T183000
 DTEND;TZID=Europe/Paris:20270126T200000
 SUMMARY:Le monde de la (dé)mesure
@@ -49,7 +49,7 @@ URL:https://saf-astronomie.fr/event/le-monde-de-la-demesure/
 END:VEVENT
 BEGIN:VEVENT
 UID:daf12d64d8b1@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270126T202000
 DTEND;TZID=Europe/Paris:20270126T213000
 SUMMARY:La lumière et les grands observatoires
@@ -60,7 +60,7 @@ URL:https://saf-astronomie.fr/event/la-lumiere-et-les-grands-observatoires/
 END:VEVENT
 BEGIN:VEVENT
 UID:39b8ee21704a@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270210T190000
 DTEND;TZID=Europe/Paris:20270210T203000
 SUMMARY:Mercure et BepiColombo
@@ -71,7 +71,7 @@ URL:https://saf-astronomie.fr/event/mercure-et-bepicolombo/
 END:VEVENT
 BEGIN:VEVENT
 UID:6f8f0604144a@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270310T190000
 DTEND;TZID=Europe/Paris:20270310T203000
 SUMMARY:Les météorites
@@ -82,7 +82,7 @@ URL:https://saf-astronomie.fr/event/les-meteorites/
 END:VEVENT
 BEGIN:VEVENT
 UID:60b6bebc0545@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270414T190000
 DTEND;TZID=Europe/Paris:20270414T203000
 SUMMARY:Remise du prix Jules Janssen
@@ -93,7 +93,7 @@ URL:https://saf-astronomie.fr/event/remise-du-prix-jules-janssen/
 END:VEVENT
 BEGIN:VEVENT
 UID:01ddb46e36d9@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270512T190000
 DTEND;TZID=Europe/Paris:20270512T203000
 SUMMARY:Apophis et l'année mondiale de la défense planétaire
@@ -106,7 +106,7 @@ URL:https://saf-astronomie.fr/event/apophis-et-lannee-mondiale-de-la-defens
 END:VEVENT
 BEGIN:VEVENT
 UID:a85a65655892@paris-academique
-DTSTAMP:20261228T194549Z
+DTSTAMP:20261229T122421Z
 DTSTART;TZID=Europe/Paris:20270609T190000
 DTEND;TZID=Europe/Paris:20270609T203000
 SUMMARY:Dernières nouvelles de Bételgeuse
