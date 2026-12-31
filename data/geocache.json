@@ -1436,7 +1436,10 @@
   48.853941,
   2.367239
  ],
- "south pigalle, 25 rue pierre fontaine, 75009 paris, france": null,
+ "south pigalle, 25 rue pierre fontaine, 75009 paris, france": [
+  48.882021,
+  2.333736
+ ],
  "chez prune, 36 rue beaurepaire, 75010 paris, france": [
   48.871618,
   2.364562
@@ -7342,5 +7345,9 @@
  "les causeurs, 170 rue montmartre, 75002 paris, france": [
   48.870737,
   2.342932
+ ],
+ "villette makerz | coworking, fablab & événementiel, gal de la villette, 75019 paris, france": [
+  48.892467,
+  2.388248
  ]
 }

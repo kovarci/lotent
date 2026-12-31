@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7e314187d631@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270111T193000
 DTEND;TZID=Europe/Paris:20270111T210000
 SUMMARY:Une campagne peut-elle faire changer d'avis ?
@@ -37,7 +37,7 @@ URL:https://legrandcontinent.eu/fr/evenements/lecon-une-campagne-peut-elle-
 END:VEVENT
 BEGIN:VEVENT
 UID:1ff23a2d11b9@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270118T193000
 DTEND;TZID=Europe/Paris:20270118T210000
 SUMMARY:Le centre peut-il survivre à Macron ?
@@ -49,7 +49,7 @@ URL:https://legrandcontinent.eu/fr/evenements/lecon-le-centre-peut-il-survi
 END:VEVENT
 BEGIN:VEVENT
 UID:11f9591f57e0@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270120T193000
 DTEND;TZID=Europe/Paris:20270120T210000
 SUMMARY:Comprendre la genèse de l'alt-right
@@ -62,7 +62,7 @@ URL:https://legrandcontinent.eu/fr/evenements/de-la-crise-du-conservatisme-
 END:VEVENT
 BEGIN:VEVENT
 UID:f54d3d77c943@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270127T193000
 DTEND;TZID=Europe/Paris:20270127T210000
 SUMMARY:Que sont les « Lumières sombres » ?
@@ -73,7 +73,7 @@ URL:https://legrandcontinent.eu/fr/evenements/les-lumieres-sombre/
 END:VEVENT
 BEGIN:VEVENT
 UID:dbd13b79cd6a@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270128T193000
 DTEND;TZID=Europe/Paris:20270128T210000
 SUMMARY:Introduction : empire\, impérialisme\, hégémonie
@@ -85,7 +85,7 @@ URL:https://legrandcontinent.eu/fr/evenements/empire-imperialisme-hegemonie
 END:VEVENT
 BEGIN:VEVENT
 UID:bee3ce1ede04@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270201T193000
 DTEND;TZID=Europe/Paris:20270201T210000
 SUMMARY:Glucksmann / Mélenchon : gauches irréconciliables ?
@@ -98,7 +98,7 @@ URL:https://legrandcontinent.eu/fr/evenements/lecon-glucksmann-contre-melen
 END:VEVENT
 BEGIN:VEVENT
 UID:720354686171@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270203T193000
 DTEND;TZID=Europe/Paris:20270203T210000
 SUMMARY:Qu'est-ce que le postlibéralisme ?
@@ -110,7 +110,7 @@ URL:https://legrandcontinent.eu/fr/evenements/quest-ce-que-le-postliberalis
 END:VEVENT
 BEGIN:VEVENT
 UID:88199ecf0619@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270204T193000
 DTEND;TZID=Europe/Paris:20270204T210000
 SUMMARY:L'empire d'Alexandre le Grand et ses héritages
@@ -123,7 +123,7 @@ URL:https://legrandcontinent.eu/fr/evenements/lempire-dalexandre-le-grand-e
 END:VEVENT
 BEGIN:VEVENT
 UID:98215aab2b6f@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270210T193000
 DTEND;TZID=Europe/Paris:20270210T210000
 SUMMARY:Vers une internationale réactionnaire ?
@@ -135,7 +135,7 @@ URL:https://legrandcontinent.eu/fr/evenements/vers-une-internationale-react
 END:VEVENT
 BEGIN:VEVENT
 UID:2fa810689ff0@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270211T193000
 DTEND;TZID=Europe/Paris:20270211T210000
 SUMMARY:L'empire sans fin : Rome ou la fabrique des citoyens
@@ -148,7 +148,7 @@ URL:https://legrandcontinent.eu/fr/evenements/lempire-sans-fin-rome-ou-la-f
 END:VEVENT
 BEGIN:VEVENT
 UID:e6574e826de7@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270218T193000
 DTEND;TZID=Europe/Paris:20270218T210000
 SUMMARY:L'Empire ottoman entre trois continents
@@ -161,7 +161,7 @@ URL:https://legrandcontinent.eu/fr/evenements/lempire-ottoman-entre-trois-c
 END:VEVENT
 BEGIN:VEVENT
 UID:e25dd913e768@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270222T193000
 DTEND;TZID=Europe/Paris:20270222T210000
 SUMMARY:Que reste-t-il du vote de classe en France ?
@@ -173,7 +173,7 @@ URL:https://legrandcontinent.eu/fr/evenements/lecon-que-reste-t-il-du-vote-
 END:VEVENT
 BEGIN:VEVENT
 UID:14503173458b@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270225T193000
 DTEND;TZID=Europe/Paris:20270225T210000
 SUMMARY:Un empire égalitaire ? Le laboratoire austro-hongrois
@@ -186,7 +186,7 @@ URL:https://legrandcontinent.eu/fr/evenements/un-empire-egalitaire-le-labor
 END:VEVENT
 BEGIN:VEVENT
 UID:5f039baa3c48@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270304T193000
 DTEND;TZID=Europe/Paris:20270304T210000
 SUMMARY:Régner par et sur les mers : l'Empire britannique
@@ -199,7 +199,7 @@ URL:https://legrandcontinent.eu/fr/evenements/regner-par-et-sur-les-mers-le
 END:VEVENT
 BEGIN:VEVENT
 UID:d70eac6e60e1@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270308T193000
 DTEND;TZID=Europe/Paris:20270308T210000
 SUMMARY:Les thèmes invisibles qui feront 2027
@@ -211,7 +211,7 @@ URL:https://legrandcontinent.eu/fr/evenements/lecon-les-themes-invisibles-q
 END:VEVENT
 BEGIN:VEVENT
 UID:6ce594fbfcb9@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270311T193000
 DTEND;TZID=Europe/Paris:20270311T210000
 SUMMARY:Comment dissimuler un empire ? L'énigme des États-Unis
@@ -224,7 +224,7 @@ URL:https://legrandcontinent.eu/fr/evenements/comment-dissimuler-un-empire-
 END:VEVENT
 BEGIN:VEVENT
 UID:6f60caa03429@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270318T193000
 DTEND;TZID=Europe/Paris:20270318T210000
 SUMMARY:Aujourd'hui\, le retour des impérialismes ?

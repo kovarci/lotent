@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3a9035471b91@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270120T173000
 DTEND;TZID=Europe/Paris:20270120T193000
 SUMMARY:2e conférence du cycle de l'étude annuelle 2027 sur « les enjeux
@@ -39,7 +39,7 @@ URL:https://conseil-etat.fr/site/actualites/agenda-les-evenements-du-consei
 END:VEVENT
 BEGIN:VEVENT
 UID:391cc13c2704@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270203T091500
 DTEND;TZID=Europe/Paris:20270203T123000
 SUMMARY:Entretiens du Conseil d'État – Social sur « les enjeux de sant
@@ -53,7 +53,7 @@ URL:https://conseil-etat.fr/site/actualites/agenda-les-evenements-du-consei
 END:VEVENT
 BEGIN:VEVENT
 UID:d1b3fffc9c03@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270324T100000
 DTEND;TZID=Europe/Paris:20270324T123000
 SUMMARY:Entretiens du Conseil d'État – Europe et international
@@ -66,7 +66,7 @@ URL:https://conseil-etat.fr/site/actualites/agenda-les-evenements-du-consei
 END:VEVENT
 BEGIN:VEVENT
 UID:e9a4073c6568@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270421T173000
 DTEND;TZID=Europe/Paris:20270421T193000
 SUMMARY:3e et dernière conférence du cycle de l'étude annuelle 2027 déd
@@ -80,7 +80,7 @@ URL:https://conseil-etat.fr/site/actualites/agenda-les-evenements-du-consei
 END:VEVENT
 BEGIN:VEVENT
 UID:f863e5f4f8b7@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270510T091500
 DTEND;TZID=Europe/Paris:20270510T123000
 SUMMARY:Regards croisés Cour de cassation / Conseil d’État

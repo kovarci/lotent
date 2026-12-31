@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bc4d1852abe3@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20261231T103000
 DTEND;TZID=Europe/Paris:20261231T120000
 SUMMARY:Art d'éco
@@ -35,7 +35,7 @@ URL:https://www.citeco.fr/agenda/art-deco
 END:VEVENT
 BEGIN:VEVENT
 UID:c01c6987908a@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20261231T143000
 DTEND;TZID=Europe/Paris:20261231T153000
 SUMMARY:Écogame – Les Stats en jeux
@@ -45,7 +45,7 @@ URL:https://www.citeco.fr/agenda/ecogame-les-stats-en-jeux
 END:VEVENT
 BEGIN:VEVENT
 UID:ff5a665b5d1f@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270106T190000
 DTEND;TZID=Europe/Paris:20270106T220000
 SUMMARY:Chapitres de la chute\, Saga des Lehman Brothers — VOLET 3 (1929-
@@ -58,7 +58,7 @@ URL:https://www.citeco.fr/agenda/chapitres-de-la-chute-saga-des-lehman-brot
 END:VEVENT
 BEGIN:VEVENT
 UID:372632b2bb71@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270107T190000
 DTEND;TZID=Europe/Paris:20270107T200000
 SUMMARY:En scène : la revue de presse économique de la campagne présiden
@@ -71,7 +71,7 @@ URL:https://www.citeco.fr/agenda/en-scene-la-revue-de-presse-economique-de-
 END:VEVENT
 BEGIN:VEVENT
 UID:c951e9b632aa@paris-academique
-DTSTAMP:20261231T122010Z
+DTSTAMP:20261231T194249Z
 DTSTART;TZID=Europe/Paris:20270107T190000
 DTEND;TZID=Europe/Paris:20270107T220000
 SUMMARY:Chapitres de la chute\, Saga des Lehman Brothers — VOLET 3 (1929-
