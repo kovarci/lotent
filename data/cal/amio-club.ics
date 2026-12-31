@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9534fca2bf74@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270105T193000
 DTEND;TZID=Europe/Paris:20270105T213000
 SUMMARY:Urbex : 25 ans à entrer là où personne ne devrait aller
@@ -36,7 +36,7 @@ URL:https://amioclub.com/soiree/urbex-timothy-hannem
 END:VEVENT
 BEGIN:VEVENT
 UID:cb66fc8aa295@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270105T193000
 DTEND;TZID=Europe/Paris:20270105T213000
 SUMMARY:OVNI : l'affaire la plus célèbre de France
@@ -46,8 +46,21 @@ LOCATION:Le Bateau Phare\, 3 Port de la Gare\, Paris
 URL:https://amioclub.com/soiree/ovni-dominique-filhol
 END:VEVENT
 BEGIN:VEVENT
+UID:e4bf7de64d52@paris-academique
+DTSTAMP:20261231T122010Z
+DTSTART;TZID=Europe/Paris:20270105T193000
+DTEND;TZID=Europe/Paris:20270105T223000
+SUMMARY:Le RDV des curieux\, tous les mardis à 19h30
+DESCRIPTION:Tous les mardis\, un expert vient partager son sujet dans un ba
+ r : tu apprends\, tu échanges et tu rencontres du monde.\nhttps://www.par
+ is.fr/evenements/le-rdv-des-curieux-tous-les-mardis-a-19h30-118147
+LOCATION:AMIO CLUB
+URL:https://www.paris.fr/evenements/le-rdv-des-curieux-tous-les-mardis-a-19
+ h30-118147
+END:VEVENT
+BEGIN:VEVENT
 UID:fab3d6104dc9@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270106T193000
 DTEND;TZID=Europe/Paris:20270106T213000
 SUMMARY:La télépathie existe-t-elle ? Dans les coulisses d'un laboratoire
@@ -61,7 +74,7 @@ URL:https://amioclub.com/soiree/telepathie-mario-varvoglis
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4efb05eed8@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270106T193000
 DTEND;TZID=Europe/Paris:20270106T213000
 SUMMARY:Un trésor oublié depuis 400 ans : le Caravage du grenier
@@ -72,7 +85,7 @@ URL:https://amioclub.com/soiree/tresor-eric-turquin
 END:VEVENT
 BEGIN:VEVENT
 UID:753d74abebaa@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270111T193000
 DTEND;TZID=Europe/Paris:20270111T213000
 SUMMARY:Il grandit en prison : sauvé par les mots
@@ -83,7 +96,7 @@ URL:https://amioclub.com/soiree/prison-corentin-blanchard
 END:VEVENT
 BEGIN:VEVENT
 UID:e76c45fb1656@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270111T193000
 DTEND;TZID=Europe/Paris:20270111T213000
 SUMMARY:Forces spéciales : une demi-seconde pour vivre
@@ -95,7 +108,7 @@ URL:https://amioclub.com/soiree/forces-speciales-marceau-nicolas-nelson
 END:VEVENT
 BEGIN:VEVENT
 UID:374f68885805@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270112T193000
 DTEND;TZID=Europe/Paris:20270112T213000
 SUMMARY:Amazonie : les cités-jardins cachées sous la forêt depuis 3 000 
@@ -107,7 +120,7 @@ URL:https://amioclub.com/soiree/amazonie-stephen-rostain
 END:VEVENT
 BEGIN:VEVENT
 UID:132faa1b2918@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270112T193000
 DTEND;TZID=Europe/Paris:20270112T213000
 SUMMARY:La BAC : 13 ans de terrain\, puis acteur. Les coulisses de ses deux
@@ -119,7 +132,7 @@ URL:https://amioclub.com/soiree/bac-nabil-drissi
 END:VEVENT
 BEGIN:VEVENT
 UID:557e88c0cd97@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270113T193000
 DTEND;TZID=Europe/Paris:20270113T213000
 SUMMARY:Dans les coulisses de l'Élysée. Guerre en Ukraine : l'Europe face
@@ -132,7 +145,7 @@ URL:https://amioclub.com/soiree/elysee-guy-lagache
 END:VEVENT
 BEGIN:VEVENT
 UID:c03a650092bd@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270113T193000
 DTEND;TZID=Europe/Paris:20270113T213000
 SUMMARY:Criminologue : l'histoire des tueurs en série français
@@ -143,7 +156,7 @@ URL:https://amioclub.com/soiree/tueurs-en-serie-emily-tibatts
 END:VEVENT
 BEGIN:VEVENT
 UID:cb6a76208507@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270114T193000
 DTEND;TZID=Europe/Paris:20270114T213000
 SUMMARY:Les Bleus : une soirée avec l'ancien chef cuisinier de l'équipe d
@@ -156,7 +169,7 @@ URL:https://amioclub.com/soiree/bleus-xavier-rousseau
 END:VEVENT
 BEGIN:VEVENT
 UID:83616385ce0b@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270118T193000
 DTEND;TZID=Europe/Paris:20270118T213000
 SUMMARY:Erreur judiciaire : comment innocenter une femme qui a vécu l'enfe
@@ -168,7 +181,7 @@ URL:https://amioclub.com/soiree/erreur-judiciaire-geoffrey-le-guilcher
 END:VEVENT
 BEGIN:VEVENT
 UID:cdde873a5319@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270119T193000
 DTEND;TZID=Europe/Paris:20270119T213000
 SUMMARY:L'astrologie : comment ça marche et à quoi ça sert ?
@@ -180,7 +193,7 @@ URL:https://amioclub.com/soiree/astrologie-kristina-mossessyants
 END:VEVENT
 BEGIN:VEVENT
 UID:725e44dfe585@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270119T193000
 DTEND;TZID=Europe/Paris:20270119T213000
 SUMMARY:Pyramides : à quoi servaient-elles vraiment ?
@@ -191,7 +204,7 @@ URL:https://amioclub.com/soiree/pyramides-jean-guillaume-olette-pelletier
 END:VEVENT
 BEGIN:VEVENT
 UID:61ca703407ef@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270120T193000
 DTEND;TZID=Europe/Paris:20270120T213000
 SUMMARY:Hypnose : comprendre notre cerveau pour mieux changer
@@ -202,7 +215,7 @@ URL:https://amioclub.com/soiree/hypnose-olivier-couly
 END:VEVENT
 BEGIN:VEVENT
 UID:c843a45c0833@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270120T193000
 DTEND;TZID=Europe/Paris:20270120T213000
 SUMMARY:Les sectes : il en infiltre une pendant un an

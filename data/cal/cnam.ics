@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:82c23cbffba2@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:2è Séminaire SPID
@@ -35,7 +35,7 @@ URL:https://www.cnam.fr/qui-sommes-nous/2e-seminaire-spid
 END:VEVENT
 BEGIN:VEVENT
 UID:6a8ee1619594@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270111T093000
 DTEND;TZID=Europe/Paris:20270111T120000
 SUMMARY:Danah Boyd\, sociologie des données
@@ -48,23 +48,23 @@ URL:https://culture.cnam.fr/janvier/conference-danah-boyd-sociologie-des-do
 END:VEVENT
 BEGIN:VEVENT
 UID:4cd897bcd863@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270114T093000
 DTEND;TZID=Europe/Paris:20270114T173000
 SUMMARY:Scolarité\, maladie grave et soins palliatifs pédiatriques : deux
   journées pour présenter les résultats d’une recherche collective en 
  sciences sociales
 DESCRIPTION:https://www.cnam.fr/actualites/recherche-innovation/agenda-actu
- s/ludovic-garattini-pour-une-meilleure-connaissance-des-competences-necess
- aires-a-la-transition-ecologique-en-europe
+ s/scolarite-maladie-grave-et-soins-palliatifs-pediatriques-deux-journees-p
+ our-presenter-les-resultats-dune-recherche-collective-en-sciences-sociales
 LOCATION:Cnam\, 292 rue Saint-Martin\, Paris 3e
-URL:https://www.cnam.fr/actualites/recherche-innovation/agenda-actus/ludovi
- c-garattini-pour-une-meilleure-connaissance-des-competences-necessaires-a-
- la-transition-ecologique-en-europe
+URL:https://www.cnam.fr/actualites/recherche-innovation/agenda-actus/scolar
+ ite-maladie-grave-et-soins-palliatifs-pediatriques-deux-journees-pour-pres
+ enter-les-resultats-dune-recherche-collective-en-sciences-sociales
 END:VEVENT
 BEGIN:VEVENT
 UID:c84cd9e42d00@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270128T183000
 DTEND;TZID=Europe/Paris:20270128T200000
 SUMMARY:Photographier l'Univers

@@ -24,18 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:84bf28ecaa25@paris-academique
-DTSTAMP:20261230T195343Z
-DTSTART;TZID=Europe/Paris:20261229T143000
-DTEND;TZID=Europe/Paris:20261229T153000
-SUMMARY:C'est quoi la monnaie ?
-DESCRIPTION:https://www.citeco.fr/agenda/visite-guidee-monnaie
-LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
-URL:https://www.citeco.fr/agenda/visite-guidee-monnaie
-END:VEVENT
-BEGIN:VEVENT
 UID:bc4d1852abe3@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20261231T103000
 DTEND;TZID=Europe/Paris:20261231T120000
 SUMMARY:Art d'éco
@@ -45,7 +35,7 @@ URL:https://www.citeco.fr/agenda/art-deco
 END:VEVENT
 BEGIN:VEVENT
 UID:c01c6987908a@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20261231T143000
 DTEND;TZID=Europe/Paris:20261231T153000
 SUMMARY:Écogame – Les Stats en jeux
@@ -55,7 +45,7 @@ URL:https://www.citeco.fr/agenda/ecogame-les-stats-en-jeux
 END:VEVENT
 BEGIN:VEVENT
 UID:ff5a665b5d1f@paris-academique
-DTSTAMP:20261230T195343Z
+DTSTAMP:20261231T122010Z
 DTSTART;TZID=Europe/Paris:20270106T190000
 DTEND;TZID=Europe/Paris:20270106T220000
 SUMMARY:Chapitres de la chute\, Saga des Lehman Brothers — VOLET 3 (1929-
@@ -65,5 +55,31 @@ DESCRIPTION:https://www.citeco.fr/agenda/chapitres-de-la-chute-saga-des-leh
 LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
 URL:https://www.citeco.fr/agenda/chapitres-de-la-chute-saga-des-lehman-brot
  hers-volet-3-1929-2008-0
+END:VEVENT
+BEGIN:VEVENT
+UID:372632b2bb71@paris-academique
+DTSTAMP:20261231T122010Z
+DTSTART;TZID=Europe/Paris:20270107T190000
+DTEND;TZID=Europe/Paris:20270107T200000
+SUMMARY:En scène : la revue de presse économique de la campagne présiden
+ tielle - Janvier 2027
+DESCRIPTION:https://www.citeco.fr/agenda/en-scene-la-revue-de-presse-econom
+ ique-de-la-campagne-presidentielle-janvier-2027
+LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
+URL:https://www.citeco.fr/agenda/en-scene-la-revue-de-presse-economique-de-
+ la-campagne-presidentielle-janvier-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:c951e9b632aa@paris-academique
+DTSTAMP:20261231T122010Z
+DTSTART;TZID=Europe/Paris:20270107T190000
+DTEND;TZID=Europe/Paris:20270107T220000
+SUMMARY:Chapitres de la chute\, Saga des Lehman Brothers — VOLET 3 (1929-
+ 2008)
+DESCRIPTION:https://www.citeco.fr/agenda/chapitres-de-la-chute-saga-des-leh
+ man-brothers-volet-3-1929-2008
+LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
+URL:https://www.citeco.fr/agenda/chapitres-de-la-chute-saga-des-lehman-brot
+ hers-volet-3-1929-2008
 END:VEVENT
 END:VCALENDAR
