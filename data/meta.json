@@ -1,6 +1,6 @@
 {
   "last_workflow_run": "2027-01-01T12:43:53Z",
-  "last_manual_run": "2026-12-31T19:43:04Z",
+  "last_manual_run": "2027-01-01T19:43:23Z",
   "fresh_counts": {
     "Universit\u00e9 Paris Cit\u00e9": 17,
     "Cnam": 3,
@@ -440,8 +440,8 @@
     "Article 1": 16
   },
   "stats": {
-    "total": 9555,
-    "upcoming": 2309,
+    "total": 9558,
+    "upcoming": 2313,
     "institutions": 1829,
     "since": "2026-03-09"
   }
