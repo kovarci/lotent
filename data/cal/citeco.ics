@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ff5a665b5d1f@paris-academique
-DTSTAMP:20270101T194308Z
+DTSTAMP:20270102T113823Z
 DTSTART;TZID=Europe/Paris:20270106T190000
 DTEND;TZID=Europe/Paris:20270106T220000
 SUMMARY:Chapitres de la chute\, Saga des Lehman Brothers — VOLET 3 (1929-
@@ -37,21 +37,8 @@ URL:https://www.citeco.fr/agenda/chapitres-de-la-chute-saga-des-lehman-brot
  hers-volet-3-1929-2008-0
 END:VEVENT
 BEGIN:VEVENT
-UID:c951e9b632aa@paris-academique
-DTSTAMP:20270101T194308Z
-DTSTART;TZID=Europe/Paris:20270107T190000
-DTEND;TZID=Europe/Paris:20270107T220000
-SUMMARY:Chapitres de la chute\, Saga des Lehman Brothers — VOLET 3 (1929-
- 2008)
-DESCRIPTION:https://www.citeco.fr/agenda/chapitres-de-la-chute-saga-des-leh
- man-brothers-volet-3-1929-2008
-LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
-URL:https://www.citeco.fr/agenda/chapitres-de-la-chute-saga-des-lehman-brot
- hers-volet-3-1929-2008
-END:VEVENT
-BEGIN:VEVENT
 UID:372632b2bb71@paris-academique
-DTSTAMP:20270101T194308Z
+DTSTAMP:20270102T113823Z
 DTSTART;TZID=Europe/Paris:20270107T190000
 DTEND;TZID=Europe/Paris:20270107T200000
 SUMMARY:En scène : la revue de presse économique de la campagne présiden
@@ -63,8 +50,21 @@ URL:https://www.citeco.fr/agenda/en-scene-la-revue-de-presse-economique-de-
  la-campagne-presidentielle-janvier-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:c951e9b632aa@paris-academique
+DTSTAMP:20270102T113823Z
+DTSTART;TZID=Europe/Paris:20270107T190000
+DTEND;TZID=Europe/Paris:20270107T220000
+SUMMARY:Chapitres de la chute\, Saga des Lehman Brothers — VOLET 3 (1929-
+ 2008)
+DESCRIPTION:https://www.citeco.fr/agenda/chapitres-de-la-chute-saga-des-leh
+ man-brothers-volet-3-1929-2008
+LOCATION:Citéco\, 1 place du Général Catroux\, Paris 17e
+URL:https://www.citeco.fr/agenda/chapitres-de-la-chute-saga-des-lehman-brot
+ hers-volet-3-1929-2008
+END:VEVENT
+BEGIN:VEVENT
 UID:22867b070a5f@paris-academique
-DTSTAMP:20270101T194308Z
+DTSTAMP:20270102T113823Z
 DTSTART;TZID=Europe/Paris:20270109T163000
 DTEND;TZID=Europe/Paris:20270109T173000
 SUMMARY:Les chemins de l’innovation
